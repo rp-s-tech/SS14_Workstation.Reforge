@@ -26,6 +26,12 @@ public sealed partial class SurveillanceCameraSystem : SharedSurveillanceCameraS
 
     public const int CameraNameLimit = 32;
 
+    [GeneratedRegex("[a-zA-Z]")]
+    private static partial Regex LatinLetter();
+
+    [GeneratedRegex("[^a-z0-9]+")]
+    private static partial Regex CameraKeySeparator();
+
     public override void Initialize()
     {
         base.Initialize();
@@ -43,9 +49,9 @@ public sealed partial class SurveillanceCameraSystem : SharedSurveillanceCameraS
     {
         // Some maps supply an ID without NameSet. Keep that setup flag and the network address unchanged.
         if (!ent.Comp.UseEntityNameAsCameraId && Loc.DefaultCulture?.TwoLetterISOLanguageName == "ru" &&
-            Regex.IsMatch(ent.Comp.CameraId, "[a-zA-Z]"))
+            LatinLetter().IsMatch(ent.Comp.CameraId))
         {
-            var key = Regex.Replace(ent.Comp.CameraId.ToLowerInvariant().Replace("'", ""), "[^a-z0-9]+", "-").Trim('-');
+            var key = CameraKeySeparator().Replace(ent.Comp.CameraId.ToLowerInvariant().Replace("'", ""), "-").Trim('-');
             if (Loc.TryGetString($"ws-camera-{key}", out var localized))
                 ent.Comp.CameraId = localized;
         }

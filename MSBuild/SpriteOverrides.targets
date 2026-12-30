@@ -1,0 +1,27 @@
+<Project>
+  <!-- Full releases use the normal client packaging graph, never a development mount. -->
+  <PropertyGroup Condition="'$(FullRelease)' != 'True' and '$(RuntimeIdentifier)' == ''">
+    <DefineConstants>$(DefineConstants);SPRITE_MOUNT</DefineConstants>
+    <SpriteMount>$(MSBuildProjectDirectory)/obj/SpriteMount</SpriteMount>
+  </PropertyGroup>
+  <ItemGroup Condition="'$(SpriteMount)' != '' and '$(MSBuildProjectName)' == 'Content.Client'">
+    <ProjectReference Include="$(MSBuildThisFileDirectory)../Content.Packaging/Content.Packaging.csproj"
+                      ReferenceOutputAssembly="false" PrivateAssets="all" />
+  </ItemGroup>
+
+  <Target Name="PrepareSpriteMount" AfterTargets="Build"
+          Condition="'$(SpriteMount)' != '' and '$(DesignTimeBuild)' != 'true'">
+    <Exec WorkingDirectory="$(MSBuildThisFileDirectory).."
+          Command="dotnet &quot;Content.Packaging/bin/$(Configuration)/$(TargetFramework)/Content.Packaging.dll&quot; sprites overlay &quot;$(SpriteMount)/Layer&quot;" />
+    <!-- StartLibrary disables the default /Assemblies mount together with /Resources.
+         Keep the two development launches independent, including their module sets. -->
+    <ItemGroup>
+      <SpriteModule Include="$(TargetDir)*.dll;$(TargetDir)*.pdb" />
+      <StaleSpriteModule Include="$(SpriteMount)/Modules/Assemblies/*.dll;$(SpriteMount)/Modules/Assemblies/*.pdb"
+                         Exclude="@(SpriteModule->'$(SpriteMount)/Modules/Assemblies/%(Filename)%(Extension)')" />
+    </ItemGroup>
+    <Delete Files="@(StaleSpriteModule)" />
+    <Copy SourceFiles="@(SpriteModule)" DestinationFolder="$(SpriteMount)/Modules/Assemblies"
+          SkipUnchangedFiles="true" UseHardlinksIfPossible="true" />
+  </Target>
+</Project>

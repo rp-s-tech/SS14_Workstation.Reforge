@@ -1,0 +1,60 @@
+name: Sprite overrides
+on:
+  push:
+    branches: [develop]
+  pull_request:
+    branches: [develop]
+  merge_group:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: sprites-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name != 'merge_group' }}
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          submodules: recursive
+      - uses: actions/setup-dotnet@v5
+        with:
+          dotnet-version: 10.0.x
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install Pillow jsonschema pypng
+      - name: Verify the development mounts and pilot visuals
+        env:
+          SS14_SPRITE_PILOT: '1'
+        run: |
+          dotnet test Content.IntegrationTests -c DebugOpt --filter "FullyQualifiedName~SpriteOverridePilotTest|FullyQualifiedName~ItemSpriteTest|FullyQualifiedName~MagazineVisualsSpriteTest|FullyQualifiedName~FillLevelSpriteTest" -- NUnit.ConsoleOut=0 NUnit.MapWarningTo=Failed
+          dotnet run --project Content.YAMLLinter -c DebugOpt
+      - name: Check composition and upstream conflicts
+        run: |
+          p=Content.Packaging/bin/DebugOpt/net10.0/Content.Packaging.dll
+          python Tools/test_sprite_overrides.py "$p"
+          dotnet "$p" sprites stage "$RUNNER_TEMP/stage"
+          python Tools/test_sprite_pilot.py --resources "$RUNNER_TEMP/stage/Resources"
+          python RobustToolbox/Schemas/validate_rsis.py "$RUNNER_TEMP/stage/Resources/"
+      - name: Verify the packaged client and server
+        run: |
+          dotnet run --project Content.Packaging -c Release -- server --platform linux-x64 --hybrid-acz
+          p=Content.Packaging/bin/Release/net10.0/Content.Packaging.dll
+          cp release/SS14.Client.zip "$RUNNER_TEMP/client.zip"
+          cp release/SS14.Server_linux-x64.zip "$RUNNER_TEMP/hybrid.zip"
+          dotnet "$p" server --platform linux-x64 --skip-build
+          cp release/SS14.Server_linux-x64.zip "$RUNNER_TEMP/server.zip"
+          # The comparison uses the same binaries and original checkout files.
+          mv SpriteOverrides "$RUNNER_TEMP/SpriteOverrides"
+          trap 'mv "$RUNNER_TEMP/SpriteOverrides" SpriteOverrides' EXIT
+          dotnet "$p" client --skip-build
+          groups=()
+          for f in "$RUNNER_TEMP"/SpriteOverrides/groups/*.json; do groups+=(--group "$f"); done
+          python Tools/check_sprite_package.py --resources "$RUNNER_TEMP/stage/Resources" \
+            --client "$RUNNER_TEMP/client.zip" --baseline release/SS14.Client.zip \
+            --server "$RUNNER_TEMP/server.zip" --hybrid "$RUNNER_TEMP/hybrid.zip" \
+            --all-pixels "${groups[@]}"

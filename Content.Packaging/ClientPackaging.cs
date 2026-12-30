@@ -86,11 +86,19 @@ public static class ClientPackaging
             new[] { "Content.Client", "Content.Shared", "Content.Shared.Database" },
             cancel: cancel);
 
+        var sprites = new Sprites.SpriteOverrides(contentDir);
+        var ignored = new HashSet<string>(SharedPackaging.AdditionalIgnoredResources) { "MapOverrides" };
+        if (sprites.Files.Count != 0)
+            ignored.Add("Textures");
+
         await RobustClientPackaging.WriteClientResources(
             contentDir,
             inputPass,
-            new HashSet<string>(SharedPackaging.AdditionalIgnoredResources) { "MapOverrides" },
+            ignored,
             cancel);
+
+        if (sprites.Files.Count != 0)
+            sprites.Inject(inputPass, cancel);
 
         inputPass.InjectFinished();
     }

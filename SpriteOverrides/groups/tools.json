@@ -1,0 +1,149 @@
+{
+  "version": 1,
+  "id": "tools",
+  "dependsOn": [],
+  "sprites": [
+    {
+      "path": "Objects/Tools/drill.rsi",
+      "source": "SS14_SS220@56ff814176b0b3a81f7600ad68e3df804f01ebd1:Resources/Textures/Objects/Tools/drill.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from skyrat-tg at https://github.com/Skyrat-SS13/Skyrat-tg/commit/31156a1fcd48d67a717e7b63c11513172b28eeb1",
+      "consumers": [
+        "PowerDrill"
+      ],
+      "baseMetaSha256": "919ac20fd55d02e7f12d7d46bf44427d6ef6578362eb1a87ae8fb5f364c5bd74",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "drill_bolt",
+          "baseSha256": "6e05ff05f815c3267d3a8f6a6a833f61fe73ec4e376e7f06541eac411144c6fe",
+          "sha256": "7e058f49a7609961530f534fa8971bc7110dbfd36e8f8e994ca901ac9e7bf598",
+          "baseState": {
+            "name": "drill_bolt"
+          }
+        },
+        {
+          "name": "drill_screw",
+          "baseSha256": "7b65ef43909f6b353ef4c4394936117fc5bb4ca0e429bf87cf524702be4f9173",
+          "sha256": "f0b31d4e33b927b7a1793ad62ca2dde0e24640c9c42f8a1e50d54bca45a9b767",
+          "baseState": {
+            "name": "drill_screw"
+          }
+        },
+        {
+          "name": "inhand-left",
+          "baseSha256": "505585668fbbdb48e31be2475ec2721742814d1b38c160daaa68983c9e489345",
+          "sha256": "5f2d5b3fdcbd3008ae689c4904411bcbc72dd4a8edddebd39743244b08e884ab",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          }
+        },
+        {
+          "name": "inhand-right",
+          "baseSha256": "1ecfb80bec5c1f80e76d1eb1fe54d95840aa0bbac702fbd432a5c480bd084106",
+          "sha256": "d8c1263b9dce3dd6529786199aa58d501a1ab631c0ef0d60079cbe48d6114be0",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          }
+        }
+      ]
+    },
+    {
+      "path": "Objects/Tools/screwdriver.rsi",
+      "source": "SS14_SS220@56ff814176b0b3a81f7600ad68e3df804f01ebd1:Resources/Textures/Objects/Tools/screwdriver.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from skyrat-tg at https://github.com/Skyrat-SS13/Skyrat-tg/commit/31156a1fcd48d67a717e7b63c11513172b28eeb1",
+      "consumers": [
+        "Screwdriver",
+        "Screwing"
+      ],
+      "baseMetaSha256": "66a2d80633bb869f49df11bab1fc7a9436ab50df9bde5f74fcb7b23702742a0e",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "screwdriver",
+          "baseSha256": "9ffdfd570c5b0163b93114ba4b3f20b229e981cf8559ff188e22fe10995584a0",
+          "sha256": "29017211b6352f1853e127f9b27bb4a53feda5762d28ef9585d47172d5325ac4",
+          "baseState": {
+            "name": "screwdriver"
+          }
+        },
+        {
+          "name": "screwdriver-map",
+          "baseSha256": "22009c48f68014a59c7c46e9bb850ce235a1d4cdf97c000788d2672d89a10d32",
+          "sha256": "24f8d9e471aa8af056c89d3fd0862e1f88c480b1dfde80c929699d056e2ab50e",
+          "baseState": {
+            "name": "screwdriver-map"
+          }
+        },
+        {
+          "name": "screwdriver-screwybits",
+          "baseSha256": "03fc11e5987dc18812e4aed2c98f1033299f55f249d6c34449c79c1b53d71593",
+          "sha256": "4698d6db6e47e82c1084f7d1495db771abbe044bcc2541a232d4be07c2e8e23e",
+          "baseState": {
+            "name": "screwdriver-screwybits"
+          }
+        }
+      ]
+    },
+    {
+      "path": "Objects/Tools/wirecutters.rsi",
+      "source": "SS14_SS220@56ff814176b0b3a81f7600ad68e3df804f01ebd1:Resources/Textures/Objects/Tools/wirecutters.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from skyrat-tg at https://github.com/Skyrat-SS13/Skyrat-tg/commit/31156a1fcd48d67a717e7b63c11513172b28eeb1",
+      "consumers": [
+        "Wirecutter",
+        "Cutting",
+        "Shearing"
+      ],
+      "baseMetaSha256": "b8bb0e9fdbf7e76cf578b4b8b6c547571cd4eb8d79169b0f89a90c34f8ccf028",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "cutters",
+          "baseSha256": "ad6888b1f526a82468f85b355da69e42f96abae15162fec1b093a5508da0238d",
+          "sha256": "a62f9cf45c863a42f40e5846c9a4bd9ff2ee8d3bcdcc4ee3da39da4bcd3b5c43",
+          "baseState": {
+            "name": "cutters"
+          }
+        },
+        {
+          "name": "cutters-cutty-thingy",
+          "baseSha256": "047f974d8f74eef7e0df71959840ca34ac84a4b73fd374f9ce99fb0422be7944",
+          "sha256": "c4672110d0c3a3ea8ec8773d0d99819042b18592995be097e81cb8729c9df4e0",
+          "baseState": {
+            "name": "cutters-cutty-thingy"
+          }
+        },
+        {
+          "name": "cutters-map",
+          "baseSha256": "7d2a5f054fa64f44648483769b2549f15ed1f851c3138b33f0ae3fb879d50df2",
+          "sha256": "7f702d8c6de08a33e3981717eab6cc17946cdca55d66a8bf25b260d17f55fd27",
+          "baseState": {
+            "name": "cutters-map"
+          }
+        }
+      ]
+    }
+  ]
+}

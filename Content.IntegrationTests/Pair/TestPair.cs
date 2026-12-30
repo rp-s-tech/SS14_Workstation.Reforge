@@ -81,6 +81,22 @@ public sealed partial class TestPair : RobustIntegrationTest.TestPair
         });
     }
 
+    // TestPair and the YAML linter bypass Program.Main. Mount the same generated layer first.
+    private static void MountSpriteLayer(string project)
+    {
+        var path = System.IO.Path.GetFullPath($"../../{project}/obj/SpriteMount/Layer", AppContext.BaseDirectory);
+        if (!System.IO.Directory.Exists(path))
+            return;
+
+        var layer = new MemoryContentRoot();
+        foreach (var file in System.IO.Directory.EnumerateFiles(path, "*", System.IO.SearchOption.AllDirectories))
+        {
+            var name = System.IO.Path.GetRelativePath(path, file).Replace('\\', '/');
+            layer.AddOrUpdateFile(new Robust.Shared.Utility.ResPath(name), System.IO.File.ReadAllBytes(file));
+        }
+        IoCManager.Resolve<IResourceManager>().AddRoot(Robust.Shared.Utility.ResPath.Root, layer);
+    }
+
     protected override RobustIntegrationTest.ClientIntegrationOptions ClientOptions()
     {
         var opts = base.ClientOptions();
@@ -95,6 +111,7 @@ public sealed partial class TestPair : RobustIntegrationTest.TestPair
 
         opts.BeforeStart += () =>
         {
+            MountSpriteLayer("Content.Client");
             IoCManager.Resolve<IModLoader>().SetModuleBaseCallbacks(new ClientModuleTestingCallbacks
                 {
                     ClientBeforeIoC = () => IoCManager.Register<IParallaxManager, DummyParallaxManager>(true)
@@ -116,6 +133,7 @@ public sealed partial class TestPair : RobustIntegrationTest.TestPair
 
         opts.BeforeStart += () =>
         {
+            MountSpriteLayer("Content.Server");
             // Server-only systems (i.e., systems that subscribe to events with server-only components)
             // There's probably a better way to do this.
             var entSysMan = IoCManager.Resolve<IEntitySystemManager>();

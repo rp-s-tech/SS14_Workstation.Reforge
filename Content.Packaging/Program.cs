@@ -1,6 +1,14 @@
 using Content.Packaging;
 using Robust.Packaging;
 
+if (args is ["sprites", "stage" or "overlay", var destination])
+{
+    var sprites = new Content.Packaging.Sprites.SpriteOverrides(".");
+    sprites.Stage(destination, args[1] == "overlay");
+    Console.WriteLine($"SpriteOverrides: {sprites.Files.Count} files, {destination}");
+    return;
+}
+
 IPackageLogger logger = new PackageLoggerConsole();
 
 if (!CommandLineArgs.TryParse(args, out var parsed))

@@ -1,0 +1,115 @@
+{
+  "version": 1,
+  "id": "medical-caps",
+  "dependsOn": [],
+  "sprites": [
+    {
+      "path": "Clothing/Head/Hats/surgcap_blue.rsi",
+      "source": "SS14_SS220@56ff814176b0b3a81f7600ad68e3df804f01ebd1:Resources/Textures/Clothing/Head/Hats/surgcap_blue.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/2fea0a59470c476cf3f927833d3918d89cbe6af8. equipped-HELMET-vox state taken from /vg/station at commit https://github.com/vgstation-coders/vgstation13/commit/31d6576ba8102135d058ef49c3cb6ecbe8db8a79",
+      "consumers": [
+        "ClothingHeadHatSurgcapBlue"
+      ],
+      "baseMetaSha256": "8bab46d15c070305be91e37d9166cf586884e157b4e4ed763bfa8bce19b06989",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "icon",
+          "baseSha256": "a7cabc62f67ea98dcea0ab26e5453a33c905651ccc778c675427dfb90bf3e62d",
+          "sha256": "e670f02b0284983bc93acfc7070053b40db3023b19f8888d8bc5c1bf83fceddd",
+          "baseState": {
+            "name": "icon"
+          }
+        },
+        {
+          "name": "equipped-HELMET",
+          "baseSha256": "62267dac31502126148834f1fa67ee1425188aafc50951be86c6c0cb4bf9a1ae",
+          "sha256": "81222c9dcc5203fd5771bba85e10c1ab4e4686608f0e928b7f055de399b3f6ad",
+          "baseState": {
+            "name": "equipped-HELMET",
+            "directions": 4
+          }
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Head/Hats/surgcap_green.rsi",
+      "source": "SS14_SS220@56ff814176b0b3a81f7600ad68e3df804f01ebd1:Resources/Textures/Clothing/Head/Hats/surgcap_green.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/2fea0a59470c476cf3f927833d3918d89cbe6af8. equipped-HELMET-vox state taken from /vg/station at commit https://github.com/vgstation-coders/vgstation13/commit/31d6576ba8102135d058ef49c3cb6ecbe8db8a79",
+      "consumers": [
+        "ClothingHeadHatSurgcapGreen"
+      ],
+      "baseMetaSha256": "037dd7d7ce379c0ee1d57a7c3df4b67ba698f383395d2fe9f5db480e34b41935",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "icon",
+          "baseSha256": "3cc89ee852b4b2923e6ea30c25b069fc0faf3341fd1498d538c13b4f7ba22412",
+          "sha256": "0d906ec2fe7b8fa350f11e35cdacd4600f8ffa83c980c964adf9b2dfd185d3c6",
+          "baseState": {
+            "name": "icon"
+          }
+        },
+        {
+          "name": "equipped-HELMET",
+          "baseSha256": "4acd4012cf3531d33da87a2bf43a40bf261478a0791ace37fd01b7fcd05f0bef",
+          "sha256": "7a5a131c4417d481ee9d5b7f0ce76b4a0d9992d7b79b199d7e05aa445f297683",
+          "baseState": {
+            "name": "equipped-HELMET",
+            "directions": 4
+          }
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Head/Hats/surgcap_purple.rsi",
+      "source": "SS14_SS220@56ff814176b0b3a81f7600ad68e3df804f01ebd1:Resources/Textures/Clothing/Head/Hats/surgcap_purple.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/2fea0a59470c476cf3f927833d3918d89cbe6af8. equipped-HELMET-vox state taken from /vg/station at commit https://github.com/vgstation-coders/vgstation13/commit/31d6576ba8102135d058ef49c3cb6ecbe8db8a79",
+      "consumers": [
+        "ClothingHeadHatSurgcapPurple"
+      ],
+      "baseMetaSha256": "037dd7d7ce379c0ee1d57a7c3df4b67ba698f383395d2fe9f5db480e34b41935",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "icon",
+          "baseSha256": "580b8db8a57cf958c698179387017a182fadee86145232c4273e9c17ba7f8234",
+          "sha256": "769006decf440201f61a12a4a8a52f9fe17033eaeedfaf74bbcfc0fd09a06c31",
+          "baseState": {
+            "name": "icon"
+          }
+        },
+        {
+          "name": "equipped-HELMET",
+          "baseSha256": "3e623b0be559ef0001498405d23a06ea2a55f8ddfa37e44bbe88e0773d4fa79a",
+          "sha256": "95028bc427e2525866bc978c1aac4b04b476be29c734212652671a2e2dc02ea6",
+          "baseState": {
+            "name": "equipped-HELMET",
+            "directions": 4
+          }
+        }
+      ]
+    }
+  ]
+}
