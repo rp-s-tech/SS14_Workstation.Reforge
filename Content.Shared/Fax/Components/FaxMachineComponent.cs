@@ -12,13 +12,13 @@ namespace Content.Shared.Fax.Components;
 public sealed partial class FaxMachineComponent : Component
 {
     /// <summary>
-    /// Name with which the fax will be visible to others on the network
+    /// Explicit name set by a map or player. An empty value uses the localized default.
     /// </summary>
     [DataField("name")]
     public string FaxName { get; set; } = string.Empty;
 
     /// <summary>
-    /// Default name to localize on initialization if the map hasn't supplied a name.
+    /// Default name to localize when displaying the fax or sending a message.
     /// </summary>
     [DataField]
     public LocId FaxNameId = "ws-fax-unknown";

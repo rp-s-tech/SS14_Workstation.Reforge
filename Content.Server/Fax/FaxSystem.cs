@@ -150,11 +150,12 @@ public sealed partial class FaxSystem : EntitySystem
         }
     }
 
+    // Only explicit names belong in saved maps. Resolve the default in the current locale on read.
+    public string GetFaxName(FaxMachineComponent component) =>
+        string.IsNullOrEmpty(component.FaxName) ? Loc.GetString(component.FaxNameId) : component.FaxName;
+
     private void OnComponentInit(EntityUid uid, FaxMachineComponent component, ComponentInit args)
     {
-        if (string.IsNullOrEmpty(component.FaxName))
-            component.FaxName = Loc.GetString(component.FaxNameId);
-
         _itemSlotsSystem.AddItemSlot(uid, PaperSlotId, component.PaperSlot);
         UpdateAppearance(uid, component);
     }
@@ -224,7 +225,8 @@ public sealed partial class FaxSystem : EntitySystem
             Loc.GetString("fax-machine-dialog-field-name"),
             (string newName) =>
         {
-            if (component.FaxName == newName)
+            var oldName = GetFaxName(component);
+            if (oldName == newName)
                 return;
 
             if (newName.Length > 20)
@@ -241,7 +243,7 @@ public sealed partial class FaxSystem : EntitySystem
 
             _adminLogger.Add(LogType.Action,
                 LogImpact.Low,
-                $"{ToPrettyString(args.User):user} renamed {ToPrettyString(uid):tool} from \"{component.FaxName}\" to \"{newName}\"");
+                $"{ToPrettyString(args.User):user} renamed {ToPrettyString(uid):tool} from \"{oldName}\" to \"{newName}\"");
             component.FaxName = newName;
             _popupSystem.PopupEntity(Loc.GetString("fax-machine-popup-name-set"), uid);
             UpdateUserInterface(uid, component);
@@ -270,7 +272,7 @@ public sealed partial class FaxSystem : EntitySystem
 
         var pong = new FaxPongPayload
         {
-            FaxName = ent.Comp.FaxName,
+            FaxName = GetFaxName(ent.Comp),
         };
 
         _deviceNetworkSystem.SendPacket(ent.Owner, args.SenderAddress, ref pong);
@@ -359,7 +361,7 @@ public sealed partial class FaxSystem : EntitySystem
         var canCopy = isPaperInserted &&
                       component.SendTimeoutRemaining <= 0 &&
                       component.InsertingTimeRemaining <= 0;
-        var state = new FaxUiState(component.FaxName, component.KnownFaxes, canSend, canCopy, isPaperInserted, component.DestinationFaxAddress);
+        var state = new FaxUiState(GetFaxName(component), component.KnownFaxes, canSend, canCopy, isPaperInserted, component.DestinationFaxAddress);
         _userInterface.SetUiState(uid, FaxUiKey.Key, state);
     }
 
@@ -418,7 +420,7 @@ public sealed partial class FaxSystem : EntitySystem
         _adminLogger.Add(LogType.Action,
             LogImpact.Low,
             $"{ToPrettyString(args.Actor):actor} " +
-            $"added print job to \"{component.FaxName}\" {ToPrettyString(uid):tool} " +
+            $"added print job to \"{GetFaxName(component)}\" {ToPrettyString(uid):tool} " +
             $"of {nameWithLabel}: {args.Content}");
     }
 
@@ -465,7 +467,7 @@ public sealed partial class FaxSystem : EntitySystem
         _adminLogger.Add(LogType.Action,
             LogImpact.Low,
             $"{ToPrettyString(args.Actor):actor} " +
-            $"added copy job to \"{component.FaxName}\" {ToPrettyString(uid):tool} " +
+            $"added copy job to \"{GetFaxName(component)}\" {ToPrettyString(uid):tool} " +
             $"of {ToPrettyString(sendEntity):subject}: {printout.Content}");
     }
 
@@ -504,6 +506,7 @@ public sealed partial class FaxSystem : EntitySystem
 
         var content = paper.Content;
 
+        var senderName = GetFaxName(component);
         if (component.AddSenderInfo)
         {
             var faxMachineAddress = _deviceNetworkSystem.GetAddress(uid);
@@ -515,7 +518,7 @@ public sealed partial class FaxSystem : EntitySystem
 
             content += "\n";
             content += Loc.GetString(component.SenderInfo,
-                ("sender_name", component.FaxName),
+                ("sender_name", senderName),
                 ("sender_addr", faxMachineAddress),
                 ("recipient_name", component.DestinationFaxName ?? Loc.GetString("fax-machine-popup-source-unknown")),
                 ("recipient_addr", component.DestinationFaxAddress),
@@ -533,7 +536,7 @@ public sealed partial class FaxSystem : EntitySystem
                     paper.StampState,
                     paper.StampedBy,
                     paper.EditingDisabled,
-                    component.FaxName),
+                    senderName),
         };
 
         _deviceNetworkSystem.SendPacket(uid, component.DestinationFaxAddress, ref payload);
@@ -541,7 +544,7 @@ public sealed partial class FaxSystem : EntitySystem
         _adminLogger.Add(LogType.Action,
             LogImpact.Low,
             $"{ToPrettyString(args.Actor):actor} " +
-            $"sent fax from \"{component.FaxName}\" {ToPrettyString(uid):tool} " +
+            $"sent fax from \"{senderName}\" {ToPrettyString(uid):tool} " +
             $"to \"{faxName}\" ({component.DestinationFaxAddress}) " +
             $"of {ToPrettyString(sendEntity):subject}: {paper.Content}");
 
@@ -605,7 +608,7 @@ public sealed partial class FaxSystem : EntitySystem
             _labelSystem.Label(printed, label);
         }
 
-        _adminLogger.Add(LogType.Action, LogImpact.Low, $"\"{component.FaxName}\" {ToPrettyString(uid):tool} printed {ToPrettyString(printed):subject}: {printout.Content}");
+        _adminLogger.Add(LogType.Action, LogImpact.Low, $"\"{GetFaxName(component)}\" {ToPrettyString(uid):tool} printed {ToPrettyString(printed):subject}: {printout.Content}");
     }
 
     private void NotifyAdmins(string faxName)
