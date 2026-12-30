@@ -887,7 +887,7 @@ public sealed partial class GhostRoleSystem : EntitySystem
         var ghostrolecomp = EnsureComp<GhostRoleComponent>(uid);
 
         component.Prototype = prototype.EntityPrototype;
-        ghostrolecomp.RoleName = verbText;
+        ghostrolecomp.RoleName = prototype.Name;
         ghostrolecomp.RoleDescription = prototype.Description;
         ghostrolecomp.RoleRules = prototype.Rules;
 
@@ -922,13 +922,13 @@ public sealed partial class GhostRoles : IConsoleCommand
     [Dependency] private IEntityManager _e = default!;
 
     public string Command => "ghostroles";
-    public string Description => "Opens the ghost role request window.";
+    public string Description => Loc.GetString("ws-roles-ghost-roles-desc");
     public string Help => $"{Command}";
     public void Execute(IConsoleShell shell, string argStr, string[] args)
     {
         if (shell.Player != null)
             _e.System<GhostRoleSystem>().OpenEui(shell.Player);
         else
-            shell.WriteLine("You can only open the ghost roles UI on a client.");
+            shell.WriteLine(Loc.GetString("ws-roles-ghost-roles-client-only"));
     }
 }

@@ -1,0 +1,15 @@
+ent-MobMouse = мышь
+    .desc = Пии!
+    .suffix = ИИ
+ent-MobMouseDead = мышь
+    .desc = Пии!
+    .suffix = Мёртвый
+ent-MobMouse1 = { ent-MobMouse }
+    .desc = { ent-MobMouse.desc }
+    .suffix = ИИ
+ent-MobMouse2 = { ent-MobMouse }
+    .desc = { ent-MobMouse.desc }
+    .suffix = ИИ
+ent-MobMouseCancer = раковая мышь
+    .desc = Токсичная. Скуик!
+    .suffix = ИИ

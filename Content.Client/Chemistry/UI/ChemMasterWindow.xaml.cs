@@ -277,7 +277,7 @@ namespace Content.Client.Chemistry.UI
             bufferHBox.AddChild(bufferLabel);
             var bufferVol = new Label
             {
-                Text = $"{state.BufferCurrentVolume}{Loc.GetString("units-u")}",
+                Text = Loc.GetString("reagent-dispenser-window-quantity-label-text", ("quantity", (state.BufferCurrentVolume ?? FixedPoint2.Zero).ToString())),
                 StyleClasses = { StyleClass.LabelWeak }
             };
             bufferHBox.AddChild(bufferVol);
@@ -290,7 +290,7 @@ namespace Content.Client.Chemistry.UI
             {
                 var reagentId = reagent;
                 _prototypeManager.TryIndex(reagentId.Prototype, out ReagentPrototype? proto);
-                var name = proto?.LocalizedName ?? Loc.GetString("chem-master-window-unknown-reagent-text");
+                var name = proto?.LocalizedName ?? Loc.GetString("reagent-dispenser-window-unknown-reagent-text");
                 reagentList.Add(new (reagentId, name, quantity));
             }
 
@@ -374,7 +374,7 @@ namespace Content.Client.Chemistry.UI
 
         private void SetBufferText(FixedPoint2? volume, string text)
         {
-            BufferCurrentVolume.Text = $" {volume ?? FixedPoint2.Zero}u";
+            BufferCurrentVolume.Text = " " + Loc.GetString("reagent-dispenser-window-quantity-label-text", ("quantity", (volume ?? FixedPoint2.Zero).ToString()));
             DrawSource.Text = Loc.GetString(text);
         }
     }

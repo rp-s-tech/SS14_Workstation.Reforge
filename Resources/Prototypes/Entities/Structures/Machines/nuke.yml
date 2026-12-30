@@ -71,7 +71,7 @@
     speed: 120
   - type: NavMapBeacon
     color: "#ff0000"
-    text: nuclear fission explosive
+    defaultText: ws-resources-beacon-nuke
     enabled: false
   - type: NukeLabel
   - type: Nuke

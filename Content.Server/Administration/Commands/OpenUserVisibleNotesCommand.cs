@@ -16,7 +16,7 @@ public sealed partial class OpenUserVisibleNotesCommand : IConsoleCommand
 
     public string Command => CommandName;
     public string Description => Loc.GetString("admin-remarks-command-description");
-    public string Help => $"Usage: {Command}";
+    public string Help => Loc.GetString("ws-cmd-adminremarks-help", ("command", Command));
 
     public async void Execute(IConsoleShell shell, string argStr, string[] args)
     {

@@ -33,7 +33,7 @@
     netsync: false
   - type: NavMapBeacon
     color: "#ff0000"
-    text: carp rift
+    defaultText: ws-resources-beacon-carp-rift
     # only show after making the announcement at 50%
     enabled: false
   - type: Damageable

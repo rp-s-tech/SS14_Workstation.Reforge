@@ -26,6 +26,10 @@ public sealed partial class SignalTimerComponent : Component
     [DataField]
     public bool CanEditLabel = true;
 
+    /// <summary>Initial map label, used only until a custom label is set.</summary>
+    [DataField]
+    public LocId? LocalizedLabel;
+
     /// <summary>
     /// The label, used for TextScreen visuals currently.
     /// </summary>

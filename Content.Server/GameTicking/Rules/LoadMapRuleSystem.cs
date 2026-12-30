@@ -6,7 +6,7 @@ using Content.Shared.GameTicking;
 using Content.Shared.GameTicking.Components;
 using Robust.Server.GameObjects;
 using Robust.Shared.EntitySerialization;
-using Robust.Shared.EntitySerialization.Systems;
+using Content.Server.Maps;
 using Robust.Shared.Map;
 using Robust.Shared.Utility;
 
@@ -19,7 +19,7 @@ namespace Content.Server.GameTicking.Rules;
 public sealed partial class LoadMapRuleSystem : StationEventSystem<LoadMapRuleComponent>
 {
     [Dependency] private MapSystem _map = default!;
-    [Dependency] private MapLoaderSystem _mapLoader = default!;
+    [Dependency] private MapOverrideSystem _mapLoader = default!;
     [Dependency] private TransformSystem _transform = default!;
     [Dependency] private GridPreloaderSystem _gridPreloader = default!;
 

@@ -1,0 +1,13 @@
+pointing-system-try-point-cannot-reach = Вы не можете туда дотянуться!
+pointing-system-point-at-self = Вы указываете на себя.
+pointing-system-point-at-other = Вы указываете на { $other }.
+pointing-system-point-at-self-others = { CAPITALIZE($otherName) } { CONJUGATE-BASIC($other, "указывают", "указывает") } на себя.
+pointing-system-point-at-other-others = { CAPITALIZE($otherName) } указывает на { $other }.
+pointing-system-point-at-you-other = { CAPITALIZE($otherName) } { CONJUGATE-BASIC($otherName, "указывают", "указывает") } на вас.
+pointing-system-point-at-tile = Вы указываете на { $tileName }.
+pointing-system-point-in-own-inventory-self = Вы указываете на свой { $item }.
+pointing-system-point-in-own-inventory-others = { CAPITALIZE(THE($pointer)) } { CONJUGATE-BASIC($pointer, "указывают", "указывает") } на свой предмет «{ $item }».
+pointing-system-point-in-other-inventory-self = Вы указываете на предмет «{ $item }», который { CONJUGATE-BASIC($wearer, "носят", "носит") } { THE($wearer) }.
+pointing-system-point-in-other-inventory-target = { CAPITALIZE(THE($pointer)) } { CONJUGATE-BASIC($pointer, "указывают", "указывает") } на ваш предмет «{ $item }».
+pointing-system-point-in-other-inventory-others = { CAPITALIZE(THE($pointer)) } { CONJUGATE-BASIC($pointer, "указывают", "указывает") } на предмет «{ $item }», который { CONJUGATE-BASIC($wearer, "носят", "носит") } { THE($wearer) }.
+pointing-system-other-point-at-tile = { CAPITALIZE($otherName) } указывает на { $tileName }.

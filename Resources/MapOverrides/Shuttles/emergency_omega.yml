@@ -1,0 +1,2 @@
+- {"uid": 555, "proto": "SignalButton", "parent": "603", "pos": "-1.5,9.5", "before": {"MetaData.name": "Exterior Window Lockdown"}, "after": {"LocalizedMapEntity.name": "ws-maps-name-exterior-window-lockdown"}}
+- {"uid": 602, "proto": "SignalButton", "parent": "603", "pos": "-2.5,14.5", "before": {"MetaData.name": "Security Lockdown Switch"}, "after": {"LocalizedMapEntity.name": "ws-maps-name-security-lockdown-switch"}}

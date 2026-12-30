@@ -53,13 +53,13 @@ namespace Content.Server.GameTicking.Commands
             if (ticker.PlayerGameStatuses.TryGetValue(player.UserId, out var status) && status == PlayerGameStatus.JoinedGame)
             {
                 _sawmill.Info($"{player.Name} ({player.UserId}) attempted to latejoin while in-game.");
-                shell.WriteError($"{player.Name} is not in the lobby. This incident will be reported.");
+                shell.WriteError(Loc.GetString("ws-game-ticking-not-in-lobby", ("player", player.Name)));
                 return;
             }
 
             if (ticker.RunLevel == GameRunLevel.PreRoundLobby)
             {
-                shell.WriteLine("Round has not started.");
+                shell.WriteLine(Loc.GetString("ws-game-ticking-round-not-started"));
                 return;
             }
 
@@ -73,7 +73,7 @@ namespace Content.Server.GameTicking.Commands
             var jobPrototype = _prototypeManager.Index<JobPrototype>(id);
             if (stationJobs.TryGetJobSlot(station, jobPrototype, out var slots) == false || slots == 0)
             {
-                shell.WriteLine($"{jobPrototype.LocalizedName} has no available slots.");
+                shell.WriteLine(Loc.GetString("ws-game-ticking-job-full", ("job", jobPrototype.LocalizedName)));
                 return;
             }
 

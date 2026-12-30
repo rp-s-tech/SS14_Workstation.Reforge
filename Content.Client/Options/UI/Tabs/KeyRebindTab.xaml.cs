@@ -591,7 +591,7 @@ namespace Content.Client.Options.UI.Tabs
 
                 Button.OnKeyBindDown += ButtonOnOnKeyBindDown;
 
-                MinSize = new Vector2(200, 0);
+                MinSize = new Vector2(155, 0);
             }
 
             protected override void EnteredTree()

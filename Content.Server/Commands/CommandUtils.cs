@@ -25,11 +25,11 @@ namespace Content.Server.Commands
             if (Guid.TryParse(usernameOrId, out var targetGuid))
             {
                 if (plyMgr.TryGetSessionById(new NetUserId(targetGuid), out session)) return true;
-                shell.WriteLine("Unable to find user with that name/id.");
+                shell.WriteLine(Loc.GetString("ws-cmd-user-not-found"));
                 return false;
             }
 
-            shell.WriteLine("Unable to find user with that name/id.");
+            shell.WriteLine(Loc.GetString("ws-cmd-user-not-found"));
             return false;
         }
 
@@ -44,7 +44,7 @@ namespace Content.Server.Commands
             if (!TryGetSessionByUsernameOrId(shell, usernameOrId, performer, out var session)) return false;
             if (session.AttachedEntity == null)
             {
-                shell.WriteLine("User has no attached entity.");
+                shell.WriteLine(Loc.GetString("ws-cmd-user-no-entity"));
                 return false;
             }
 

@@ -1,24 +1,24 @@
 <Document>
-  # Arachnids
+  # Арахнид
 
   <Box>
     <GuideEntityEmbed Entity="MobArachnid" Caption=""/>
   </Box>
 
-  ## General Information
+  ## Общая информация
 
-  Arachnids can use webbing to carry small items, effectively giving them [color=lightgreen]two extra pockets[/color] for item storage.
+  Арахниды переносят мелкие предметы в паутине. Это даёт им [color=lightgreen]два дополнительных кармана[/color].
 
-  Their strong fangs make their unarmed attacks deal Piercing damage.
+  Благодаря мощным клыкам их атаки без оружия наносят колющий урон.
 
-  Their animal-like digestive system can [color=lightgreen]digest raw meat and blood[/color] without ill effects.
-  They are [color=palevioletred]poisoned[/color] by allicin (found in garlic and onions) and theobromine (found in caffeinated beverages and chocolate).
+  Арахниды, как и многие животные, могут [color=lightgreen]переваривать сырое мясо и кровь[/color] без вреда для себя.
+  Аллицин из чеснока и лука и теобромин из шоколада и напитков с кофеином [color=palevioletred]ядовиты[/color] для арахнидов.
 
-  Their blue blood is copper-based, and is replenished by metabolizing copper, rather than iron.
+  Их голубая кровь содержит медь. Для восполнения крови арахнидам нужна именно медь вместо железа.
 
-  They [color=palevioletred]suffocate 50% faster[/color] and [color=palevioletred]recover from Asphyxiation damage 100% slower[/color].
+  Арахниды [color=palevioletred]задыхаются на 50% быстрее[/color] и [color=palevioletred]на 100% медленнее восстанавливаются после удушья[/color].
 
-  ## Sericulture
+  ## Шелкопрядие
 
   <Box>
     <GuideEntityEmbed Entity="MaterialWebSilk" Caption=""/>
@@ -27,6 +27,6 @@
     <GuideEntityEmbed Entity="WallWeb" Caption=""/>
   </Box>
 
-  Arachnids can create silk on demand, at the cost of making themselves hungrier. They can craft silk into items such as clothing, furniture, and even entire walls.
+  Арахниды могут производить паучий шёлк, но от этого быстрее голодают. Из шёлка можно изготавливать самые разные вещи — от одежды и мебели до целых стен.
 
 </Document>

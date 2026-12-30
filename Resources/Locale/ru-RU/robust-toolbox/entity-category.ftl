@@ -1,0 +1,9 @@
+entity-category-name-debug = Отладка
+entity-category-desc-debug = Прототипы сущностей, предназначенные для отладки и тестирования.
+entity-category-suffix-debug = Отладка
+entity-category-name-spawner = Спавнер
+entity-category-desc-spawner = Прототипы сущностей, которые создают другие сущности.
+entity-category-name-hide = Скрытые
+entity-category-desc-hide = Прототипы, скрытые на панели спавна сущностей.
+entity-category-name-fork = Сущности форка
+entity-category-desc-fork = Прототипы, добавленные в этом форке. С помощью переменной конфигурации можно скрыть все остальные сущности.

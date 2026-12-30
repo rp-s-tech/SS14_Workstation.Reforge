@@ -24,7 +24,7 @@ news-write-ui-footer-text = News#Manager™ Authoring System
 news-write-ui-new-article = New Article
 news-write-ui-article-name-label = Title:
 news-write-no-access-popup = No access
-news-writer-text-length-exceeded = Text exceeds maximum length
+news-writer-text-length-exceeded = Maximum length: { $limit } characters.
 news-write-ui-richtext-tooltip = News articles support rich text
     The following rich text tags are supported:
     {"[color=Gray][bullet/]heading \\[size=1-3\\]"}

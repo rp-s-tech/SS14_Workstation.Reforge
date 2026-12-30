@@ -12,8 +12,8 @@ namespace Content.Server.Atmos.Commands
         [Dependency] private IEntityManager _entManager = default!;
 
         public string Command => "removegas";
-        public string Description => "Removes an amount of gases.";
-        public string Help => "removegas <X> <Y> <GridId> <amount> <ratio>\nIf <ratio> is true, amount will be treated as the ratio of gas to be removed.";
+        public string Description => Loc.GetString("ws-cmd-removegas-desc");
+        public string Help => Loc.GetString("ws-cmd-removegas-help");
 
         public void Execute(IConsoleShell shell, string argStr, string[] args)
         {
@@ -36,7 +36,7 @@ namespace Content.Server.Atmos.Commands
 
             if (tile == null)
             {
-                shell.WriteLine("Invalid coordinates or tile.");
+                shell.WriteLine(Loc.GetString("ws-cmd-atmos-invalid-tile"));
                 return;
             }
 

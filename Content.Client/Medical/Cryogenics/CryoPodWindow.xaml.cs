@@ -129,7 +129,8 @@ public sealed partial class CryoPodWindow : FancyWindow
                     (float)chartQuantity,
                     reagentProto.SubstanceColor,
                     text: reagentProto.LocalizedName,
-                    tooltip: $"{quantity}u {reagentProto.LocalizedName}"
+                    tooltip: Loc.GetString("ws-ui-cryo-reagent",
+                        ("quantity", quantity), ("reagent", reagentProto.LocalizedName))
                 );
 
                 var temp = TryFindMaxTemperatureRequirement(reagent);
@@ -144,7 +145,9 @@ public sealed partial class CryoPodWindow : FancyWindow
 
         if (injectingQuantity != 0)
         {
-            var injectingText = (injectingQuantity > 1 ? $"{injectingQuantity}u" : "");
+            var injectingText = injectingQuantity > 1
+                ? Loc.GetString("ws-ui-cryo-quantity", ("quantity", injectingQuantity))
+                : "";
             ChemicalsChart.SetEntry(
                 "injecting",
                 (float)injectingQuantity,

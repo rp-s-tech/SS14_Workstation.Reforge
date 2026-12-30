@@ -98,7 +98,8 @@ public sealed partial class DocumentParsingManager
                         if (!tag.TryParseTag(args, out var control))
                         {
                             _sawmill.Error($"Failed to parse {tagId} args");
-                            return new GuidebookError(args.ToString() ?? tagId, $"Failed to parse {tagId} args");
+                            return new GuidebookError(args.ToString() ?? tagId,
+                                Loc.GetString("ws-ui-guidebook-parse-args", ("tag", tagId)));
                         }
 
                         foreach (var child in controls)
@@ -114,7 +115,8 @@ public sealed partial class DocumentParsingManager
                             (current, pair) => current + $"{pair.Key}=\"{pair.Value}\" ");
 
                         _sawmill.Error($"Tag: {tagId} \n Arguments: {output}/>");
-                        return new GuidebookError($"Tag: {tagId}\nArguments: {output}", e.ToString());
+                        var details = Loc.GetString("ws-ui-guidebook-tag-details", ("tag", tagId), ("arguments", output));
+                        return new GuidebookError(details, e.ToString());
                     }
                 },
                 ParseTagArgs(tagId),

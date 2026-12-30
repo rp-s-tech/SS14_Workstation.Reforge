@@ -15,6 +15,7 @@ using Content.Server.GuideGenerator;
 using Content.Server.Info;
 using Content.Server.IoC;
 using Content.Server.Maps;
+using Robust.Shared.Console;
 using Content.Server.NodeContainer.NodeGroups;
 using Content.Server.Players.JobWhitelist;
 using Content.Server.Players.PlayTimeTracking;
@@ -124,6 +125,7 @@ namespace Content.Server.Entry
             _preferences.Init();
             _nodeFactory.Initialize();
             _netResMan.Initialize();
+            _res.AddRoot(ConsoleMapRoot.Prefix, new ConsoleMapRoot(Dependencies.Resolve<IConsoleHost>(), _entSys, _res));
             _ghostKick.Initialize();
             _serverInfo.Initialize();
             _serverApi.Initialize();

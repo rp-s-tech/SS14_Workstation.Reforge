@@ -1,0 +1,14 @@
+cmd-atvrange-desc = Задаёт диапазон отладки атмосферы двумя числами с плавающей точкой. Начало шкалы отмечено красным, конец — синим.
+cmd-atvrange-help = Использование: { $command } <начало> <конец>
+cmd-atvrange-error-start = Начало диапазона (START) должно быть числом с плавающей точкой.
+cmd-atvrange-error-end = Конец диапазона (END) должен быть числом с плавающей точкой.
+cmd-atvrange-error-zero = Масштаб не может быть равен нулю, так как это вызовет деление на ноль в AtmosDebugOverlay.
+cmd-atvmode-desc = Задаёт режим отладки атмосферы и автоматически сбрасывает масштаб.
+cmd-atvmode-help = Использование: { $command } <TotalMoles/GasMoles/Temperature> [<ID газа для GasMoles>]
+cmd-atvmode-error-invalid = Недопустимый режим.
+cmd-atvmode-error-target-gas = Для этого режима необходимо указать целевой газ.
+cmd-atvmode-error-out-of-range = Не удалось распознать ID газа или он вне допустимого диапазона.
+cmd-atvmode-error-info = Дополнительные параметры для этого режима не нужны.
+cmd-atvcbm-desc = Заменяет красный, зелёный и синий цвета оттенками серого.
+cmd-atvcbm-help = Использование: { $command } <true/false>
+cmd-atvcbm-error = Недопустимое значение флага.

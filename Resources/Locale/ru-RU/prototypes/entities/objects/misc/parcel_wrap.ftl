@@ -1,0 +1,13 @@
+ent-ParcelWrap = обёрточная бумага
+    .desc = Бумага, которой упаковывают вещи для транспортировки.
+ent-ParcelWrapAdmeme = блюспейс-обёртка
+    .desc = Бумага, которой упаковывают вещи для транспортировки. Кажется, она способна вмещать необычно большое количество вещей.
+    .suffix = Адмемы
+ent-BaseWrappedParcel = упакованная посылка
+    .desc = Что-то завёрнутое в бумагу. Интересно, что внутри...
+ent-WrappedParcel = { ent-BaseWrappedParcel }
+    .desc = { ent-BaseWrappedParcel.desc }
+ent-WrappedParcelHumanoid = { ent-BaseWrappedParcel }
+    .desc = Что-то завёрнутое в бумагу. Подозрительно гуманоидной формы.
+ent-ParcelWrapTrash = использованная упаковочная бумага
+    .desc = Разочаровывающие остатки распакованной посылки.

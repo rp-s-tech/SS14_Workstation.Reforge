@@ -1,29 +1,29 @@
 ﻿<Document>
-  # Air Scrubber
-  The air scrubber is essential in maintaining an atmosphere free of waste gasses emitted by breathing creatures and atmospheric upsets.
-  Its primary job is to scrub unwanted gasses from the atmosphere it's exposed to.
+  # Скруббер
+  Скруббер удаляет из атмосферы нежелательные газы, в том числе продукты дыхания экипажа.
+  Он также помогает очистить воздух после аварий атмосферных систем.
   <Box>
     <GuideEntityEmbed Entity="GasVentScrubber"/>
   </Box>
-  The air scrubber requires [textlink="power" link="Power"] through a nearby [textlink="LV cable" link="VoltageNetworks"] to function.
+  Скруббер получает [textlink="питание" link="Power"] через ближайший [textlink="НВ кабель" link="VoltageNetworks"].
 
-  The default behavior of an air scrubber is to scrub all gasses except Nitrogen and Oxygen from the atmosphere it's exposed to. It will continue this behavior unless directed by a [textlink="linked" link="Networking"] [textlink="air alarm" link="AirAlarms"].
+  По умолчанию скруббер удаляет все газы, кроме азота и кислорода. Изменить этот выбор можно на панели [textlink="связанной" link="Networking"] с ним [textlink="воздушной сигнализации" link="AirAlarms"].
 
-  The scrubber can be welded with any welding tool to stop it from functioning.
+  Скруббер можно заварить любым сварочным аппаратом, чтобы остановить его работу.
 
-  ## Configuration Options
-  When [textlink="linked" link="Networking"] to an [textlink="air alarm" link="AirAlarms"], air scrubbers gain more functionality.
+  ## Параметры конфигурации
+  Если скруббер [textlink="подключён" link="Networking"] к [textlink="воздушной сигнализации" link="AirAlarms"], у него появятся дополнительные настройки.
 
-  The target gasses for scrubbing can be defined in the "Gas filters" dropdown. Keep in mind this resets if you change [textlink="air alarm" link="AirAlarms"] modes.
+  Выберите газы, которые нужно удалить, в списке «Фильтр газов». При смене режима [textlink="воздушной сигнализации" link="AirAlarms"] этот выбор сбрасывается.
 
-  Air scrubbers have two "direction" options: Scrubbing and Siphoning.
-  - Scrubbing scrubs gasses as defined in the gas filters.
-  - Siphoning ignores all gas filters, and sucks all gasses out of the atmosphere.
+  Параметр «Направление» позволяет выбрать один из двух режимов.
+  - В режиме «Фильтрация» скруббер удаляет только выбранные газы.
+  - В режиме «Откачка» скруббер забирает все газы независимо от фильтра.
 
-  Both of these modes are limited by the Rate setting, which defines the rate (in litres) at which the scrubber sucks gasses from its exposed atmosphere.
+  В обоих режимах настройка «Объём (Л)» определяет, сколько литров смеси обработает скруббер за единицу времени.
 
-  Air scrubbers also have a "WideNet" setting, which expands the radius of the scrubber's operating range. Normally, the scrubber scrubs the atmosphere on the single tile it's exposed to.
-  In WideNet mode, the scrubber scrubs gas from the 4 tiles surrounding the scrubber, as shown:
+  Обычно скруббер очищает воздух только на своей клетке. Настройка «ШирокаяСеть» увеличивает радиус действия.
+  В этом режиме скруббер захватывает ещё 4 соседние клетки, как показано на рисунке.
 
   <Box>
     <GuideEntityEmbed Entity="FloorTileItemSteel" Caption=""/>
@@ -37,10 +37,10 @@
     <GuideEntityEmbed Entity="FloorTileItemSteel" Caption=""/>
   </Box>
 
-  This effectively multiplies its total speed, as air scrubbers will now perform their scrubbing work on 5 tiles at once.
+  Скруббер обрабатывает 5 клеток одновременно, поэтому общая скорость очистки возрастает.
 
-  Scrubbers [textlink="linked" link="Networking"] to an [textlink="air alarm" link="AirAlarms"] in auto mode will automatically enable WideNet mode under the [textlink="air alarm's" link="AirAlarms"] "Filtering (Wide)" mode when a high concentration of unwanted gasses is detected in the atmosphere.
+  Если скруббер [textlink="подключён" link="Networking"] к [textlink="воздушной сигнализации" link="AirAlarms"] в автоматическом режиме, высокая концентрация примесей вызовет переход [textlink="сигнализации" link="AirAlarms"] в режим «Фильтрация (широкая)». Тогда «ШирокаяСеть» включится автоматически.
 
-  WideNet is extremely useful in quickly scrubbing large amounts of tritium from plasma burn chambers.
+  Этот режим особенно полезен, когда нужно быстро удалить много трития из камеры сгорания плазмы.
 
 </Document>

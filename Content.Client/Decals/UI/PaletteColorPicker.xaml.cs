@@ -12,6 +12,7 @@ namespace Content.Client.Decals.UI;
 public sealed partial class PaletteColorPicker : DefaultWindow
 {
     [Dependency] private IPrototypeManager _prototypeManager = default!;
+    [Dependency] private ILocalizationManager _loc = default!;
     [Dependency] private IResourceCache _resourceCache = default!;
 
     private readonly TextureResource _tex;
@@ -26,7 +27,8 @@ public sealed partial class PaletteColorPicker : DefaultWindow
         var i = 0;
         foreach (var palette in _prototypeManager.EnumeratePrototypes<ColorPalettePrototype>())
         {
-            Palettes.AddItem(palette.Name);
+            var key = $"ws-client-palette-{palette.ID.ToLowerInvariant()}";
+            Palettes.AddItem(_loc.TryGetString(key, out var label) ? label : palette.Name);
             Palettes.SetItemMetadata(i, palette); // ew
             i += 1;
         }
@@ -44,9 +46,12 @@ public sealed partial class PaletteColorPicker : DefaultWindow
     private void SetupList()
     {
         PaletteList.Clear();
-        foreach (var (color, value) in (Palettes.SelectedMetadata as ColorPalettePrototype)!.Colors)
+        var palette = (ColorPalettePrototype) Palettes.SelectedMetadata!;
+        var paletteKey = $"ws-client-palette-{palette.ID.ToLowerInvariant()}";
+        foreach (var (color, value) in palette.Colors)
         {
-            var item = PaletteList.AddItem(color, _tex.Texture);
+            var key = $"{paletteKey}-{color.ToLowerInvariant().Replace(' ', '-').Replace('_', '-')}";
+            var item = PaletteList.AddItem(_loc.TryGetString(key, out var label) ? label : color, _tex.Texture);
             item.Metadata = value;
             item.IconModulate = value;
         }

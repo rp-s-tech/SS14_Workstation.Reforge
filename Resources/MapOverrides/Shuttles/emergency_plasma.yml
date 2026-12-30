@@ -1,0 +1,19 @@
+- {"uid": 16, "proto": "APCBasic", "parent": "2", "pos": "10.5,-15.5", "before": {"MetaData.name": "Engineering APC"}, "after": {"LocalizedMapEntity.name": "ws-maps-name-engineering-apc"}}
+- {"uid": 218, "proto": "AirAlarm", "parent": "2", "pos": "6.5,5.5", "before": {"MetaData.name": "EVA Air Alarm"}, "after": {"LocalizedMapEntity.name": "ws-maps-name-eva-air-alarm"}}
+- {"uid": 301, "proto": "SignalSwitchDirectional", "parent": "2", "pos": "4.8,7.5", "before": {"MetaData.name": "signal switch (Bridge Blast Doors)", "Label.currentLabel": "Bridge Blast Doors", "NameModifier.baseName": "signal switch"}, "after": {"Label.localizedLabel": "ws-maps-label-bridge-blast-doors"}}
+- {"uid": 530, "proto": "APCBasic", "parent": "2", "pos": "6.5,4.5", "before": {"MetaData.name": "Bridge APC"}, "after": {"LocalizedMapEntity.name": "ws-maps-name-bridge-apc"}}
+- {"uid": 606, "proto": "AirAlarm", "parent": "2", "pos": "5.5,7.5", "before": {"MetaData.name": "Bridge Air Alarm"}, "after": {"LocalizedMapEntity.name": "ws-maps-name-bridge-air-alarm"}}
+- {"uid": 607, "proto": "SignalSwitchDirectional", "parent": "2", "pos": "4.2,7.5", "before": {"MetaData.name": "signal switch (Exterior Blast Doors)", "Label.currentLabel": "Exterior Blast Doors", "NameModifier.baseName": "signal switch"}, "after": {"Label.localizedLabel": "ws-maps-label-exterior-blast-doors"}}
+- {"uid": 647, "proto": "AirAlarm", "parent": "2", "pos": "10.5,-11.5", "before": {"MetaData.name": "Medbay Air Alarm"}, "after": {"LocalizedMapEntity.name": "ws-maps-name-medbay-air-alarm"}}
+- {"uid": 648, "proto": "AirAlarm", "parent": "2", "pos": "10.5,-13.5", "before": {"MetaData.name": "Engineering Air Alarm"}, "after": {"LocalizedMapEntity.name": "ws-maps-name-engineering-air-alarm"}}
+- {"uid": 649, "proto": "AirAlarm", "parent": "2", "pos": "6.5,-4.5", "before": {"MetaData.name": "West Air Alarm"}, "after": {"LocalizedMapEntity.name": "ws-maps-name-west-air-alarm"}}
+- {"uid": 650, "proto": "AirAlarm", "parent": "2", "pos": "6.5,-10.5", "before": {"MetaData.name": "South Air Alarm"}, "after": {"LocalizedMapEntity.name": "ws-maps-name-south-air-alarm"}}
+- {"uid": 651, "proto": "AirAlarm", "parent": "2", "pos": "13.5,3.5", "before": {"MetaData.name": "Bar Air Alarm"}, "after": {"LocalizedMapEntity.name": "ws-maps-name-bar-air-alarm"}}
+- {"uid": 652, "proto": "AirAlarm", "parent": "2", "pos": "0.5,1.5", "before": {"MetaData.name": "Brig Air Alarm"}, "after": {"LocalizedMapEntity.name": "ws-maps-name-brig-air-alarm"}}
+- {"uid": 653, "proto": "AirAlarm", "parent": "2", "pos": "0.5,-10.5", "before": {"MetaData.name": "Cargo Air Alarm"}, "after": {"LocalizedMapEntity.name": "ws-maps-name-cargo-air-alarm"}}
+- {"uid": 654, "proto": "AirAlarm", "parent": "2", "pos": "10.5,-4.5", "before": {"MetaData.name": "East Air Alarm"}, "after": {"LocalizedMapEntity.name": "ws-maps-name-east-air-alarm"}}
+- {"uid": 655, "proto": "AirAlarm", "parent": "2", "pos": "6.5,0.5", "before": {"MetaData.name": "North Air Alarm"}, "after": {"LocalizedMapEntity.name": "ws-maps-name-north-air-alarm"}}
+- {"uid": 657, "proto": "APCBasic", "parent": "2", "pos": "5.5,-8.5", "before": {"MetaData.name": "Cargo APC"}, "after": {"LocalizedMapEntity.name": "ws-maps-name-cargo-apc"}}
+- {"uid": 658, "proto": "APCBasic", "parent": "2", "pos": "11.5,-8.5", "before": {"MetaData.name": "Medbay APC"}, "after": {"LocalizedMapEntity.name": "ws-maps-name-medbay-apc"}}
+- {"uid": 659, "proto": "APCBasic", "parent": "2", "pos": "11.5,-0.5", "before": {"MetaData.name": "Bar APC"}, "after": {"LocalizedMapEntity.name": "ws-maps-name-bar-apc"}}
+- {"uid": 660, "proto": "APCBasic", "parent": "2", "pos": "5.5,-0.5", "before": {"MetaData.name": "Brig APC"}, "after": {"LocalizedMapEntity.name": "ws-maps-name-brig-apc"}}

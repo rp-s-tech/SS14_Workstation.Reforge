@@ -27,7 +27,7 @@ public sealed partial class PointsCostLoadoutEffect : LoadoutEffect
 
         if (loadout.Points <= Cost)
         {
-            reason = FormattedMessage.FromUnformatted("loadout-group-points-insufficient");
+            reason = FormattedMessage.FromUnformatted(Loc.GetString("loadouts-points-restriction"));
             return false;
         }
 

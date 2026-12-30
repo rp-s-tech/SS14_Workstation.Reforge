@@ -1,7 +1,7 @@
 <controls:FancyWindow xmlns="https://spacestation14.io"
             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
             xmlns:controls="clr-namespace:Content.Client.UserInterface.Controls"
-            Resizable="False" Title="Gas Mixer">
+            Resizable="False" Title="{Loc 'comp-gas-mixer-ui-window-title'}">
     <BoxContainer Orientation="Vertical" Margin="10" SeparationOverride="10">
         <controls:SwitchButton
             Name="ToggleStatusButton"

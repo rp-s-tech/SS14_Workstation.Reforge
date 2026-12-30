@@ -1,0 +1,2 @@
+- {"uid": 199, "proto": "APCHyperCapacity", "parent": "1", "pos": "-3.5,4.5", "before": {"MetaData.name": "Wizard APC"}, "after": {"LocalizedMapEntity.name": "ws-maps-name-wizard-apc"}}
+- {"uid": 463, "proto": "FaxMachineSyndie", "parent": "1", "pos": "-3.5,6.5", "before": {"FaxMachine.name": "Wizard's Den"}, "after": {"FaxMachine.faxNameId": "ws-maps-fax-wizard-s-den"}}

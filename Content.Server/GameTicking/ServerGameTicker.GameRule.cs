@@ -17,14 +17,14 @@ public sealed partial class ServerGameTicker
         // Add game rule command.
         _consoleHost.RegisterCommand("addgamerule",
             string.Empty,
-            "addgamerule <rules>",
+            Loc.GetString("ws-game-ticking-add-rule-help"),
             AddGameRuleCommand,
             AddGameRuleCompletions);
 
         // End game rule command.
         _consoleHost.RegisterCommand("endgamerule",
             string.Empty,
-            "endgamerule <rules>",
+            Loc.GetString("ws-game-ticking-end-rule-help"),
             EndGameRuleCommand,
             EndGameRuleCompletions);
 
@@ -136,7 +136,7 @@ public sealed partial class ServerGameTicker
         {
             if (!ProtoMan.HasIndex(rule))
             {
-                shell.WriteError($"Invalid game rule {rule} was skipped.");
+                shell.WriteError(Loc.GetString("ws-game-ticking-invalid-rule", ("rule", rule)));
 
                 continue;
             }
@@ -161,7 +161,7 @@ public sealed partial class ServerGameTicker
 
     private CompletionResult AddGameRuleCompletions(IConsoleShell shell, string[] args)
     {
-        return CompletionResult.FromHintOptions(GetAllGameRulePrototypes().Select(p => p.ID), "<rule>");
+        return CompletionResult.FromHintOptions(GetAllGameRulePrototypes().Select(p => p.ID), Loc.GetString("ws-game-ticking-add-rule-hint"));
     }
 
     [AdminCommand(AdminFlags.Fun)]
@@ -190,7 +190,7 @@ public sealed partial class ServerGameTicker
     private CompletionResult EndGameRuleCompletions(IConsoleShell shell, string[] args)
     {
         var opts = GetAddedGameRules().Select(ent => new CompletionOption(ent.ToString(), ToPrettyString(ent))).ToList();
-        return CompletionResult.FromHintOptions(opts, "<added rule>");
+        return CompletionResult.FromHintOptions(opts, Loc.GetString("ws-game-ticking-end-rule-hint"));
     }
 
     [AdminCommand(AdminFlags.Fun)]

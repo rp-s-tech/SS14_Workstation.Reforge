@@ -93,6 +93,8 @@ public partial class NavMapControl : MapGridControl
         Margin = new Thickness(8f, 8f),
     };
 
+    private readonly PanelContainer _topPanel;
+
     private readonly Button _recenter = new()
     {
         Text = Loc.GetString("navmap-recenter"),
@@ -113,7 +115,9 @@ public partial class NavMapControl : MapGridControl
         Pressed = true,
     };
 
-    public NavMapControl() : base(MinDisplayedRange, MaxDisplayedRange, DefaultDisplayedRange)
+    public NavMapControl() : this(UIDisplayRadius) { }
+
+    protected NavMapControl(int displayRadius) : base(MinDisplayedRange, MaxDisplayedRange, DefaultDisplayedRange, displayRadius)
     {
         IoCManager.InjectDependencies(this);
 
@@ -126,12 +130,12 @@ public partial class NavMapControl : MapGridControl
         HorizontalExpand = true;
         VerticalExpand = true;
 
-        var topPanel = new PanelContainer()
+        _topPanel = new PanelContainer()
         {
             StyleClasses = { StyleClass.PanelDark },
             VerticalExpand = false,
             HorizontalExpand = true,
-            SetWidth = 650f,
+            HorizontalAlignment = HAlignment.Stretch,
             Children =
             {
                 new BoxContainer()
@@ -153,7 +157,7 @@ public partial class NavMapControl : MapGridControl
             HorizontalExpand = true,
             Children =
             {
-                topPanel,
+                _topPanel,
                 new Control()
                 {
                     Name = "DrawingControl",
@@ -164,7 +168,7 @@ public partial class NavMapControl : MapGridControl
         };
 
         AddChild(topContainer);
-        topPanel.Measure(Vector2Helpers.Infinity);
+        _topPanel.Measure(Vector2Helpers.Infinity);
 
         _recenter.OnPressed += args =>
         {
@@ -434,22 +438,34 @@ public partial class NavMapControl : MapGridControl
         // Beacons
         if (_beacons.Pressed)
         {
-            var rectBuffer = new Vector2(5f, 3f);
+            var rectBuffer = new Vector2(3f, 2f);
 
             // Calculate font size for current zoom level
             var fontSize = (int)Math.Round(1 / WorldRange * DefaultDisplayedRange * UIScale * _targetFontsize, 0);
             var font = new VectorFont(_cache.GetResource<FontResource>("/Fonts/NotoSans/NotoSans-Bold.ttf"), fontSize);
 
+            BeginBeaconLayout();
             foreach (var beacon in _navMap.Beacons.Values)
             {
                 var position = beacon.Position - offset;
                 position = ScalePosition(position with { Y = -position.Y });
 
                 var textDimensions = handle.GetDimensions(font, beacon.Text, 1f);
-                handle.DrawRect(new UIBox2(position - textDimensions / 2 - rectBuffer, position + textDimensions / 2 + rectBuffer), BackgroundColor);
-                handle.DrawString(font, position - textDimensions / 2, beacon.Text, beacon.Color);
+                if (!PixelSizeBox.Contains((Vector2i) position))
+                    continue;
+
+                var size = textDimensions + 2 * rectBuffer;
+                var topLeft = PlaceLabel(position - size / 2, size, PixelSize, horizontal: true);
+                handle.DrawRect(UIBox2.FromDimensions(topLeft, size), BackgroundColor);
+                handle.DrawString(font, topLeft + rectBuffer, beacon.Text, beacon.Color);
             }
         }
+    }
+
+    protected void BeginBeaconLayout()
+    {
+        LabelBounds.Clear();
+        LabelBounds.Add(UIBox2.FromDimensions(Vector2.Zero, _topPanel.PixelSize));
     }
 
     protected override void FrameUpdate(FrameEventArgs args)

@@ -1,39 +1,39 @@
 <Document>
-# Security
-Ensuring the safety of both station and crew is number one for [color=#cb0000]Security[/color]. They are ready for any situation, and [color=#cb0000]Security[/color] are on hand to maintain order and control crowds.
+# Служба безопасности
+Для [color=#cb0000]службы безопасности[/color] задача номер один — защитить станцию и экипаж. В любой ситуации [color=#cb0000]СБ[/color] готова поддерживать порядок и контролировать толпу.
 
-They face [textlink="Syndicate Agents" link="Traitors"], [textlink="Nuclear Operatives" link="NuclearOperatives"], [textlink="Zombies" link="Zombies"] and unruly staff.
+Порядку на станции угрожают [textlink="агенты Синдиката" link="Traitors"], [textlink="ядерные оперативники" link="NuclearOperatives"], [textlink="зомби" link="Zombies"] и просто буйные сотрудники.
 
-## Personnel
-[color=#cb0000]Security[/color]'s staff is made up of Security Cadets, Security Officers, and the Detective. [color=#cb0000]Security[/color] is run by the Warden and Head of Security.
+## Личный состав
+В [color=#cb0000]службе безопасности[/color] работают кадеты, офицеры и детектив. Руководят [color=#cb0000]СБ[/color] смотритель и глава службы безопасности.
 
   <Box>
-    <GuideEntityEmbed Entity="ToyFigurineSecurity" Caption="Secoff"/>
-    <GuideEntityEmbed Entity="ToyFigurineDetective" Caption="Detective"/>
-    <GuideEntityEmbed Entity="ToyFigurineWarden" Caption="Warden"/>
-    <GuideEntityEmbed Entity="ToyFigurineHeadOfSecurity" Caption="HoS"/>
+    <GuideEntityEmbed Entity="ToyFigurineSecurity" Caption="Офицер СБ"/>
+    <GuideEntityEmbed Entity="ToyFigurineDetective" Caption="Детектив"/>
+    <GuideEntityEmbed Entity="ToyFigurineWarden" Caption="Смотритель"/>
+    <GuideEntityEmbed Entity="ToyFigurineHeadOfSecurity" Caption="Глава СБ"/>
   </Box>
 
-## Gear
-First we have non-lethals a step above simply telling someone to cooperate with instructions. Both the stunbaton and disabler are capable of limiting the movement of an assailant, whereas handcuffs can be applied to deny a criminal free movement and access to their hands. Cuffs will also shove the person down if your [color=red]harm mode[/color] is active during uncuff.
+## Экипировка
+Если слов недостаточно, начните с нелетальных средств. Дубинка-шокер и станнер замедляют нападающего. Наручники мешают ему свободно передвигаться и пользоваться руками. Если снять наручники в [color=red]боевом режиме[/color], задержанный упадёт на пол.
   <Box>
     <GuideEntityEmbed Entity="Stunbaton"/>
     <GuideEntityEmbed Entity="Handcuffs"/>
    <GuideEntityEmbed Entity="WeaponDisabler"/>
   </Box>
 
-## Flashes
-[color=#a4885c]Flashes[/color] are an effective tool for dispersing crowds and apprehending particularly evasive targets, with a large area of effect blinding all those without protection.
-It is worth noting that flashes can be both used in a large area ([color=yellow]Z[/color] hotkey) and if you attack somebody with it while [color=red]harm mode[/color] is active. Important to note that localized flashes last [color=yellow]2.5[/color] times as long as large area ones.
-[color=#cb0000]Security[/color] and [color=#a4885c]some[/color] other members of staff have eye protection from flashbangs and flashes.
+## Вспышки
+[color=#a4885c]Вспышки[/color] — эффективное средство для разгона толпы и задержания особо ловких целей. В радиусе действия они ослепляют всех, у кого нет защиты глаз.
+Чтобы ослепить всех вокруг, нажмите [color=yellow]Z[/color]. Чтобы ослепить одного человека, ударьте его вспышкой в [color=red]боевом режиме[/color]. В этом случае эффект длится в [color=yellow]2,5[/color] раза дольше.
+У [color=#cb0000]службы безопасности[/color] и [color=#a4885c]некоторых[/color] других сотрудников есть средства защиты глаз от вспышек и светошумовых гранат.
   <Box>
     <GuideEntityEmbed Entity="Flash"/>
     <GuideEntityEmbed Entity="ClothingEyesGlassesSecurity"/>
     <GuideEntityEmbed Entity="GrenadeFlashBang"/>
   </Box>
 
-## Lethals
-Should the situation dictate, [color=#cb0000]Security[/color] have access to laser rifles, shotguns, handguns and automatic rifles able to put down substantial fire against any who would stand against the station.
+## Летальное оружие
+Если обстановка требует решительных мер, в распоряжении [color=#cb0000]службы безопасности[/color] есть лазерные карабины, дробовики, пистолеты и автоматические винтовки. Этого хватит, чтобы дать отпор врагам станции.
   <Box>
     <GuideEntityEmbed Entity="WeaponLaserCarbine"/>
     <GuideEntityEmbed Entity="WeaponShotgunKammerer"/>

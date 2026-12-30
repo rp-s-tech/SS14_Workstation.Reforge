@@ -75,9 +75,9 @@
                     <mapping:MappingActionsButton Name="Move" Access="Public"
                                                   ToolTip="" Visible="False" />
                     <mapping:MappingActionsButton Name="Pick" Access="Public"
-                                                  ToolTip="Pick (Hold 5)" />
+                                                  ToolTip="{Loc 'mapping-screen-pick-tooltip'}" />
                     <mapping:MappingActionsButton Name="Delete" Access="Public"
-                                                  ToolTip="Delete (Hold 6)" />
+                                                  ToolTip="{Loc 'mapping-screen-delete-tooltip'}" />
                     <mapping:MappingActionsButton Name="Flip" Access="Public" ToggleMode="False"/>
                 </BoxContainer>
             </PanelContainer>

@@ -46,8 +46,8 @@ namespace Content.Server.Construction.Conditions
             yield return new ConstructionGuideEntry()
             {
                 Localization = IsLocked
-                    ? "construction-step-condition-wire-panel-lock"
-                    : "construction-step-condition-wire-panel-unlock"
+                    ? "construction-step-condition-lock"
+                    : "construction-step-condition-unlock"
             };
         }
     }

@@ -13,8 +13,8 @@ namespace Content.Server.Atmos.Commands
         [Dependency] private IEntityManager _entities = default!;
 
         public string Command => "addatmos";
-        public string Description => "Adds atmos support to a grid.";
-        public string Help => $"{Command} <GridId>";
+        public string Description => Loc.GetString("ws-cmd-addatmos-desc");
+        public string Help => Loc.GetString("ws-cmd-addatmos-help", ("command", Command));
 
         public void Execute(IConsoleShell shell, string argStr, string[] args)
         {
@@ -26,13 +26,13 @@ namespace Content.Server.Atmos.Commands
 
             if (!NetEntity.TryParse(args[0], out var eNet) || !_entities.TryGetEntity(eNet, out var euid))
             {
-                shell.WriteError($"Failed to parse euid '{args[0]}'.");
+                shell.WriteError(Loc.GetString("ws-cmd-atmos-parse-euid", ("uid", args[0])));
                 return;
             }
 
             if (!_entities.HasComponent<MapGridComponent>(euid))
             {
-                shell.WriteError($"Euid '{euid}' does not exist or is not a grid.");
+                shell.WriteError(Loc.GetString("ws-cmd-atmos-not-grid", ("uid", euid.Value.ToString())));
                 return;
             }
 
@@ -40,13 +40,13 @@ namespace Content.Server.Atmos.Commands
 
             if (atmos.HasAtmosphere(euid.Value))
             {
-                shell.WriteLine("Grid already has an atmosphere.");
+                shell.WriteLine(Loc.GetString("ws-cmd-addatmos-already"));
                 return;
             }
 
             _entities.AddComponent<GridAtmosphereComponent>(euid.Value);
 
-            shell.WriteLine($"Added atmosphere to grid {euid}.");
+            shell.WriteLine(Loc.GetString("ws-cmd-addatmos-added", ("uid", euid.Value.ToString())));
         }
     }
 }

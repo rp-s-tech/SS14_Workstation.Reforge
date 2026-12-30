@@ -1,0 +1,12 @@
+ent-LockerSyndicatePersonalFilled = { ent-LockerSyndicatePersonal }
+    .desc = Это личное хранилище для рабочего снаряжения.
+    .suffix = Заполненный
+ent-LockerSyndicateWallFilled = { ent-LockerWallSyndicate }
+    .desc = { ent-LockerSyndicatePersonalFilled.desc }
+    .suffix = Ядерные Оперативники, Заполненный
+ent-ClosetMaintenanceFilledRandom = { ent-ClosetMaintenance }
+    .suffix = Заполненный, Случайный
+    .desc = { ent-ClosetMaintenance.desc }
+ent-ClosetWallMaintenanceFilledRandom = { ent-ClosetWall }
+    .suffix = Заполненный, Случайный
+    .desc = { ent-ClosetWall.desc }

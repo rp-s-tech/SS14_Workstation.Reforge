@@ -1,25 +1,25 @@
 ﻿<Document>
-  # Pipes
-  Pipes are used to distribute gasses from one place to another.
-  There are a wide variety of pipes available to construct:
+  # Трубы
+  Газовые трубы служат для транспортировки газов по станции.
+  Для строительства доступны трубы разной формы.
 
   <Box>
-    <GuideEntityEmbed Entity="GasPipeStraight" Caption="straight"/>
-    <GuideEntityEmbed Entity="GasPipeHalf" Caption="half"/>
-    <GuideEntityEmbed Entity="GasPipeBend" Caption="bend"/>
-    <GuideEntityEmbed Entity="GasPipeTJunction" Caption="T junction"/>
-    <GuideEntityEmbed Entity="GasPipeFourway" Caption="fourway"/>
+    <GuideEntityEmbed Entity="GasPipeStraight" Caption="Прямая"/>
+    <GuideEntityEmbed Entity="GasPipeHalf" Caption="Половинная"/>
+    <GuideEntityEmbed Entity="GasPipeBend" Caption="Угловая"/>
+    <GuideEntityEmbed Entity="GasPipeTJunction" Caption="Т-образная"/>
+    <GuideEntityEmbed Entity="GasPipeFourway" Caption="Четверная"/>
   </Box>
 
-  Pipes will [color=#a4885c]automatically connect[/color] to other pipes when anchored (or wrenched) to the hull to form a [textlink="network of pipes." link="PipeNetworks"]
-  A network of pipes is commonly called a [textlink="pipenet" link="PipeNetworks"].
+  Когда вы закрепляете трубы на полу гаечным ключом, они [color=#a4885c]автоматически соединяются[/color] и образуют [textlink="трубопроводные сети" link="PipeNetworks"].
+  Такую сеть обычно называют [textlink="сетью труб" link="PipeNetworks"].
 
-  Pipes will [color=red]not connect[/color] to pipes that are already connected to a different pipe.
-  For example, building a bent pipe on top of a straight pipe to form a makeshift T-junction will not work.
+  Трубы [color=red]не соединятся[/color], если нужный разъём уже занят другой трубой.
+  Например, нельзя получить Т-образное соединение, положив угловую трубу поверх прямой.
 
-  However, two pipes can share a tile as long as one isn't obstructing the other's connection to another pipe.
-  For example, two bend pipes can be placed on the same tile, with one moving gas from north to east, and the other moving gas from west to south.
+  На одной клетке можно разместить две трубы, если их разъёмы не мешают друг другу.
+  Например, одна угловая труба может соединять север и восток, а вторая — запад и юг.
 
-  You can color pipes (and most equipment that handles gasses) using a spray painter.
-  This is commonly done to distinguish the air and waste components of the station's Distro pipenet.
+  Трубы и большинство газовых устройств можно покрасить с помощью краскопульта.
+  Цвет помогает отличить систему подачи воздуха от сети отвода отработанных газов.
 </Document>

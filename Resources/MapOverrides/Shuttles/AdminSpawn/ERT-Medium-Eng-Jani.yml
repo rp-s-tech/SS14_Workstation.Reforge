@@ -1,0 +1,2 @@
+- {"uid": 431, "proto": "ClosetWall", "parent": "1", "pos": "-4.5,-4.5", "before": {"MetaData.name": "jetpack wall closet"}, "after": {"LocalizedMapEntity.name": "ws-maps-name-jetpack-wall-closet"}}
+- {"uid": 434, "proto": "ClosetWall", "parent": "1", "pos": "1.5,-3.5", "before": {"MetaData.name": "jetpack wall closet"}, "after": {"LocalizedMapEntity.name": "ws-maps-name-jetpack-wall-closet"}}

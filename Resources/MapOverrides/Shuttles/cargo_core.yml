@@ -1,0 +1,1 @@
+- {"uid": 92, "proto": "WarpPoint", "parent": "2", "pos": "1.5,-3.5", "before": {"WarpPoint.location": "Cargo Shuttle"}, "after": {"WarpPoint.location": "ws-maps-beacon-cargo-shuttle"}}

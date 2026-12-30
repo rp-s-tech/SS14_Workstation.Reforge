@@ -26,6 +26,7 @@ public sealed partial class NewsArticleCard : Control
         {
             _authorMarkup = value;
             AuthorLabel.Text = _authorMarkup ?? "";
+            AuthorLabel.ToolTip = AuthorLabel.Text;
         }
     }
 

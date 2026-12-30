@@ -86,7 +86,7 @@ public sealed class PdaSheetlet : Sheetlet<NanotrasenStylesheet>
             E<Label>()
                 .Class("PdaWindowFooterText")
                 .Prop(Label.StylePropertyFont, sheet.BaseFont.GetFont(10))
-                .Prop(Label.StylePropertyFontColor, Color.FromHex("#333d3b")),
+                .Prop(Label.StylePropertyFontColor, Color.FromHex("#E0E0E0")),
         ];
     }
 }

@@ -34,15 +34,16 @@ namespace Content.Server.Objectives.Commands
             var minds = _entities.System<SharedMindSystem>();
             if (!minds.TryGetMind(player, out var mindId, out var mind))
             {
-                shell.WriteError(LocalizationManager.GetString("shell-target-entity-does-not-have-message", ("missing", "mind")));
+                shell.WriteError(LocalizationManager.GetString("ws-cmd-lsobjectives-no-mind"));
                 return;
             }
 
-            shell.WriteLine($"Objectives for player {player.UserId}:");
+            shell.WriteLine(LocalizationManager.GetString("ws-cmd-lsobjectives-header",
+                ("player", player.UserId.ToString())));
             var objectives = mind.Objectives.ToList();
             if (objectives.Count == 0)
             {
-                shell.WriteLine("None.");
+                shell.WriteLine(LocalizationManager.GetString("ws-cmd-lsobjectives-none"));
             }
 
             var objectivesSystem = _entities.System<SharedObjectivesSystem>();
@@ -51,7 +52,8 @@ namespace Content.Server.Objectives.Commands
                 var info = objectivesSystem.GetInfo(objectives[i], mindId, mind);
                 if (info == null)
                 {
-                    shell.WriteLine($"- [{i}] {objectives[i]} - INVALID");
+                    var invalid = LocalizationManager.GetString("cmd-rmobjective-invalid-objective-info");
+                    shell.WriteLine($"- [{i}] {objectives[i]} - {invalid}");
                 }
                 else
                 {

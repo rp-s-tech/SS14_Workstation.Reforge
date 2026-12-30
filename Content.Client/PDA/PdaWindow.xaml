@@ -1,4 +1,5 @@
 ﻿<pda:PdaWindow  xmlns="https://spacestation14.io"
+                xmlns:gfx="clr-namespace:Robust.Client.Graphics;assembly=Robust.Client"
                 xmlns:pda="clr-namespace:Content.Client.PDA"
                 MouseFilter="Stop">
     <PanelContainer Name="Background" Access="Public" StyleClasses="PdaBackgroundRect" />
@@ -25,7 +26,12 @@
         </Control>
         <!--Footer-->
         <BoxContainer Orientation="Horizontal" SetHeight="28">
-            <Label Text="{Loc 'comp-pda-ui-footer'}" StyleClasses="PdaWindowFooterText" Margin="32 0 0 6"/>
+            <PanelContainer HorizontalAlignment="Left" VerticalAlignment="Center" Margin="24 0 0 4">
+                <PanelContainer.PanelOverride>
+                    <gfx:StyleBoxFlat BackgroundColor="#17181ACC"/>
+                </PanelContainer.PanelOverride>
+                <Label Text="{Loc 'comp-pda-ui-footer'}" StyleClasses="PdaWindowFooterText" Margin="6 0"/>
+            </PanelContainer>
         </BoxContainer>
     </BoxContainer>
 </pda:PdaWindow>

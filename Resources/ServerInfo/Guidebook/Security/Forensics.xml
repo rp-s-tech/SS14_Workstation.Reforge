@@ -1,46 +1,46 @@
 <Document>
-  # Forensics
+  # Криминалистика
 
-  There are a lot of tools to help you gather and examine the evidence at your disposal
+  В вашем распоряжении множество инструментов, которые помогут вам собрать и изучить доказательства.
 
-  # LogProbe
+  # Зонд логов
 
-  This little add-on to your PDA is incredibly useful, just install the cartridge and your PDA will acquire the ability to scan anything with access (like airlocks) and see who has used them recently.
+  Установите этот картридж в КПК, чтобы сканировать устройства с проверкой доступа, например шлюзы, и узнавать, кто недавно ими пользовался.
 
-  You can normally find it inside the detective locker. After inserting it on your PDA, go to the programs tab and the log probe application should be there, to use the application you just have to interact with anything that requires access with your PDA while the application is open and the information will be instantly displayed in it.
+  Картридж обычно лежит в шкафчике детектива. Вставьте его в КПК, перейдите на вкладку «Программы» и откройте приложение «Зонд логов». Пока оно открыто, примените КПК к устройству с проверкой доступа. Результат сразу появится в приложении.
 
-  It should be noted that the name shown in the application is not to be trusted 100% of the time since it gets the name from the identification card of whoever used the thing we are scanning, so if for example someone opened an airlock with no card the application would display "Unknown" as the name.
+  Помните, что зонд считывает имя с ID-карты. Карта может быть чужой, а если шлюз открыли без карты, в журнале вы увидите «Неизвестно».
 
   <Box>
     <GuideEntityEmbed Entity="LockerDetective"/>
     <GuideEntityEmbed Entity="LogProbeCartridge"/>
   </Box>
 
-  # DNA and Fingerprints
+  # ДНК и отпечатки
 
-  ## How to get someone’s DNA?
+  ## Как узнать чью-либо ДНК?
 
-  You can scan blood puddles, vomit, glasses, bottles, cans and other liquid containers using the [color=#a4885c]forensic scanner[/color] to get DNA of any person.
+  С помощью [color=#a4885c]криминалистического сканера[/color] можно сканировать лужи крови и рвоты, стаканы, бутылки, банки и другие ёмкости с жидкостями, чтобы узнать ДНК члена экипажа, который с ними взаимодействовал.
   <Box>
     <GuideEntityEmbed Entity="ForensicScanner"/>
   </Box>
-  So be careful before fighting with someone.
+  Помните это, прежде чем начинать драку с кем-то.
 
-   That same forensic scanner can also get fingerprint information about who touched pretty much any object. If the possible perpetrator was using gloves, then your scanner will print out which fibers were left on the crime scene.
+  Сканер также находит отпечатки пальцев почти на любых предметах. Если подозреваемый был в перчатках, в распечатке будут указаны волокна, оставленные на месте преступления.
 
-  ## I got DNA. How do I recognize whose it is?
+  ## Я нашёл ДНК. Как мне узнать, чья она?
 
-  You can print the forensic information of the object you scanned so you never miss it. Now with the paper containing DNA you can simply find a [color=#a4885c]Station Records Computer[/color] and look for a person whose DNA matches. Same applies to finding whose fingerprint it is.
+  Распечатайте заключение криминалистической экспертизы, чтобы не потерять данные. Введите ДНК из отчёта в поле поиска [color=#a4885c]консоли станционного учёта[/color]. Так же можно выяснить, кому принадлежат отпечатки пальцев.
 
-  ## Taking Fingerprints
-  It is also possible to take someone's fingerprints while on scene if you make them take off their gloves and apply a forensic pad to their fingers. No need to run back to [color=#a4885c]Station Records Computer[/color] to check if the butler did it!
+  ## Снятие отпечатков
+  Снять отпечатки можно прямо на месте. Попросите подозреваемого снять перчатки и приложите к пальцам пластинку для криминалистики. Теперь можно проверить, виноват ли дворецкий, не возвращаясь к [color=#a4885c]консоли станционного учёта[/color].
 
   <GuideEntityEmbed Entity="ForensicPad"/>
 
-  ## Fibers
-  Whenever people wearing gloves touch anything on the station, they are bound to leave behind some fibers. This complicates things, but nothing is unsolvable for a real detective.
+  ## Волокна
+  Прикоснувшись к предмету в перчатках, человек оставляет на нём волокна. Это усложняет расследование, но настоящего детектива не остановит.
 
-  There are up to [color=red]26[/color] different types of fibers possible. Can that stop you from solving the case?
+  Существует до [color=red]26[/color] различных типов волокон. Сможет ли это помешать вам раскрыть дело?
 
   <Box>
     <GuideEntityEmbed Entity="ComputerStationRecords"/>

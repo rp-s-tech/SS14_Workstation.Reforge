@@ -1,50 +1,50 @@
 <Document>
-  # Access Configurator
-  The access configurator is a tool used to specify what type of personnel may use certain devices.
+  # Конфигуратор доступа
+
+  Конфигуратор доступа — инструмент, с помощью которого можно указать, кто из персонала вправе пользоваться тем или иным устройством.
 
   <Box>
-	  <GuideEntityEmbed Entity="AccessConfigurator" Caption="access configurator"/>
+    <GuideEntityEmbed Entity="AccessConfigurator" Caption="Конфигуратор доступа"/>
   </Box>
 
-  Configurable devices can include airlocks, secure crates and lockers, as well as access restricted machines.
-  Note: Airlocks can have their accesses configured by the [color=#a4885c]Network Configurator[/color] (or multitool), for convenience.
+  Настройке поддаются шлюзы, защищённые ящики и шкафчики, а также аппараты с ограниченным доступом.
+  Для настройки шлюза также подойдёт [color=#a4885c]конфигуратор сетей[/color] или мультитул.
 
-  ## Where to find Access Configurators
-  Each station is equipped with up to two access configurators. The first is in the possession of the Chief Engineer, while the second can be found with the Head of Personnel.
+  ## Где найти конфигуратор доступа?
 
-  ## How to use the access configurator
-  To modify a device using the access configurator:
-  - First, use the access configurator on the chosen device to link them together. This will automatically open the configurator UI.
-  - Next, insert an ID card into the access configurator.
-  - Set the access requirements of the connected device. What requirements can be added or removed will depend upon the access privileges of the inserted ID card.
-  - Any changes made will be applied [color=#a4885c]immediately[/color] - simply eject the ID card from the access configurator and close the UI when you are done.
+  На станции может быть до двух конфигураторов доступа. Один находится у старшего инженера, второй — у главы персонала.
 
-  ## Restrictions on changing access
-  As a safety precaution, the inserted ID must possess [bold]all[/bold] of the access requirements that are currently active on the connected device in order to modify it.
+  ## Как использовать конфигуратор доступа?
 
-  For example, a device which can be accessed by both 'Science' and 'Medical' personnel can only by modified using an ID card that has access to [color=#a4885c]both[/color] of these departments.
-  The access configurator will warn the user if the inserted ID card does not have sufficient privileges to modify a device.
+  Возьмите конфигуратор и выберите устройство.
+  - Примените конфигуратор доступа к выбранному устройству, чтобы связать их. Интерфейс конфигуратора откроется автоматически.
+  - Вставьте в конфигуратор ID-карту.
+  - Выберите, какие права доступа добавить или убрать. Доступные варианты зависят от прав на вашей ID-карте.
+  - Изменения вступают в силу [color=#a4885c]немедленно[/color]. Закончив настройку, извлеките карту и закройте окно.
 
-  A device with no access requirements set, like a public access airlock, can be modified using any valid station ID card.
+  ## Ограничения на изменение доступа
 
-  ## Repairing access-broken ID card readers
-  Syndicate agents may attempt to hack access-restricted devices through the use of an [color=#a4885c]Authentication Disruptor[/color].
-  This nefarious tool will completely short out any ID card readers that are attached to the device, making it all-access.
+  Для изменения настроек вставленная ID-карта должна обладать [bold]всеми[/bold] правами доступа, которые сейчас требуются подключённому устройству.
+
+  Например, если устройство доступно сотрудникам научного и медицинского отделов, для настройки понадобится доступ к [color=#a4885c]обоим[/color] отделам. Если прав недостаточно, конфигуратор предупредит об этом.
+
+  Устройство без ограничений, например общедоступный шлюз, можно настроить с помощью любой действующей ID-карты станции.
+
+  ## Ремонт повреждённых считывателей ID-карт
+
+  Агенты Синдиката могут повредить считыватели ID-карт с помощью [color=#a4885c]модифицированного конфигуратора доступа[/color]. Тогда устройством сможет пользоваться кто угодно.
 
   <Box>
     <GuideEntityEmbed Entity="AccessBreaker"/>
   </Box>
 
-  To repair the damage, you'll commonly need to partially deconstruct the device and reconstruct it.
-  This will reset the access requirements to defaults, allowing you to reconfigure the device as needed.
+  Обычно для ремонта достаточно частично разобрать устройство и собрать его заново. Настройки доступа вернутся к исходным, и вы сможете изменить их с помощью конфигуратора.
 
-  ## Repairing access-broken Airlocks
-  Airlocks can be repaired multiple ways if their access requirements have been tampered with.
+  ## Ремонт повреждённых шлюзов
 
-  If you have an Access Configurator, you can use a [color=#a4885c]Screwdriver[/color] to remove the airlock's maintenance panel, and then use the Access Configurator to reconfigure the airlock's access requirements.
-  No partial deconstruction is needed.
+  Если у шлюза сбились права доступа, выберите один из двух способов ремонта.
 
-  If you don't have an Access Configurator, you can still fix the airlock by partially deconstructing it until you remove the door electronics, and then reconstructing it.
-  This will reset the airlock to the default access requirements it had at the start of the shift.
+  - Если у вас есть конфигуратор доступа, откройте панель обслуживания [color=#a4885c]отвёрткой[/color] и заново настройте права. Частичная разборка не требуется.
+  - Если конфигуратора нет, разберите шлюз до извлечения дверной электроники включительно и соберите его снова. Вернутся настройки доступа на начало смены.
 
 </Document>

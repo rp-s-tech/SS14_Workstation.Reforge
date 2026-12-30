@@ -1,12 +1,12 @@
 <Document>
-# Chemist
-Now you've done it. You picked the one job where -math- is mandatory. Grab your beaker, pull up a chair, and get cracking, it's time to cook up some chems.
+# Химик
+Ну вот, вы выбрали единственную работу, где уметь считать обязательно. Берите мензурку, придвигайте стул и разминайте пальцы. Время готовить!
 
-While chemists primarily make medications, there's a very wide variety of chemicals that can be made, all of which are showcased in the Chemicals entry of the Guidebook.
+Химики в основном занимаются изготовлением медикаментов, но в лаборатории можно получить и множество других веществ. Все они перечислены в разделе «Химические вещества» этого руководства.
 
-[textlink="Click here to see a complete list of chemicals." link="Chemicals"]
+[textlink="Открыть полный список химических веществ" link="Chemicals"]
 
-## Equipment:
+## Оборудование
 
   <Box>
     <GuideEntityEmbed Entity="ChemDispenser"/>
@@ -22,25 +22,25 @@ While chemists primarily make medications, there's a very wide variety of chemic
     <GuideEntityEmbed Entity="PillCanister"/>
   </Box>
 
-## The Basics:
-Chemistry is fairly straightforward once you know what to expect. Here's a simple, step-by-step process on how to begin.
+## Основы
+Изготовить таблетки довольно просто, если знать, в каком порядке действовать. Пройдём весь процесс шаг за шагом.
 
-- Grab a beaker, Pill Canister, and if desired, some Bottles.
-- Place the beaker in the Chemical Dispenser, and Pill Canister (or bottle) in the Chem Master.
-- Open the Chemical Dispenser UI, and make your mix. Recipes are in other sections of the guidebook.
-- Alt-click the dispenser to remove your beaker, and place it in the Chem Master.
-- Open the Chem Master UI. On the Input tab, move your mix into the buffer.
-- Move to the Output tab, customise your pill, and press the Create button.
-- Alt-click the Chem Master to get the pill bottle out. You may have to remove the beaker first.
-- Click on a table, crate, or another surface to empty the pill bottle if desired. Alternatively, store or empty it into another storage container.
+- Возьмите мензурку, баночку для таблеток и, по желанию, несколько бутылочек.
+- Поместите мензурку в раздатчик химикатов, а баночку для таблеток или бутылочку — в ХимМастер.
+- Откройте интерфейс раздатчика химикатов и наберите реагенты для нужного лекарства. Рецепты вы найдёте в других разделах руководства.
+- Удерживая Alt, щёлкните по раздатчику, чтобы извлечь мензурку. Переставьте её в ХимМастер.
+- Откройте интерфейс ХимМастера. На вкладке «Вход» переместите приготовленную смесь в буфер.
+- Перейдите на вкладку «Выход», задайте метку, выберите тип таблеток, количество и дозировку, затем нажмите «Создать».
+- Удерживая Alt, щёлкните по ХимМастеру, чтобы забрать баночку с таблетками. Возможно, сначала придётся извлечь мензурку.
+- Чтобы высыпать таблетки, возьмите баночку в руку и щёлкните по столу, ящику или другой поверхности. Можно также убрать баночку в другой контейнер или пересыпать в него таблетки.
 
-That's it, you've made your first set of pills! Consider checking with Medical Doctors and other crew to see what else may be requested, refilling the medical kits in medbay storage, or just experimenting!
+Вот и всё, вы приготовили первую партию таблеток! Узнайте у врачей и других членов экипажа, что ещё может потребоваться, пополните аптечки на складе медблока или просто поэкспериментируйте!
 
-You can also use the hand labeler to organize individual bottles or bags without using the Chem Master labeling system.
+Чтобы подписать отдельные бутылочки или сумки, можно воспользоваться ручным этикетировщиком вместо системы маркировки ХимМастера.
 
-## Extra Content:
+## Дополнительное оборудование
 
-Speaking of experimentation, there are a few more toy you can use when it comes to chemistry. This job requires a lot of trial and error, but it was worth mentioning that these things exist! It's up to you to figure out what to make with them.
+К слову об экспериментах, у химиков есть ещё несколько любопытных игрушек. Что с их помощью можно сделать, вам предстоит выяснить методом проб и ошибок.
 
   <Box>
     <GuideEntityEmbed Entity="ModularGrenade"/>

@@ -21,7 +21,7 @@ public sealed partial class TechnologyCardControl : Control
         Background.ModulateSelfOverride = discipline.Color;
 
         DisciplineTexture.Texture = spriteSys.Frame0(discipline.Icon);
-        TechnologyNameLabel.Text = Loc.GetString(technology.Name);
+        TechnologyNameLabel.SetMessage(FormattedMessage.FromUnformatted(Loc.GetString(technology.Name)));
         var message = new FormattedMessage();
         message.AddMarkupOrThrow(Loc.GetString("research-console-tier-discipline-info",
             ("tier", technology.Tier), ("color", discipline.Color), ("discipline", Loc.GetString(discipline.Name))));

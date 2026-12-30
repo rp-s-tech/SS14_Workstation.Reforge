@@ -12,15 +12,15 @@ namespace Content.Server.Alert.Commands
         [Dependency] private IEntityManager _e = default!;
 
         public string Command => "clearalert";
-        public string Description => "Clears an alert for a player, defaulting to current player";
-        public string Help => "clearalert <alertType> <name or userID, omit for current player>";
+        public string Description => Loc.GetString("ws-cmd-clearalert-desc");
+        public string Help => Loc.GetString("ws-cmd-clearalert-help");
 
         public void Execute(IConsoleShell shell, string argStr, string[] args)
         {
             var player = shell.Player;
             if (player?.AttachedEntity == null)
             {
-                shell.WriteLine("You don't have an entity.");
+                shell.WriteLine(Loc.GetString("ws-cmd-clearalert-no-entity"));
                 return;
             }
 
@@ -34,7 +34,7 @@ namespace Content.Server.Alert.Commands
 
             if (!_e.TryGetComponent(attachedEntity, out AlertsComponent? alertsComponent))
             {
-                shell.WriteLine("user has no alerts component");
+                shell.WriteLine(Loc.GetString("ws-cmd-alert-no-component"));
                 return;
             }
 
@@ -42,7 +42,7 @@ namespace Content.Server.Alert.Commands
             var alertsSystem = _e.System<AlertsSystem>();
             if (!alertsSystem.TryGet(alertType, out var alert))
             {
-                shell.WriteLine("unrecognized alertType " + alertType);
+                shell.WriteLine(Loc.GetString("ws-cmd-alert-invalid-type", ("type", alertType)));
                 return;
             }
 

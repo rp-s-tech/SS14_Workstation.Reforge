@@ -69,10 +69,15 @@ public abstract partial class SharedPinpointerSystem : EntitySystem
 
     private void OnExamined(Entity<PinpointerComponent> ent, ref ExaminedEvent args)
     {
-        if (!args.IsInDetailsRange || ent.Comp.TargetName == null)
+        if (!args.IsInDetailsRange)
             return;
 
-        args.PushMarkup(Loc.GetString("examine-pinpointer-linked", ("target", ent.Comp.TargetName)));
+        var target = ent.Comp.TargetName;
+        if (target == null && ent.Comp.TargetNameId is { } id)
+            target = Loc.GetString(id);
+
+        if (target != null)
+            args.PushMarkup(Loc.GetString("examine-pinpointer-linked", ("target", target)));
     }
 
     /// <summary>

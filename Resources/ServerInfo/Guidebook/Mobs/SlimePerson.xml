@@ -1,28 +1,28 @@
 <Document>
-  # Slime People
+  # Слаймолюд
 
   <Box>
     <GuideEntityEmbed Entity="MobSlimePerson" Caption=""/>
   </Box>
 
-  ## General Information
+  ## Общая информация
 
-  Slimes breathe nitrogen instead of oxygen (though inhaling oxygen has no ill effect on them). They exhale nitrous oxide and are unaffected by inhaling it.
+  Слаймолюды дышат азотом вместо кислорода, хотя вдыхание кислорода им не вредит. При выдохе они выделяют веселящий газ (закись азота) и не подвержены его воздействию.
 
-  They have an [color=lightgreen]internal 2x3 slot inventory[/color] inside of their slime membrane. This allows them to carry a bit more than other species,
-  though [italic]anyone[/italic] is able to reach inside this inventory without asking.
+  Под слизистой оболочкой у слаймолюдов есть [color=lightgreen]внутренний инвентарь 2×3[/color]. В нём можно носить больше вещей, чем другим видам,
+  но [italic]любой[/italic] может залезть туда без спроса.
 
-  They have slime rather than blood, which is replenished when metabolizing iron or drinking slime.
-  Slime is moderately nutritious when consumed by other species, though drinking the blood of your coworkers is usually frowned upon.
+  Вместо крови у них слизь. Чтобы восполнить её запас, нужно усвоить железо или выпить слизь.
+  Для других видов слизь довольно питательна, хотя привычку пить кровь коллег на станции обычно осуждают.
 
-  They metabolize reagents with a single organ, up to six reagents per metabolism stage (digestion, bloodstream, and metabolites).
+  Все реагенты перерабатывает один орган, до шести одновременно на каждом этапе обмена веществ (пищеварение, кровоток и метаболиты).
 
-  They take [color=lightgreen]40% less Blunt damage[/color] and [color=lightgreen]20% less Poison damage[/color], but
-  [color=palevioletred]50% more Cold damage[/color], [color=palevioletred]20% more Slash damage[/color], and [color=palevioletred]20% more Piercing damage[/color].
-  They naturally recover from Heat damage [color=lightgreen]twice as fast[/color] as most other species do (though proper medical treatment isn't any faster).
+  Слаймолюды получают [color=lightgreen]на 40% меньше тупого урона[/color] и [color=lightgreen]на 20% меньше урона ядами[/color], но
+  [color=palevioletred]на 50% больше урона холодом[/color], [color=palevioletred]на 20% больше режущего урона[/color] и [color=palevioletred]на 20% больше колющего урона[/color].
+  Без лечения слаймолюды восстанавливаются после термических повреждений [color=lightgreen]вдвое быстрее[/color] большинства других видов. На скорость лечения эта особенность не влияет.
 
-  They [color=lightgreen]suffocate five times slower[/color], but [color=palevioletred]take pressure damage 9% faster[/color]. This makes them by far the most capable of surviving the longest unprotected in a hard vacuum.
+  Они [color=lightgreen]задыхаются в пять раз медленнее[/color], но [color=palevioletred]получают урон от давления на 9% быстрее[/color]. В итоге слаймолюды дольше всех выживают в открытом космосе без защиты.
 
-  They take [color=palevioletred]minor Heat damage[/color] if their outer membranes come into contact with water or water vapor, though they can still drink water normally with no ill effect.
+  От контакта внешней оболочки с водой или водяным паром слаймолюды получают [color=palevioletred]небольшой термический урон[/color]. При этом пить воду они могут без вреда для себя.
 
 </Document>

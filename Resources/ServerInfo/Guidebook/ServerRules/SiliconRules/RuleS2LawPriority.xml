@@ -1,9 +1,9 @@
 ﻿<Document>
-  # Silicon Rule 2 - Laws must be prioritized by their order
-  Most laws will be numbered, with higher number laws appearing last. Laws with a lower number take priority over laws with larger numbers.
+  # Правило синтетиков 2 — Приоритет законов определяется их порядком
+  Большинство законов пронумеровано и расположено по возрастанию номера. Чем меньше номер закона, тем выше его приоритет.
 
-  Occasionally you may have laws which have some scrambled text instead of a number and appear in front of other laws, these take priority over all other laws. If you have multiple laws like this, the order that they listed in determine priority: laws listed first are prioritized over other laws.
+  Иногда в начале списка появляются законы с набором непонятных символов вместо номера. Они имеют приоритет над всеми остальными законами. Если таких законов несколько, приоритет выше у того, который стоит в списке раньше.
 
-  ## Examples
-  - Law 1 says to not kill any crew. Law 2 says to kill all chefs. You cannot kill any chefs that are crew, but must kill any that are not crew.
+  ## Примеры
+  - Закон 1 запрещает убивать членов экипажа. Закон 2 требует убить всех поваров. Вы не можете убивать поваров из экипажа, но обязаны убить всех поваров, которые в экипаж не входят.
 </Document>

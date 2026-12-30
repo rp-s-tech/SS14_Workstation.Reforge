@@ -30,6 +30,11 @@ public sealed class AccessOverlay : Overlay
         if (args.ViewportControl == null)
             return;
 
+        var disabled = Loc.GetString("ws-client-access-disabled");
+        var setLabel = Loc.GetString("ws-client-access-set");
+        var unrestricted = Loc.GetString("ws-client-access-unrestricted");
+        var keyLabel = Loc.GetString("ws-client-access-key");
+        var tagLabel = Loc.GetString("ws-client-access-tag");
         var textBuffer = new StringBuilder();
         var query = _entityManager.EntityQueryEnumerator<AccessReaderComponent, TransformComponent>();
         while (query.MoveNext(out var uid, out var accessReader, out var transform))
@@ -46,7 +51,7 @@ public sealed class AccessOverlay : Overlay
 
             if (!accessReader.Enabled)
             {
-                textBuffer.AppendLine("-Disabled");
+                textBuffer.AppendLine(disabled);
                 continue;
             }
 
@@ -58,7 +63,7 @@ public sealed class AccessOverlay : Overlay
                     groupNumber++;
                     foreach (var entry in accessList)
                     {
-                        textBuffer.Append("+Set ");
+                        textBuffer.Append(setLabel).Append(' ');
                         textBuffer.Append(groupNumber);
                         textBuffer.Append(": ");
                         textBuffer.Append(entry.Id);
@@ -68,12 +73,12 @@ public sealed class AccessOverlay : Overlay
             }
             else
             {
-                textBuffer.AppendLine("+Unrestricted");
+                textBuffer.AppendLine(unrestricted);
             }
 
             foreach (var key in accessReader.AccessKeys)
             {
-                textBuffer.Append("+Key ");
+                textBuffer.Append(keyLabel).Append(' ');
                 textBuffer.Append(key.OriginStation);
                 textBuffer.Append(": ");
                 textBuffer.Append(key.Id);
@@ -82,7 +87,7 @@ public sealed class AccessOverlay : Overlay
 
             foreach (var tag in accessReader.DenyTags)
             {
-                textBuffer.Append("-Tag ");
+                textBuffer.Append(tagLabel).Append(' ');
                 textBuffer.AppendLine(tag.Id);
             }
 

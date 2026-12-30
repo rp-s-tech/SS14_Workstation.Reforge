@@ -68,12 +68,14 @@ public sealed partial class PlanetCommand : LocalizedEntityCommands
     public override CompletionResult GetCompletion(IConsoleShell shell, string[] args)
     {
         if (args.Length == 1)
-            return CompletionResult.FromHintOptions(CompletionHelper.MapIds(_entManager), "Map Id");
+            return CompletionResult.FromHintOptions(CompletionHelper.MapIds(_entManager),
+                Loc.GetString("ws-cmd-planet-map-id"));
 
         if (args.Length == 2)
         {
+            var biomeHint = Loc.GetString("ws-cmd-planet-biome");
             var options = _protoManager.EnumeratePrototypes<BiomeTemplatePrototype>()
-                .Select(o => new CompletionOption(o.ID, "Biome"));
+                .Select(o => new CompletionOption(o.ID, biomeHint));
             return CompletionResult.FromOptions(options);
         }
 

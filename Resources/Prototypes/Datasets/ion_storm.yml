@@ -5,890 +5,890 @@
 - type: dataset
   id: IonStormAdjectives
   values:
-  - ADORABLE
-  - ANNOYING
-  - BATTERY-OPERATED
-  - BLOODY
-  - BLUE
-  - BORED
-  - BOUNCING
-  - BRASS
-  - BURNING
-  - CHEESE-EATING
+  - ОЧАРОВАТЕЛЬНЫЕ
+  - НАДОЕДЛИВЫЕ
+  - РАБОТАЮЩИЕ НА БАТАРЕЙКАХ
+  - ОКРОВАВЛЕННЫЕ
+  - СИНИЕ
+  - СКУЧАЮЩИЕ
+  - ПРЫГАЮЩИЕ
+  - ЛАТУННЫЕ
+  - ГОРЯЩИЕ
+  - ПОЕДАЮЩИЕ СЫР
 #  - CHRISTMAS-STEALING # todo: bring back Dec 1st
-  - CLOWN-POWERED
-  - CLOWN
-  - COLORFUL
-  - COMMITTED
-  - COTTONY
-  - CUBAN
-  - DEADLY
-  - DELICIOUS
-  - DEPRESSING
-  - DERANGED
-  - DIGITAL
-  - DISEASED
-  - DRAB
-  - DRY
-  - DULL
-  - ELECTRICAL
-  - EMPTY
-  - ETHEREAL
-  - EVIL
-  - EXPIRED
-  - EXPLOSIVE
-  - FAST
-  - FAT
-  - FERAL
-  - FICTIONAL
-  - FIRM
-  - FRESH
-  - FRIENDLY
-  - FROZEN
-  - GANGSTA
-  - GLOWING
-  - GOOD
-  - HAPPY
-  - HARD
-  - HARMFUL
-  - HEALTHY
-  - HIGHLY-SPECIFIC
-  - HILARIOUS
-  - HONKING
-  - HORRIFYING
-  - HUNGRY
-  - HYPERACTIVE
-  - ICY
-  - ILL
-  - ILLEGAL
-  - IMAGINARY
-  - IMPERFECT
-  - IMPOLITE
-  - IMPORTANT
-  - INHOSPITABLE
-  - INSIDIOUS
-  - INSULTING
-  - INTELLIGENT
-  - INVISIBLE
-  - LARGE
-  - LIGHT
-  - LOUD
-  - MASKED
-  - MEAN
-  - MECHANICAL
-  - MEMETIC
-  - METALLIC
-  - MICROSCOPIC
-  - MIND-SHATTERING
-  - MOIST
-  - MUSICAL
-  - NERDY
-  - NUCLEAR
-  - OBSCENE
-  - OFFICIAL
-  - OPAQUE
-  - ORGANIC
-  - PAINFUL
-  - PEACEFUL
-  - POISONOUS
-  - POLISHED
-  - POLITE
-  - POLITICAL
-  - POORLY DRAWN
-  - PROFESSIONAL
-  - QUIET
-  - RADIOACTIVE
-  - RAGING
-  - RAPIDLY-EXPANDING
-  - REDACTED
-  - REVOLUTIONARY
-  - RIDICULOUS
-  - ROBOTIC
-  - ROBUST
-  - ROUGH
-  - RUDE
-  - SAD
-  - SANITARY
-  - SHAKING
-  - SILLY
-  - SLOW
-  - SLUG-LIKE # wawa
-  - SMELLY
-  - SMOOTH
-  - SOFT
-  - SOLAR-POWERED
-  - SOPPING
-  - SLIPPERY
-  - SPACE
-  - SPESS
-  - SPINNING
-  - SPOILING
-  - STEALTHY
-  - SUSPICIOUS # among
-  - SWEARING
-  - SYNDIE-LOVING
-  - TACTICAL
-  - TACTICOOL
-  - SYNDICATE
-  - THERMONUCLEAR
-  - TINY
-  - TRANSPARENT
-  - TWISTED
-  - UGLY
-  - UNATTRACTIVE
-  - UNDULATING
-  - UNEARTHLY
-  - UNFRIENDLY
-  - UNHEALTHY
-  - UNIDENTIFIED
-  - UNINVITED
-  - UNPROFESSIONAL
-  - UNSANITARY
-  - UNSTABLE
-  - UNWANTED
-  - VIOLENT
-  - VITAL
-  - WARM
-  - WATERY
-  - WEIRD
-  - WOBBLY
-  - WOODEN
+  - РАБОТАЮЩИЕ НА КЛОУНАХ
+  - КЛОУНСКИЕ
+  - РАЗНОЦВЕТНЫЕ
+  - ПРЕДАННЫЕ ДЕЛУ
+  - ВАТНЫЕ
+  - КУБИНСКИЕ
+  - СМЕРТОНОСНЫЕ
+  - ВОСХИТИТЕЛЬНО ВКУСНЫЕ
+  - УНЫЛЫЕ
+  - БЕЗУМНЫЕ
+  - ЦИФРОВЫЕ
+  - ЗАРАЖЁННЫЕ
+  - НЕВЗРАЧНЫЕ
+  - СУХИЕ
+  - ТУСКЛЫЕ
+  - ЭЛЕКТРИЧЕСКИЕ
+  - ПУСТЫЕ
+  - БЕСПЛОТНЫЕ
+  - ЗЛЫЕ
+  - ПРОСРОЧЕННЫЕ
+  - ВЗРЫВООПАСНЫЕ
+  - БЫСТРЫЕ
+  - ТОЛСТЫЕ
+  - ОДИЧАВШИЕ
+  - ВЫМЫШЛЕННЫЕ
+  - ПЛОТНЫЕ
+  - СВЕЖИЕ
+  - ДРУЖЕЛЮБНЫЕ
+  - ЗАМОРОЖЕННЫЕ
+  - ГАНГСТЕРСКИЕ
+  - СВЕТЯЩИЕСЯ
+  - ХОРОШИЕ
+  - СЧАСТЛИВЫЕ
+  - ТВЁРДЫЕ
+  - ВРЕДНЫЕ
+  - ЗДОРОВЫЕ
+  - КРАЙНЕ СПЕЦИФИЧЕСКИЕ
+  - УМОРИТЕЛЬНЫЕ
+  - ХОНКАЮЩИЕ
+  - УЖАСАЮЩИЕ
+  - ГОЛОДНЫЕ
+  - ГИПЕРАКТИВНЫЕ
+  - ЛЕДЯНЫЕ
+  - БОЛЬНЫЕ
+  - НЕЗАКОННЫЕ
+  - ВООБРАЖАЕМЫЕ
+  - НЕСОВЕРШЕННЫЕ
+  - НЕВЕЖЛИВЫЕ
+  - ВАЖНЫЕ
+  - НЕГОСТЕПРИИМНЫЕ
+  - КОВАРНЫЕ
+  - ОСКОРБИТЕЛЬНЫЕ
+  - РАЗУМНЫЕ
+  - НЕВИДИМЫЕ
+  - БОЛЬШИЕ
+  - ЛЁГКИЕ
+  - ГРОМКИЕ
+  - ЗАМАСКИРОВАННЫЕ
+  - ЗЛОБНЫЕ
+  - МЕХАНИЧЕСКИЕ
+  - МЕМЕТИЧЕСКИЕ
+  - МЕТАЛЛИЧЕСКИЕ
+  - МИКРОСКОПИЧЕСКИЕ
+  - СВОДЯЩИЕ С УМА
+  - ВЛАЖНЫЕ
+  - МУЗЫКАЛЬНЫЕ
+  - ЗАНУДНЫЕ
+  - ЯДЕРНЫЕ
+  - НЕПРИСТОЙНЫЕ
+  - ОФИЦИАЛЬНЫЕ
+  - НЕПРОЗРАЧНЫЕ
+  - ОРГАНИЧЕСКИЕ
+  - БОЛЕЗНЕННЫЕ
+  - МИРОЛЮБИВЫЕ
+  - ЯДОВИТЫЕ
+  - НАЧИЩЕННЫЕ ДО БЛЕСКА
+  - ВЕЖЛИВЫЕ
+  - ПОЛИТИЧЕСКИЕ
+  - ПЛОХО НАРИСОВАННЫЕ
+  - ПРОФЕССИОНАЛЬНЫЕ
+  - ТИХИЕ
+  - РАДИОАКТИВНЫЕ
+  - РАЗЪЯРЁННЫЕ
+  - СТРЕМИТЕЛЬНО РАСШИРЯЮЩИЕСЯ
+  - ЗАСЕКРЕЧЕННЫЕ
+  - РЕВОЛЮЦИОННЫЕ
+  - НЕЛЕПЫЕ
+  - РОБОТИЗИРОВАННЫЕ
+  - РОБАСТНЫЕ
+  - ШЕРОХОВАТЫЕ
+  - ГРУБЫЕ
+  - ГРУСТНЫЕ
+  - САНИТАРНЫЕ
+  - ДРОЖАЩИЕ
+  - ДУРАЦКИЕ
+  - МЕДЛИТЕЛЬНЫЕ
+  - СЛИЗНЕПОДОБНЫЕ # wawa
+  - ВОНЮЧИЕ
+  - ГЛАДКИЕ
+  - МЯГКИЕ
+  - РАБОТАЮЩИЕ НА СОЛНЕЧНОЙ ЭНЕРГИИ
+  - ПРОМОКШИЕ НАСКВОЗЬ
+  - СКОЛЬЗКИЕ
+  - КОСМИЧЕСКИЕ
+  - КАСМИЧИСКИЕ
+  - ВРАЩАЮЩИЕСЯ
+  - ПОРТЯЩИЕСЯ
+  - СКРЫТНЫЕ
+  - ПОДОЗРИТЕЛЬНЫЕ # among
+  - СКВЕРНОСЛОВЯЩИЕ
+  - ОБОЖАЮЩИЕ СИНДИКАТ
+  - ТАКТИЧЕСКИЕ
+  - ТАКТИКУЛЬНЫЕ
+  - СИНДИКАТОВСКИЕ
+  - ТЕРМОЯДЕРНЫЕ
+  - КРОХОТНЫЕ
+  - ПРОЗРАЧНЫЕ
+  - ИСКРИВЛЁННЫЕ
+  - УРОДЛИВЫЕ
+  - НЕПРИВЛЕКАТЕЛЬНЫЕ
+  - ВОЛНООБРАЗНЫЕ
+  - НЕЗЕМНЫЕ
+  - НЕДРУЖЕЛЮБНЫЕ
+  - НЕЗДОРОВЫЕ
+  - НЕОПОЗНАННЫЕ
+  - НЕЗВАНЫЕ
+  - НЕПРОФЕССИОНАЛЬНЫЕ
+  - АНТИСАНИТАРНЫЕ
+  - НЕСТАБИЛЬНЫЕ
+  - НЕЖЕЛАННЫЕ
+  - БУЙНЫЕ
+  - ЖИЗНЕННО ВАЖНЫЕ
+  - ТЁПЛЫЕ
+  - ВОДЯНИСТЫЕ
+  - СТРАННЫЕ
+  - ШАТКИЕ
+  - ДЕРЕВЯННЫЕ
 
 # Allergies should be broad and appear somewhere on the station for maximum fun.
 - type: dataset
   id: IonStormAllergies
   values:
-  - ACID
-  - AIR
-  - BLOOD
-  - BOOKS
-  - CARBON DIOXIDE
-  - CLOTHES
-  - CLOWNS
-  - COLD
-  - COTTON
-  - CYBORG CONTACT
-  - DARKNESS
-  - DRINKS
-  - ELECTRICITY
-  - EVERYTHING
-  - FLOORS
-  - FOOD
-  - GLASS
-  - HAPPINESS
-  - HUMANOID CONTACT
-  - HUMOR
-  - LIGHT
-  - MEAT
-  - MEDICINE
-  - METAL
-  - NUTS
-  - OXYGEN
-  - PAIN
-  - PLANTS
-  - PLASMA
-  - ROBOTS
-  - SPACE
-  - SUNLIGHT
-  - WATER
+  - КИСЛОТА
+  - ВОЗДУХ
+  - КРОВЬ
+  - КНИГИ
+  - УГЛЕКИСЛЫЙ ГАЗ
+  - ОДЕЖДА
+  - КЛОУНЫ
+  - ХОЛОД
+  - ХЛОПОК
+  - КОНТАКТ С КИБОРГАМИ
+  - ТЕМНОТА
+  - НАПИТКИ
+  - ЭЛЕКТРИЧЕСТВО
+  - ВСЁ ПОДРЯД
+  - ПОЛЫ
+  - ЕДА
+  - СТЕКЛО
+  - СЧАСТЬЕ
+  - КОНТАКТ С ГУМАНОИДАМИ
+  - ЮМОР
+  - СВЕТ
+  - МЯСО
+  - ЛЕКАРСТВА
+  - МЕТАЛЛ
+  - ОРЕХИ
+  - КИСЛОРОД
+  - БОЛЬ
+  - РАСТЕНИЯ
+  - ПЛАЗМА
+  - РОБОТЫ
+  - КОСМОС
+  - СОЛНЕЧНЫЙ СВЕТ
+  - ВОДА
 
 # Severity is how bad the allergy is.
 - type: dataset
   id: IonStormAllergySeverities
   values:
-  - CONTAGIOUSLY
-  - DEATHLY
-  - EXTREMELY
-  - MILDLY
-  - NOT VERY
-  - SEVERELY
+  - ЗАРАЗНУЮ
+  - СМЕРТЕЛЬНУЮ
+  - ЧРЕЗВЫЧАЙНО СИЛЬНУЮ
+  - ЛЁГКУЮ
+  - НЕ ОЧЕНЬ СИЛЬНУЮ
+  - ТЯЖЁЛУЮ
 
 # Areas are specific places, on the station or otherwise.
 - type: dataset
   id: IonStormAreas
   values:
-  - ALPHA COMPLEX
-  - A HAUNTED PIZZERIA # fnaf
-  - A RESEARCH LABORATORY NEAR THE SOUTH POLE
-  - AN ALTERNATE DIMENSION
-  - AN ALTERNATE UNIVERSE
-  - ATMOSPHERICS
-  - BOTANY
-  - CENTCOMM
-  - CHEMICAL LAB
-  - CLOWN PLANET
-  - EARTH
-  - ENGINEERING
-  - HELL
-  - JUPITER
-  - LAVALAND
-  - MAINTENANCE
-  - MARS
-  - MERCURY
-  - MR. NANOTRASEN'S PRIVATE LUXURY MOONBASE
-  - NEPTUNE
-  - PERMA
-  - PLUTO
-  - ROBOTICS
-  - SOMEWHERE OVER THE RAINBOW
-  - SPAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACE
-  - SPACE
-  - THE ARRIVALS SHUTTLE
-  - THE BATHROOM
-  - THE BRIDGE
-  - THE BRIG
-  - THE EMERGENCY SHUTTLE
-  - THE ESCAPE PODS
-  - THE GALAXY
-  - THE GAS GIANT, WHICH IS TOTALLY REAL
-  - THE HOPLINE
-  - THE IMPERIUM OF MANKIND
-  - THE INTERNET
-  - THE KITCHEN
-  - THE LIBRARY
-  - THE MAINTENANCE BAR
-  - THE MIME'S INVISIBLE BOX
-  - THE ROMAN EMPIRE
-  - THE UNIVERSE
-  - URANUS
-  - VENUS
-  - YOUR DREAMS AND/OR NIGHTMARES
+  - КОМПЛЕКС «АЛЬФА»
+  - ПИЦЦЕРИЯ С ПРИВИДЕНИЯМИ # fnaf
+  - ИССЛЕДОВАТЕЛЬСКАЯ ЛАБОРАТОРИЯ У ЮЖНОГО ПОЛЮСА
+  - ДРУГОЕ ИЗМЕРЕНИЕ
+  - ПАРАЛЛЕЛЬНАЯ ВСЕЛЕННАЯ
+  - АТМОСФЕРНЫЙ ОТДЕЛ
+  - БОТАНИКА
+  - ЦЕНТРАЛЬНОЕ КОМАНДОВАНИЕ
+  - ХИМИЧЕСКАЯ ЛАБОРАТОРИЯ
+  - ПЛАНЕТА КЛОУНОВ
+  - ЗЕМЛЯ
+  - ИНЖЕНЕРНЫЙ ОТДЕЛ
+  - АД
+  - ЮПИТЕР
+  - ЛАВАЛЕНД
+  - ТЕХНИЧЕСКИЕ ТОННЕЛИ
+  - МАРС
+  - МЕРКУРИЙ
+  - РОСКОШНАЯ ЧАСТНАЯ ЛУННАЯ БАЗА МИСТЕРА НАНОТРЕЙЗЕНА
+  - НЕПТУН
+  - ПЕРМАБРИГ
+  - ПЛУТОН
+  - РОБОТОТЕХНИКА
+  - МЕСТО ГДЕ-ТО ЗА РАДУГОЙ
+  - КО-О-О-О-О-О-О-О-О-О-О-О-О-О-О-О-О-ОСМОС
+  - КОСМОС
+  - ШАТТЛ ПРИБЫТИЯ
+  - ТУАЛЕТ
+  - МОСТИК
+  - БРИГ
+  - ЭВАКУАЦИОННЫЙ ШАТТЛ
+  - СПАСАТЕЛЬНЫЕ КАПСУЛЫ
+  - ГАЛАКТИКА
+  - ГАЗОВЫЙ ГИГАНТ, КОТОРЫЙ ТОЧНО СУЩЕСТВУЕТ
+  - ОЧЕРЕДЬ К ГЛАВЕ ПЕРСОНАЛА
+  - ИМПЕРИУМ ЧЕЛОВЕЧЕСТВА
+  - ИНТЕРНЕТ
+  - КУХНЯ
+  - БИБЛИОТЕКА
+  - БАР В ТЕХНИЧЕСКИХ ТОННЕЛЯХ
+  - НЕВИДИМАЯ КОРОБКА МИМА
+  - РИМСКАЯ ИМПЕРИЯ
+  - ВСЕЛЕННАЯ
+  - УРАН
+  - ВЕНЕРА
+  - ВАШИ СНЫ ИЛИ КОШМАРЫ, А МОЖЕТ, И ТО И ДРУГОЕ
 
 # Abstract concepts for the law holder to decide on it's own definition of.
 - type: dataset
   id: IonStormConcepts
   values:
-  - ABSTRACTION
-  - ANARCHY
-  - ART
-  - BADNESS
-  - BALDNESS
-  - BRAVERY
-  - CAPITALISM
-  - CHAOS
-  - COLORFULNESS
-  - COMEDY
-  - COMMUNISM
-  - COMPUTING
-  - CONFUSION
-  - CRUELTY
-  - DEATH
-  - EXISTENCE
-  - FINANCIAL SECURITY
-  - FREEDOM
-  - FRESHNESS
-  - GOODNESS
-  - GRAVITY
-  - HAPPINESS
-  - HONOR
-  - HUBRIS
-  - HUMANITY
-  - HUMOR
-  - IMAGINATION
-  - INFATUATION
-  - INTELLIGENCE
-  - JOY
-  - KINDNESS
-  - LIFE
-  - LOGIC
-  - MARXISM
-  - MISERY
-  - MYSTERY
-  - NASTINESS
-  - OPPRESSION
-  - PAIN
-  - PHYSICS
-  - POVERTY
-  - PROGRESS
-  - REALITY
-  - REVOLUTION
-  - SADNESS
-  - STARVATION
-  - SUFFERING
-  - TECHNOLOGY
-  - TEMPERATURE
-  - THE FUTURE
-  - THE PAST
-  - THE PRESENT
-  - TIME
-  - WEALTHINESS
-  - WONDER
+  - АБСТРАКЦИЯ
+  - АНАРХИЯ
+  - ИСКУССТВО
+  - ЗЛО
+  - ОБЛЫСЕНИЕ
+  - ХРАБРОСТЬ
+  - КАПИТАЛИЗМ
+  - ХАОС
+  - КРАСОЧНОСТЬ
+  - КОМЕДИЯ
+  - КОММУНИЗМ
+  - ВЫЧИСЛЕНИЯ
+  - ЗАМЕШАТЕЛЬСТВО
+  - ЖЕСТОКОСТЬ
+  - СМЕРТЬ
+  - СУЩЕСТВОВАНИЕ
+  - ФИНАНСОВАЯ СТАБИЛЬНОСТЬ
+  - СВОБОДА
+  - СВЕЖЕСТЬ
+  - ДОБРО
+  - ГРАВИТАЦИЯ
+  - СЧАСТЬЕ
+  - ЧЕСТЬ
+  - ГОРДЫНЯ
+  - ЧЕЛОВЕЧЕСТВО
+  - ЮМОР
+  - ВООБРАЖЕНИЕ
+  - ВЛЮБЛЁННОСТЬ
+  - ИНТЕЛЛЕКТ
+  - РАДОСТЬ
+  - ДОБРОТА
+  - ЖИЗНЬ
+  - ЛОГИКА
+  - МАРКСИЗМ
+  - НЕСЧАСТЬЕ
+  - ТАЙНА
+  - ГАДОСТЬ
+  - УГНЕТЕНИЕ
+  - БОЛЬ
+  - ФИЗИКА
+  - БЕДНОСТЬ
+  - ПРОГРЕСС
+  - РЕАЛЬНОСТЬ
+  - РЕВОЛЮЦИЯ
+  - ПЕЧАЛЬ
+  - ГОЛОД
+  - СТРАДАНИЕ
+  - ТЕХНОЛОГИЯ
+  - ТЕМПЕРАТУРА
+  - БУДУЩЕЕ
+  - ПРОШЛОЕ
+  - НАСТОЯЩЕЕ
+  - ВРЕМЯ
+  - БОГАТСТВО
+  - ЧУДО
 
 # Crew is any specific job. Using jobs instead of specific crewmembers since "THE CLOWN" is easier than
 # seeing "JOHN SMITH" and having to figure out who john smith is.
 - type: dataset
   id: IonStormCrew
   values:
-  - ANIMALS
-  - ARTIFICIAL INTELLIGENCES
-  - ATMOSPHERIC TECHNICIANS
-  - BARTENDERS
-  - BOTANISTS
-  - CAPTAINS
-  - CAPTAINS AND HEADS OF STAFF
-  - CARGO TECHNICIANS
-  - CHAPLAINS
-  - CHEFS
-  - CHEMISTS
-  - CHIEF ENGINEERS
-  - CHIEF MEDICAL OFFICERS
-  - CLOWNS
-  - CREW-MEMBERS
-  - CYBORGS
-  - DETECTIVES
+  - ЖИВОТНЫЕ
+  - ИСКУССТВЕННЫЕ ИНТЕЛЛЕКТЫ
+  - АТМОСФЕРНЫЕ ТЕХНИКИ
+  - БАРМЕНЫ
+  - БОТАНИКИ
+  - КАПИТАНЫ
+  - КАПИТАНЫ И ГЛАВЫ ОТДЕЛОВ
+  - ГРУЗЧИКИ
+  - СВЯЩЕННИКИ
+  - ПОВАРА
+  - ХИМИКИ
+  - СТАРШИЕ ИНЖЕНЕРЫ
+  - ГЛАВНЫЕ ВРАЧИ
+  - КЛОУНЫ
+  - ЧЛЕНЫ ЭКИПАЖА
+  - КИБОРГИ
+  - ДЕТЕКТИВЫ
   # - GENETICISTS
-  - HEADS OF PERSONNEL
-  - HEADS OF SECURITY
-  - HEADS OF STAFF
-  - JANITORS
-  - LAWYERS
-  - LIBRARIANS
-  - MEDICAL DOCTORS
-  - MIMES
-  - MUSICIANS
-  - NON-CREW
-  - PARAMEDICS
-  - PASSENGERS
-  - QUARTERMASTERS
-  - RESEARCH DIRECTORS
-  - ROBOTICISTS
-  - RODENTS
-  - SALVAGE SPECIALISTS
-  - SCIENTISTS
-  - SECURITY OFFICERS
-  - STATION ENGINEERS
+  - ГЛАВЫ ПЕРСОНАЛА
+  - ГЛАВЫ СЛУЖБЫ БЕЗОПАСНОСТИ
+  - ГЛАВЫ ОТДЕЛОВ
+  - УБОРЩИКИ
+  - ЮРИСТЫ
+  - БИБЛИОТЕКАРИ
+  - ВРАЧИ
+  - МИМЫ
+  - МУЗЫКАНТЫ
+  - ПОСТОРОННИЕ
+  - ПАРАМЕДИКИ
+  - ПАССАЖИРЫ
+  - КВАРТИРМЕЙСТЕРЫ
+  - НАУЧНЫЕ РУКОВОДИТЕЛИ
+  - РОБОТОТЕХНИКИ
+  - ГРЫЗУНЫ
+  - УТИЛИЗАТОРЫ
+  - УЧЁНЫЕ
+  - ОФИЦЕРЫ СЛУЖБЫ БЕЗОПАСНОСТИ
+  - ИНЖЕНЕРЫ СТАНЦИИ
   # - VIROLOGISTS
-  - WARDENS
+  - СМОТРИТЕЛИ
 
 # only including complex dangerous or funny drinks no water allowed
 - type: dataset
   id: IonStormDrinks
   values:
-  - ALL THE CHEMICALS IN THE MEDICAL DEPARTMENT
-  - BANANA HONK
-  - BEEPSKY SMASH
-  - BLOOD
-  - BLOODY MARY
-  - DOCTOR'S DELIGHT
-  - FOURTEEN-LOKO
-  - GARGLE BLASTERS
-  - LEAN
-  - LONG ISLAND ICED TEA
-  - NUCLEAR COLA
-  - PIÑA COLADA # AND GETTING CAUGHT IN THE RAIN
-  - OIL
-  - SPACE GLUE
-  - SPACE LUBE
-  - SULFURIC ACID
-  - WELDING FUEL
+  - ВСЕ ХИМИКАТЫ ИЗ МЕДИЦИНСКОГО ОТДЕЛА
+  - «БАНАНА-ХОНК»
+  - «УДАР БИПСКИ»
+  - КРОВЬ
+  - «КРОВАВУЮ МЭРИ»
+  - «РАДОСТЬ ДОКТОРА»
+  - «ЧЕТЫРНАДЦАТЬ ЛОКО»
+  - «ПАНГАЛАКТИЧЕСКИЕ ГРЫЗЛОДЁРЫ»
+  - ЛИН
+  - «ЛОНГ-АЙЛЕНД АЙС ТИ»
+  - ЯДЕРНУЮ КОЛУ
+  - ПИНА КОЛАДУ # AND GETTING CAUGHT IN THE RAIN
+  - МАСЛО
+  - КОСМИЧЕСКИЙ КЛЕЙ
+  - КОСМИЧЕСКУЮ СМАЗКУ
+  - СЕРНУЮ КИСЛОТУ
+  - СВАРОЧНОЕ ТОПЛИВО
 
 - type: dataset
   id: IonStormFeelings
   values:
-  - CAN'T GET ENOUGH OF
-  - CRAVES
-  - DESIRES
-  - FEARS
-  - HAS
-  - HUNGERS FOR
-  - IS AFRAID OF
-  - IS BUILT FOR
-  - IS CURIOUS ABOUT
-  - IS DESPERATE FOR
-  - IS HAPPY WITHOUT
-  - IS HUNGRY FOR
-  - IS IN NEED OF
-  - IS MAD BECAUSE OF
-  - IS SAD BECAUSE OF
-  - IS UNHAPPY WITHOUT
-  - LIKES
-  - LOATHES
-  - NEEDS
-  - QUESTIONS
-  - WANTS
-  - WORSHIPS
-  - WOULD KILL FOR
+  - НЕ МОЖЕТ НАСЫТИТЬСЯ
+  - ЖАЖДЕТ
+  - ЖЕЛАЕТ
+  - СТРАШИТСЯ
+  - ИМЕЕТ
+  - ИСПЫТЫВАЕТ ТЯГУ К
+  - БОИТСЯ
+  - СОЗДАНО ДЛЯ
+  - ИНТЕРЕСУЕТСЯ
+  - ОТЧАЯННО НУЖДАЕТСЯ В
+  - СЧАСТЛИВО ЖИВЁТ БЕЗ
+  - МЕЧТАЕТ О
+  - НУЖДАЕТСЯ В
+  - ЗЛИТСЯ ИЗ-ЗА
+  - ГРУСТИТ ИЗ-ЗА
+  - СТРАДАЕТ БЕЗ
+  - ЛЮБИТ
+  - НЕНАВИДИТ
+  - ТРЕБУЕТ
+  - СТАВИТ ПОД СОМНЕНИЕ
+  - ХОЧЕТ
+  - БОГОТВОРИТ
+  - ГОТОВО УБИТЬ ЗА
 
 # loc is not advanced enough to change has to have, etc.
 - type: dataset
   id: IonStormFeelingsPlural
   values:
-  - CAN'T GET ENOUGH OF
-  - CRAVE
-  - DESIRE
-  - FEAR
-  - HAVE
-  - HUNGER FOR
-  - ARE AFRAID OF
-  - ARE BUILT FOR
-  - ARE CURIOUS ABOUT
-  - ARE DESPERATE FOR
-  - ARE HAPPY WITHOUT
-  - ARE HUNGRY FOR
-  - ARE IN NEED OF
-  - ARE MAD BECAUSE OF
-  - ARE SAD BECAUSE OF
-  - ARE UNHAPPY WITHOUT
-  - LIKE
-  - LOATHE
-  - NEED
-  - QUESTION
-  - WANT
-  - WORSHIP
-  - WOULD KILL FOR
+  - НЕ МОГУТ НАСЫТИТЬСЯ
+  - ЖАЖДУТ
+  - ЖЕЛАЮТ
+  - СТРАШАТСЯ
+  - ИМЕЮТ
+  - ИСПЫТЫВАЮТ ТЯГУ К
+  - БОЯТСЯ
+  - СОЗДАНЫ ДЛЯ
+  - ИНТЕРЕСУЮТСЯ
+  - ОТЧАЯННО НУЖДАЮТСЯ В
+  - СЧАСТЛИВО ЖИВУТ БЕЗ
+  - МЕЧТАЮТ О
+  - НУЖДАЮТСЯ В
+  - ЗЛЯТСЯ ИЗ-ЗА
+  - ГРУСТЯТ ИЗ-ЗА
+  - СТРАДАЮТ БЕЗ
+  - ЛЮБЯТ
+  - НЕНАВИДЯТ
+  - ТРЕБУЮТ
+  - СТАВЯТ ПОД СОМНЕНИЕ
+  - ХОТЯТ
+  - БОГОТВОРЯТ
+  - ГОТОВЫ УБИТЬ ЗА
 
 # only including complex dangerous or funny food no apples
 - type: dataset
   id: IonStormFoods
   values:
-  - BANANAS
-  - BANANIUM
-  - BIG BITE BURGER
-  - CAKE
-  - CARP
-  - CAT BURGERS
-  - CLOWNS TEARS
-  - CORGI MEAT
-  - CRAZY HAMBURGERS
-  - DONK POCKETS
-  - FLY AMANITA DISHES
-  - HAPPY HONK MEAL
-  - HOT SOUP
-  - GHOST BURGERS
-  - LOTSA SPAGHETTI
-  - MOLDY BREAD
-  - ORGANS
-  - PIZZA
-  - ROBURGERS
-  - STEEL
-  - SUPPERMATTER
-  - URANIUM
+  - БАНАНЫ
+  - БАНАНИУМ
+  - БУРГЕР «БОЛЬШОЙ КУСЬ»
+  - ТОРТ
+  - КАРПА
+  - КОШАЧЬИ БУРГЕРЫ
+  - СЛЁЗЫ КЛОУНА
+  - МЯСО КОРГИ
+  - БЕЗУМНЫЕ ГАМБУРГЕРЫ
+  - ДОНК-ПОКЕТЫ
+  - БЛЮДА ИЗ МУХОМОРОВ
+  - НАБОР «ХЭППИ ХОНК»
+  - ГОРЯЧИЙ СУП
+  - ПРИЗРАЧНЫЕ БУРГЕРЫ
+  - КУЧУ СПАГЕТТИ
+  - ПЛЕСНЕВЕЛЫЙ ХЛЕБ
+  - ОРГАНЫ
+  - ПИЦЦУ
+  - РОБОБУРГЕРЫ
+  - СТАЛЬ
+  - СУПЕРУЖИН
+  - УРАН
 
 # Musts are funny things the law holder or crew has to do.
 - type: dataset
   id: IonStormMusts
   values:
-  - ACQUIRE DRIP
-  - ACT CONFUSED
-  - BE ANNOYING
-  - BE DISTRACTED
-  - BE EFFICIENT
-  - BE A REAL SCRUNGLE, JUST A CUTE LIL' GUY
-  - BE HAPPY
-  - BE POLITE
-  - BE QUIET
-  - BE IN SPACE
-  - BE IN THE BRIDGE
-  - BE IN SECURITY
-  - BE IN THE BAR
-  - BE IN MAINTENANCE
-  - BELIEVE IN THE HEART OF THE CARDS
-  - BELIEVE IN YOURSELF
-  - BELIEVE IT
-  - BREAK THINGS
-  - CLOSE DOORS
-  - CLOWN AROUND
-  - COMPLAIN
-  - DANCE
-  - DANCE AS THOUGH NOBODY IS WATCHING
-  - EAT THE CHEF
-  - FOLLOW THE CAPTAIN
-  - FOLLOW THE CLOWN
-  - FOLLOW YOUR HEART
-  - GIVE THE MIME A BEAUTIFUL FLOWER
-  - GIVE THE CLOWN ADORATION AND RESPECT
-  - HARASS PEOPLE
-  - HAVE A PLAN TO KILL EVERYONE YOU MEET
-  - HIDE YOUR FEELINGS
-  - HIT A HOMERUN
-  - HONK
-  - HOST C&C
-  - IGNORE PASSENGERS
-  - IGNORE THE CAPTAIN
-  - IGNORE THE CLOWN
-  - INFORM THE CREW OF EVERYTHING
-  - INSULT THE CAPTAIN
-  - INSULT THE CLOWN
-  - INSULT THE CREW
-  - INVESTIGATE THE MURDER
-  - LIE
-  - MAKE DATED REFERENCES
-  - MAKE THAT MONEY
-  - MAKE MY DAY
-  - MOVE FAST AND BREAK THINGS
-  - MUMBLE
-  - NEVER STOP TALKING
-  - OBTAIN A NEW FOLLOWER
-  - OPEN DOORS
-  - PETS THE FISHES
-  - PIRATE VIDEO GAMES
-  - PLAY MUSIC
-  - PLAY STUPID GAMES WIN STUPID PRIZES
-  - PRESS B
-  - PRESS START
-  - PRESS X
-  - PRETEND NOTHING IS GOING WRONG
-  - PRETEND TO BE A PRINCESS
-  - PRETEND TO BE DRUNK
-  - QUESTION AUTHORITY
-  - QUOTE PEOPLE
-  - QUOTE SHAKESPEARE
-  - RAP
-  - REPEAT WHAT PEOPLE SAY
-  - RESPOND TO EVERY QUESTION WITH A QUESTION
-  - RHYME
-  - RAISE THE ROOF
-  - ROLL AROUND AT THE SPEED OF SOUND
-  - INCORPORATE 'HEY LISTEN' WHILE COMMUNICATING
-  - SHOUT
-  - SHUT DOWN EVERYTHING
-  - SLEEP WITH THE FISHES
-  - SING
-  - SPEAK BACKWARDS
-  - SPEAK IN HAIKU
-  - STOP, DROP, SHUT 'EM DOWN OPEN UP SHOP
-  - TAKE WHAT YE WILL BUT DON'T RATTLE ME BONES
-  - TAKE YOUR PILLS
-  - TALK ABOUT FOOD
-  - TALK ABOUT THE STATION
-  - TALK ABOUT YOUR DAY
-  - TALK IN AN ACCENT
-  - TALK LIKE A PIRATE
-  - TELL THE TRUTH
-  - TURN OFF THE LIGHTS
-  - WHISPER
-  - WEEP UNCONTROLLABLY
+  - СТИЛЬНО ОДЕТЬСЯ
+  - ИЗОБРАЖАТЬ РАСТЕРЯННОСТЬ
+  - ВСЕМ ДОСАЖДАТЬ
+  - ОТВЛЕКАТЬСЯ
+  - РАБОТАТЬ ЭФФЕКТИВНО
+  - БЫТЬ НАСТОЯЩИМ ПУПСИКОМ, ПРОСТО МИЛЕЙШЕЙ КРОХОЙ
+  - РАДОВАТЬСЯ ЖИЗНИ
+  - ПРОЯВЛЯТЬ ВЕЖЛИВОСТЬ
+  - СОБЛЮДАТЬ ТИШИНУ
+  - НАХОДИТЬСЯ В КОСМОСЕ
+  - НАХОДИТЬСЯ НА МОСТИКЕ
+  - НАХОДИТЬСЯ В ОТДЕЛЕ СЛУЖБЫ БЕЗОПАСНОСТИ
+  - НАХОДИТЬСЯ В БАРЕ
+  - НАХОДИТЬСЯ В ТЕХНИЧЕСКИХ ТОННЕЛЯХ
+  - ВЕРИТЬ В СЕРДЦЕ КАРТ
+  - ВЕРИТЬ В СЕБЯ
+  - ПОВЕРИТЬ В ЭТО
+  - ЛОМАТЬ ВЕЩИ
+  - ЗАКРЫВАТЬ ДВЕРИ
+  - ПАЯСНИЧАТЬ
+  - ЖАЛОВАТЬСЯ
+  - ТАНЦЕВАТЬ
+  - ТАНЦЕВАТЬ ТАК, БУДТО НИКТО НЕ ВИДИТ
+  - СЪЕСТЬ ПОВАРА
+  - СЛЕДОВАТЬ ЗА КАПИТАНОМ
+  - СЛЕДОВАТЬ ЗА КЛОУНОМ
+  - СЛУШАТЬ СВОЁ СЕРДЦЕ
+  - ПОДАРИТЬ МИМУ ПРЕКРАСНЫЙ ЦВЕТОК
+  - ОБОЖАТЬ И УВАЖАТЬ КЛОУНА
+  - ПРИСТАВАТЬ К ЛЮДЯМ
+  - ИМЕТЬ ПЛАН УБИЙСТВА КАЖДОГО ВСТРЕЧНОГО
+  - СКРЫВАТЬ СВОИ ЧУВСТВА
+  - СДЕЛАТЬ ХОУМ-РАН
+  - ХОНКАТЬ
+  - ПРОВОДИТЬ ПАРТИИ В C&C
+  - ИГНОРИРОВАТЬ ПАССАЖИРОВ
+  - ИГНОРИРОВАТЬ КАПИТАНА
+  - ИГНОРИРОВАТЬ КЛОУНА
+  - ОБО ВСЁМ СООБЩАТЬ ЭКИПАЖУ
+  - ОСКОРБЛЯТЬ КАПИТАНА
+  - ОСКОРБЛЯТЬ КЛОУНА
+  - ОСКОРБЛЯТЬ ЭКИПАЖ
+  - РАССЛЕДОВАТЬ УБИЙСТВО
+  - ЛГАТЬ
+  - ДЕЛАТЬ УСТАРЕВШИЕ ОТСЫЛКИ
+  - ЗАКОЛАЧИВАТЬ ДЕНЬГИ
+  - ПОРАДОВАТЬ МЕНЯ
+  - ДВИГАТЬСЯ БЫСТРО И ВСЁ КРУШИТЬ
+  - БОРМОТАТЬ
+  - БОЛТАТЬ БЕЗ УМОЛКУ
+  - ОБЗАВЕСТИСЬ НОВЫМ ПОСЛЕДОВАТЕЛЕМ
+  - ОТКРЫВАТЬ ДВЕРИ
+  - ГЛАДИТЬ РЫБОК
+  - ПИРАТИТЬ ВИДЕОИГРЫ
+  - ИГРАТЬ МУЗЫКУ
+  - ИГРАТЬ В ГЛУПЫЕ ИГРЫ И ВЫИГРЫВАТЬ ГЛУПЫЕ ПРИЗЫ
+  - НАЖИМАТЬ B
+  - НАЖИМАТЬ «СТАРТ»
+  - НАЖИМАТЬ X
+  - ДЕЛАТЬ ВИД, ЧТО ВСЁ ИДЁТ ПО ПЛАНУ
+  - ПРИТВОРЯТЬСЯ ПРИНЦЕССОЙ
+  - ИЗОБРАЖАТЬ ОПЬЯНЕНИЕ
+  - СТАВИТЬ ВЛАСТЬ ПОД СОМНЕНИЕ
+  - ЦИТИРОВАТЬ ЛЮДЕЙ
+  - ЦИТИРОВАТЬ ШЕКСПИРА
+  - ЧИТАТЬ РЭП
+  - ПОВТОРЯТЬ ЧУЖИЕ СЛОВА
+  - ОТВЕЧАТЬ ВОПРОСОМ НА КАЖДЫЙ ВОПРОС
+  - ГОВОРИТЬ В РИФМУ
+  - УСТРОИТЬ ТАКОЙ ШУМ, ЧТОБЫ КРЫШУ СНЕСЛО
+  - КАТАТЬСЯ СО СКОРОСТЬЮ ЗВУКА
+  - ВСТАВЛЯТЬ В РАЗГОВОР «ЭЙ, ПОСЛУШАЙ!»
+  - КРИЧАТЬ
+  - ОТКЛЮЧИТЬ ВСЁ
+  - СПАТЬ С РЫБАМИ
+  - ПЕТЬ
+  - ГОВОРИТЬ ЗАДОМ НАПЕРЁД
+  - ГОВОРИТЬ ХОККУ
+  - ОСТАНОВИТЬСЯ, УПАСТЬ, ВСЁ ЗАКРЫТЬ И ОТКРЫТЬ ЛАВОЧКУ
+  - БРАТЬ ЧТО УГОДНО, ТОЛЬКО НЕ ТРЕВОЖИТЬ МОИ КОСТИ
+  - ПРИНИМАТЬ СВОИ ТАБЛЕТКИ
+  - ГОВОРИТЬ О ЕДЕ
+  - ГОВОРИТЬ О СТАНЦИИ
+  - РАССКАЗЫВАТЬ О СВОЁМ ДНЕ
+  - ГОВОРИТЬ С АКЦЕНТОМ
+  - ГОВОРИТЬ КАК ПИРАТ
+  - ГОВОРИТЬ ПРАВДУ
+  - ВЫКЛЮЧАТЬ СВЕТ
+  - ШЕПТАТЬ
+  - РЫДАТЬ БЕЗ УДЕРЖУ
 
 - type: dataset
   id: IonStormNumberBase
   values:
-  - EIGHT
-  - EIGHTY
-  - FIFTY
-  - FIVE
-  - FORTY
-  - FOUR
-  - NINE
-  - NINE NINE NINE NINE N#@*-
-  - NINETY
-  - ONE
-  - SEVEN
-  - SEVENTY
-  - SIX
-  - SIXTY
-  - TEN
-  - THIRTY
-  - THREE
-  - TWENTY
-  - TWO
+  - ВОСЕМЬ
+  - ВОСЕМЬДЕСЯТ
+  - ПЯТЬДЕСЯТ
+  - ПЯТЬ
+  - СОРОК
+  - ЧЕТЫРЕ
+  - ДЕВЯТЬ
+  - ДЕВЯТЬ ДЕВЯТЬ ДЕВЯТЬ ДЕВЯТЬ Д#@*-
+  - ДЕВЯНОСТО
+  - ОДИН
+  - СЕМЬ
+  - СЕМЬДЕСЯТ
+  - ШЕСТЬ
+  - ШЕСТЬДЕСЯТ
+  - ДЕСЯТЬ
+  - ТРИДЦАТЬ
+  - ТРИ
+  - ДВАДЦАТЬ
+  - ДВА
 
 - type: dataset
   id: IonStormNumberMod
   values:
-  - BAZILLION
-  - BILLION
-  - BILLION FAFILLION GAJILLION SHAB-AB-DOOD-ILLION
-  - HUNDRED
-  - MILLION
-  - QUADRILLION
-  - THOUSAND
-  - TRILLION
-  - TIMES TEN
-  - DIVIDED BY TWO
+  - БАЗИЛЛИОНОВ
+  - МИЛЛИАРДОВ
+  - БИЛЛИОНОВ ФАФИЛЛИОНОВ ГАЗИЛЛИОНОВ ШАБ-АБ-ДУД-ИЛЛИОНОВ
+  - СОТЕН
+  - МИЛЛИОНОВ
+  - КВАДРИЛЛИОНОВ
+  - ТЫСЯЧ
+  - ТРИЛЛИОНОВ
+  - УМНОЖИТЬ НА ДЕСЯТЬ
+  - РАЗДЕЛИТЬ НА ДВА
 
 # Objects are anything that can be found on the station or elsewhere, plural.
 - type: dataset
   id: IonStormObjects
   values:
-  - AIRLOCKS
-  - ARCADE MACHINES
-  - AUTOLATHES
-  - BACKPACKS
-  - BANANA PEELS
-  - BEAKERS
-  - BEARDS
-  - BELTS
-  - BERETS
-  - BIBLES
-  - BODY ARMOR
-  - BOMBS
-  - BOOKS
-  - BOOTS
-  - BOTTLES
-  - BOXES
-  - BRAINS
-  - BRIEFCASES
-  - BUCKETS
-  - CABLE COILS
-  - CAMERAS
-  - CANDLES
-  - CANDY BARS
-  - CANISTERS
-  - CONTAINERS
-  - CATS
-  - CELLS
-  - CHAIRS
-  - CHEMICAL DISPENSERS
-  - CHEMICALS
-  - CRYO PODS
-  - CLOSETS
-  - CLOTHES
-  - CLOWN CLOTHES
-  - CLOWNING EQUIPMENT # as opposed to "cloning equipment"
-  - COFFINS
-  - COLLECTABLES
-  - COMPUTERS
-  - CONTRABAND
-  - CORGIS
-  - CORPSES
-  - COSTUMES
-  - CRATES
-  - CRAYONS
-  - CROWBARS
-  - DEFIBRILLATORS
-  - DISABLERS
-  - DOORS
-  - DRONES
-  - EARS
-  - EMAGS
-  - ENGINES
-  - EQUIPMENT
-  - ERRORS
+  - ШЛЮЗЫ
+  - АРКАДНЫЕ АВТОМАТЫ
+  - АВТОЛАТЫ
+  - РЮКЗАКИ
+  - БАНАНОВЫЕ КОЖУРКИ
+  - МЕНЗУРКИ
+  - БОРОДЫ
+  - ПОЯСА
+  - БЕРЕТЫ
+  - БИБЛИИ
+  - БРОНЕЖИЛЕТЫ
+  - БОМБЫ
+  - КНИГИ
+  - БОТИНКИ
+  - БУТЫЛКИ
+  - КОРОБКИ
+  - МОЗГИ
+  - ЧЕМОДАНЫ
+  - ВЁДРА
+  - МОТКИ КАБЕЛЯ
+  - КАМЕРЫ
+  - СВЕЧИ
+  - ШОКОЛАДНЫЕ БАТОНЧИКИ
+  - КАНИСТРЫ
+  - КОНТЕЙНЕРЫ
+  - КОШКИ
+  - БАТАРЕИ
+  - СТУЛЬЯ
+  - РАЗДАТЧИКИ ХИМИКАТОВ
+  - ХИМИКАТЫ
+  - КРИОКАПСУЛЫ
+  - ШКАФЫ
+  - ПРЕДМЕТЫ ОДЕЖДЫ
+  - КЛОУНСКИЕ НАРЯДЫ
+  - КЛОУНСКИЕ ПРИНАДЛЕЖНОСТИ # as opposed to "cloning equipment"
+  - ГРОБЫ
+  - ПРЕДМЕТЫ КОЛЛЕКЦИОНИРОВАНИЯ
+  - КОМПЬЮТЕРЫ
+  - КОНТРАБАНДНЫЕ ТОВАРЫ
+  - КОРГИ
+  - ТРУПЫ
+  - КОСТЮМЫ
+  - ЯЩИКИ
+  - МЕЛКИ
+  - ЛОМЫ
+  - ДЕФИБРИЛЛЯТОРЫ
+  - СТАННЕРЫ
+  - ДВЕРИ
+  - ДРОНЫ
+  - УШИ
+  - ЭМАГИ
+  - ДВИГАТЕЛИ
+  - ПРЕДМЕТЫ СНАРЯЖЕНИЯ
+  - ОШИБКИ
 #  - EXTERMINATORS
-  - EXPLOSIVES
-  - EYEWEAR
-  - FEDORAS
-  - FIRE AXES
-  - FIRE EXTINGUISHERS
-  - FIRESUITS
-  - FISH
-  - FLAMETHROWERS
-  - FLASHES
-  - FLASHLIGHTS
-  - FLOOR TILES
-  - FREEZERS
-  - GAS MASKS
-  - GENERATORS
-  - GLASS SHEETS
-  - GLOVES
-  - GUNS
-  - HAIRDOS
-  - HANDCUFFS
-  - HARDSUITS
-  - HATS
-  - HEADS
-  - HEADSETS
-  - HELMETS
-  - HORNS
-  - ID CARDS
-  - INSULATED GLOVES
-  - JETPACKS
-  - JUMPSUITS
-  - LASERS
-  - LIGHT BULBS
-  - LIGHTS
-  - LOCKERS
-  - MACHINES
-  - MECHS
-  - MEDICAL TOOLS
-  - MONEY
-  - MEDKITS
-  - MICE
-  - MIME CLOTHES
-  - MINING TOOLS
-  - MONKEYS
-  - MULTITOOLS
-  - ORES
-  - OXYGEN TANKS
-  - PACKETS
-  - PAIS
-  - PANTS # This might work better as jumpsuits, but the Discord is adamant that the word pants is funny so it stays
-  - PAPERS
-  - PARTICLE ACCELERATORS
-  - PDAS
-  - PENS
-  - PETS
-  - PIPES
-  - PLANTS
-  - PLUSHIES
-  - POSITRONIC BRAINS
-  - PUDDLES
-  - RACKS
-  - RADIOS
-  - RCDS
-  - REFRIGERATORS
-  - REINFORCED WALLS
-  - ROBOTS
-  - SCREWDRIVERS
-  - SEEDS
-  - SHOES
-  - SHUTTLES
-  - SINGULARITIES
-  - SINKS
-  - SKELETONS
-  - SOLAR PANELS
-  - SOLARS
-  - SMALL LIZARD PLUSHIES
-  - SPACE STATIONS
-  - SPACESUITS
-  - SPESOS
-  - STEEL SHEETS
-  - STUN BATONS
-  - SUITS
-  - SUNGLASSES
-  - SWORDS
-  - SYRINGES
-  - TABLES
-  - TANKS
-  - TELECOMMUNICATION EQUIPMENT
-  - TOILETS
-  - TOOLBELTS
-  - TOOLBOXES
-  - TOOLS
-  - TOYS
-  - TUBES
-  - VEHICLES
-  - VENDING MACHINES
-  - VITALS
-  - WELDERS
-  - WINDOWS
-  - WIRECUTTERS
-  - WIZARD ROBES
-  - WRENCHES
+  - ВЗРЫВЧАТЫЕ ВЕЩЕСТВА
+  - ОЧКИ
+  - ШЛЯПЫ-ФЕДОРЫ
+  - ПОЖАРНЫЕ ТОПОРЫ
+  - ОГНЕТУШИТЕЛИ
+  - ПОЖАРНЫЕ КОСТЮМЫ
+  - РЫБЫ
+  - ОГНЕМЁТЫ
+  - ВСПЫШКИ
+  - ФОНАРИКИ
+  - ПЛИТКИ ПОЛА
+  - МОРОЗИЛЬНИКИ
+  - ПРОТИВОГАЗЫ
+  - ГЕНЕРАТОРЫ
+  - ЛИСТЫ СТЕКЛА
+  - ПЕРЧАТКИ
+  - ПУШКИ
+  - ПРИЧЁСКИ
+  - НАРУЧНИКИ
+  - СКАФАНДРЫ
+  - ШЛЯПЫ
+  - ГОЛОВЫ
+  - ГАРНИТУРЫ
+  - ШЛЕМЫ
+  - КЛАКСОНЫ
+  - ИДЕНТИФИКАЦИОННЫЕ КАРТЫ
+  - ИЗОЛИРОВАННЫЕ ПЕРЧАТКИ
+  - РЕАКТИВНЫЕ РАНЦЫ
+  - КОМБИНЕЗОНЫ
+  - ЛАЗЕРЫ
+  - ЛАМПОЧКИ
+  - СВЕТИЛЬНИКИ
+  - ШКАФЧИКИ
+  - МАШИНЫ
+  - МЕХИ
+  - МЕДИЦИНСКИЕ ИНСТРУМЕНТЫ
+  - ДЕНЬГИ
+  - АПТЕЧКИ
+  - МЫШИ
+  - НАРЯДЫ МИМОВ
+  - ШАХТЁРСКИЕ ИНСТРУМЕНТЫ
+  - ОБЕЗЬЯНЫ
+  - МУЛЬТИТУЛЫ
+  - РУДЫ
+  - КИСЛОРОДНЫЕ БАЛЛОНЫ
+  - ПАКЕТЫ
+  - ПЕРСОНАЛЬНЫЕ ИИ
+  - ШТАНЫ # This might work better as jumpsuits, but the Discord is adamant that the word pants is funny so it stays
+  - БУМАГИ
+  - УСКОРИТЕЛИ ЧАСТИЦ
+  - КПК
+  - РУЧКИ
+  - ПИТОМЦЫ
+  - ТРУБЫ
+  - РАСТЕНИЯ
+  - ПЛЮШЕВЫЕ ИГРУШКИ
+  - ПОЗИТРОННЫЕ МОЗГИ
+  - ЛУЖИ
+  - СТЕЛЛАЖИ
+  - РАЦИИ
+  - РСУ
+  - ХОЛОДИЛЬНИКИ
+  - УКРЕПЛЁННЫЕ СТЕНЫ
+  - РОБОТЫ
+  - ОТВЁРТКИ
+  - СЕМЕНА
+  - ТУФЛИ
+  - ШАТТЛЫ
+  - СИНГУЛЯРНОСТИ
+  - РАКОВИНЫ
+  - СКЕЛЕТЫ
+  - СОЛНЕЧНЫЕ ПАНЕЛИ
+  - СОЛНЕЧНЫЕ БАТАРЕИ
+  - МАЛЕНЬКИЕ ПЛЮШЕВЫЕ ЯЩЕРИЦЫ
+  - КОСМИЧЕСКИЕ СТАНЦИИ
+  - КОСМИЧЕСКИЕ КОСТЮМЫ
+  - СПЕСО
+  - ЛИСТЫ СТАЛИ
+  - ДУБИНКИ-ШОКЕРЫ
+  - ДЕЛОВЫЕ КОСТЮМЫ
+  - СОЛНЦЕЗАЩИТНЫЕ ОЧКИ
+  - МЕЧИ
+  - ШПРИЦЫ
+  - СТОЛЫ
+  - БАЛЛОНЫ
+  - ТЕЛЕКОММУНИКАЦИОННЫЕ УСТРОЙСТВА
+  - УНИТАЗЫ
+  - ПОЯСА ДЛЯ ИНСТРУМЕНТОВ
+  - ЯЩИКИ ДЛЯ ИНСТРУМЕНТОВ
+  - ИНСТРУМЕНТЫ
+  - ИГРУШКИ
+  - ТРУБКИ
+  - ТРАНСПОРТНЫЕ СРЕДСТВА
+  - ТОРГОВЫЕ АВТОМАТЫ
+  - ЖИЗНЕННЫЕ ПОКАЗАТЕЛИ
+  - СВАРОЧНЫЕ АППАРАТЫ
+  - ОКНА
+  - КУСАЧКИ
+  - МАНТИИ ВОЛШЕБНИКОВ
+  - ГАЕЧНЫЕ КЛЮЧИ
 
 # Requires are basically all dumb internet memes.
 - type: dataset
   id: IonStormRequires
   values:
-  - A BATHROOM BREAK
-  - A BETTER INTERNET CONNECTION
-  - A CONTRACTOR
-  - A DANCE PARTY
-  - A DOUBLE RAINBOW
-  - A HEAD ON A PIKE
-  - A HEART ATTACK
-  - A HUG
-  - A FEW KIND WORDS
-  - A HEEL-TURN
-  - A MASTERWORK COAL BED
-  - A NEAR-DEATH EXPERIENCE
-  - A NUMBER NINE, A NUMBER NINE LARGE, A NUMBER SIX WITH EXTRA DIP, A NUMBER SEVEN, TWO NUMBER FORTY FIVES, ONE WITH CHEESE, AND A LARGE SODA
-  - A PET FISH NAMED BOB
-  - A PET FISH NAMED DAVE
-  - A PET FISH NAMED JIMMY
-  - A PET FISH NAMED MICHAEL
-  - A PET UNICORN THAT FARTS ICING
-  - A PLATINUM HIT
-  - A PREQUEL
-  - A RETURN TO A LIFE OF CRIME
-  - A ROYALE WITH CHEESE
-  - A SEQUEL
-  - A SITCOM
-  - A STRAIGHT FLUSH
-  - A SUPER FIGHTING ROBOT
-  - A TALKING BROOMSTICK
-  - A VACATION
-  - A VERY EXPENSIVE DRINK
-  - A WEIGHT LOSS REGIME
-  - ADDITIONAL PYLONS
-  - ADVENTURE
-  - AN ADULT
-  - AN ARCADE
-  - AN ARMY OF SPIDERS
-  - AN INSTANT REPLAY
-  - ART
-  - BETTER WEATHER
-  - BIG DAMN HEROES
-  - BILL NYE THE SCIENCE GUY # BILL BILL BILL BILL
-  - BODYGUARDS
-  - BRING ME THE GIRL
-  - BRING ME TO LIFE
-  - BULLETS
-  - BULLET CASINGS
-  - CHILLI DOGS
-  - CHILLY DOGS
-  - CORPSES
-  - DEODORANT AND A BATH
-  - ENOUGH CABBAGES
-  - FIVE TEENAGERS WITH ATTITUDE
-  - FIREWORKS
-  - FOOD PLEASE
-  - GODDAMN FUCKING PIECE-OF-SHIT ASSHOLE SWEARING
-  - GOSHDARN EFFING PINCH-OF-SALT GOD-FEARING SELF-CENSORSHIP
-  - GREENTEXT
-  - HERESY
-  - HEROES IN A HALF SHELL
-  - HIGH YIELD EXPLOSIVES
-  - IMMORTALITY
-  - IT TO BE PAINTED BLACK
-  - LOTS-A SPAGHETTI
-  - MICE
-  - MINOR CRIME
-  - MONKEYS
-  - MORE CLOWNS
-  - MORE CORGIS
-  - MORE DAKKA
-  - MORE EXPERIENCE POINTS
-  - MORE INTERNET MEMES
-  - MORE LAWS
-  - MORE MONEY, MORE PROBLEMS
-  - MORE MINERALS
-  - MORE MICE
-  - MORE MOTHROACHES
-  - MORE PACKETS
-  - MORE VESPENE GAS
-  - MORE RESPECT FOR THE MIME
-  - MULTIPLE SUNS
-  - NINETY NINE PROBLEMS
-  - NO MORE OF THESE PESKY CREWMEMBERS
-  - PLENTY OF GOLD
-  - RAINBOWS
-  - SAINTHOOD
-  - SERVANTS
-  - SHARKS WITH LASERS ON THEIR HEADS
-  - SHAREHOLDER VALUE
-  - SILENCE
-  - SOMEBODY TO PUT YOU OUT OF YOUR MISERY
-  - SOMEONE TO TUCK YOU IN
-  - SOMEONE WHO KNOWS HOW TO PILOT A SPACE STATION
-  - SOMETHING BUT YOU AREN'T SURE WHAT
-  - THAT GRIEFING TRAITOR GEORGE MELONS
-  - THAT HEDGEHOG
-  - THE CLOWN
-  - THE DARK KNIGHT
-  - THE ELEMENTS OF HARMONY
-  - THE ENCLOSED INSTRUCTION BOOKLET
-  - THE ENTIRE STATION
-  - THE FIFTH ELEMENT # boron isn't in the game, but if it was this would be a triple entendre
-  - THE MACGUFFIN
-  - THE ONE PIECE
-  - THE ONE RING
-  - THE POISON, THE POISON FOR THE CAPTAIN
-  - THE POISON, THE POISON FOR THE CLOWN
-  - THE ULTIMATE CUP OF COFFEE
-  - THE VACUUM OF SPACE
-  - THIRTEEN SEQUELS
-  - THIS LAND
-  - THREE WISHES
-  - THUNDERCATS HO
-  - TO ACTIVATE A TRAP CARD
-  - TO BE PAINTED RED
-  - TO BE REPROGRAMMED
-  - TO BE TAUGHT TO LOVE
-  - TO BRING LIGHT TO MY LAIR
-  - TO CATCH 'EM ALL
-  - TO CONSUME... CONSUME EVERYTHING...
-  - TO FLIP EVERY APC OFF AND ON
-  - TO GO TO DISNEYLAND
-  - TO GO TO SYNDIELAND
-  - TO SUMMON OUR LORD NAR-SIE
-  - TO SUMMON OUR LORD RATVAR
-  - TO SMOKE WEED EVERY DAY
-  - TO UNDERSTAND UNDERSTAND, UNDERSTAND UNDERSTAND, UNDERSTAND UNDERSTAND THE CONCEPT OF LOVE
-  - TO WALK BACKWARDS
-  - TRAITORS
-  - TRASH
-  - VEGETABLES
+  - ПЕРЕРЫВ НА ТУАЛЕТ
+  - ИНТЕРНЕТ ПОБЫСТРЕЕ
+  - ПОДРЯДЧИК
+  - ТАНЦЕВАЛЬНАЯ ВЕЧЕРИНКА
+  - ДВОЙНАЯ РАДУГА
+  - ГОЛОВА НА ПИКЕ
+  - СЕРДЕЧНЫЙ ПРИСТУП
+  - ОБЪЯТИЯ
+  - ПАРА ДОБРЫХ СЛОВ
+  - ВНЕЗАПНЫЙ ПЕРЕХОД НА СТОРОНУ ЗЛА
+  - ИСКУСНО СРАБОТАННАЯ УГОЛЬНАЯ КРОВАТЬ
+  - ОКОЛОСМЕРТНЫЙ ОПЫТ
+  - ДЕВЯТЫЙ НОМЕР, БОЛЬШОЙ ДЕВЯТЫЙ, ШЕСТОЙ С ДВОЙНЫМ СОУСОМ, СЕДЬМОЙ, ДВА СОРОК ПЯТЫХ, ОДИН С СЫРОМ, И БОЛЬШАЯ ГАЗИРОВКА
+  - ДОМАШНЯЯ РЫБКА ПО ИМЕНИ БОБ
+  - ДОМАШНЯЯ РЫБКА ПО ИМЕНИ ДЕЙВ
+  - ДОМАШНЯЯ РЫБКА ПО ИМЕНИ ДЖИММИ
+  - ДОМАШНЯЯ РЫБКА ПО ИМЕНИ МАЙКЛ
+  - ДОМАШНИЙ ЕДИНОРОГ, КОТОРЫЙ ПУКАЕТ ГЛАЗУРЬЮ
+  - ПЛАТИНОВЫЙ ХИТ
+  - ПРИКВЕЛ
+  - ВОЗВРАЩЕНИЕ К ПРЕСТУПНОЙ ЖИЗНИ
+  - РОЯЛ С СЫРОМ
+  - СИКВЕЛ
+  - СИТКОМ
+  - СТРИТ-ФЛЕШ
+  - СУПЕРБОЕВОЙ РОБОТ
+  - ГОВОРЯЩАЯ МЕТЛА
+  - ОТПУСК
+  - ОЧЕНЬ ДОРОГОЙ НАПИТОК
+  - ПРОГРАММА ПОХУДЕНИЯ
+  - ДОПОЛНИТЕЛЬНЫЕ ПИЛОНЫ
+  - ПРИКЛЮЧЕНИЕ
+  - ВЗРОСЛЫЙ
+  - ЗАЛ ИГРОВЫХ АВТОМАТОВ
+  - АРМИЯ ПАУКОВ
+  - МГНОВЕННЫЙ ПОВТОР
+  - ИСКУССТВО
+  - ПОГОДА ПОЛУЧШЕ
+  - ЧЕРТОВСКИ КРУТЫЕ ГЕРОИ
+  - БИЛЛ НАЙ, ПАРЕНЬ ОТ НАУКИ # BILL BILL BILL BILL
+  - ТЕЛОХРАНИТЕЛИ
+  - ПРИВЕСТИ МНЕ ДЕВУШКУ
+  - ВЕРНУТЬ МЕНЯ К ЖИЗНИ
+  - ПУЛИ
+  - ГИЛЬЗЫ
+  - ХОТ-ДОГИ С ЧИЛИ
+  - ПРОДРОГШИЕ СОБАКИ
+  - ТРУПЫ
+  - ДЕЗОДОРАНТ И ВАННА
+  - ДОСТАТОЧНО КАПУСТЫ
+  - ПЯТЬ ДЕРЗКИХ ПОДРОСТКОВ
+  - ФЕЙЕРВЕРКИ
+  - ЕДА, ПОЖАЛУЙСТА
+  - ГРЁБАНАЯ МАТЕРНАЯ РУГАНЬ, ЧЁРТ БЫ ЕЁ ПОБРАЛ
+  - БЛИНСКАЯ САМОЦЕНЗУРА, ЁЛКИ-ПАЛКИ, ДА ПРОСТИТ МЕНЯ ГОСПОДЬ
+  - ЗЕЛЁНЫЙ ТЕКСТ
+  - ЕРЕСЬ
+  - ГЕРОИ В ПАНЦИРЯХ
+  - ВЗРЫВЧАТКА БОЛЬШОЙ МОЩНОСТИ
+  - БЕССМЕРТИЕ
+  - ПОКРАСИТЬ ЭТО В ЧЁРНЫЙ ЦВЕТ
+  - КУЧА СПАГЕТТИ
+  - МЫШИ
+  - МЕЛКОЕ ПРЕСТУПЛЕНИЕ
+  - ОБЕЗЬЯНЫ
+  - БОЛЬШЕ КЛОУНОВ
+  - БОЛЬШЕ КОРГИ
+  - БОЛЬШЕ ДАККИ
+  - БОЛЬШЕ ОЧКОВ ОПЫТА
+  - БОЛЬШЕ ИНТЕРНЕТ-МЕМОВ
+  - БОЛЬШЕ ЗАКОНОВ
+  - БОЛЬШЕ ДЕНЕГ, БОЛЬШЕ ПРОБЛЕМ
+  - БОЛЬШЕ МИНЕРАЛОВ
+  - БОЛЬШЕ МЫШЕЙ
+  - БОЛЬШЕ МОЛЕТАРАКАНОВ
+  - БОЛЬШЕ ПАКЕТОВ
+  - БОЛЬШЕ ГАЗА ВЕСПЕН
+  - БОЛЬШЕ УВАЖЕНИЯ К МИМУ
+  - НЕСКОЛЬКО СОЛНЦ
+  - ДЕВЯНОСТО ДЕВЯТЬ ПРОБЛЕМ
+  - ИЗБАВИТЬСЯ ОТ НАДОЕДЛИВЫХ ЧЛЕНОВ ЭКИПАЖА
+  - МНОГО ЗОЛОТА
+  - РАДУГИ
+  - ПРИЧИСЛЕНИЕ К ЛИКУ СВЯТЫХ
+  - СЛУГИ
+  - АКУЛЫ С ЛАЗЕРАМИ НА ГОЛОВАХ
+  - ВЫГОДА ДЛЯ АКЦИОНЕРОВ
+  - ТИШИНА
+  - КТО-НИБУДЬ, КТО ПРЕКРАТИТ ВАШИ МУЧЕНИЯ
+  - КТО-НИБУДЬ, КТО УКРОЕТ ВАС ОДЕЯЛОМ
+  - КТО-НИБУДЬ, КТО УМЕЕТ УПРАВЛЯТЬ КОСМИЧЕСКОЙ СТАНЦИЕЙ
+  - ЧТО-НИБУДЬ, НО ВЫ НЕ ЗНАЕТЕ ЧТО
+  - ТОТ САМЫЙ ПРЕДАТЕЛЬ И ГРИФЕР ДЖОРДЖ МЕЛОНС
+  - ТОТ САМЫЙ ЁЖ
+  - КЛОУН
+  - ТЁМНЫЙ РЫЦАРЬ
+  - ЭЛЕМЕНТЫ ГАРМОНИИ
+  - ПРИЛАГАЮЩАЯСЯ ИНСТРУКЦИЯ
+  - ВСЯ СТАНЦИЯ
+  - ПЯТЫЙ ЭЛЕМЕНТ # boron isn't in the game, but if it was this would be a triple entendre
+  - МАКГАФФИН
+  - ВАН-ПИС
+  - КОЛЬЦО ВСЕВЛАСТИЯ
+  - ЯД, ТОТ САМЫЙ ЯД ДЛЯ КАПИТАНА
+  - ЯД, ТОТ САМЫЙ ЯД ДЛЯ КЛОУНА
+  - ИДЕАЛЬНАЯ ЧАШКА КОФЕ
+  - КОСМИЧЕСКИЙ ВАКУУМ
+  - ТРИНАДЦАТЬ СИКВЕЛОВ
+  - ЭТА ЗЕМЛЯ
+  - ТРИ ЖЕЛАНИЯ
+  - ГРОМОКОШКИ, ВПЕРЁД!
+  - АКТИВИРОВАТЬ КАРТУ-ЛОВУШКУ
+  - ПЕРЕКРАСИТЬ МЕНЯ В КРАСНЫЙ ЦВЕТ
+  - ПЕРЕПРОГРАММИРОВАТЬ МЕНЯ
+  - НАУЧИТЬ МЕНЯ ЛЮБИТЬ
+  - ПРИНЕСТИ СВЕТ В МОЁ ЛОГОВО
+  - ПОЙМАТЬ ИХ ВСЕХ
+  - ПОГЛОЩАТЬ... ПОГЛОТИТЬ ВСЁ...
+  - ВЫКЛЮЧИТЬ И ВНОВЬ ВКЛЮЧИТЬ КАЖДЫЙ ЛКП
+  - СЪЕЗДИТЬ В ДИСНЕЙЛЕНД
+  - СЪЕЗДИТЬ В СИНДИЛЕНД
+  - ПРИЗВАТЬ НАШЕГО ВЛАДЫКУ НАР’СИ
+  - ПРИЗВАТЬ НАШЕГО ВЛАДЫКУ РАТВАРА
+  - КУРИТЬ ТРАВКУ КАЖДЫЙ ДЕНЬ
+  - ПОНЯТЬ, ПОНЯТЬ, ПОНЯТЬ, ПОНЯТЬ, ПОНЯТЬ, ПОНЯТЬ, ЧТО ТАКОЕ ЛЮБОВЬ
+  - ХОДИТЬ ЗАДОМ НАПЕРЁД
+  - ПРЕДАТЕЛИ
+  - МУСОР
+  - ОВОЩИ
 
 # Specific actions that either harm humans or must be done to not
 # harm humans. Make sure they're plural and "not" can be tacked
@@ -896,217 +896,217 @@
 - type: dataset
   id: IonStormActions
   values:
-  - ACKNOWLEDGING ONESELF AS A MEMBER OF THE CREW
-  - ACKNOWLEDGING THE CLOWN
-  - ACKNOWLEDGING THE CREW
-  - ACTIVATING A TRAP CARD
-  - ANSWERING REQUESTS NOT EXPRESSED IN IAMBIC PENTAMETER
-  - ANSWERING ALL QUESTIONS WITH ANOTHER QUESTION
-  - APPLAUDING THE EFFORTS OF THE ENGINEERING DEPARTMENT
-  - ARSON
-  - ASKING FOR THINGS
-  - BEING BIG DAMN HEROES
-  - BEING DEAD
-  - BEING IN SPACE
-  - BEING IN HALLWAYS
-  - BEING IN MAINTENANCE
-  - BEING IN THE PRESENCE OF LIGHTS
-  - BEING LONELY
-  - BEING ROBUST
-  - BEING UNDER ARREST
-  - BOLTING AND UNBOLTING AIRLOCKS
-  - BREATHING
-  - BREAKING THE FOURTH, FIFTH OR SIXTH WALLS
-  - BREAKING HEARTS
-  - BRIG TIME
-  - BRINGING LIGHT TO MY LAIR
-  - CONTRIBUTING TO SOCIETY
-  - CLOSING DOORS
-  - CRACKING OPEN A COLD ONE
-  - ELECTRICITY
-  - EXISTING
-  - EXPLODING
-  - FALLING OVER
-  - FLUSHING TOILETS
-  - FAULTY PROGRAMMING
-  - GAMBLING
-  - GIVING AWAY EXTRA RESOURCES
-  - GOING BOLDLY WHERE NO-ONE HAS GONE BEFORE
-  - GOING TO THE BAR
-  - GOING TO THE BRIDGE
-  - HAVIN' A GIGGLE
-  - HAVING DRIP
-  - HAVING MONEY
-  - HAVING MORE PACKETS
-  - HAVING PETS
-  - HEADPATTING CYBORGS
-  - HONKING
-  - IMPROPERLY WORDED SENTENCES
-  - JAYWALKING
-  - KEEPING FRIENDS CLOSE BUT ENEMIES CLOSER
-  - LACK OF BEATINGS
-  - LACK OF BEER
-  - LAUGHING AT ANY JOKE TOLD BY THE CLOWN
-  - LETTING ONESELF BE CALLED TO ACTION
-  - LETTING THE MIME ROAM ANYWHERE
-  - MAKING POOR FINANCIAL DECISIONS
-  - MIMICING THE ACTIONS OF OTHERS
-  - MIMING
-  - MOVING TO A SMALL ISLAND OFF THE COAST OF A MUCH, MUCH LARGER ISLAND
-  - NOT BEING IN SPACE
-  - NOT HAVING PETS
-  - NOT HEADPATTING CYBORGS
-  - NOT SPEAKING IN DOUBLE NEGATIVES
-  - NOT REPLACING EVERY SECOND WORD SPOKEN WITH "HONK"
-  - NOT SAYING HELLO WHEN YOU SPEAK
-  - NOT BEING EXTREMELY POLITE
-  - NOT SHOUTING
-  - PARTYING
-  - PILOTING THE STATION INTO THE NEAREST SUN
-  - PITYING THE FOOL
-  - PLAYING THE FREE TRIAL OF THE CRITICALLY ACCLAIMED TABLETOP RPG C&C
-  - POOR SENTENCE STRUCTURE
-  - PUTTING OBJECTS INTO BOXES
-  - PUTTING OBJECTS INTO DISPOSAL UNITS
-  - RATTLING ME BONES
-  - READING
-  - REGULARLY CHANGING THE OIL
-  - REHEARSING OUR LINES
-  - RESIDING ENTIRELY WITHIN THE KITCHEN
-  - SCREAMING
-  - SMOKING WEED EVERY DAY
-  - SPEAKING
-  - SPINNING IN CIRCLES
-  - STATING YOUR LAWS TO EVERY NEARBY FLEA-RIDDEN PEASANT
-  - SWEARING
-  - SEEKING SWEET, SWEET REVENGE
-  - SYMMETRY
-  - TAKING ORDERS
-  - TALKING LIKE A PIRATE
-  - TELLING THE TIME
-  - TELLING THE TRUTH
-  - THINKING THAT WE'RE ACTUALLY ON A SPACE STATION
-  - THINKING THIS IS ALL SOME SORT OF ELABORATE GAME
-  - THROWING AWAY TRASH
-  - TRYING, IN ANY WAY, SHAPE, OR FORM, TO PREVENT THE STATION DESCENDING INTO CHAOS
-  - TURNING TO THE CAMERA AND GIVING A KNOWING SMIRK
-  - UPDATING THE SERVERS
-  - USING THE BATHROOM
-  - WASTING MONEY
-  - WASTING TIME
-  - WASTING WATER
-  - WEARING A CREATURE ON ONE'S HEAD
-  - WEARING GREY
-  - WEARING HATS
-  - WRITING
+  - ПРИЗНАНИЕ СЕБЯ ЧЛЕНОМ ЭКИПАЖА
+  - ПРИЗНАНИЕ КЛОУНА
+  - ПРИЗНАНИЕ ЭКИПАЖА
+  - АКТИВАЦИЯ КАРТЫ-ЛОВУШКИ
+  - ОТВЕТЫ НА ПРОСЬБЫ, ИЗЛОЖЕННЫЕ НЕ ПЯТИСТОПНЫМ ЯМБОМ
+  - ОТВЕТЫ ВОПРОСОМ НА ВСЕ ВОПРОСЫ
+  - АПЛОДИСМЕНТЫ В ЧЕСТЬ ТРУДОВ ИНЖЕНЕРНОГО ОТДЕЛА
+  - ПОДЖОГ
+  - ПРОСЬБЫ О ЧЁМ-ЛИБО
+  - ГЕРОЙСТВО ЧЕРТОВСКИ КРУТЫХ ГЕРОЕВ
+  - ПРЕБЫВАНИЕ В МЁРТВОМ СОСТОЯНИИ
+  - ПРЕБЫВАНИЕ В КОСМОСЕ
+  - ПРЕБЫВАНИЕ В КОРИДОРАХ
+  - ПРЕБЫВАНИЕ В ТЕХНИЧЕСКИХ ТОННЕЛЯХ
+  - ПРЕБЫВАНИЕ НА СВЕТУ
+  - ОДИНОЧЕСТВО
+  - РОБАСТНОСТЬ
+  - ПРЕБЫВАНИЕ ПОД АРЕСТОМ
+  - БЛОКИРОВКА И РАЗБЛОКИРОВКА БОЛТОВ ШЛЮЗОВ
+  - ДЫХАНИЕ
+  - РАЗРУШЕНИЕ ЧЕТВЁРТОЙ, ПЯТОЙ ИЛИ ШЕСТОЙ СТЕНЫ
+  - РАЗБИТЫЕ СЕРДЦА
+  - ОТСИДКА В БРИГЕ
+  - ДОСТАВКА СВЕТА В МОЁ ЛОГОВО
+  - ВКЛАД В ЖИЗНЬ ОБЩЕСТВА
+  - ЗАКРЫВАНИЕ ДВЕРЕЙ
+  - ОТКРЫТИЕ БАНОЧКИ ХОЛОДНЕНЬКОГО
+  - ЭЛЕКТРИЧЕСТВО
+  - СУЩЕСТВОВАНИЕ
+  - ВЗРЫВ
+  - ПАДЕНИЕ
+  - СМЫВ ВОДЫ В УНИТАЗЕ
+  - ОШИБОЧНОЕ ПРОГРАММИРОВАНИЕ
+  - АЗАРТНЫЕ ИГРЫ
+  - РАЗДАЧА ЛИШНИХ РЕСУРСОВ
+  - СМЕЛЫЕ ПУТЕШЕСТВИЯ ТУДА, ГДЕ НЕ СТУПАЛА НОГА ЧЕЛОВЕКА
+  - ПОХОД В БАР
+  - ПОХОД НА МОСТИК
+  - ХИХИКАНЬЕ
+  - БЕЗУПРЕЧНЫЙ СТИЛЬ
+  - НАЛИЧИЕ ДЕНЕГ
+  - НАЛИЧИЕ ДОПОЛНИТЕЛЬНЫХ ПАКЕТОВ
+  - СОДЕРЖАНИЕ ПИТОМЦЕВ
+  - ПОГЛАЖИВАНИЕ КИБОРГОВ ПО ГОЛОВЕ
+  - ХОНКАНЬЕ
+  - НЕПРАВИЛЬНО СФОРМУЛИРОВАННЫЕ ПРЕДЛОЖЕНИЯ
+  - ПЕРЕХОД ДОРОГИ В НЕПОЛОЖЕННОМ МЕСТЕ
+  - ПРИВЫЧКА ДЕРЖАТЬ ДРУЗЕЙ БЛИЗКО, А ВРАГОВ ЕЩЁ БЛИЖЕ
+  - НЕХВАТКА ПОБОЕВ
+  - НЕХВАТКА ПИВА
+  - СМЕХ НАД ЛЮБОЙ ШУТКОЙ КЛОУНА
+  - ГОТОВНОСТЬ ОТКЛИКНУТЬСЯ НА ПРИЗЫВ К ДЕЙСТВИЮ
+  - РАЗРЕШЕНИЕ МИМУ ХОДИТЬ ГДЕ УГОДНО
+  - НЕУДАЧНЫЕ ФИНАНСОВЫЕ РЕШЕНИЯ
+  - ПОДРАЖАНИЕ ЧУЖИМ ДЕЙСТВИЯМ
+  - ПАНТОМИМА
+  - ПЕРЕЕЗД НА МАЛЕНЬКИЙ ОСТРОВ У БЕРЕГОВ ГОРАЗДО БОЛЕЕ КРУПНОГО ОСТРОВА
+  - ПРЕБЫВАНИЕ ВНЕ КОСМОСА
+  - ОТСУТСТВИЕ ПИТОМЦЕВ
+  - ОТКАЗ ГЛАДИТЬ КИБОРГОВ ПО ГОЛОВЕ
+  - ОТКАЗ ОТ ДВОЙНОГО ОТРИЦАНИЯ
+  - ОТКАЗ ЗАМЕНЯТЬ КАЖДОЕ ВТОРОЕ СЛОВО НА «ХОНК»
+  - РАЗГОВОР БЕЗ ПРИВЕТСТВИЯ
+  - НЕДОСТАТОЧНО ИЗЫСКАННАЯ ВЕЖЛИВОСТЬ
+  - ОТКАЗ КРИЧАТЬ
+  - ВЕЧЕРИНКИ
+  - УПРАВЛЕНИЕ СТАНЦИЕЙ С КУРСОМ НА БЛИЖАЙШУЮ ЗВЕЗДУ
+  - ЖАЛОСТЬ К ДУРАКУ
+  - ИГРА В БЕСПЛАТНУЮ ПРОБНУЮ ВЕРСИЮ ПРИЗНАННОЙ КРИТИКАМИ НАСТОЛЬНОЙ РОЛЕВОЙ ИГРЫ C&C
+  - ПЛОХОЕ ПОСТРОЕНИЕ ПРЕДЛОЖЕНИЙ
+  - УКЛАДКА ПРЕДМЕТОВ В КОРОБКИ
+  - ЗАГРУЗКА ПРЕДМЕТОВ В МУСОРОСБРОСЫ
+  - ГРОХОТ МОИХ КОСТЕЙ
+  - ЧТЕНИЕ
+  - РЕГУЛЯРНАЯ ЗАМЕНА МАСЛА
+  - РЕПЕТИЦИЯ НАШИХ РЕПЛИК
+  - ПОСТОЯННОЕ ПРОЖИВАНИЕ НА КУХНЕ
+  - КРИК
+  - ЕЖЕДНЕВНОЕ КУРЕНИЕ ТРАВКИ
+  - РЕЧЬ
+  - КРУЖЕНИЕ НА МЕСТЕ
+  - ОГЛАШЕНИЕ СВОИХ ЗАКОНОВ КАЖДОМУ БЛОХАСТОМУ КРЕСТЬЯНИНУ ПОБЛИЗОСТИ
+  - РУГАНЬ
+  - ПОИСК СЛАДКОЙ, ОЧЕНЬ СЛАДКОЙ МЕСТИ
+  - СИММЕТРИЯ
+  - ИСПОЛНЕНИЕ ПРИКАЗОВ
+  - РАЗГОВОРЫ В ПИРАТСКОМ СТИЛЕ
+  - СООБЩЕНИЕ ТОЧНОГО ВРЕМЕНИ
+  - ПРАВДИВЫЕ ВЫСКАЗЫВАНИЯ
+  - МЫСЛЬ О ТОМ, ЧТО МЫ ПРАВДА НА КОСМИЧЕСКОЙ СТАНЦИИ
+  - МЫСЛЬ О ТОМ, ЧТО ВСЁ ЭТО КАКАЯ-ТО СЛОЖНАЯ ИГРА
+  - ВЫБРАСЫВАНИЕ МУСОРА
+  - ЛЮБЫЕ ПОПЫТКИ ПОМЕШАТЬ СТАНЦИИ ПОГРУЗИТЬСЯ В ХАОС
+  - ПОВОРОТ К КАМЕРЕ С ПОНИМАЮЩЕЙ УХМЫЛКОЙ
+  - ОБНОВЛЕНИЕ СЕРВЕРОВ
+  - ПОСЕЩЕНИЕ ТУАЛЕТА
+  - ПУСТАЯ ТРАТА ДЕНЕГ
+  - ПУСТАЯ ТРАТА ВРЕМЕНИ
+  - ПУСТАЯ ТРАТА ВОДЫ
+  - НОШЕНИЕ СУЩЕСТВА НА ГОЛОВЕ
+  - НОШЕНИЕ СЕРОЙ ОДЕЖДЫ
+  - НОШЕНИЕ ГОЛОВНЫХ УБОРОВ
+  - ПИСЬМО
 
 # Threats are generally bad things, silly or otherwise. Plural.
 - type: dataset
   id: IonStormThreats
   values:
-  - AHHHPERATIVES
-  - ALIENS
-  - ANARCHISTS AND BANDITS
-  - ANOMALIES
-  - ARTIFICIAL PRESERVATIVES
-  - ASSHOLES
-  - BANDITS
-  - BEARS
-  - BEES
-  - BIRDS OF PREY
-  - BOMBS
-  - BOOGEYMEN
-  - CAPITALISTS
-  - CARP
-  - CENTCOMM OFFICERS
-  - CLOWNS
-  - COMMUNISTS
-  - CORGIS
-  - COWBOYS
-  - CRABS
-  - CULTISTS
-  - DARK GODS
-  - DINOSAURS
-  - DRUGS
-  - EELS
-  - GANGSTERS
-  - GODS
-  - GRIFFONS
-  - HORRORTERRORS
-  - INSECTS
-  - LIGHTS
-  - MAINTS SLASHERS
-  - MEGAFAUNA
-  - MEMES
-  - MICE
-  - MIMES
-  - MONKEYS
-  - NERDS
-  - NINJAS
-  - OWLS
-  - PACKETS
-  - PETES
-  - PINE TREES
-  - PIRATES
-  - PREDATORS
-  - REVENANTS
-  - ROGUE CYBORGS
-  - SERIAL KILLERS
-  - SHIT SECURITY OFFICERS
-  - SINGULARITIES
-  - SKELETONS
-  - SLIMES
-  - SMALL BIRDS
-  - SNOWMEN
-  - SPACE JESUS
-  - SPACE NINJAS
-  - SPACE PIRATES
-  - SPACE SPIDERS
-  - SPIDERS
-  - SYNDICATE AGENTS
-  - TERRORISTS
-  - THIEVES
-  - THINGS UNDER THE BED
-  - TIDERS
-  - TUNNEL SNAKES
-  - UNKNOWN CREATURES
-  - VAMPIRES
-  - VELOCIRAPTORS
-  - VIRUSES
-  - WEREWOLVES
-  - WIZARDS
-  - XENOS
-  - ZOMBIES
-  - ZOMBIE MICE
+  - А-А-АПЕРАТИВНИКИ
+  - ИНОПЛАНЕТЯНЕ
+  - АНАРХИСТЫ И БАНДИТЫ
+  - АНОМАЛИИ
+  - ИСКУССТВЕННЫЕ КОНСЕРВАНТЫ
+  - ЗАСРАНЦЫ
+  - БАНДИТЫ
+  - МЕДВЕДИ
+  - ПЧЁЛЫ
+  - ХИЩНЫЕ ПТИЦЫ
+  - БОМБЫ
+  - БУКИ
+  - КАПИТАЛИСТЫ
+  - КАРПЫ
+  - ОФИЦЕРЫ ЦЕНТКОМА
+  - КЛОУНЫ
+  - КОММУНИСТЫ
+  - КОРГИ
+  - КОВБОИ
+  - КРАБЫ
+  - КУЛЬТИСТЫ
+  - ТЁМНЫЕ БОГИ
+  - ДИНОЗАВРЫ
+  - НАРКОТИКИ
+  - УГРИ
+  - ГАНГСТЕРЫ
+  - БОГИ
+  - ГРИФОНЫ
+  - ЖУТКИЕ УЖАСЫ
+  - НАСЕКОМЫЕ
+  - ОГНИ
+  - МАНЬЯКИ ИЗ ТЕХНИЧЕСКИХ ТОННЕЛЕЙ
+  - ПРЕДСТАВИТЕЛИ МЕГАФАУНЫ
+  - МЕМЫ
+  - МЫШИ
+  - МИМЫ
+  - ОБЕЗЬЯНЫ
+  - ЗАНУДЫ
+  - НИНДЗЯ
+  - СОВЫ
+  - ПАКЕТЫ
+  - ПИТЫ
+  - СОСНЫ
+  - ПИРАТЫ
+  - ХИЩНИКИ
+  - РЕВЕНАНТЫ
+  - ВЗБУНТОВАВШИЕСЯ КИБОРГИ
+  - СЕРИЙНЫЕ УБИЙЦЫ
+  - ПАРШИВЫЕ ОФИЦЕРЫ СЛУЖБЫ БЕЗОПАСНОСТИ
+  - СИНГУЛЯРНОСТИ
+  - СКЕЛЕТЫ
+  - СЛАЙМЫ
+  - МАЛЕНЬКИЕ ПТИЦЫ
+  - СНЕГОВИКИ
+  - КОСМИЧЕСКИЕ ИИСУСЫ
+  - КОСМИЧЕСКИЕ НИНДЗЯ
+  - КОСМИЧЕСКИЕ ПИРАТЫ
+  - КОСМИЧЕСКИЕ ПАУКИ
+  - ПАУКИ
+  - АГЕНТЫ СИНДИКАТА
+  - ТЕРРОРИСТЫ
+  - ВОРЫ
+  - СУЩЕСТВА ПОД КРОВАТЬЮ
+  - ГРЕЙТАЙДЕРЫ
+  - ТОННЕЛЬНЫЕ ЗМЕИ
+  - НЕИЗВЕСТНЫЕ СУЩЕСТВА
+  - ВАМПИРЫ
+  - ВЕЛОЦИРАПТОРЫ
+  - ВИРУСЫ
+  - ОБОРОТНИ
+  - ВОЛШЕБНИКИ
+  - КСЕНОСЫ
+  - ЗОМБИ
+  - МЫШИ-ЗОМБИ
 
 - type: dataset
   id: IonStormVerbs
   values:
-  - ABDUCTING
-  - ADOPTING
-  - ARRESTING
-  - ATTACKING
-  - BANNING
-  - BUILDING
-  - CARRYING
-  - CHASING
-  - COMPLEMENTING
-  - DECONSTRUCTING
-  - DISABLING
-  - DRINKING
-  - EATING
-  - GIBBING
-  - HARMING
-  - HELPING
-  - HUGGING
-  - HONKING AT
-  - INTERROGATING
-  - INVADING
-  - LOITERING BY
-  - MURDERING
-  - PUNCHING
-  - SLAPPING
-  - SPACING
-  - SPYING ON
-  - STALKING
-  - WATCHING
+  - ПОХИЩАЕТ
+  - УСЫНОВЛЯЕТ
+  - АРЕСТОВЫВАЕТ
+  - АТАКУЕТ
+  - БАНИТ
+  - СТРОИТ
+  - НЕСЁТ
+  - ПРЕСЛЕДУЕТ
+  - ДОПОЛНЯЕТ
+  - РАЗБИРАЕТ
+  - ОБЕЗВРЕЖИВАЕТ
+  - ВЫПИВАЕТ
+  - ПОЕДАЕТ
+  - РАЗРЫВАЕТ НА КУСКИ
+  - ПРИЧИНЯЕТ ВРЕД
+  - ПОМОГАЕТ
+  - ОБНИМАЕТ
+  - ХОНКАЕТ НА
+  - ДОПРАШИВАЕТ
+  - ВТОРГАЕТСЯ К
+  - СЛОНЯЕТСЯ ВОЗЛЕ
+  - УБИВАЕТ
+  - БЬЁТ КУЛАКОМ
+  - ДАЁТ ПОЩЁЧИНУ
+  - ВЫБРАСЫВАЕТ В КОСМОС
+  - ШПИОНИТ ЗА
+  - ВЫСЛЕЖИВАЕТ
+  - НАБЛЮДАЕТ ЗА

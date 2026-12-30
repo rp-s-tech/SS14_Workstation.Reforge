@@ -33,8 +33,12 @@ public sealed partial class SurveillanceCameraNavMapControl : NavMapControl
     public event Action<NetEntity>? CameraSelected;
 
 
-    public SurveillanceCameraNavMapControl()
+    // Keep the map and list tabs the same width when switching views.
+    private const int MapSize = 500;
+
+    public SurveillanceCameraNavMapControl() : base(MapSize / 2 - MinimapMargin)
     {
+        SetSize = new System.Numerics.Vector2(MapSize);
         IoCManager.InjectDependencies(this);
 
         _activeTexture = _resourceCache.GetTexture("/Textures/Interface/NavMap/beveled_triangle.png");

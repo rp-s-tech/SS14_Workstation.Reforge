@@ -1,51 +1,51 @@
 ﻿<Document>
-# Station and Shifts
+# Космическая станция 14 — станции и смены
 
-Every round of SS14 is a [bold]self-contained shift[/bold] that takes place on one of many different stations.
+Добро пожаловать в SS14! Каждый раунд — [bold]отдельная смена[/bold] на одной из множества космических станций.
 
-Rounds typically last from [color=cyan]45 to 90 minutes[/color], but players are free to leave and join at any point during a round.
+Обычно раунд длится [color=cyan]от 45 до 90 минут[/color]. Присоединиться к нему или выйти из игры можно в любое время.
 
-## Shuttle Terminal
-If you join in the middle of a shift, you will likely spawn on the [color=lime]shuttle terminal[/color].
-Here you can grab drinks, converse with other players, and wait for the shuttle to take you to the station.
+## Терминал прибытия
+Если вы присоединились в середине смены, то, скорее всего, окажетесь на [color=lime]терминале прибытия[/color].
+Здесь можно взять напиток и пообщаться с другими игроками в ожидании шаттла до станции.
 
-Screens on the walls will give you an ETA for the shuttle.
-When it arrives, simply walk on to be transported to the station.
+На настенных экранах видно, сколько осталось до его прибытия.
+Когда шаттл пристыкуется, зайдите на борт. Он доставит вас на станцию.
 
-Make sure to stay inside the terminal and to not stand in the shuttle landing zone. [color=#EB2D3A][bold]You can be crushed by shuttles flying in[/bold][/color]
+Оставайтесь внутри терминала и не выходите в зону посадки. [color=#EB2D3A][bold]Прибывающий шаттл может вас раздавить![/bold][/color]
 
-## Navigation
-Every station has a wide variety of locations to visit.
-These range from specific departments where work happens to common areas where you can relax and chat with others.
+## Как ориентироваться
+На каждой станции есть множество интересных мест.
+В отделах кипит работа, а в общественных зонах можно отдохнуть и пообщаться.
 
 <Box>
   <GuideEntityEmbed Entity="StationMap"/>
-  <GuideEntityEmbed Entity="SignDirectionalDorms" Caption="Directional Signs"/>
-  <GuideEntityEmbed Entity="SignBridge" Caption="Marker Signs"/>
+  <GuideEntityEmbed Entity="SignDirectionalDorms" Caption="Указатели направлений"/>
+  <GuideEntityEmbed Entity="SignBridge" Caption="Таблички помещений"/>
 </Box>
 
-[color=cyan]Station maps[/color] give you an overview of the entire station with colored markers denoting locations of different things.
-Regular [color=cyan]signs[/color] on walls can point you to different departments.
+На [color=cyan]картах станции[/color] показана вся станция. Цветные метки обозначают расположение разных объектов.
+Настенные [color=cyan]указатели[/color] помогут найти дорогу к нужному отделу.
 
-## Leaving the Station
-At the end of the shift [color=gray](barring a [color=red][bold]nuclear disaster[/bold][/color])[/color], you will leave the station via the [color=lime]evac shuttle[/color].
-When it's called, an announcement will play on the station alerting the crew and signaling its [color=cyan]arrival in 10 minutes.[/color]
-Once it arrives, you'll need to make your way over to it, board it, and then survive the trip to [bold]Central Command[/bold].
+## Как покинуть станцию
+В конце смены [color=gray](если не случится [color=red][bold]ядерная катастрофа[/bold][/color])[/color] вы покинете станцию на [color=lime]эвакуационном шаттле[/color].
+После вызова шаттла экипаж услышит объявление о том, что [color=cyan]до его прибытия осталось 10 минут.[/color]
+Доберитесь до места стыковки, зайдите на борт и постарайтесь пережить перелёт до [bold]Центрального командования[/bold].
 
-The round doesn't officially end until you reach [bold]Central Command[/bold]
+Раунд официально закончится только по прибытии в [bold]Центральное командование[/bold].
 
 <Box>
   <GuideEntityEmbed Entity="CryogenicSleepUnit"/>
 </Box>
 
-If you need to leave a round early, you can do so through a [color=lime]cryogenic sleep unit[/color].
-Simply going inside and leaving the game will store your belongings and ensure that they are not stolen or misused.
+Если нужно уйти до конца смены, воспользуйтесь [color=lime]капсулой криосна[/color].
+Зайдите в неё и выйдите из игры. Ваши вещи останутся на хранении, и их не смогут украсть или использовать не по назначению.
 
-## More Info
-Learning the controls? [textlink="Click here to read about the different controls" link="Controls"]
+## С чего начать
+Осваиваетесь на станции? [textlink="Начните с руководства по управлению." link="Controls"]
 
-Don't know how to perform a job? [textlink="Click here to jump to a list of departments" link="Jobs"]
+Не знаете, кем играть? [textlink="Узнайте о должностях в разных отделах." link="Jobs"]
 
-Keep dying? [textlink="Click here to see a survival guide" link="Survival"]
+Часто погибаете? [textlink="Прочитайте руководство по выживанию." link="Survival"]
 
 </Document>

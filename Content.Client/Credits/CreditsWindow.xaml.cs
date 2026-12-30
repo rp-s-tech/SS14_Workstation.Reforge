@@ -31,11 +31,11 @@ public sealed partial class CreditsWindow : DefaultWindow
     [Dependency] private IPrototypeManager _protoManager = default!;
     [Dependency] private ILocalizationManager _loc = default!;
 
-    private static readonly Dictionary<string, int> PatronTierPriority = new()
+    private static readonly Dictionary<string, (int Priority, string Title)> PatronTiers = new()
     {
-        ["Nuclear Operative"] = 1,
-        ["Syndicate Agent"] = 2,
-        ["Revolutionary"] = 3,
+        ["Nuclear Operative"] = (1, "ws-client-credits-nuclear-operative"),
+        ["Syndicate Agent"] = (2, "ws-client-credits-syndicate-agent"),
+        ["Revolutionary"] = (3, "ws-client-credits-revolutionary"),
     };
 
     private readonly List<FormattedMessage> _attributions = [];
@@ -322,14 +322,14 @@ public sealed partial class CreditsWindow : DefaultWindow
         }
 
         var first = true;
-        foreach (var tier in patrons.GroupBy(p => p.Tier).OrderBy(p => PatronTierPriority[p.Key]))
+        foreach (var tier in patrons.GroupBy(p => p.Tier).OrderBy(p => PatronTiers[p.Key].Priority))
         {
             if (!first)
                 patronsContainer.AddChild(new Control { MinSize = new Vector2(0, 10) });
 
             first = false;
             patronsContainer.AddChild(new Label
-                { StyleClasses = { StyleClass.LabelHeading }, Text = $"{tier.Key}" });
+                { StyleClasses = { StyleClass.LabelHeading }, Text = _loc.GetString(PatronTiers[tier.Key].Title) });
 
             var msg = string.Join(", ", tier.OrderBy(p => p.Name).Select(p => p.Name));
 
@@ -370,7 +370,7 @@ public sealed partial class CreditsWindow : DefaultWindow
 
         var first = true;
 
-        void AddSection(string title, string path, bool markup = false)
+        void AddSection(string title, string path, string? textId = null, bool markup = false)
         {
             if (!first)
                 ss14ContributorsContainer.AddChild(new Control { MinSize = new Vector2(0, 10) });
@@ -380,7 +380,9 @@ public sealed partial class CreditsWindow : DefaultWindow
                 { StyleClasses = { StyleClass.LabelHeading }, Text = title });
 
             var label = new RichTextLabel();
-            var text = _resourceManager.ContentFileReadAllText($"/Credits/{path}");
+            var text = textId != null && _loc.TryGetString(textId, out var localized)
+                ? localized
+                : _resourceManager.ContentFileReadAllText($"/Credits/{path}");
             if (markup)
                 label.SetMessage(FormattedMessage.FromMarkupOrThrow(text.Trim()));
             else
@@ -390,10 +392,10 @@ public sealed partial class CreditsWindow : DefaultWindow
         }
 
         AddSection(Loc.GetString("credits-window-contributors-section-title"), "GitHub.txt");
-        AddSection(Loc.GetString("credits-window-codebases-section-title"), "SpaceStation13.txt");
-        AddSection(Loc.GetString("credits-window-original-remake-team-section-title"), "OriginalRemake.txt");
-        AddSection(Loc.GetString("credits-window-immortals-title"), "Immortals.txt", true);
-        AddSection(Loc.GetString("credits-window-special-thanks-section-title"), "SpecialThanks.txt", true);
+        AddSection(Loc.GetString("credits-window-codebases-section-title"), "SpaceStation13.txt", "ws-client-credits-ss13");
+        AddSection(Loc.GetString("credits-window-original-remake-team-section-title"), "OriginalRemake.txt", "ws-client-credits-original-remake");
+        AddSection(Loc.GetString("credits-window-immortals-title"), "Immortals.txt", "ws-client-credits-in-memoriam", true);
+        AddSection(Loc.GetString("credits-window-special-thanks-section-title"), "SpecialThanks.txt", "ws-client-credits-special-thanks", true);
 
         var linkGithub = _cfg.GetCVar(CCVars.InfoLinksGithub);
 

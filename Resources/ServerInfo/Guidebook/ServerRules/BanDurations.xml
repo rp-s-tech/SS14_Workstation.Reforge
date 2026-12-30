@@ -1,17 +1,17 @@
 ﻿<Document>
-  # Ban Durations
+  # Длительность банов
 
-  Bans can be appealed at forum.ss14.io in the ban appeals section.
+  Обжаловать бан можно на forum.ss14.io в разделе апелляций на баны.
 
-  ## Temporary
-  Temporary bans will be lifted automatically after a certain amount of time. If they are a game ban, they will tell you how much time is remaining when you try to connect.
+  ## Временный бан
+  Временный бан снимается автоматически по истечении установленного срока. Если вам запретили вход в игру, при попытке подключения вы увидите, сколько времени осталось.
 
-  ## Indefinite
-  These bans will only be removed on a successful appeal on the forums. Any ban which doesn't tell you when it expires and doesn't specify otherwise can be presumed to be an indefinite ban.
+  ## Бессрочный бан
+  Такой бан снимают только после успешной апелляции на форуме. Если в сообщении о бане нет даты окончания и не указано иное, считайте его бессрочным.
 
-  ## Voucher
-  This is an indefinite ban which may only be appealed both with a successful appeal and which require a voucher of good behavior from the administrative team of a well-known or at least decently active SS13/SS14 server in order for the appeal to be considered. Voucher bans typically cannot be appealed for at least six months after being issued. Without a voucher, a player can only attempt to appeal a voucher ban once, and only if the ban was inappropriately placed. Voucher bans are typically only placed as a result of an unsuccessful appeal of an indefinite game ban by players with a history of bans and of causing issues.
+  ## Бан с требованием поручительства
+  Это бессрочный бан. Его снимут только в случае успешной апелляции. Чтобы её рассмотрели, за ваше хорошее поведение должна поручиться администрация известного или хотя бы достаточно активного сервера SS13 или SS14. Обычно подать апелляцию можно не раньше чем через полгода после выдачи бана. Без поручительства даётся лишь одна попытка обжалования и только при ошибочной выдаче бана. Обычно такое условие устанавливают после отклонения апелляции на бессрочный игровой бан, если игрок уже неоднократно получал баны и создавал проблемы.
 
-  ## Permanent
-  This is a ban that is only appealable if the ban was inappropriately placed, including if the ban should not have been permanent. If the result of the appeal is that the ban was appropriately placed, the ban may not be appealed again and will not be lifted. These bans are extremely rare, but are applied to players who continually cause problems even after a voucher ban or users who have completely unacceptable behavior may be permanently removed.
+  ## Постоянный бан
+  Такой бан можно обжаловать только в случае ошибки, в том числе если бан не должен был быть постоянным. Если при рассмотрении апелляции бан признают обоснованным, его не снимут и повторную апелляцию подать нельзя. Постоянные баны крайне редки. Их получают игроки, которые продолжают создавать проблемы даже после бана с требованием поручительства, а также те, чьё поведение совершенно неприемлемо.
 </Document>

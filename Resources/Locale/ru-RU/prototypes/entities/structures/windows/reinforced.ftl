@@ -1,0 +1,10 @@
+ent-ReinforcedWindow = бронированное окно
+    .desc = { ent-Window.desc }
+ent-WindowReinforcedDirectional = направленное бронеокно
+    .desc = { ent-BaseWindowStructureDirectional.desc }
+ent-WindowReinforcedDirectionalCorner = { ent-WindowReinforcedDirectional }
+    .desc = { ent-WindowReinforcedDirectional.desc }
+    .suffix = Угол
+ent-ReinforcedWindowDiagonal = { ent-ReinforcedWindow }
+    .suffix = Диагональ
+    .desc = { ent-ReinforcedWindow.desc }

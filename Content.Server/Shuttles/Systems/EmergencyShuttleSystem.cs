@@ -32,7 +32,7 @@ using Content.Shared.Tag;
 using Content.Shared.Tiles;
 using Robust.Server.GameObjects;
 using Robust.Shared.Audio.Systems;
-using Robust.Shared.EntitySerialization.Systems;
+using Content.Server.Maps;
 using Robust.Shared.Map.Components;
 using Robust.Shared.Player;
 using Robust.Shared.Prototypes;
@@ -61,7 +61,7 @@ public sealed partial class EmergencyShuttleSystem : SharedEmergencyShuttleSyste
     [Dependency] private ServerGameTicker _ticker = default!;
     [Dependency] private IdCardSystem _idSystem = default!;
     [Dependency] private NavMapSystem _navMap = default!;
-    [Dependency] private MapLoaderSystem _loader = default!;
+    [Dependency] private MapOverrideSystem _loader = default!;
     [Dependency] private MetaDataSystem _metaData = default!;
     [Dependency] private RoundEndSystem _roundEnd = default!;
     [Dependency] private SharedAudioSystem _audio = default!;

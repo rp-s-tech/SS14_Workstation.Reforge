@@ -1,3 +1,4 @@
+using Content.Client.GameTicking.Managers;
 using Content.Client.Replay;
 using Content.Replay.Menu;
 using JetBrains.Annotations;
@@ -11,6 +12,7 @@ namespace Content.Replay;
 [UsedImplicitly]
 public sealed partial class EntryPoint : GameClient
 {
+    [Dependency] private TitleWindowManager _titleWindowManager = default!;
     [Dependency] private IBaseClient _client = default!;
     [Dependency] private IStateManager _stateMan = default!;
     [Dependency] private ContentReplayPlaybackManager _contentReplayPlaybackMan = default!;
@@ -26,6 +28,7 @@ public sealed partial class EntryPoint : GameClient
     public override void PostInit()
     {
         base.PostInit();
+        _titleWindowManager.SetLocalizedTitle("replay-window-title");
         _client.StartSinglePlayer();
         _conGrp.Implementation = new ReplayConGroup();
         _contentReplayPlaybackMan.DefaultState = typeof(ReplayMainScreen);

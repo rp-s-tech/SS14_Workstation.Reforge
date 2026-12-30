@@ -258,7 +258,7 @@ namespace Content.Client.Voting.UI
                     int j = 0;
                     foreach (var (key, value) in voteDropdown)
                     {
-                        optionButton.AddItem(Loc.GetString(value), j);
+                        optionButton.AddItem(value, j);
                         j++;
                     }
                     VoteOptionsButtonContainer.AddChild(optionButton);

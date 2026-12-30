@@ -91,13 +91,13 @@ public sealed partial class ChatSystem
 
         if (mindContainerComponent == null)
         {
-            shell?.WriteError("You don't have a mind!");
+            shell?.WriteError(Loc.GetString("ws-server-chat-no-mind"));
             return false;
         }
 
         if (player.AttachedEntity is not { Valid: true } _)
         {
-            shell?.WriteError("You don't have an entity!");
+            shell?.WriteError(Loc.GetString("ws-server-chat-no-entity"));
             return false;
         }
 

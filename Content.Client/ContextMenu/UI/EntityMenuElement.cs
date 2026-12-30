@@ -81,9 +81,9 @@ namespace Content.Client.ContextMenu.UI
             var name = representation.Name;
             var prototype = representation.Prototype;
             var playerName = representation.Session?.Name ?? SearchPlayerName(entity);
-            var deleted = representation.Deleted;
+            var deleted = representation.Deleted ? Loc.GetString("ws-client-entity-deleted-short") : string.Empty;
 
-            return $"{name} ({_entityManager.GetNetEntity(entity).ToString()}{(prototype != null ? $", {prototype}" : "")}{(playerName != null ? $", {playerName}" : "")}){(deleted ? "D" : "")}";
+            return $"{name} ({_entityManager.GetNetEntity(entity).ToString()}{(prototype != null ? $", {prototype}" : "")}{(playerName != null ? $", {playerName}" : "")}){deleted}";
         }
 
         private string GetEntityDescription(EntityUid entity)

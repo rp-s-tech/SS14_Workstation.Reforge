@@ -1,0 +1,11 @@
+ent-PortableScrubber = переносной скруббер
+    .desc = Он скруббит, в переносном смысле!
+ent-SpaceHeater = термостат
+    .desc = Устройство на основе блюспейс-технологий, которое меняет температуру вокруг себя. Обычно его называют «термостатом».
+    .suffix = Незакреплённый
+ent-SpaceHeaterAnchored = { ent-SpaceHeater }
+    .suffix = Закреплённый
+    .desc = { ent-SpaceHeater.desc }
+ent-SpaceHeaterEnabled = { ent-SpaceHeaterAnchored }
+    .suffix = Закреплённый, Включён
+    .desc = { ent-SpaceHeaterAnchored.desc }

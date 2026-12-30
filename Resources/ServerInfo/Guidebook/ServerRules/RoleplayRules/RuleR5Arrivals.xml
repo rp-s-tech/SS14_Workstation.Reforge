@@ -1,22 +1,22 @@
 ﻿<Document>
-  # Roleplay Rule 5 - Do not interfere with arrivals
-  The arrivals terminal/station, the arrivals shuttle, at the area immediately around the arrivals shuttle at the station ("arrivals") are off-limits to antagonistic activity or damage (even to antagonists). Do not prevent people from safely arriving to the station. Do not cause people to die immediately after arriving at the station.
+  # Правило отыгрыша 5 — Не мешайте игрокам безопасно прибыть на станцию
+  В терминале или на станции прибытия, на шаттле прибытия и непосредственно возле места его стыковки со станцией запрещено вредительство и причинение ущерба. Запрет распространяется и на антагонистов. Не мешайте людям безопасно прибыть на станцию. Не допускайте, чтобы из-за вас люди погибали сразу после прибытия.
 
-  There is an exemption for antagonists that are allowed to perform mass station sabotage if there is no reasonable way to limit the damage of the mass station sabotage. This exemption only applies to damage that is a direct result of the mass station sabotage.
+  Исключение действует для антагонистов, которым разрешён масштабный саботаж станции, если нет разумного способа ограничить ущерб. Оно касается только прямых последствий такого саботажа.
 
-  ## Examples
-  Acceptable:
-  - Redecorating arrivals or the arrivals shuttle.
-  - Remodeling arrivals or the arrivals shuttle as long as you do not make the area more dangerous both during and after the remodel.
-  - Setting up a safe security checkpoint between arrivals and the rest of the station.
-  - Killing someone who has been at arrivals for a long time, or who left arrivals and came back. (This may violate other rules depending on the situation)
-  - Releasing a singularity which damages arrivals. (This may violate other rules depending on the situation)
-  - Causing a station-wide atmospheric issue which also affects arrivals. (This may violate other rules depending on the situation)
+  ## Примеры
+  Допустимо
+  - Украсить зону или шаттл прибытия.
+  - Перестроить зону или шаттл прибытия, если ни во время работ, ни после них там не станет опаснее.
+  - Организовать безопасный пропускной пункт СБ между зоной прибытия и остальной станцией.
+  - Убить того, кто давно находится в зоне прибытия или уже уходил из неё и вернулся. В зависимости от ситуации это может нарушать другие правила.
+  - Выпустить сингулярность, которая повредит зону прибытия. В зависимости от ситуации это может нарушать другие правила.
+  - Вызвать проблему с атмосферой на всей станции, которая затронет и зону прибытия. В зависимости от ситуации это может нарушать другие правила.
 
-  Prohibited:
-  - Making arrivals or the arrivals shuttle uninhabitable.
-  - Attacking or killing someone at the arrivals station.
-  - Killing someone very shortly after they arrive at the station.
-  - Disassembling all the firelocks at arrivals.
-  - Electrifying the arrivals docking airlocks.
+  Запрещено
+  - Сделать зону или шаттл прибытия непригодными для жизни.
+  - Напасть на кого-то или убить кого-то на станции прибытия.
+  - Убить человека вскоре после того, как он прибыл на станцию.
+  - Разобрать все пожарные шлюзы в зоне прибытия.
+  - Подать напряжение на стыковочные шлюзы зоны прибытия.
 </Document>

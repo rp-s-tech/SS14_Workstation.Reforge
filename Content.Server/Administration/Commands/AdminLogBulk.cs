@@ -12,14 +12,14 @@ namespace Content.Server.Administration.Commands;
 public sealed class AdminLogBulk : IConsoleCommand
 {
     public string Command => "adminlogbulk";
-    public string Description => "Adds debug logs to the database.";
-    public string Help => $"Usage: {Command} <amount> <parallel>";
+    public string Description => Loc.GetString("ws-cmd-adminlogbulk-desc");
+    public string Help => Loc.GetString("ws-cmd-adminlogbulk-help", ("command", Command));
 
     public void Execute(IConsoleShell shell, string argStr, string[] args)
     {
         if (shell.Player?.AttachedEntity is not { } entity)
         {
-            shell.WriteError("This command can only be ran by a player with an attached entity.");
+            shell.WriteError(Loc.GetString("shell-must-be-attached-to-entity"));
             return;
         }
 
@@ -57,7 +57,9 @@ public sealed class AdminLogBulk : IConsoleCommand
             }
         }
 
-        shell.WriteLine($"Added {amount} logs in {stopwatch.Elapsed.TotalMilliseconds} ms");
+        shell.WriteLine(Loc.GetString("ws-cmd-adminlogbulk-added",
+            ("count", amount),
+            ("elapsed", stopwatch.Elapsed.TotalMilliseconds)));
     }
 }
 #endif

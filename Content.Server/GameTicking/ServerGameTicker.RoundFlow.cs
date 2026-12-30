@@ -103,7 +103,7 @@ public sealed partial class ServerGameTicker
             !pool.Maps.Contains(mainStationMap.ID))
         {
             var msg = Loc.GetString("game-ticker-start-round-invalid-map",
-                ("map", mainStationMap.MapName),
+                ("map", _gameMapManager.GetMapDisplayName(mainStationMap)),
                 ("mode", Loc.GetString(CurrentPreset.ModeTitle)));
             Log.Debug(msg);
             SendServerMessage(msg);
@@ -172,7 +172,7 @@ public sealed partial class ServerGameTicker
                 throw new Exception($"Failed to load game-map grid {ev.GameMap.ID}");
             }
 
-            Meta.SetEntityName(mapUid, proto.MapName);
+            Meta.SetEntityName(mapUid, _gameMapManager.GetMapDisplayName(proto));
             var g = new List<EntityUid> { grid.Value.Owner };
             RaiseLocalEvent(new PostGameMapLoad(proto, mapId, g, stationName));
             return g;
@@ -189,7 +189,7 @@ public sealed partial class ServerGameTicker
         }
 
         mapId = map.Value.Comp.MapId;
-        Meta.SetEntityName(map.Value.Owner, proto.MapName);
+        Meta.SetEntityName(map.Value.Owner, _gameMapManager.GetMapDisplayName(proto));
         var gridUids = grids.Select(x => x.Owner).ToList();
         RaiseLocalEvent(new PostGameMapLoad(proto, mapId, gridUids, stationName));
         return gridUids;
@@ -222,7 +222,7 @@ public sealed partial class ServerGameTicker
                 throw new Exception($"Failed to load game-map grid {ev.GameMap.ID}");
             }
 
-            Meta.SetEntityName(mapUid, proto.MapName);
+            Meta.SetEntityName(mapUid, _gameMapManager.GetMapDisplayName(proto));
             var g = new List<EntityUid> { grid.Value.Owner };
             RaiseLocalEvent(new PostGameMapLoad(proto, mapId, g, stationName));
             return g;
@@ -240,7 +240,7 @@ public sealed partial class ServerGameTicker
             throw new Exception($"Failed to load map");
         }
 
-        Meta.SetEntityName(map.Value.Owner, proto.MapName);
+        Meta.SetEntityName(map.Value.Owner, _gameMapManager.GetMapDisplayName(proto));
         var gridUids = grids.Select(x => x.Owner).ToList();
         RaiseLocalEvent(new PostGameMapLoad(proto, mapId, gridUids, stationName));
         return gridUids;
@@ -419,7 +419,7 @@ public sealed partial class ServerGameTicker
                 {
                     Log.Fatal($"Failed to start a round {_roundStartFailCount} time(s) in a row... Shutting down!");
                     _runtimeLog.LogException(e, nameof(GameTicker));
-                    _baseServer.Shutdown("Restarting server");
+                    _baseServer.Shutdown(Loc.GetString("ws-game-ticking-server-restarting"));
                     return;
                 }
 
@@ -518,11 +518,8 @@ public sealed partial class ServerGameTicker
 
             var antag = Role.MindIsAntagonist(mindId);
 
-            var playerIcName = "Unknown";
-
-            if (mind.CharacterName != null)
-                playerIcName = mind.CharacterName;
-            else if (mind.CurrentEntity != null && TryName(mind.CurrentEntity.Value, out var icName))
+            var playerIcName = mind.CharacterName;
+            if (playerIcName == null && mind.CurrentEntity != null && TryName(mind.CurrentEntity.Value, out var icName))
                 playerIcName = icName;
 
             if (TryGetEntity(mind.OriginalOwnedEntity, out var entity) && pvsOverride)
@@ -536,9 +533,9 @@ public sealed partial class ServerGameTicker
             {
                 // Note that contentPlayerData?.Name sticks around after the player is disconnected.
                 // This is as opposed to ply?.Name which doesn't.
-                PlayerOOCName = contentPlayerData?.Name ?? "(IMPOSSIBLE: REGISTERED MIND WITH NO OWNER)",
+                PlayerOOCName = contentPlayerData?.Name ?? Loc.GetString("ws-game-ticking-round-missing-owner"),
                 // Character name takes precedence over current entity name
-                PlayerICName = playerIcName,
+                PlayerICName = playerIcName ?? Loc.GetString("ws-game-ticking-round-unknown-name"),
                 PlayerGuid = userId,
                 PlayerNetEntity = GetNetEntity(entity),
                 Role = antag
@@ -778,7 +775,9 @@ public sealed partial class ServerGameTicker
             if (_webhookIdentifier == null)
                 return;
 
-            var mapName = _gameMapManager.GetSelectedMap()?.MapName ?? Loc.GetString("discord-round-notifications-unknown-map");
+            var mapName = _gameMapManager.GetSelectedMap() is { } map
+                ? _gameMapManager.GetMapDisplayName(map)
+                : Loc.GetString("discord-round-notifications-unknown-map");
             var content = Loc.GetString("discord-round-notifications-started", ("id", RoundId), ("map", mapName));
 
             var payload = new WebhookPayload { Content = content };

@@ -124,7 +124,7 @@
     location: location-mothership-core
     follow: true
   - type: VoiceOverride
-    nameOverride: MOTHERSHIP CORE
+    nameOverrideId: ws-resources-voice-mothership
   - type: TypingIndicator
     proto: xenoborg
   - type: Speech

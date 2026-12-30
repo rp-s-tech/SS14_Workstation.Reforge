@@ -1,6 +1,6 @@
 ﻿<Document>
-  # Valves
-  Valves are a quick way to halt or permit gas flow through a [textlink="pipenet" link="PipeNetworks"].
+  # Клапаны
+  Клапаны позволяют быстро остановить или возобновить поток газа через [textlink="сеть труб" link="PipeNetworks"].
   <Box>
     <GuideEntityEmbed Entity="GasValve"/>
     <GuideEntityEmbed Entity="SignalControlledValve"/>
@@ -8,9 +8,9 @@
     <GuideEntityEmbed Entity="GasPassiveGate"/>
     <GuideEntityEmbed Entity="GasPressureRegulator"/>
   </Box>
-  All valves do not require [textlink="power" link="Power"] to operate.
+  Ни одному из клапанов для работы не требуется [textlink="электропитание" link="Power"].
 
-  Valves may look simple, but they can enable a wide variety of complex pipe systems, including:
-  - Signal valves responding to air alarm or logic gate outputs
-  - Pneumatic valves controlling variable venting of waste gasses from a burn chamber
+  Клапаны выглядят просто, но с их помощью можно создавать сложные сети труб.
+  - Сигнальные клапаны реагируют на сигналы воздушной сигнализации или выходы логических элементов.
+  - Пневматические клапаны регулируют отвод отработанных газов из камеры сгорания.
 </Document>

@@ -74,7 +74,7 @@
     allowSmartEquip: true
     slots:
       item:
-        name: CaneBlade
+        name: ws-resources-slot-cane-blade
         insertVerbText: sheath-insert-verb
         ejectVerbText: sheath-eject-verb
         whitelist:

@@ -11,8 +11,8 @@ namespace Content.Server.Atmos.Commands
         [Dependency] private IEntityManager _e = default!;
 
         public string Command => "listgases";
-        public string Description => "Prints a list of gases and their indices.";
-        public string Help => "listgases";
+        public string Description => Loc.GetString("ws-cmd-listgases-desc");
+        public string Help => Command;
 
         public void Execute(IConsoleShell shell, string argStr, string[] args)
         {
@@ -21,7 +21,7 @@ namespace Content.Server.Atmos.Commands
             foreach (var gasPrototype in atmosSystem.Gases)
             {
                 var gasName = Loc.GetString(gasPrototype.Name);
-                shell.WriteLine($"{gasName} ID: {gasPrototype.ID}");
+                shell.WriteLine(Loc.GetString("ws-cmd-listgases-entry", ("name", gasName), ("id", gasPrototype.ID)));
             }
         }
     }

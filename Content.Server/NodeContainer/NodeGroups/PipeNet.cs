@@ -85,8 +85,9 @@ public sealed class PipeNet : BaseNodeGroup, IPipeNet
 
     public override string GetDebugData()
     {
-        return @$"Pressure: { Air.Pressure:G3}
-Temperature: {Air.Temperature:G3}
-Volume: {Air.Volume:G3}";
+        return Loc.GetString("ws-node-container-pipe-net",
+            ("pressure", Air.Pressure.ToString("G3")),
+            ("temperature", Air.Temperature.ToString("G3")),
+            ("volume", Air.Volume.ToString("G3")));
     }
 }

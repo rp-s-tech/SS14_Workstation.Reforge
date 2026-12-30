@@ -1,0 +1,9 @@
+construction-menu-title = Строительство
+construction-menu-place-ghost = Разместить чертёж
+construction-menu-clear-all = Очистить всё
+construction-menu-eraser-mode = Ластик
+construction-menu-craft = Создать
+construction-menu-search = Поиск
+construction-menu-grid-view = Плитки
+construction-menu-history-select-previous-recipe = ◄ Предыдущее
+construction-menu-history-select-next-recipe = Следующее ►

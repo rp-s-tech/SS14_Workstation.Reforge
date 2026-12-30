@@ -13,7 +13,7 @@ public sealed partial class BarkAccentSystem : RelayAccentSystem<BarkAccentCompo
 
     private static readonly IReadOnlyList<string> Barks =
     [
-        " Woof!", " WOOF", " wof-wof",
+        "ws-accent-bark-1", "ws-accent-bark-2", "ws-accent-bark-3",
     ];
 
     private static readonly FrozenDictionary<string, string> SpecialWords =
@@ -36,7 +36,7 @@ public sealed partial class BarkAccentSystem : RelayAccentSystem<BarkAccentCompo
             message = message.Replace(word, repl);
         }
 
-        return message.Replace("!", random.Pick(Barks))
+        return message.Replace("!", " " + Loc.GetString(random.Pick(Barks)))
             .Replace("l", "r")
             .Replace("L", "R");
     }

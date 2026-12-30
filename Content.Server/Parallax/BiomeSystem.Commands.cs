@@ -15,7 +15,7 @@ public sealed partial class BiomeSystem
     {
         _console.RegisterCommand("biome_clear", Loc.GetString("cmd-biome_clear-desc"), Loc.GetString("cmd-biome_clear-help"), BiomeClearCallback, BiomeClearCallbackHelper);
         _console.RegisterCommand("biome_addlayer", Loc.GetString("cmd-biome_addlayer-desc"), Loc.GetString("cmd-biome_addlayer-help"), AddLayerCallback, AddLayerCallbackHelp);
-        _console.RegisterCommand("biome_addmarkerlayer", Loc.GetString("cmd-biome_addmarkerlayer-desc"), Loc.GetString("cmd-biome_addmarkerlayer-desc"), AddMarkerLayerCallback, AddMarkerLayerCallbackHelper);
+        _console.RegisterCommand("biome_addmarkerlayer", Loc.GetString("cmd-biome_addmarkerlayer-desc"), Loc.GetString("cmd-biome_addmarkerlayer-help"), AddMarkerLayerCallback, AddMarkerLayerCallbackHelper);
     }
 
     [AdminCommand(AdminFlags.Fun)]
@@ -43,7 +43,7 @@ public sealed partial class BiomeSystem
     {
         if (args.Length == 1)
         {
-            return CompletionResult.FromHintOptions(CompletionHelper.Components<BiomeComponent>(args[0], EntityManager), "Biome");
+            return CompletionResult.FromHintOptions(CompletionHelper.Components<BiomeComponent>(args[0], EntityManager), Loc.GetString("ws-cmd-biome-hint-biome"));
         }
 
         return CompletionResult.Empty;
@@ -89,13 +89,13 @@ public sealed partial class BiomeSystem
     {
         if (args.Length == 1)
         {
-            return CompletionResult.FromHintOptions(CompletionHelper.MapIds(EntityManager), "Map ID");
+            return CompletionResult.FromHintOptions(CompletionHelper.MapIds(EntityManager), Loc.GetString("ws-cmd-biome-hint-map"));
         }
 
         if (args.Length == 2)
         {
             return CompletionResult.FromHintOptions(
-                CompletionHelper.PrototypeIDs<BiomeTemplatePrototype>(proto: ProtoMan), "Biome template");
+                CompletionHelper.PrototypeIDs<BiomeTemplatePrototype>(proto: ProtoMan), Loc.GetString("ws-cmd-biome-hint-template"));
         }
 
         if (args.Length == 3)
@@ -116,14 +116,14 @@ public sealed partial class BiomeSystem
                         results.Add(dummy.ID);
                     }
 
-                    return CompletionResult.FromHintOptions(results, "Dummy layer ID");
+                    return CompletionResult.FromHintOptions(results, Loc.GetString("ws-cmd-biome-hint-dummy-layer"));
                 }
             }
         }
 
         if (args.Length == 4)
         {
-            return CompletionResult.FromHint("Seed offset");
+            return CompletionResult.FromHint(Loc.GetString("ws-cmd-biome-hint-offset"));
         }
 
         return CompletionResult.Empty;
@@ -174,13 +174,13 @@ public sealed partial class BiomeSystem
                 options.Add(new CompletionOption(mapComp.MapId.ToString()));
             }
 
-            return CompletionResult.FromHintOptions(options, "Biome");
+            return CompletionResult.FromHintOptions(options, Loc.GetString("ws-cmd-biome-hint-biome"));
         }
 
         if (args.Length == 2)
         {
             return CompletionResult.FromHintOptions(
-                CompletionHelper.PrototypeIDs<BiomeMarkerLayerPrototype>(proto: ProtoMan), "Marker");
+                CompletionHelper.PrototypeIDs<BiomeMarkerLayerPrototype>(proto: ProtoMan), Loc.GetString("ws-cmd-biome-hint-marker"));
         }
 
         return CompletionResult.Empty;

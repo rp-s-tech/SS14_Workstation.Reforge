@@ -687,7 +687,7 @@ public record struct CommandPermissionsUnassignedError(CommandSpec Command) : IC
 {
     public FormattedMessage DescribeInner()
     {
-        return FormattedMessage.FromMarkupOrThrow($"The command {Command.FullName()} is missing permission flags and cannot be executed.");
+        return FormattedMessage.FromMarkupOrThrow(Loc.GetString("ws-administration-command-flags-missing", ("command", Command.FullName())));
     }
 
     public string? Expression { get; set; }
@@ -700,7 +700,7 @@ public record struct NoPermissionError(CommandSpec Command) : IConError
 {
     public FormattedMessage DescribeInner()
     {
-        return FormattedMessage.FromMarkupOrThrow($"You do not have permission to execute {Command.FullName()}");
+        return FormattedMessage.FromMarkupOrThrow(Loc.GetString("ws-administration-command-no-permission", ("command", Command.FullName())));
     }
 
     public string? Expression { get; set; }

@@ -1,25 +1,25 @@
 <Document>
-  # Radioisotope Thermoelectric Generator (RTG)
+  # Радиоизотопный термоэлектрический генератор (РИТЭГ)
 
   <Box>
-    <GuideEntityEmbed Entity="GeneratorRTG" Caption="RTG" />
+    <GuideEntityEmbed Entity="GeneratorRTG" Caption="РИТЭГ" />
   </Box>
 
-  A Radioisotope Thermoelectric Generator (RTG) is a passive power source that generates power from the decay of radioactive isotopes.
+  Радиоизотопный термоэлектрический генератор (РИТЭГ) вырабатывает электроэнергию за счёт распада радиоактивных изотопов. Как и солнечные панели, он работает пассивно.
 
-  They require no maintenance and are a reliable source of power, making them ideal for powering essential systems that need to be online at all times, like Telecoms, the AI, or the Crew Monitoring Server.
+  РИТЭГи не требуют обслуживания и обеспечивают надёжное питание. Их удобно использовать там, где электричество нужно постоянно, например в телекоммуникациях, для ИИ или сервера мониторинга экипажа.
 
-  RTGs always generate [color=orange][protodata="GeneratorRTG" comp="PowerSupplier" member="MaxSupply" format="N0"/] W[/color] of power and must be connected to an [color=orange]HV power[/color] [textlink="network" link="VoltageNetworks"] to function.
+  Каждый РИТЭГ постоянно выдаёт [color=orange][protodata="GeneratorRTG" comp="PowerSupplier" member="MaxSupply" format="N0"/] Вт[/color]. Чтобы получать эту энергию, подключите его к [color=orange]высоковольтной[/color] [textlink="сети" link="VoltageNetworks"].
 
-  However, they're only accessible through salvage finding one on an expedition. Should they bring some in, make sure to thank them!
+  Достать РИТЭГи можно только в экспедиции. Не забудьте поблагодарить утилизаторов, если они найдут вам несколько!
 
-  ## RTG Damage
+  ## Повреждение РИТЭГа
   <Box>
-    <GuideEntityEmbed Entity="GeneratorRTGDamaged" Caption="Damaged RTG" />
+    <GuideEntityEmbed Entity="GeneratorRTGDamaged" Caption="Повреждённый РИТЭГ" />
   </Box>
-  If RTGs take enough damage, they can become damaged RTGs.
-  Damaged RTGs behave just like regular ones, but they're [color=yellow]radioactive[/color].
+  Если РИТЭГ получит достаточно урона, он перейдёт в повреждённое состояние.
+  Повреждённые РИТЭГи работают так же, как и обычные, но при этом они [color=yellow]радиоактивны[/color].
 
-  That means they're more dangerous, but on the bright side, you can put radiation collectors next to them to turn that radiation into more power.
-  This is usually more worthwhile, considering the power is still free, so long as you can find a safe spot to put the RTG(s) in.
+  Такие генераторы опаснее, зато рядом с ними можно разместить коллекторы радиации, которые преобразуют излучение в дополнительную электроэнергию.
+  Обычно это выгоднее, ведь энергия по-прежнему бесплатна. Главное — найти безопасное место для РИТЭГов.
 </Document>

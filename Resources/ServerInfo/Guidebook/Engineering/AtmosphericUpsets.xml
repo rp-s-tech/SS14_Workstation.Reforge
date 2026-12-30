@@ -1,18 +1,18 @@
 ﻿<Document>
-  # Atmospheric Upsets
-  Atmospheric upsets are deviations from the normal atmospheric conditions that should be maintained on the station.
+  # Атмосферные катастрофы
+  Атмосферные катастрофы возникают, когда давление, температура или состав воздуха на станции отклоняются от безопасных значений.
 
-  These upsets can be caused by a variety of factors, such as [textlink="fires" link="Fires"], [textlink="spacing" link="Spacing"], or other events that can quickly spread throughout the station and make the atmosphere uninhabitable for the crew.
+  [textlink="Пожары" link="Fires"], [textlink="разгерметизации" link="Spacing"] и другие аварии могут быстро распространиться по станции и сделать атмосферу непригодной для дыхания.
 
-  For reference, the normal atmospheric conditions on the station are 101.3 kPa of pressure and 293.15 K (20°C) of temperature.
-  The standard station mix is also 78% nitrogen, 22% oxygen.
+  При нормальных условиях давление на станции составляет 101,3 кПа, а температура — 293,15 К (20 °C).
+  Стандартная газовая смесь для станции содержит 78% азота и 22% кислорода.
 
-  ## Damage Control
-  For all atmospheric emergencies, it's important to act quickly to prevent the spread of dangerous conditions, and to contain the spread as much as possible.
+  ## Контроль за последствиями
+  При аварии действуйте быстро. Изолируйте опасный отсек, пока пожар или утечка газа не затронули соседние помещения.
 
-  Opening [textlink="firelocks" link="FireAndGasControl"] to the exposed area will often lead to you having to fix [italic]two[/italic] problems instead of one.
+  Если открыть один из [textlink="пожарных шлюзов" link="FireAndGasControl"] на границе аварийной зоны, вместо одной проблемы вы рискуете получить [italic]две[/italic].
 
-  Be sure to use your [textlink="holofan projector" link="AtmosTools"] to prevent the spread of dangerous conditions between [textlink="firelock buffers" link="FireAndGasControl"].
+  Используйте [textlink="атмос голопроектор" link="AtmosTools"], чтобы при проходе через [textlink="пожарные шлюзы" link="FireAndGasControl"] воздух не перетекал между помещениями.
 
   <Box>
     <GuideEntityEmbed Entity="HolofanProjector"/>

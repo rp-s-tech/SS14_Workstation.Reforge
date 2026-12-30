@@ -1,0 +1,5 @@
+- {"uid": 113, "proto": "AirlockEngineeringLocked", "parent": "1", "pos": "3.5,-6.5", "before": {"MetaData.name": "airlock (Engineering)"}, "after": {"LocalizedMapEntity.name": "ws-maps-name-airlock-engineering"}}
+- {"uid": 114, "proto": "AirlockCommandLocked", "parent": "1", "pos": "3.5,7.5", "before": {"MetaData.name": "airlock (Bridge)"}, "after": {"LocalizedMapEntity.name": "ws-maps-name-airlock-bridge"}}
+- {"uid": 115, "proto": "AirlockSecurityLocked", "parent": "1", "pos": "-2.5,7.5", "before": {"MetaData.name": "airlock (Security)"}, "after": {"LocalizedMapEntity.name": "ws-maps-name-airlock-security"}}
+- {"uid": 116, "proto": "AirlockServiceLocked", "parent": "1", "pos": "0.5,3.5", "before": {"MetaData.name": "airlock (Service)"}, "after": {"LocalizedMapEntity.name": "ws-maps-name-airlock-service"}}
+- {"uid": 165, "proto": "AirlockMedicalLocked", "parent": "1", "pos": "-2.5,-6.5", "before": {"MetaData.name": "airlock (Medical)"}, "after": {"LocalizedMapEntity.name": "ws-maps-name-airlock-medical"}}

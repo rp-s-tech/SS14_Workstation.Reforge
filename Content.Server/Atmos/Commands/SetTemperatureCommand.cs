@@ -13,8 +13,8 @@ namespace Content.Server.Atmos.Commands
         [Dependency] private IEntityManager _entities = default!;
 
         public string Command => "settemp";
-        public string Description => "Sets a tile's temperature (in kelvin).";
-        public string Help => "Usage: settemp <X> <Y> <GridId> <Temperature>";
+        public string Description => Loc.GetString("ws-cmd-settemp-desc");
+        public string Help => Loc.GetString("ws-cmd-settemp-help");
 
         public void Execute(IConsoleShell shell, string argStr, string[] args)
         {
@@ -32,13 +32,13 @@ namespace Content.Server.Atmos.Commands
 
             if (temperature < Atmospherics.TCMB)
             {
-                shell.WriteLine("Invalid temperature.");
+                shell.WriteLine(Loc.GetString("ws-cmd-atmos-invalid-temp"));
                 return;
             }
 
             if (!_entities.HasComponent<MapGridComponent>(gridId))
             {
-                shell.WriteError("Invalid grid.");
+                shell.WriteError(Loc.GetString("ws-cmd-atmos-invalid-grid"));
                 return;
             }
 
@@ -49,7 +49,7 @@ namespace Content.Server.Atmos.Commands
 
             if (tile == null)
             {
-                shell.WriteLine("Invalid coordinates or tile.");
+                shell.WriteLine(Loc.GetString("ws-cmd-atmos-invalid-tile"));
                 return;
             }
 

@@ -86,11 +86,12 @@ namespace Content.Client.NodeContainer
             var gridTile = _mapSystem.TileIndicesFor((xform.GridUid.Value, grid), xform.Coordinates);
 
             var sb = new StringBuilder();
-            sb.Append($"entity: {node.Entity}\n");
-            sb.Append($"group id: {group.GroupId}\n");
-            sb.Append($"node: {node.Name}\n");
-            sb.Append($"type: {node.Type}\n");
-            sb.Append($"grid pos: {gridTile}\n");
+            sb.Append(Loc.GetString("ws-ui-node-overlay",
+                ("entity", node.Entity.ToString()),
+                ("group", group.GroupId),
+                ("node", node.Name),
+                ("type", node.Type),
+                ("position", gridTile.ToString()))).Append('\n');
             sb.Append(group.DebugData);
 
             args.ScreenHandle.DrawString(_font, mousePos + new Vector2(20, -20), sb.ToString(), 1, Color.White, TextOutline.Default);

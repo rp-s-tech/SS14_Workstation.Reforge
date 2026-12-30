@@ -19,20 +19,20 @@ namespace Content.Server.Administration.Commands
         [Dependency] private IPrototypeManager _protomanager = default!;
 
         public string Command => "addreagent";
-        public string Description => "Add (or remove) some amount of reagent from some solution.";
-        public string Help => $"Usage: {Command} <target> <solution> <reagent> <quantity>";
+        public string Description => Loc.GetString("ws-cmd-addreagent-desc");
+        public string Help => Loc.GetString("ws-cmd-addreagent-help", ("command", Command));
 
         public void Execute(IConsoleShell shell, string argStr, string[] args)
         {
             if (args.Length < 4)
             {
-                shell.WriteLine($"Not enough arguments.\n{Help}");
+                shell.WriteLine(Loc.GetString("ws-cmd-addreagent-missing-args", ("help", Help)));
                 return;
             }
 
             if (!NetEntity.TryParse(args[0], out var uidNet) || !_entManager.TryGetEntity(uidNet, out var uid))
             {
-                shell.WriteLine($"Invalid entity id.");
+                shell.WriteLine(Loc.GetString("shell-invalid-entity-id"));
                 return;
             }
 
@@ -42,24 +42,26 @@ namespace Content.Server.Administration.Commands
                 var solutions = solutionContainerSystem.EnumerateSolutions(uid.Value).ToArray();
                 if (!solutions.Any())
                 {
-                    shell.WriteLine("Entity does not have any solutions!");
+                    shell.WriteLine(Loc.GetString("ws-cmd-addreagent-no-solutions"));
                     return;
                 }
 
                 var validSolutions = string.Join(", ", solutions.Select(s => s.Name));
-                shell.WriteLine($"Entity does not have a \"{args[1]}\" solution. Valid solutions are:\n{validSolutions}");
+                shell.WriteLine(Loc.GetString("ws-cmd-addreagent-invalid-solution",
+                    ("solution", args[1]),
+                    ("solutions", validSolutions)));
                 return;
             }
 
             if (!_protomanager.HasIndex<ReagentPrototype>(args[2]))
             {
-                shell.WriteLine($"Unknown reagent prototype");
+                shell.WriteLine(Loc.GetString("ws-cmd-addreagent-unknown-reagent"));
                 return;
             }
 
             if (!float.TryParse(args[3], out var quantityFloat))
             {
-                shell.WriteLine($"Failed to parse quantity");
+                shell.WriteLine(Loc.GetString("ws-cmd-addreagent-invalid-quantity"));
                 return;
             }
             var quantity = FixedPoint2.New(MathF.Abs(quantityFloat));

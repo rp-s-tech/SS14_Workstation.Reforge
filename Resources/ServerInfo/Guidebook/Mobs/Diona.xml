@@ -1,58 +1,58 @@
 <Document>
-  # Diona
+  # Диона
 
   <Box>
     <GuideEntityEmbed Entity="MobDiona" Caption=""/>
   </Box>
 
-  ## General Information
+  ## Общая информация
 
-  Diona have large, dense bodies, so they're slowed less when dragging objects and slow others more when dragged themselves.
+  У дион крупные плотные тела. Они меньше замедляются, когда тащат предметы, зато тем, кто тащит саму диону, приходится двигаться медленнее.
 
-  They have plant-like metabolisms, [color=lightgreen]getting hungry slower[/color] than other species, but [color=palevioletred]getting thirsty faster[/color].
+  Обмен веществ у дион напоминает растительный. По сравнению с другими видами они [color=lightgreen]медленнее голодают[/color], но [color=palevioletred]быстрее начинают испытывать жажду[/color].
 
-  They have sap rather than blood, which replenishes when metabolizing iron.
-  Sap is slightly nutritious when consumed by other species, though drinking the blood of your coworkers is usually frowned upon.
+  Вместо крови у них древесный сок. Его запас пополняется при усвоении железа.
+  Для других видов этот сок немного питателен, хотя привычку пить кровь коллег на станции обычно осуждают.
 
-  They metabolize reagents with a single organ, up to six reagents per metabolism stage (digestion, bloodstream, and metabolites).
+  Все реагенты перерабатывает один орган, до шести одновременно на каждом этапе обмена веществ (пищеварение, кровоток и метаболиты).
 
-  They take [color=lightgreen]30% less Blunt damage[/color] and [color=lightgreen]20% less Slash damage[/color],
-  but [color=palevioletred]50% more Heat damage[/color] and [color=palevioletred]20% more Shock damage[/color]. Their
-  bark-like skin can [color=palevioletred]easily catch fire[/color] when receiving enough Heat damage from [italic]any[/italic] source.
+  Дионы получают [color=lightgreen]на 30% меньше тупого урона[/color] и [color=lightgreen]на 20% меньше режущего урона[/color],
+  но [color=palevioletred]на 50% больше термического урона[/color] и [color=palevioletred]на 20% больше урона электричеством[/color].
+  Их похожая на кору кожа [color=palevioletred]легко загорается[/color] при достаточном термическом уроне от [italic]любого[/italic] источника.
 
-  They [color=lightgreen]suffocate 100% slower[/color].
+  Дионы [color=lightgreen]задыхаются на 100% медленнее[/color].
 
-  ## Rooting
+  ## Укоренение
 
-  Diona move around using a dense network of roots. This [color=palevioletred]prevents them from wearing [italic]any[/italic] footwear[/color], but
-  these roots also allow a diona to firmly root themselves to the ground.
+  Дионы передвигаются с помощью густой сети корней. Поэтому они [color=palevioletred]не могут носить [italic]никакую[/italic] обувь[/color],
+  зато могут прочно закрепиться на поверхности.
 
-  While rooted, a diona [color=palevioletred]moves 20% slower[/color], but is able to freely move around in zero-gravity environments
-  instead of awkwardly floating around. Being rooted also causes a diona to passively absorb reagents from puddles they're standing in;
-  this can potentially be dangerous if they're standing in something unsafe to drink!
+  Укоренившись, диона [color=palevioletred]двигается на 20% медленнее[/color], но в невесомости может свободно ходить по поверхности
+  без риска уплыть в сторону. Корни автоматически впитывают реагенты из луж, в которых стоит диона.
+  Осторожнее с жидкостями, которые опасно пить!
 
-  ## Botanical Reagents
+  ## Реагенты для растений
   <Box>
     <GuideEntityEmbed Entity="FloraTree" Caption=""/>
   </Box>
 
-  While diona can digest the same foods that most other species can, they're also affected by certain botanical reagents.
-  Fertilizers will [color=lightgreen]sate their hunger[/color], but pesticides will [color=palevioletred]poison[/color] them!
+  Помимо обычной еды, которую переваривает большинство видов, дионы усваивают и некоторые реагенты для растений.
+  Удобрения [color=lightgreen]утоляют голод[/color] дион, а пестициды [color=palevioletred]отравляют[/color] их!
 
-  Robust harvest (an especially potent fertilizer) will [color=lightgreen]heal a diona's injuries[/color], but overdosing will cause
-  them to [color=palevioletred]grow out of control[/color], turning into an immobile tree (and dropping all their equipment). Cutting down the tree will
-  "restore" the diona to their regular, mobile state.
+  Особенно сильное удобрение «Робаст харвест» [color=lightgreen]лечит раны дионы[/color]. При передозировке диона начинает
+  [color=palevioletred]бесконтрольно расти[/color], сбрасывает всё снаряжение и превращается в неподвижное дерево.
+  Если срубить дерево, диона вернётся в обычное состояние и снова сможет двигаться.
 
-  ## Nymphs
+  ## Нимфы дионы
   <Box>
     <GuideEntityEmbed Entity="MobDionaNymph" Caption=""/>
     <GuideEntityEmbed Entity="MobDionaNymph" Caption=""/>
     <GuideEntityEmbed Entity="MobDionaNymph" Caption=""/>
   </Box>
-  After death, a diona can voluntarily destroy their own body, releasing their internal organs as three "nymphs",
-  with the player taking control of the nymph containing the brain. The brain nymph can speak, but has no hands or inventory.
+  После смерти диона может добровольно уничтожить своё тело, высвободив внутренние органы в виде трёх нимф.
+  Игрок берёт под контроль нимфу с мозгом. Она может говорить, но у неё нет рук и инвентаря.
 
-  After 10 minutes, the brain nymph can regrow into a "full" diona. This will be a brand-new body with a new name, appearance, fingerprints, and even DNA,
-  leaving little definitive evidence about who they were before.
+  Через 10 минут нимфа с мозгом может вырасти в полноценную диону. У неё будут новое тело, имя, внешность, отпечатки пальцев и даже ДНК.
+  Установить, кем она была раньше, будет почти невозможно.
 
 </Document>

@@ -398,7 +398,11 @@ public sealed class LawsCommand : ToolshedCommand
 
         foreach (var law in _law.GetLaws(lawbound).Laws)
         {
-            yield return $"law {law.LawIdentifierOverride ?? law.Order.ToString()}: {Loc.GetString(law.LawString)}";
+            // Custom and ion laws can contain text instead of a localization ID.
+            var text = Loc.TryGetString(law.LawString, out var translated) ? translated : law.LawString;
+            yield return Loc.GetString("ws-cmd-law",
+                ("number", law.LawIdentifierOverride ?? law.Order.ToString()),
+                ("text", text));
         }
     }
 }

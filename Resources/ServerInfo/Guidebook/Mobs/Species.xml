@@ -1,20 +1,20 @@
 <Document>
-  # Species
+  # Расы
 
-  Nanotrasen employs a variety of sapient species.
+  В Nanotrasen работают различные разумные виды.
 
   <Box>
-    <GuideEntityEmbed Entity="AppearanceArachnid" Caption="Arachnid"/>
-    <GuideEntityEmbed Entity="AppearanceDiona" Caption="Diona"/>
-    <GuideEntityEmbed Entity="AppearanceDwarf" Caption="Dwarf"/>
-    <GuideEntityEmbed Entity="AppearanceHuman" Caption="Human"/>
-    <GuideEntityEmbed Entity="AppearanceMoth" Caption="Moth Person"/>
+    <GuideEntityEmbed Entity="AppearanceArachnid" Caption="Арахнид"/>
+    <GuideEntityEmbed Entity="AppearanceDiona" Caption="Диона"/>
+    <GuideEntityEmbed Entity="AppearanceDwarf" Caption="Дворф"/>
+    <GuideEntityEmbed Entity="AppearanceHuman" Caption="Человек"/>
+    <GuideEntityEmbed Entity="AppearanceMoth" Caption="Ниан"/>
   </Box>
   <Box>
-    <GuideEntityEmbed Entity="AppearanceReptilian" Caption="Reptilian"/>
-    <GuideEntityEmbed Entity="AppearanceSlimePerson" Caption="Slime Person"/>
-    <GuideEntityEmbed Entity="AppearanceVox" Caption="Vox"/>
-    <GuideEntityEmbed Entity="AppearanceVulpkanin" Caption="Vulpkanin"/>
+    <GuideEntityEmbed Entity="AppearanceReptilian" Caption="Унатх"/>
+    <GuideEntityEmbed Entity="AppearanceSlimePerson" Caption="Слаймолюд"/>
+    <GuideEntityEmbed Entity="AppearanceVox" Caption="Вокс"/>
+    <GuideEntityEmbed Entity="AppearanceVulpkanin" Caption="Вульпканин"/>
   </Box>
 
 </Document>

@@ -15,7 +15,9 @@ public sealed partial class StoreSystem
 
     public void InitializeCommand()
     {
-        _consoleHost.RegisterCommand("addcurrency", "Adds currency to the specified store", "addcurrency <uid> <currency prototype> <amount>",
+        _consoleHost.RegisterCommand("addcurrency",
+            Loc.GetString("ws-cmd-addcurrency-desc"),
+            Loc.GetString("ws-cmd-addcurrency-help"),
             AddCurrencyCommand,
             AddCurrencyCommandCompletions);
     }
@@ -25,7 +27,7 @@ public sealed partial class StoreSystem
     {
         if (args.Length != 3)
         {
-            shell.WriteError("Argument length must be 3");
+            shell.WriteError(Loc.GetString("ws-cmd-addcurrency-count"));
             return;
         }
 
@@ -37,7 +39,7 @@ public sealed partial class StoreSystem
         var currency = args[1];
         if (!ProtoMan.HasIndex<CurrencyPrototype>(currency))
         {
-            shell.WriteError($"Unknown currency {currency}");
+            shell.WriteError(Loc.GetString("ws-cmd-addcurrency-unknown", ("currency", currency)));
             return;
         }
 
@@ -57,13 +59,14 @@ public sealed partial class StoreSystem
             {
                 allStores.Add(storeuid.ToString());
             }
-            return CompletionResult.FromHintOptions(allStores, "<uid>");
+            return CompletionResult.FromHintOptions(allStores, Loc.GetString("ws-cmd-addcurrency-hint-uid"));
         }
 
         if (args.Length == 2 && NetEntity.TryParse(args[0], out var uidNet) && TryGetEntity(uidNet, out var uid))
         {
             if (TryComp<StoreComponent>(uid, out var store))
-                return CompletionResult.FromHintOptions(store.CurrencyWhitelist.Select(p => p.ToString()), "<currency prototype>");
+                return CompletionResult.FromHintOptions(store.CurrencyWhitelist.Select(p => p.ToString()),
+                    Loc.GetString("ws-cmd-addcurrency-hint-currency"));
         }
 
         return CompletionResult.Empty;

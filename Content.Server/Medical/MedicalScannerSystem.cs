@@ -85,9 +85,9 @@ namespace Content.Server.Medical
                 !CanScannerInsert(uid, args.Using.Value, component))
                 return;
 
-            var name = "Unknown";
-            if (TryComp(args.Using.Value, out MetaDataComponent? metadata))
-                name = metadata.EntityName;
+            var name = TryComp(args.Using.Value, out MetaDataComponent? metadata)
+                ? metadata.EntityName
+                : Loc.GetString("generic-unknown-title");
 
             InteractionVerb verb = new()
             {

@@ -10,10 +10,13 @@
   <Import Project="../MSBuild/Content.props" />
 
   <ItemGroup>
+    <EmbeddedResource Include="../Resources/Locale/en-US/tools/workstation-renderer.ftl" LogicalName="renderer.en-US.ftl" WithCulture="false" />
+    <EmbeddedResource Include="../Resources/Locale/ru-RU/tools/workstation-renderer.ftl" LogicalName="renderer.ru-RU.ftl" WithCulture="false" />
     <ProjectReference Include="..\Content.IntegrationTests\Content.IntegrationTests.csproj" />
   </ItemGroup>
 
   <ItemGroup>
+    <PackageReference Include="Linguini.Bundle" />
     <PackageReference Include="NUnit" />
     <PackageReference Include="Moq" />
     <PackageReference Include="SixLabors.ImageSharp" />

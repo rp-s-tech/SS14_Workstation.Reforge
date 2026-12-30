@@ -1,6 +1,5 @@
 using System.Collections.Immutable;
 using System.Linq;
-using System.Text;
 using System.Threading;
 using System.Threading.Tasks;
 using Content.Server.Chat.Managers;
@@ -364,7 +363,7 @@ public sealed partial class BanManager : IBanManager, IPostInjectInit
 
         if (ban == null)
         {
-            return $"No ban found with id {banId}";
+            return _localizationManager.GetString("ws-administration-ban-not-found", ("id", banId.ToString()));
         }
 
         if (ban.Type != BanType.Role)
@@ -372,15 +371,10 @@ public sealed partial class BanManager : IBanManager, IPostInjectInit
 
         if (ban.Unban != null)
         {
-            var response = new StringBuilder("This ban has already been pardoned");
-
-            if (ban.Unban.UnbanningAdmin != null)
-            {
-                response.Append($" by {ban.Unban.UnbanningAdmin.Value}");
-            }
-
-            response.Append($" in {ban.Unban.UnbanTime}.");
-            return response.ToString();
+            var time = ban.Unban.UnbanTime.ToString();
+            return ban.Unban.UnbanningAdmin is { } admin
+                ? _localizationManager.GetString("cmd-pardon-already-pardoned-specific", ("admin", admin.ToString()), ("time", time))
+                : _localizationManager.GetString("ws-administration-ban-already-pardoned", ("time", time));
         }
 
         await _db.AddUnbanAsync(new UnbanDef(banId, unbanningAdmin, DateTimeOffset.Now));
@@ -396,7 +390,7 @@ public sealed partial class BanManager : IBanManager, IPostInjectInit
 
         }
 
-        return $"Pardoned ban with id {banId}";
+        return _localizationManager.GetString("cmd-pardon-success", ("id", banId.ToString()));
     }
 
     public HashSet<ProtoId<JobPrototype>>? GetJobBans(NetUserId playerUserId)

@@ -1,22 +1,22 @@
 ﻿<Document>
-  # Roleplay Rule 8 - As an antagonist, only be friendly to your team and don't work against your team
-  Do not take or enable antagonist roles that you do not want to play. Solo antagonists and team antagonists are intended to cause issues for non-antagonists or the station. Antagonists are not required to exclusively cause issues, but their net impact on non-antagonists or the station should generally be negative.
+  # Правило отыгрыша 8 — Антагонисты, будьте дружелюбны только к союзникам и не вредите своей команде
+  Не берите роли антагонистов и не включайте их в настройках, если не хотите за них играть. Задача одиночных и командных антагонистов — создавать проблемы станции или игрокам на стороне экипажа. Вы не обязаны каждую минуту создавать трудности, но обычно ваше суммарное влияние на экипаж или станцию должно быть отрицательным.
 
-  Do not cause issues for your own team as a team antagonist.
+  Командные антагонисты не должны создавать проблем своей команде.
 
-  ## Examples
-  Acceptable:
-  - Betraying another antagonist as a solo antagonist.
-  - Revealing the identity of another antagonist as a solo antagonist for some benefit to yourself.
-  - Working against the revolution after being de-converted from being a revolutionary.
-  - Killing nuclear operatives as a revolutionary.
+  ## Примеры
+  Допустимо
+  - Будучи одиночным антагонистом, предать другого антагониста.
+  - Будучи одиночным антагонистом, раскрыть личность другого антагониста ради собственной выгоды.
+  - Действовать против революции, когда вас уже освободили от влияния революционеров.
+  - Убивать ядерных оперативников, играя за революционера.
 
-  Prohibited:
-  - Buying Syndicate items for security.
-  - Randomly attacking other carp as an antagonist carp.
-  - Ignoring your team as a nuclear operative.
-  - Sabotaging your team as a nuclear operative.
-  - Attacking other zombies as a zombie.
-  - Working against the revolution as a revolutionary.
-  - Making or trying to make the station uninhabitable as a revolutionary.
+  Запрещено
+  - Покупать предметы Синдиката для СБ.
+  - Играя за карпа-антагониста, без причины нападать на других карпов.
+  - Играя за ядерного оперативника, игнорировать свою команду.
+  - Играя за ядерного оперативника, мешать своей команде выполнять задачи.
+  - Играя за зомби, нападать на других зомби.
+  - Играя за революционера, действовать против революции.
+  - Играя за революционера, сделать станцию непригодной для жизни или попытаться это сделать.
 </Document>

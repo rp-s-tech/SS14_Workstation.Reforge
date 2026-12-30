@@ -13,6 +13,14 @@ public sealed partial class TitleWindowManager
     [Dependency] private IConfigurationManager _cfg = default!;
     [Dependency] private IGameController _gameController = default!;
 
+    private LocId? _title;
+
+    public void SetLocalizedTitle(LocId title)
+    {
+        _title = title;
+        OnHostnameChange();
+    }
+
     public void Initialize()
     {
         _cfg.OnValueChanged(CVars.GameHostName, _ => OnHostnameChange(), true);
@@ -23,7 +31,7 @@ public sealed partial class TitleWindowManager
 
     private void OnHostnameChange()
     {
-        var defaultWindowTitle = _gameController.GameTitle();
+        var defaultWindowTitle = _title is { } title ? Loc.GetString(title) : _gameController.GameTitle();
 
         // When the client starts connecting, it will be using either the default hostname, or whatever hostname
         // is set in its config file (aka the last server they connected to) until it receives the latest cvars.

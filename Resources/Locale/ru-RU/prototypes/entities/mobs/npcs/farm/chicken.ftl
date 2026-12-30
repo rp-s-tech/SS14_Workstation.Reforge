@@ -1,0 +1,12 @@
+ent-MobChicken = курица
+    .desc = Была раньше яйца, динозавром!
+    .suffix = ИИ
+ent-MobChicken1 = { ent-MobChicken }
+    .desc = { ent-MobChicken.desc }
+    .suffix = ИИ
+ent-MobChicken2 = { ent-MobChicken }
+    .desc = { ent-MobChicken.desc }
+    .suffix = ИИ
+ent-FoodEggChickenFertilized = куриное яйцо
+    .suffix = Оплодотворённый, Курица
+    .desc = { ent-FoodEgg.desc }

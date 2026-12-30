@@ -1,0 +1,10 @@
+ws-store-listing-debug-2-description = Тестовое описание 2
+ws-store-listing-debug-2-name = Отладочный товар 2
+ws-store-listing-debug-3-description = Тестовое описание 3
+ws-store-listing-debug-3-name = Отладочный товар 3
+ws-store-listing-debug-4-description = Тестовое описание 4
+ws-store-listing-debug-4-name = Отладочный товар 4
+ws-store-listing-debug-5-description = Тестовое описание 5
+ws-store-listing-debug-5-name = Отладочный товар 5
+ws-store-listing-debug-description = Тестовое описание
+ws-store-listing-debug-name = Отладочный товар

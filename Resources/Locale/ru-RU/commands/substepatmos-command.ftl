@@ -1,0 +1,12 @@
+cmd-substepatmos-desc = Приостанавливает симуляцию атмосферы на указанном гриде и выполняет один такт симуляции.
+cmd-substepatmos-help = Использование: { $command } <EntityUid>
+cmd-error-no-grid-provided-or-invalid-grid = Для пошаговой симуляции укажите сущность грида или встаньте на грид.
+cmd-error-couldnt-parse-entity = Указанная сущность не распознана или не существует. Встаньте на грид, для которого хотите выполнить шаг симуляции.
+cmd-error-no-gridatmosphere = У указанной сущности нет компонента GridAtmosphereComponent.
+cmd-error-no-gastileoverlay = У указанной сущности нет компонента GasTileOverlayComponent.
+cmd-error-no-mapgrid = У указанной сущности нет компонента MapGridComponent.
+cmd-error-no-xform = У указанной сущности нет компонента TransformComponent.
+cmd-error-no-valid-map = Указанный грид не находится на допустимой карте.
+cmd-substepatmos-info-implicitly-paused-simulation = Симуляция атмосферы на гриде { $grid } автоматически приостановлена.
+cmd-substepatmos-info-substepped-grid = На гриде { $grid } выполнен один такт симуляции атмосферы.
+cmd-substepatmos-completion-grid-substep = EntityUid грида для пошаговой симуляции. Если аргумент пропущен, используется грид, на котором вы стоите.

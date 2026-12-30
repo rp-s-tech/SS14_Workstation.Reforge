@@ -40,8 +40,14 @@ public sealed partial class LocalizedDatasetValues : IReadOnlyList<string>
     /// <summary>
     /// How many values are in the dataset.
     /// </summary>
-    [DataField(required: true)]
-    public int Count { get; private set; }
+    [DataField("count", required: true)]
+    public int NumberedCount { get; private set; }
+
+    /// <summary>Stable IDs for extra entries, independent of upstream numbering.</summary>
+    [DataField]
+    public string[] Additional { get; private set; } = [];
+
+    public int Count => NumberedCount + Additional.Length;
 
     public string this[int index]
     {
@@ -49,7 +55,7 @@ public sealed partial class LocalizedDatasetValues : IReadOnlyList<string>
         {
             if (index >= Count || index < 0)
                 throw new IndexOutOfRangeException();
-            return Prefix + (index + 1);
+            return index < NumberedCount ? Prefix + (index + 1) : Additional[index - NumberedCount];
         }
     }
 
@@ -74,7 +80,7 @@ public sealed partial class LocalizedDatasetValues : IReadOnlyList<string>
             _values = values;
         }
 
-        public string Current => _values.Prefix + _index;
+        public string Current => _values[_index - 1];
 
         object IEnumerator.Current => Current;
 

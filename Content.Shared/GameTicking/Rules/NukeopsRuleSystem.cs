@@ -57,7 +57,9 @@ public abstract partial class NukeopsRuleSystem : GameRuleSystem<NukeopsRuleComp
     [SubscribeLocalEvent]
     private void OnAfterAntagEntSelected(Entity<NukeopsRuleComponent> ent, ref AfterAntagEntitySelectedEvent args)
     {
-        var target = (ent.Comp.TargetStation is not null) ? Name(ent.Comp.TargetStation.Value) : "the target";
+        var target = ent.Comp.TargetStation is { } station
+            ? Name(station)
+            : Loc.GetString("ws-game-presets-nukeops-target");
 
         Antag.SendBriefing(args.Session,
             Loc.GetString("nukeops-welcome",

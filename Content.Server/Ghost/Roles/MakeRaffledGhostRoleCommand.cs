@@ -17,46 +17,52 @@ namespace Content.Server.Ghost.Roles
         [Dependency] private IEntityManager _entManager = default!;
 
         public string Command => "makeghostroleraffled";
-        public string Description => "Turns an entity into a raffled ghost role.";
-        public string Help => $"Usage: {Command} <entity uid> <name> <description> (<settings prototype> | <initial duration> <extend by> <max duration>) [<rules>]\n" +
-                              $"Durations are in seconds.";
+        public string Description => Loc.GetString("ws-roles-ghost-raffle-desc");
+        public string Help => Loc.GetString("ws-roles-ghost-raffle-help", ("command", Command));
 
         public void Execute(IConsoleShell shell, string argStr, string[] args)
         {
             if (args.Length is < 4 or > 7)
             {
-                shell.WriteLine($"Invalid amount of arguments.\n{Help}");
+                shell.WriteLine(Loc.GetString("ws-roles-ghost-invalid-args", ("help", Help)));
                 return;
             }
 
             if (!NetEntity.TryParse(args[0], out var uidNet) || !_entManager.TryGetEntity(uidNet, out var uid))
             {
-                shell.WriteLine($"{args[0]} is not a valid entity uid.");
+                shell.WriteLine(Loc.GetString("ws-roles-ghost-invalid-uid", ("uid", args[0])));
                 return;
             }
 
             if (!_entManager.TryGetComponent(uid, out MetaDataComponent? metaData))
             {
-                shell.WriteLine($"No entity found with uid {uid}");
+                shell.WriteLine(Loc.GetString("ws-roles-ghost-entity-not-found", ("uid", uid.Value.ToString())));
                 return;
             }
 
             if (_entManager.TryGetComponent(uid, out MindContainerComponent? mind) &&
                 mind.HasMind)
             {
-                shell.WriteLine($"Entity {metaData.EntityName} with id {uid} already has a mind.");
+                shell.WriteLine(Loc.GetString("ws-roles-ghost-has-mind",
+                    ("name", metaData.EntityName), ("uid", uid.Value.ToString())));
                 return;
             }
 
             if (_entManager.TryGetComponent(uid, out GhostRoleComponent? ghostRole))
             {
-                shell.WriteLine($"Entity {metaData.EntityName} with id {uid} already has a {nameof(GhostRoleComponent)}");
+                shell.WriteLine(Loc.GetString("ws-roles-ghost-has-component",
+                    ("name", metaData.EntityName),
+                    ("uid", uid.Value.ToString()),
+                    ("component", nameof(GhostRoleComponent))));
                 return;
             }
 
             if (_entManager.HasComponent<GhostTakeoverAvailableComponent>(uid))
             {
-                shell.WriteLine($"Entity {metaData.EntityName} with id {uid} already has a {nameof(GhostTakeoverAvailableComponent)}");
+                shell.WriteLine(Loc.GetString("ws-roles-ghost-has-component",
+                    ("name", metaData.EntityName),
+                    ("uid", uid.Value.ToString()),
+                    ("component", nameof(GhostTakeoverAvailableComponent))));
                 return;
             }
 
@@ -68,7 +74,7 @@ namespace Content.Server.Ghost.Roles
             {
                 5 => args[4],
                 7 => args[6],
-                _ => Loc.GetString("ghost-role-component-default-rules"),
+                _ => "ghost-role-component-default-rules",
             };
 
             // is it an invocation with a prototype ID and optional rules?
@@ -83,7 +89,8 @@ namespace Content.Server.Ghost.Roles
                         _protoManager.EnumeratePrototypes<GhostRoleRaffleSettingsPrototype>().Select(p => p.ID)
                     );
 
-                    shell.WriteLine($"{args[3]} is not a valid raffle settings prototype. Valid options: {validProtos}");
+                    shell.WriteLine(Loc.GetString("ws-roles-ghost-raffle-invalid-settings",
+                        ("settings", args[3]), ("options", validProtos)));
                     return;
                 }
 
@@ -96,13 +103,13 @@ namespace Content.Server.Ghost.Roles
                     || !uint.TryParse(args[5], out var max)
                     || initial == 0 || max == 0)
                 {
-                    shell.WriteLine($"The raffle initial/extends/max settings must be positive numbers.");
+                    shell.WriteLine(Loc.GetString("ws-roles-ghost-raffle-invalid-duration"));
                     return;
                 }
 
                 if (initial > max)
                 {
-                    shell.WriteLine("The initial duration must be smaller than or equal to the maximum duration.");
+                    shell.WriteLine(Loc.GetString("ws-roles-ghost-raffle-initial-too-long"));
                     return;
                 }
 
@@ -121,7 +128,7 @@ namespace Content.Server.Ghost.Roles
             ghostRole.RoleRules = rules;
             ghostRole.RaffleConfig = new GhostRoleRaffleConfig(settings);
 
-            shell.WriteLine($"Made entity {metaData.EntityName} a raffled ghost role.");
+            shell.WriteLine(Loc.GetString("ws-roles-ghost-raffle-created", ("name", metaData.EntityName)));
         }
     }
 }

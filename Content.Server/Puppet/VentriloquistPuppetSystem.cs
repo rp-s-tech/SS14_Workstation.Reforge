@@ -49,8 +49,8 @@ public sealed partial class VentriloquistPuppetSystem : SharedVentriloquistPuppe
         {
             AddComp<GhostTakeoverAvailableComponent>(ent);
             var ghostRole = EnsureComp<GhostRoleComponent>(ent);
-            ghostRole.RoleName = Loc.GetString("ventriloquist-puppet-role-name");
-            ghostRole.RoleDescription = Loc.GetString("ventriloquist-puppet-role-description");
+            ghostRole.RoleName = "ventriloquist-puppet-role-name";
+            ghostRole.RoleDescription = "ventriloquist-puppet-role-description";
         }
 
         args.Handled = true;

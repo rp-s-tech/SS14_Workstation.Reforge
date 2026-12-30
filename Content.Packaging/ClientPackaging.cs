@@ -89,7 +89,7 @@ public static class ClientPackaging
         await RobustClientPackaging.WriteClientResources(
             contentDir,
             inputPass,
-            SharedPackaging.AdditionalIgnoredResources,
+            new HashSet<string>(SharedPackaging.AdditionalIgnoredResources) { "MapOverrides" },
             cancel);
 
         inputPass.InjectFinished();

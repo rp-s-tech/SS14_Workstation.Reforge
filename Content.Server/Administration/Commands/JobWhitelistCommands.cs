@@ -98,7 +98,7 @@ public sealed partial class GetJobWhitelistCommand : LocalizedCommands
     {
         if (args.Length == 0)
         {
-            shell.WriteError("This command needs at least one argument.");
+            shell.WriteError(Loc.GetString("shell-need-minimum-one-argument"));
             shell.WriteLine(Help);
             return;
         }

@@ -1,0 +1,9 @@
+item-recall-marked-name = Призвать предмет «{ CAPITALIZE($item) }»
+item-recall-marked-description = Призвать предмет «{ THE($item) }» обратно в руку.
+item-recall-item-marked = Вы наносите магический знак на предмет «{ THE($item) }».
+item-recall-item-already-marked = На предмете «{ THE($item) }» уже есть метка!
+item-recall-item-mark-empty = Возьмите предмет в руку!
+item-recall-item-summon-self = { CAPITALIZE(THE($item)) } появляется у вас в руке!
+item-recall-item-summon-others = { CAPITALIZE(THE($name)) } держит в руке только что появившийся предмет «{ THE($item) }»!
+item-recall-item-disappear = { CAPITALIZE(THE($item)) } исчезает!
+item-recall-item-unmark = Вы чувствуете, что связь с предметом «{ THE($item) }» разорвана.

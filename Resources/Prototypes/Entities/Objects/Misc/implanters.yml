@@ -21,7 +21,7 @@
       - Unimplantable
     currentMode: Draw
     implanterSlot:
-      name: Implant
+      name: ws-resources-slot-implant
       locked: True
       priority: 0
       whitelist:

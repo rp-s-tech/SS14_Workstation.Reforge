@@ -1,16 +1,16 @@
 ﻿<Document>
-  # Large Bomb Defusal
-  So, you found a large bomb and it's beeping. These bombs take a long time to detonate and punch a big hole into the hull. Just keep reading, and nobody will explode.
+  # Обезвреживание крупной бомбы
+  Вы нашли большую бомбу, и она пищит. До взрыва обычно есть время, но если его упустить, в обшивке станции появится огромная дыра. Читайте дальше, пока ещё целы!
 
-  ## Gear
-  You require two essential tools to perform defusal, however, a multitool is extremely helpful in terms of identifying wires.
+  ## Снаряжение
+  Для обезвреживания потребуются два основных инструмента — кусачки и отвёртка. Определить назначение проводов поможет мультитул.
   <Box>
     <GuideEntityEmbed Entity="Wirecutter"/>
     <GuideEntityEmbed Entity="Screwdriver"/>
     <GuideEntityEmbed Entity="Multitool"/>
   </Box>
 
-  For protective equipment, a [color=yellow]bomb suit[/color] or any other protective equipment can assist you in not blowing into gibs.
+  Наденьте [color=yellow]сапёрный костюм[/color] или другое защитное снаряжение, чтобы при взрыве от вас хоть что-нибудь осталось.
   <Box>
     <GuideEntityEmbed Entity="ClothingHeadHelmetBombSuit"/>
     <GuideEntityEmbed Entity="ClothingOuterSuitBomb"/>
@@ -18,56 +18,56 @@
     <GuideEntityEmbed Entity="ClothingOuterHardsuitAtmos"/>
   </Box>
 
-  ## Hardbombs
-  Listed below are the two common types of bombs you will encounter while defusing. A training bomb will only provide minor hull damage and generally not kill you. A syndicate bomb however will punch a big hole into the hull, and gib you if you are not wearing protective gear.
+  ## Виды бомб
+  Чаще всего вам встретятся две бомбы. Учебная слегка повредит обшивку и вряд ли вас убьёт. Бомба Синдиката пробьёт в станции огромную дыру, а вас без защитного снаряжения разорвёт на куски.
   <Box>
     <GuideEntityEmbed Entity="SyndicateBomb"/>
     <GuideEntityEmbed Entity="TrainingBomb"/>
   </Box>
 
-  ## Arming
-  To arm a bomb, you can either [color=yellow]right click[/color] and click [color=yellow]Begin countdown[/click], or [color=yellow]alt-click[/color] the bomb. It will begin beeping.
+  ## Взведение
+  Чтобы взвести бомбу, нажмите на неё [color=yellow]ПКМ[/color] и выберите [color=yellow]«Начать обратный отсчёт»[/color] или [color=yellow]щёлкните по ней с зажатой клавишей Alt[/color]. После этого бомба запищит.
 
-  ## Time
-  A bomb has a limited time, at a minimum of [protodata="SyndicateBomb" comp="TimerTrigger" member="ShortestDelayOption"/] seconds and a maximum of [protodata="SyndicateBomb" comp="TimerTrigger" member="LongestDelayOption"/] seconds. You can view the timer by examining it, unless the Proceed wire is cut. Once the timer hits zero, the bomb will detonate.
+  ## Обратный отсчёт
+  Время до взрыва можно задать в пределах от [protodata="SyndicateBomb" comp="TimerTrigger" member="ShortestDelayOption"/] до [protodata="SyndicateBomb" comp="TimerTrigger" member="LongestDelayOption"/] секунд. Осмотрите бомбу, чтобы увидеть оставшееся время. Если провод ПРДЛ перерезан, таймер не виден. Когда отсчёт дойдёт до нуля, бомба взорвётся.
 
-  ## Bolts
-  By default, once armed, a bomb will bolt itself to the ground. You must find the BOLT wire and cut it to disable the bolts, after which you can unwrench it and throw it into space.
+  ## Болты
+  По умолчанию взведённая бомба крепится болтами к полу. Найдите и перережьте провод БОЛТ, чтобы разблокировать крепление. После этого открутите бомбу гаечным ключом и выбросьте её в космос.
 
-  ## Wires
-  You must access the wiring in order to defuse a bomb. You can use a [color=yellow]screwdriver[/color] to open the access panel. Inside, you will find many types of wires. In a standard syndicate bomb, there are around [color=yellow]10 wires[/color], 3 are dummy wires, [color=red]3 will cause a detonation[/color], and the rest that weren't mentioned can be found below (alongside BOOM wires). With each wire, you can do 3 actions. You can:
-  - [color=yellow]Pulse the wire[/color] with a multitool, this can help you safely identify most wires.
-  - [color=red]Cut the wire[/color] with a wirecutter, this can trigger various effects, be cautious of cutting without reason!
-  - [color=green]Mend the wire[/color] with a wirecutter, this can restore some functionality of the bomb if it isn't disposable.
+  ## Провода
+  Для доступа к проводам откройте панель [color=yellow]отвёрткой[/color]. В обычной бомбе Синдиката около [color=yellow]10 проводов[/color]. Из них 3 — пустышки, а [color=red]3 вызывают взрыв[/color]. Ниже описаны провода подрыва и остальные провода. С каждым можно выполнить три действия.
+  - [color=yellow]Прозвонить провод[/color] мультитулом. Это поможет безопасно определить назначение большинства проводов.
+  - [color=red]Перерезать провод[/color] кусачками. Последствия зависят от провода, так что не режьте наугад!
+  - [color=green]Восстановить провод[/color] кусачками. Если провод многоразовый, это может вернуть бомбе часть функций.
 
-  Onward for the types of wires.
+  Разберём, как реагирует каждый провод.
 
-  ## Wire Types
-  [color=#a4885c]Activation Wire (LIVE)[/color]
-  - [color=yellow]Pulse the wire[/color]: Pulsing the wire will make the wire chirp and delay the bomb by 30 seconds.
-  - [color=red]Cut the wire[/color]: Cutting the wire will defuse the bomb if active, otherwise, will begin the timer.
-  - [color=green]Mend the wire[/color]: Nothing.
+  ## Типы проводов
+  [color=#a4885c]Провод «Активация» (АКТВ)[/color]
+  - [color=yellow]Импульс[/color] вызывает короткий сигнал и добавляет 30 секунд до взрыва.
+  - [color=red]Разрез[/color] обезвреживает взведённую бомбу. На невзведённой запускает отсчёт.
+  - [color=green]Восстановление[/color] ничего не меняет.
 
-  [color=#a4885c]Proceed Wire (PRCD)[/color]
-  - [color=yellow]Pulse the wire[/color]: Pulsing the wire will forward the time by 15 seconds.
-  - [color=red]Cut the wire[/color]: Cutting the wire will disable the timer display on examine.
-  - [color=green]Mend the wire[/color]: Nothing.
+  [color=#a4885c]Провод «Продолжение» (ПРДЛ)[/color]
+  - [color=yellow]Импульс[/color] сокращает время до взрыва на 15 секунд.
+  - [color=red]Разрез[/color] скрывает таймер при осмотре.
+  - [color=green]Восстановление[/color] ничего не меняет.
 
-  [color=#a4885c]Delay Wire (DLAY)[/color]
-  - [color=yellow]Pulse the wire[/color]: Pulsing the delay wire will delay the bomb by 30 seconds.
-  - [color=red]Cut the wire[/color]: Nothing.
-  - [color=green]Mend the wire[/color]: Nothing.
+  [color=#a4885c]Провод «Задержка» (ЗДРЖ)[/color]
+  - [color=yellow]Импульс[/color] добавляет 30 секунд до взрыва.
+  - [color=red]Разрез[/color] ничего не меняет.
+  - [color=green]Восстановление[/color] ничего не меняет.
 
-  [color=#a4885c]Boom Wire (BOOM)[/color]
-  - [color=yellow]Pulse the wire[/color]: [color=red]The bomb will explode if armed![/color]
-  - [color=red]Cut the wire[/color]: [color=red]The bomb will explode if armed![/color] Otherwise, will disable the bomb.
-  - [color=green]Mend the wire[/color]: Re-enables the bomb if disabled previously.
+  [color=#a4885c]Провод «Подрыв» (БУУМ)[/color]
+  - [color=yellow]Импульс[/color] [color=red]взорвёт взведённую бомбу![/color]
+  - [color=red]Разрез[/color] [color=red]взорвёт взведённую бомбу![/color] Если она ещё не взведена, то отключится.
+  - [color=green]Восстановление[/color] снова включает отключённую бомбу.
 
-  [color=#a4885c]Bolt Wire (BOLT)[/color]
-  - [color=yellow]Pulse the wire[/color]: Pulsing the wire will make the bolts spin.
-  - [color=red]Cut the wire[/color]: Cutting the wire will disable the bolts, throw it into space!
-  - [color=green]Mend the wire[/color]: Mending the wire will re-enable the bolts.
+  [color=#a4885c]Провод «Болты» (БОЛТ)[/color]
+  - [color=yellow]Импульс[/color] заставит болты вращаться.
+  - [color=red]Разрез[/color] отключит болты. Выбрасывайте бомбу в космос!
+  - [color=green]Восстановление[/color] снова включит болты.
 
-  [color=#a4885c]Dummy Wire[/color]
-  - Dummy wires don't do anything. You can pulse, cut, and mend them freely without affecting the bomb at all.
+  [color=#a4885c]Провод «Пустышка»[/color]
+  - Пустышки ни на что не влияют. По ним можно подавать импульс, их можно резать и восстанавливать без последствий.
 </Document>

@@ -13,6 +13,12 @@ public sealed partial class HandLabelerComponent : Component
     [DataField]
     public string AssignedLabel = string.Empty;
 
+    /// <summary>
+    /// Initial label for a mapped device without a custom label.
+    /// </summary>
+    [DataField]
+    public LocId? AssignedLabelId;
+
     [ViewVariables(VVAccess.ReadWrite)]
     [DataField]
     public int MaxLabelChars = 50;

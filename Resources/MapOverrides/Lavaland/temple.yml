@@ -1,0 +1,1 @@
+- {"uid": 366, "proto": "WaterCooler", "parent": "1", "pos": "0.5,-10.5", "before": {"MetaData.name": "blood cooler"}, "after": {"LocalizedMapEntity.name": "ws-maps-name-blood-cooler"}}

@@ -1,0 +1,10 @@
+foldable-fold-fail = Здесь не удаётся сложить предмет «{ $object }».
+foldable-unfold-fail = Вы не можете разложить { $object } здесь.
+foldable-deploy-fail = Здесь не удаётся развернуть предмет «{ $object }».
+fold-verb = Сложить
+unfold-verb = Разложить
+fold-flip-verb = Перевернуть
+fold-zip-verb = Застегнуть
+fold-unzip-verb = Расстегнуть
+fold-lower-visor-verb = Опустить забрало
+fold-raise-visor-verb = Поднять забрало

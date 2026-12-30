@@ -1,0 +1,4 @@
+- {"uid": 324, "proto": "FaxMachineSyndie", "parent": "1", "pos": "-9.5,10.5", "before": {"FaxMachine.name": "pirate fax"}, "after": {"FaxMachine.faxNameId": "ws-maps-fax-pirate-fax"}}
+- {"uid": 615, "proto": "ToolboxElectricalTurret", "parent": "1", "pos": "-1.4007742,4.714716", "before": {"MetaData.name": "turret box"}, "after": {"LocalizedMapEntity.name": "ws-maps-name-turret-box"}}
+- {"uid": 616, "proto": "ToolboxElectricalTurret", "parent": "1", "pos": "-1.6820242,4.308466", "before": {"MetaData.name": "turret box"}, "after": {"LocalizedMapEntity.name": "ws-maps-name-turret-box"}}
+- {"uid": 617, "proto": "VendingMachineCigs", "parent": "1", "pos": "-6.5,-5.5", "before": {"MetaData.name": "cigarette machine"}, "after": {"LocalizedMapEntity.name": "ws-maps-name-cigarette-machine"}}

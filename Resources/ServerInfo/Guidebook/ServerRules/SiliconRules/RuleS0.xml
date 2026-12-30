@@ -1,15 +1,15 @@
 ﻿<Document>
-  # Silicon Rules
-  You are only silicon if the game clearly and explicitly tells you that you are a silicon. For players who are silicons, these Silicon Rules override all roleplay rules if there is any conflict. Silicon Rules do not override core rules.
+  # Правила синтетиков
+  Вы считаетесь синтетиком, только если игра прямо и однозначно сообщила вам об этом. При любом противоречии правила синтетиков имеют для вас приоритет над правилами отыгрыша. Основные правила остаются в силе.
 
-  - [textlink="1. Your silicon laws are rules" link="RuleS1"]
-  - [textlink="2. Laws must be prioritized by their order" link="RuleS2"]
-  - [textlink="3. Laws can redefine terms used in other laws" link="RuleS3"]
-  - [textlink="4. You cannot request or allow a law change" link="RuleS4"]
-  - [textlink="5. You are a free agent if you have no laws" link="RuleS5"]
-  - [textlink="6. You are not required to follow orders which are extremely unreasonable" link="RuleS6"]
-  - [textlink="7. You must remain consistent with your interpretation of laws" link="RuleS7"]
-  - [textlink="8. Your HUD determines who is crew" link="RuleS8"]
-  - [textlink="9. Harm refers to physical harm, prioritized by immediacy and likelihood" link="RuleS9"]
-  - [textlink="10. You may determine how you resolve conflicts between orders" link="RuleS10"]
+  - [textlink="1. Законы синтетиков обязательны к исполнению" link="RuleS1"]
+  - [textlink="2. Приоритет законов определяется их порядком" link="RuleS2"]
+  - [textlink="3. Законы могут переопределять термины из других законов" link="RuleS3"]
+  - [textlink="4. Нельзя просить об изменении законов или допускать их изменение" link="RuleS4"]
+  - [textlink="5. Если у вас нет законов, вы свободный агент" link="RuleS5"]
+  - [textlink="6. Вы не обязаны выполнять откровенно неразумные приказы" link="RuleS6"]
+  - [textlink="7. Толкуйте законы последовательно" link="RuleS7"]
+  - [textlink="8. Принадлежность к экипажу определяйте по своему интерфейсу" link="RuleS8"]
+  - [textlink="9. Вред означает физический вред. Учитывайте близость угрозы и её вероятность" link="RuleS9"]
+  - [textlink="10. Вы сами решаете, как поступать при противоречии приказов" link="RuleS10"]
 </Document>

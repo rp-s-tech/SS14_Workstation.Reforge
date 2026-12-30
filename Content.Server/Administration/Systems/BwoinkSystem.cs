@@ -76,9 +76,6 @@ namespace Content.Server.Administration.Systems
         // Should be shorter than DescriptionMax
         private const ushort MessageLengthCap = 3000;
 
-        // Text to be used to cut off messages that are too long. Should be shorter than MessageLengthCap
-        private const string TooLongText = "... **(too long)**";
-
         private int _maxAdditionalChars;
         private readonly Dictionary<NetUserId, DateTime> _activeConversations = new();
 
@@ -423,12 +420,12 @@ namespace Content.Server.Administration.Systems
                     if (tooLong && existingEmbed?.Id != null)
                     {
                         linkToPrevious =
-                            $"**[Go to previous embed of this round](https://discord.com/channels/{guildId}/{channelId}/{existingEmbed.Id})**\n";
+                            $"**[{Loc.GetString("ws-administration-ahelp-previous")}](https://discord.com/channels/{guildId}/{channelId}/{existingEmbed.Id})**\n";
                     }
                     else if (_oldMessageIds.TryGetValue(userId, out var id) && !string.IsNullOrEmpty(id))
                     {
                         linkToPrevious =
-                            $"**[Go to last round's conversation with this player](https://discord.com/channels/{guildId}/{channelId}/{id})**\n";
+                            $"**[{Loc.GetString("ws-administration-ahelp-last-round")}](https://discord.com/channels/{guildId}/{channelId}/{id})**\n";
                     }
                 }
 
@@ -450,9 +447,9 @@ namespace Content.Server.Administration.Systems
             {
                 existingEmbed.Description += _gameTicker.RunLevel switch
                 {
-                    GameRunLevel.PreRoundLobby => "\n\n:arrow_forward: _**Pre-round lobby started**_\n",
-                    GameRunLevel.InRound => "\n\n:arrow_forward: _**Round started**_\n",
-                    GameRunLevel.PostRound => "\n\n:stop_button: _**Post-round started**_\n",
+                    GameRunLevel.PreRoundLobby => $"\n\n:arrow_forward: _**{Loc.GetString("ws-administration-ahelp-lobby-started")}**_\n",
+                    GameRunLevel.InRound => $"\n\n:arrow_forward: _**{Loc.GetString("ws-administration-ahelp-round-started")}**_\n",
+                    GameRunLevel.PostRound => $"\n\n:stop_button: _**{Loc.GetString("ws-administration-ahelp-post-round-started")}**_\n",
                     _ => throw new ArgumentOutOfRangeException(nameof(_gameTicker.RunLevel),
                         $"{_gameTicker.RunLevel} was not matched."),
                 };
@@ -472,7 +469,10 @@ namespace Content.Server.Administration.Systems
 
                 // In case someone thinks they're funny
                 if (message.Message.Length > MessageLengthCap)
-                    text = message.Message[..(MessageLengthCap - TooLongText.Length)] + TooLongText;
+                {
+                    var tooLongText = Loc.GetString("ws-administration-ahelp-too-long");
+                    text = message.Message[..(MessageLengthCap - tooLongText.Length)] + tooLongText;
+                }
                 else
                     text = message.Message;
 
@@ -538,13 +538,13 @@ namespace Content.Server.Administration.Systems
                 {
                     var message = new StringBuilder();
                     message.AppendLine($"<@&{roleMention}>");
-                    message.AppendLine("Unanswered SOS");
+                    message.AppendLine(Loc.GetString("ws-administration-ahelp-unanswered"));
 
                     // Need webhook data to get the correct link for that channel rather than on-call data.
                     if (_webhookData is { GuildId: { } guildId, ChannelId: { } channelId })
                     {
                         message.AppendLine(
-                            $"**[Go to ahelp](https://discord.com/channels/{guildId}/{channelId}/{existingEmbed.Id})**");
+                            $"**[{Loc.GetString("ws-administration-ahelp-open")}](https://discord.com/channels/{guildId}/{channelId}/{existingEmbed.Id})**");
                     }
 
                     payload = GeneratePayload(message.ToString(), existingEmbed.Username, existingEmbed.CharacterName);
@@ -582,10 +582,10 @@ namespace Content.Server.Administration.Systems
             var round = _gameTicker.RunLevel switch
             {
                 GameRunLevel.PreRoundLobby => _gameTicker.RoundId == 0
-                    ? "pre-round lobby after server restart" // first round after server restart has ID == 0
-                    : $"pre-round lobby for round {_gameTicker.RoundId}",
-                GameRunLevel.InRound => $"round {_gameTicker.RoundId}",
-                GameRunLevel.PostRound => $"post-round {_gameTicker.RoundId}",
+                    ? Loc.GetString("ws-administration-ahelp-after-restart") // first round after server restart has ID == 0
+                    : Loc.GetString("ws-administration-ahelp-lobby", ("round", _gameTicker.RoundId.ToString())),
+                GameRunLevel.InRound => Loc.GetString("ws-administration-ahelp-round", ("round", _gameTicker.RoundId.ToString())),
+                GameRunLevel.PostRound => Loc.GetString("ws-administration-ahelp-post-round", ("round", _gameTicker.RoundId.ToString())),
                 _ => throw new ArgumentOutOfRangeException(nameof(_gameTicker.RunLevel),
                     $"{_gameTicker.RunLevel} was not matched."),
             };

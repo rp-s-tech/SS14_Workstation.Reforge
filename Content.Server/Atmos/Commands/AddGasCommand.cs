@@ -14,8 +14,8 @@ namespace Content.Server.Atmos.Commands
         [Dependency] private IEntityManager _entManager = default!;
 
         public string Command => "addgas";
-        public string Description => "Adds gas at a certain position.";
-        public string Help => "addgas <X> <Y> <GridEid> <Gas> <moles>";
+        public string Description => Loc.GetString("ws-cmd-addgas-desc");
+        public string Help => Loc.GetString("ws-cmd-addgas-help");
 
         public void Execute(IConsoleShell shell, string argStr, string[] args)
         {
@@ -34,7 +34,7 @@ namespace Content.Server.Atmos.Commands
 
             if (!_entManager.HasComponent<MapGridComponent>(euid))
             {
-                shell.WriteError($"Euid '{euid}' does not exist or is not a grid.");
+                shell.WriteError(Loc.GetString("ws-cmd-atmos-not-grid", ("uid", euid.Value.ToString())));
                 return;
             }
 
@@ -44,7 +44,7 @@ namespace Content.Server.Atmos.Commands
 
             if (tile == null)
             {
-                shell.WriteLine("Invalid coordinates or tile.");
+                shell.WriteLine(Loc.GetString("ws-cmd-atmos-invalid-tile"));
                 return;
             }
 

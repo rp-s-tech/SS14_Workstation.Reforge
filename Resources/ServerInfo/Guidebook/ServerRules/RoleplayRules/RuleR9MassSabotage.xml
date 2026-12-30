@@ -1,37 +1,37 @@
 <Document>
-  # Roleplay Rule 9 - As an antagonist, do not cause excessive death, damage, or destruction beyond your objectives
+  # Правило отыгрыша 9 — Антагонисты, избегайте лишних жертв, ущерба и разрушений за пределами своих целей
 
-  This rule is not intended to disallow reasonable steps taken to complete your objectives. As an antagonist, you can always kill in bona fide self defense. You can kill if the action of killing could potentially advance your objectives. Taking steps to permanently round remove many people who are not a threat to you is almost always excessive.
+  Это правило допускает разумные действия для достижения ваших целей. Антагонист всегда может убить, если действительно защищается. Убийство разрешено и тогда, когда оно способно приблизить вас к выполнению цели. Попытка до конца раунда вывести из игры множество людей, которые вам не угрожают, почти всегда считается чрезмерной мерой.
 
-  Unless told otherwise, antags should avoid causing disruption to the station or other players that could potentially cause entire departments to stop functioning, either permanently or for a significant portion of the round. Major disruptive actions are acceptable to get evac called if the objectives require that the antagonist escapes to Centcomm, this does not include singuloose/tesloose. Antagonists should also avoid round-removing a large number of players unnecessarily.
+  Если не указано иное, антагонистам следует избегать действий против станции или других игроков, способных вывести из строя целые отделы до конца раунда или на значительную его часть. Если цель требует добраться до Центрального командования, разрешено устроить серьёзные беспорядки ради вызова эвакуации. Это разрешение не распространяется на выпуск сингулярности или Теслы. Не следует без необходимости лишать множество игроков возможности продолжать раунд.
 
-  As an antagonist, killing a few objective unrelated persons in a round is not on its own a violation of this rule. Pursuing a gimmick unrelated to the objectives entirely is also permissible as long as this gimmick does not cause nonantagonists to self antag.
+  Само по себе убийство за раунд нескольких человек, не связанных с вашими целями, не нарушает это правило. Можно также отыгрывать собственную задумку, совсем не связанную с целями, если это не подталкивает других игроков к самовольному отыгрышу антагониста.
 
-  ## MRP Amendment
+  ## Дополнение для МРП
 
-  As an antagonist, do not make the Emergency Shuttle uninhabitable or otherwise cause excessive death, damage, or destruction to the Emergency Shuttle.
+  Антагонистам запрещено делать эвакуационный шаттл непригодным для жизни, устраивать там массовую гибель людей, причинять чрезмерный ущерб или разрушать шаттл сверх необходимого.
 
-  ## Exemptions
- The Syndicate Agent “die a glorious death” objective allows antagonists to ignore this rule entirely. Nuclear Operatives and Wizards are also exempt from this rule as of the time of writing.
+  ## Исключения
+ Цель агента Синдиката «Умереть славной смертью» позволяет полностью игнорировать это правило. На момент написания правила ядерные оперативники и волшебники тоже освобождены от него.
 
-  ## Examples
-  Acceptable:
-  - Permanently round removing people who you have the objective to kill.
-  - Causing massive station damage and chaos as an antagonist with the "die a glorious death" objective.
-  - Killing anyone you see while playing as nuclear operative(s).
-  - Permanently round removing a single person so that you can impersonate them to make it easier for you to complete a steal objective.
-  - Sabotaging station power 10 minutes into the round to try to get the shuttle called because you’ve completed all of your other objectives and have one to escape on the shuttle alive. (Destroying the Particle Accelerator, TEG and all backup generation in Engineering but not loosing a singularity/tesla.)
-  - Sabotaging a department’s power 10 minutes into the round to make a steal objective easier to accomplish. (Such as cutting the departments MV power, or removing/destroying the substation.)
-  - Permanently round removing many people who have demonstrated a persistence and a capability to either kill you or interfere with the completion of your objectives.
-  - Killing an unrelated person in order to steal items held by said person, such as killing an engineer for their hardsuit and tools.
-  - As a traitor, buying a singularity attractor to guide the singularity to a kill target when it is already loosed.
-  - Bombing an entire department provided it is an attempt to kill a designated target within said department.
+  ## Примеры
+  Допустимо
+  - До конца раунда вывести из игры тех, кого вам поручено убить.
+  - Устроить масштабные разрушения и хаос на станции, получив цель «Умереть славной смертью».
+  - Играя за ядерного оперативника, убивать всех, кого видите.
+  - До конца раунда вывести из игры одного человека, чтобы выдать себя за него и облегчить выполнение цели на кражу.
+  - Через 10 минут после начала раунда вывести из строя энергоснабжение станции ради вызова шаттла, если все ваши цели, кроме побега живым на шаттле, уже выполнены. Например, уничтожить ускоритель частиц, ТЭГ и все резервные генераторы в инженерном отделе, не выпуская сингулярность или Теслу.
+  - Через 10 минут после начала раунда обесточить один отдел, чтобы облегчить выполнение цели на кражу. Например, перерезать ведущий в отдел кабель среднего напряжения (СВ), либо демонтировать или уничтожить подстанцию.
+  - До конца раунда вывести из игры множество людей, проявивших настойчивость и способность убить вас или помешать выполнению ваших целей.
+  - Убить постороннего человека ради его вещей, например инженера ради скафандра и инструментов.
+  - Играя за предателя, купить маяк сингулярности, чтобы направить уже вырвавшуюся сингулярность на цель, которую нужно убить.
+  - Взорвать целый отдел, если вы пытаетесь убить находящуюся в нём назначенную цель.
 
-  Prohibited:
-  - As a traitor with 3 kill objectives, taking steps to permanently round remove many non-objective people who are no longer an immediate threat to you, even if it is done to prevent yourself from being discovered.
-  - Setting up an electrified grille in maintenance and using it to kill anyone who walks into it with the hope that one of your objectives will be one of them.
-  - Sabotaging power station-wide 10 minutes into the round to make a steal objective easier to accomplish. (Such as destroying the TEG, Particle Accelerator and all backup generators in Engineering.)
-  - Loosing the tesla or singularity in the hope that it kills your objectives.
-  - Seeking out and gibbing/round removing an entire department and random people for no actual reason. This includes the security department.
-  - Loosing the tesla or singularity in order to get evac called, even if objectives are already completed.
+  Запрещено
+  - Играя за предателя с 3 целями на убийство, пытаться до конца раунда вывести из игры множество людей, которые не входят в число целей и уже не представляют непосредственной угрозы, даже ради сохранения тайны.
+  - Установить в технических тоннелях решётку под напряжением и убивать всех, кто на неё наткнётся, в надежде, что среди них окажется одна из ваших целей.
+  - Через 10 минут после начала раунда обесточить всю станцию ради облегчения кражи, например уничтожить ТЭГ, ускоритель частиц и все резервные генераторы в инженерном отделе.
+  - Выпустить Теслу или сингулярность в надежде, что она убьёт ваши цели.
+  - Без веской причины разыскивать сотрудников целого отдела и случайных людей, разрывать их на части или иным способом выводить из игры до конца раунда. Это касается и отдела службы безопасности.
+  - Выпустить Теслу или сингулярность ради вызова эвакуации, даже если цели уже выполнены.
 </Document>

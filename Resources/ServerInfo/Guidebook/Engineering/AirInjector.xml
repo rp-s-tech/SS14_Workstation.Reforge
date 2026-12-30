@@ -1,14 +1,14 @@
 ﻿<Document>
-  #Air Injector
-  The air injector is a special vent that forces gasses into the atmosphere it's exposed to.
+  # Инжектор
+  Инжектор — специальное вентиляционное устройство, которое нагнетает газ в окружающее пространство.
   <Box>
     <GuideEntityEmbed Entity="GasOutletInjector"/>
   </Box>
-  It is primarily used to force gasses into high-pressure rooms like the station's [textlink="gas storage rooms" link="GasMiningAndStorage"] or a burn chamber.
+  В основном инжекторы подают газ в помещения с высоким давлением, например в [textlink="газовые хранилища" link="GasMiningAndStorage"] и камеры сгорания.
 
-  The air injector does not require [textlink="power" link="Power"] to function.
+  Инжектор не требует [textlink="питания" link="Power"] для работы.
 
-  The air injector will inject gasses into the atmosphere it's exposed to until the atmosphere reaches [color=orange][protodata="GasOutletInjector" comp="GasOutletInjector" member="MaxPressure"/] kPa[/color].
+  Подача газа продолжается, пока давление в помещении не достигнет [color=orange][protodata="GasOutletInjector" comp="GasOutletInjector" member="MaxPressure"/] кПа[/color].
 
-  The air injector's speed is proportional to the amount of gas in the injector.
+  Чем больше газа в инжекторе, тем выше скорость впрыска. Эти величины прямо пропорциональны.
 </Document>

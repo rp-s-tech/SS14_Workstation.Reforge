@@ -11,8 +11,8 @@ namespace Content.Server.Damage.Commands
         [Dependency] private IEntityManager _entManager = default!;
 
         public string Command => "godmode";
-        public string Description => "Makes your entity or another invulnerable to almost anything. May have irreversible changes.";
-        public string Help => $"Usage: {Command} / {Command} <entityUid>";
+        public string Description => Loc.GetString("ws-cmd-godmode-desc");
+        public string Help => Loc.GetString("ws-cmd-godmode-help", ("command", Command));
 
         public void Execute(IConsoleShell shell, string argStr, string[] args)
         {
@@ -24,13 +24,13 @@ namespace Content.Server.Damage.Commands
                 case 0:
                     if (player == null)
                     {
-                        shell.WriteLine("An entity needs to be specified when the command isn't used by a player.");
+                        shell.WriteLine(Loc.GetString("ws-cmd-godmode-no-player"));
                         return;
                     }
 
                     if (player.AttachedEntity == null)
                     {
-                        shell.WriteLine("An entity needs to be specified when you aren't attached to an entity.");
+                        shell.WriteLine(Loc.GetString("ws-cmd-godmode-no-entity"));
                         return;
                     }
 
@@ -39,13 +39,13 @@ namespace Content.Server.Damage.Commands
                 case 1:
                     if (!NetEntity.TryParse(args[0], out var idNet) || !_entManager.TryGetEntity(idNet, out var id))
                     {
-                        shell.WriteLine($"{args[0]} isn't a valid entity id.");
+                        shell.WriteLine(Loc.GetString("ws-cmd-godmode-invalid-id", ("id", args[0])));
                         return;
                     }
 
                     if (!_entManager.EntityExists(id))
                     {
-                        shell.WriteLine($"No entity found with id {id}.");
+                        shell.WriteLine(Loc.GetString("ws-cmd-godmode-not-found", ("id", id.Value.ToString())));
                         return;
                     }
 
@@ -62,8 +62,8 @@ namespace Content.Server.Damage.Commands
             var name = _entManager.GetComponent<MetaDataComponent>(entity).EntityName;
 
             shell.WriteLine(enabled
-                ? $"Enabled godmode for entity {name} with id {entity}"
-                : $"Disabled godmode for entity {name} with id {entity}");
+                ? Loc.GetString("ws-cmd-godmode-enabled", ("name", name), ("id", entity.ToString()))
+                : Loc.GetString("ws-cmd-godmode-disabled", ("name", name), ("id", entity.ToString())));
         }
     }
 }

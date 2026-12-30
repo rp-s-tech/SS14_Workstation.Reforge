@@ -1,0 +1,2 @@
+- {"uid": 157, "proto": "SignSpace", "parent": "1", "pos": "11.5,1.5", "before": {"MetaData.desc": "Would it even be Space Station without dra-... hmm..."}, "after": {"LocalizedMapEntity.desc": "ws-maps-desc-signspace-would-it-even-be-space-station"}}
+- {"uid": 305, "proto": "SurveillanceCameraSupply", "parent": "1", "pos": "5.5,6.5", "replaceProto": "SurveillanceCameraBagelTheater"}

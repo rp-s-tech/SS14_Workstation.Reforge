@@ -1,18 +1,18 @@
 <Document>
-  # Shuttle-craft
+  # Шаттлостроение
 
-  Shuttle construction is straightforward, albeit rather expensive and hard to pull off within an hour.
+  Строительство шаттла — занятие несложное, хотя и довольно затратное. За час управиться трудно.
 
-  It's a good activity if you have a significant amount of spare time on your hands and want a bit of a challenge.
+  Оно отлично подойдёт тем, у кого много свободного времени и кто хочет испытать свои силы.
 
-  ## Getting started
-  <Box>Required parts:</Box>
+  ## С чего начать
+  <Box>Без чего никак</Box>
   <Box>
   <GuideEntityEmbed Entity="Thruster"/>
   <GuideEntityEmbed Entity="Gyroscope"/>
   <GuideEntityEmbed Entity="ComputerShuttle"/>
   <GuideEntityEmbed Entity="SubstationBasic"/>
-  <GuideEntityEmbed Entity="PortableGeneratorPacman" Caption="P.A.C.M.A.N." />
+  <GuideEntityEmbed Entity="PortableGeneratorPacman" Caption="П.А.К.М.А.Н." />
   </Box>
   <Box>
   <GuideEntityEmbed Entity="CableHVStack"/>
@@ -21,10 +21,10 @@
   <GuideEntityEmbed Entity="APCBasic"/>
   </Box>
 
-  <Box>Optional parts:</Box>
+  <Box>По желанию</Box>
   <Box>
   <GuideEntityEmbed Entity="AirCanister"/>
-  <GuideEntityEmbed Entity="LightTube" Caption="lighting"/>
+  <GuideEntityEmbed Entity="LightTube" Caption="освещение"/>
   <GuideEntityEmbed Entity="AirlockGlassShuttle"/>
   <GuideEntityEmbed Entity="SMESBasic"/>
   </Box>
@@ -33,8 +33,8 @@
   <GuideEntityEmbed Entity="NuclearBomb"/>
   </Box>
 
-  ## Foundation
-  For this step you'll need steel sheets, metal rods, and floor tiles (optional).
+  ## Постройка платформы
+  Вам понадобятся стальные листы и металлические стержни. По желанию возьмите ещё и напольную плитку.
 
   <Box>
     <GuideEntityEmbed Entity="SheetSteel" Caption=""/>
@@ -46,32 +46,32 @@
     <GuideEntityEmbed Entity="FloorTileItemWhite" Caption=""/>
   </Box>
 
-  Head out into space with steel sheets and metal rods in hand and click on the edge of the station to place lattice.
+  Возьмите стальные листы, металлические стержни и выдвигайтесь в космос. Со стержнями в руке щёлкните по краю станции, чтобы разместить решётку.
 
-  Place a line of lattice about 3-4 tiles away from the station, then start building a platform with lattice.
+  Проложите от станции ряд решёток длиной в 3–4 клетки. На конце ряда начните строить платформу из решёток.
 
-  Keep doing this until you have a platform that is at least 3x3 in size, which is connected to the station via a single lattice line.
+  Соберите платформу размером не менее 3×3 клеток. Со станцией её должен соединять только один ряд решёток.
 
-  Once you're finished constructing the base of your shuttle, you can use wirecutters to snip the connecting lattice that joins your new ship and the station.
+  Когда основание шаттла будет готово, кусачками разрежьте ряд решёток, соединяющий платформу со станцией.
 
-  This platform is considered a different grid from the station and thus will not have any gravity or be held in place by a station anchor — it can move around freely.
+  Теперь платформа считается отдельной конструкцией. На ней нет гравитации, и якорь станции её больше не удерживает. Она может свободно перемещаться.
 
-  You can expand your lattice platform further by clicking just off the edge with some rods in hand.
+  Расширяйте платформу, щёлкая со стержнями в руке по свободным клеткам у края уже установленной решётки.
 
-  ## Docking Ports
-  Shuttle airlocks serve as docking ports, where ships can dock to stations safely.
+  ## Стыковочные шлюзы
+  Шлюзы шаттла служат стыковочными портами, через которые корабли могут безопасно пристыковаться к станции.
 
-  The orientation of docking ports is important, as it determines on which face the shuttle will dock.
+  От ориентации порта зависит, какой стороной шаттл пристыкуется к станции.
 
-  The little numb on the bottom of the docking port determines the direction of the docking port.
+  Небольшой выступ в нижней части стыковочного порта определяет направление его стыковки.
 
   <Box>
     <GuideEntityEmbed Entity="AirlockShuttle"/>
     <GuideEntityEmbed Entity="AirlockGlassShuttle"/>
   </Box>
 
-  ## Directional Control
-  From there, once you have the shape you want, bring out and install thrusters at the edges.
+  ## Управление движением
+  Как только вы разместите решётки в нужной форме, принесите ракетные двигатели и установите их по краям.
 
   <Box>
     <GuideEntityEmbed Entity="Thruster" Caption="" Rotation="0"/>
@@ -80,41 +80,41 @@
     <GuideEntityEmbed Entity="Thruster" Caption="" Rotation="270"/>
   </Box>
 
-  It's a good idea to install four thrusters, one on each side of the platform, to ensure you can move in any direction.
+  Установите четыре ракетных двигателя, по одному с каждой стороны платформы, чтобы двигаться в любом направлении.
 
-  They must be pointing outward into space to function and will not fire if there's a tile in the way of the nozzle.
-  You can rotate thrusters—even anchored ones—using either [color=yellow][bold][keybind="RotateObjectClockwise"][/bold][/color] or [color=yellow][bold][keybind="RotateObjectCounterclockwise"][/bold][/color] to rotate clockwise or counterclockwise.
+  Для работы двигатели должны быть направлены в открытый космос. Если перед соплом есть плитка, двигатель не сработает.
+  Даже закреплённые двигатели можно поворачивать. Нажмите [color=yellow][bold][keybind="RotateObjectClockwise"][/bold][/color] для поворота по часовой стрелке или [color=yellow][bold][keybind="RotateObjectCounterclockwise"][/bold][/color] для поворота против часовой стрелки.
 
-  Thrusters can be disabled or enabled using [color=yellow][bold][keybind="Use"][/bold][/color] with an empty hand or [color=yellow][bold][keybind="ActivateItemInWorld"][/bold][/color].
+  Чтобы включить или выключить двигатель, нажмите [color=yellow][bold][keybind="Use"][/bold][/color] с пустой рукой или [color=yellow][bold][keybind="ActivateItemInWorld"][/bold][/color].
 
-  ## Rotational Control
-  Now that you have directional control, you'll need to install a gyroscope to control your rotation.
+  ## Управление вращением
+  Установите гироскоп, чтобы управлять вращением шаттла.
 
   <Box>
     <GuideEntityEmbed Entity="Gyroscope"/>
   </Box>
-  The placement of the gyroscope is not as important as the thrusters, but it should be somewhere convenient for you to access and power.
+  В отличие от двигателей, гироскоп можно установить почти где угодно. Главное, чтобы вы могли свободно подойти к нему и подвести питание.
 
-  Note for large mass objects, you may need more than one gyroscope to rotate effectively.
+  Тяжёлому шаттлу для поворота может понадобиться несколько гироскопов.
 
-  ## Power
-  Now that you have all the systems in place, you'll need to power them.
+  ## Электропитание
+  Теперь подведите питание ко всем системам.
 
-  For small shuttles, a J.R.P.A.C.M.A.N.-type portable generator is a good choice. It provides straight LV power, so you don't have to worry about transformers.
-  Fuel for the generator is also commonly found in maintenance tunnels.
+  Для небольшого шаттла хорошо подходит портативный генератор М.И.Н.И.П.А.К.М.А.Н. Он сразу выдаёт низкое напряжение (НВ), поэтому трансформаторы не понадобятся.
+  Топливо для генератора часто можно найти в технических тоннелях.
 
   <Box HorizontalAlignment="Stretch">
     <Box>
-      <GuideEntityEmbed Entity="PortableGeneratorJrPacman" Caption="J.R.P.A.C.M.A.N."/>
+      <GuideEntityEmbed Entity="PortableGeneratorJrPacman" Caption="М.И.Н.И.П.А.К.М.А.Н."/>
     </Box>
     <Box>
       <GuideEntityEmbed Entity="WeldingFuelTankFull"/>
     </Box>
   </Box>
 
-  Some stations, however, provide much better generators and compact solutions like the Shuttle APU or the static generator.
-  These output HV and will have to be stepped down to MV and LV.
-  Luckily, these stations also usually provide wallmount substation boards for this purpose.
+  На некоторых станциях можно найти и более мощные компактные решения, такие как ВСУ шаттла или стационарный генератор.
+  Они выдают высокое напряжение (ВВ). Его нужно понизить до среднего (СВ) и низкого (НВ).
+  Для этого на таких станциях обычно есть платы настенных подстанций.
 
   <Box HorizontalAlignment="Stretch">
     <Box>
@@ -128,9 +128,9 @@
     </Box>
   </Box>
 
-  ## Piloting
-  Finally, install the shuttle computer wherever it is convenient and ensure all your thrusters and gyroscopes are receiving power (remember to wire the MV and LV networks!).
-  If they are, congratulations! You should have a functional shuttle!
+  ## Пилотирование
+  Наконец, установите консоль управления шаттлом в удобном месте и убедитесь, что все двигатели и гироскопы получают питание. Не забудьте подключить сети среднего и низкого напряжения!
+  Если всё так, поздравляем! У вас получился работоспособный шаттл.
 
-  Making it livable and good-looking is left as an exercise to the reader.
+  Сделать его пригодным для жизни и красивым предлагаем вам в качестве упражнения.
 </Document>

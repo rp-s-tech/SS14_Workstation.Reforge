@@ -11,9 +11,9 @@ public sealed partial class OwoifyCommand : IConsoleCommand
 
     public string Command => "owoify";
 
-    public string Description => "For when you need everything to be cat. Uses OwOAccent's formatting on the name and description of an entity.";
+    public string Description => Loc.GetString("ws-cmd-owoify-desc");
 
-    public string Help => "owoify <id>";
+    public string Help => Loc.GetString("ws-cmd-owoify-help", ("command", Command));
 
     public void Execute(IConsoleShell shell, string argStr, string[] args)
     {

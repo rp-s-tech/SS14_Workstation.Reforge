@@ -19,8 +19,8 @@ public sealed partial class TileWallsCommand : IConsoleCommand
 
     // ReSharper disable once StringLiteralTypo
     public string Command => "tilewalls";
-    public string Description => "Puts an underplating tile below every wall on a grid.";
-    public string Help => $"Usage: {Command} <gridId> | {Command}";
+    public string Description => Loc.GetString("ws-cmd-tilewalls-desc");
+    public string Help => Loc.GetString("ws-cmd-grid-help", ("command", Command));
 
     public static readonly ProtoId<ContentTileDefinition> TilePrototypeId = "Plating";
     public static readonly ProtoId<TagPrototype> DiagonalTag = "Diagonal";
@@ -35,7 +35,7 @@ public sealed partial class TileWallsCommand : IConsoleCommand
             case 0:
                 if (player?.AttachedEntity is not { Valid: true } playerEntity)
                 {
-                    shell.WriteError("Only a player can run this command.");
+                    shell.WriteError(Loc.GetString("ws-cmd-grid-player-only"));
                     return;
                 }
 
@@ -44,7 +44,7 @@ public sealed partial class TileWallsCommand : IConsoleCommand
             case 1:
                 if (!NetEntity.TryParse(args[0], out var idNet) || !_entManager.TryGetEntity(idNet, out var id))
                 {
-                    shell.WriteError($"{args[0]} is not a valid entity.");
+                    shell.WriteError(Loc.GetString("ws-cmd-grid-invalid-entity", ("id", args[0])));
                     return;
                 }
 
@@ -57,13 +57,15 @@ public sealed partial class TileWallsCommand : IConsoleCommand
 
         if (!_entManager.TryGetComponent(gridId, out MapGridComponent? grid))
         {
-            shell.WriteError($"No grid exists with id {gridId}");
+            shell.WriteError(gridId is { } gridUid
+                ? Loc.GetString("ws-cmd-grid-not-found", ("grid", gridUid.ToString()))
+                : Loc.GetString("ws-cmd-grid-missing"));
             return;
         }
 
         if (!_entManager.EntityExists(gridId))
         {
-            shell.WriteError($"Grid {gridId} doesn't have an associated grid entity.");
+            shell.WriteError(Loc.GetString("ws-cmd-grid-no-entity", ("grid", gridId.Value.ToString())));
             return;
         }
 
@@ -109,6 +111,6 @@ public sealed partial class TileWallsCommand : IConsoleCommand
             changed++;
         }
 
-        shell.WriteLine($"Changed {changed} tiles.");
+        shell.WriteLine(Loc.GetString("ws-cmd-tiles-result", ("count", changed)));
     }
 }

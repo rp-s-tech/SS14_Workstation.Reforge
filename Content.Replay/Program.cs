@@ -11,7 +11,6 @@ internal static class Program
             Sandboxing = true,
             ContentModulePrefix = "Content.",
             ContentBuildDirectory = "Content.Replay",
-            DefaultWindowTitle = "SS14 Replay",
             UserDataDirectoryName = "Space Station 14",
             ConfigFileName = "replay.toml"
         });

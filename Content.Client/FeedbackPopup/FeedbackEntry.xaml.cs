@@ -21,10 +21,14 @@ public sealed partial class FeedbackEntry : Control
 
         _prototype = proto.Index(popupProto);
 
-        // Title
-        TitleLabel.Text = _prototype.Title;
-        DescriptionLabel.Text = _prototype.Description;
-        TypeLabel.Text = _prototype.ResponseType;
+        // Server-specific feedback prototypes may still contain literal text.
+        var loc = IoCManager.Resolve<ILocalizationManager>();
+        string? Localize(string? value) =>
+            value != null && loc.TryGetString(value, out var text) ? text : value;
+
+        TitleLabel.Text = Localize(_prototype.Title);
+        DescriptionLabel.Text = Localize(_prototype.Description);
+        TypeLabel.Text = Localize(_prototype.ResponseType);
 
         LinkButton.Visible = !string.IsNullOrEmpty(_prototype.ResponseLink);
 

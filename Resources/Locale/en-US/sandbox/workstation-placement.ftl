@@ -1,0 +1,15 @@
+placement-mode-Default = Default
+placement-mode-AlignAtmosPipeLayers = Pipe layers
+placement-mode-AlignRCDConstruction = RCD construction
+placement-mode-AlignSimilar = Similar objects
+placement-mode-AlignTileAny = Any tile
+placement-mode-AlignTileDense = Solid tile
+placement-mode-AlignTileEmpty = Empty tile
+placement-mode-AlignTileNonDense = Non-solid tile
+placement-mode-AlignWall = Wall
+placement-mode-AlignWallProper = Wall alignment
+placement-mode-PlaceFree = Free
+placement-mode-PlaceNearby = Nearby
+placement-mode-SnapgridBorder = Grid edge
+placement-mode-SnapgridCenter = Grid center
+placement-mode-WallmountLight = Wall light

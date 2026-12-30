@@ -17,10 +17,6 @@ namespace Content.MapRenderer
 {
     internal sealed class Program
     {
-        private const string NoMapsChosenMessage = "No maps were chosen";
-        private static readonly Func<string, string> ChosenMapIdNotIntMessage = id => $"The chosen id is not a valid integer: {id}";
-        private static readonly Func<int, string> NoMapFoundWithIdMessage = id => $"No map found with chosen id: {id}";
-
         internal static async Task Main(string[] args)
         {
             if (!CommandLineArguments.TryParse(args, out var arguments))
@@ -31,7 +27,7 @@ namespace Content.MapRenderer
             PoolManager.Startup();
             if (arguments.Maps.Count == 0)
             {
-                Console.WriteLine("Didn't specify any maps to paint! Loading the map list...");
+                Console.WriteLine(RendererText.Get("loading"));
 
                 await using var pair = await PoolManager.GetServerClient(testContext: testContext);
                 var mapIds = pair.Server
@@ -43,14 +39,14 @@ namespace Content.MapRenderer
 
                 Array.Sort(mapIds);
 
-                Console.WriteLine("Map List");
+                Console.WriteLine(RendererText.Get("list"));
                 Console.WriteLine(string.Join('\n', mapIds.Select((id, i) => $"{i,3}: {id}")));
-                Console.WriteLine("Select one, multiple separated by commas or \"all\":");
+                Console.WriteLine(RendererText.Get("select"));
                 Console.Write("> ");
                 var input = Console.ReadLine();
                 if (input == null)
                 {
-                    Console.WriteLine(NoMapsChosenMessage);
+                    Console.WriteLine(RendererText.Get("none"));
                     return;
                 }
 
@@ -64,7 +60,7 @@ namespace Content.MapRenderer
                     var inputArray = input.Split(',');
                     if (inputArray.Length == 0)
                     {
-                        Console.WriteLine(NoMapsChosenMessage);
+                        Console.WriteLine(RendererText.Get("none"));
                         return;
                     }
 
@@ -72,7 +68,7 @@ namespace Content.MapRenderer
                     {
                         if (!int.TryParse(idString.Trim(), out var id))
                         {
-                            Console.WriteLine(ChosenMapIdNotIntMessage(idString));
+                            Console.WriteLine(RendererText.Get("integer", ("id", idString)));
                             return;
                         }
 
@@ -85,7 +81,7 @@ namespace Content.MapRenderer
                 {
                     if (id < 0 || id >= mapIds.Length)
                     {
-                        Console.WriteLine(NoMapFoundWithIdMessage(id));
+                        Console.WriteLine(RendererText.Get("not-found", ("id", id)));
                         return;
                     }
 
@@ -96,18 +92,18 @@ namespace Content.MapRenderer
 
                 if (selectedMapPrototypes.Count == 0)
                 {
-                    Console.WriteLine(NoMapsChosenMessage);
+                    Console.WriteLine(RendererText.Get("none"));
                     return;
                 }
 
-                Console.WriteLine($"Selected maps: {string.Join(", ", selectedMapPrototypes)}");
+                Console.WriteLine(RendererText.Get("selected", ("maps", string.Join(", ", selectedMapPrototypes))));
             }
 
             var maps = new List<RenderMap>();
 
             if (arguments.ArgumentsAreFileNames)
             {
-                Console.WriteLine("Retrieving maps by file names...");
+                Console.WriteLine(RendererText.Get("by-file"));
 
                 //
                 // Handle legacy command line processing:
@@ -143,7 +139,7 @@ namespace Content.MapRenderer
 
                 if (lookupPrototypeFiles.Count > 0)
                 {
-                    Console.Write($"Following map files did not exist on disk directly, searching through prototypes: {string.Join(", ", lookupPrototypeFiles)}");
+                    Console.Write(RendererText.Get("lookup", ("maps", string.Join(", ", lookupPrototypeFiles))));
 
                     await using var pair = await PoolManager.GetServerClient(testContext: testContext);
                     var mapPrototypes = pair.Server
@@ -158,12 +154,12 @@ namespace Content.MapRenderer
                             if (mapPrototype.MapPath.Filename == toFind)
                             {
                                 maps.Add(new RenderMapPrototype { Prototype = mapPrototype, });
-                                Console.WriteLine($"Found matching map prototype: {mapPrototype.MapName}");
+                                Console.WriteLine(RendererText.Get("found", ("name", mapPrototype.MapName)));
                                 goto found;
                             }
                         }
 
-                        await Console.Error.WriteLineAsync($"Found no map prototype for file '{toFind}'!");
+                        await Console.Error.WriteLineAsync(RendererText.Get("missing", ("file", toFind)));
 
                         found: ;
                     }
@@ -186,14 +182,14 @@ namespace Content.MapRenderer
             List<RenderMap> toRender,
             ExternalTestContext testContext)
         {
-            Console.WriteLine($"Creating images for {toRender.Count} maps");
+            Console.WriteLine(RendererText.Get("count", ("count", toRender.Count)));
 
             var parallaxOutput = arguments.OutputParallax ? new ParallaxOutput(arguments.OutputPath) : null;
 
             var mapNames = new List<string>();
             foreach (var map in toRender)
             {
-                Console.WriteLine($"Painting map {map}");
+                Console.WriteLine(RendererText.Get("painting", ("map", map)));
 
                 await using var painter = new MapPainter(map, testContext);
                 await painter.Initialize();
@@ -216,7 +212,7 @@ namespace Content.MapRenderer
 
                         var savePath = $"{directory}{Path.DirectorySeparatorChar}{mapShort}-{i}.{arguments.Format}";
 
-                        Console.WriteLine($"Writing grid of size {grid.Width}x{grid.Height} to {savePath}");
+                        Console.WriteLine(RendererText.Get("writing", ("width", grid.Width), ("height", grid.Height), ("path", savePath)));
 
                         switch (arguments.Format)
                         {
@@ -245,7 +241,7 @@ namespace Content.MapRenderer
                 }
                 catch (Exception ex)
                 {
-                    Console.WriteLine($"Painting map {map} failed due to an internal exception:");
+                    Console.WriteLine(RendererText.Get("failed", ("map", map)));
                     Console.WriteLine(ex);
                     continue;
                 }
@@ -262,14 +258,14 @@ namespace Content.MapRenderer
                 }
                 catch (Exception e)
                 {
-                    Console.WriteLine($"Exception while shutting down painter: {e}");
+                    Console.WriteLine(RendererText.Get("shutdown", ("error", e)));
                 }
             }
 
             var mapNamesString = $"[{string.Join(',', mapNames.Select(s => $"\"{s}\""))}]";
             Console.WriteLine($@"::set-output name=map_names::{mapNamesString}");
-            Console.WriteLine($"Processed {arguments.Maps.Count} maps.");
-            Console.WriteLine($"It's now safe to manually exit the process (automatic exit in a few moments...)");
+            Console.WriteLine(RendererText.Get("processed", ("count", arguments.Maps.Count)));
+            Console.WriteLine(RendererText.Get("exit"));
         }
     }
 }

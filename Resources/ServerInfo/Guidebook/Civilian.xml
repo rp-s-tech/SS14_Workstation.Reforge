@@ -1,31 +1,31 @@
 <Document>
-  # Civilian
+  # Гражданские
 
-  Members of the crew without formal jobs are grouped into this informal "department". Unlike other members of the crew, civilians have [color=cyan]no explicit responsibilities.[/color] This generally means they can spend their time on the station however they choose, provided they don't make life harder for everyone else.
+  В этот условный «отдел» входят члены экипажа без официальной должности. У гражданских [color=cyan]нет конкретных обязанностей.[/color] Распоряжайтесь своим временем как хотите, пока это не мешает окружающим.
 
-  ## Personnel
-  [color=#7f7f7f]Civilian[/color] crew is largely comprised of Passengers, though Visitors to the station are also considered civilians. While there's no "department head" for the Civilian department, civilians are typically expected to listen to directions from Command staff in general.
+  ## Персонал
+  [color=#7f7f7f]Гражданские[/color] — в основном пассажиры. К ним относятся и посетители станции. Своего главы у них нет, но от них ожидают выполнения распоряжений командования.
 
   <Box>
-    <GuideEntityEmbed Entity="ToyFigurinePassenger" Caption="Passenger"/>
+    <GuideEntityEmbed Entity="ToyFigurinePassenger" Caption="Пассажир"/>
   </Box>
 
-  ## Killing Time
+  ## Как скоротать время
 
-  Without any explicit responsibilities, some civilians can find themselves feeling bored and directionless. The following are some suggested ways to kill time.
+  Без чётко определённых обязанностей некоторые гражданские скучают и теряются. Вот несколько способов скоротать время.
 
-  [bullet/]Exploring the station's maintenance shafts
+  [bullet/]Исследуйте технические туннели станции.
 
-  [bullet/]Striking up conversations in the bar
+  [bullet/]Заведите разговор в баре.
 
-  [bullet/]Doing odd jobs for other departments
+  [bullet/]Возьмитесь за поручения других отделов.
 
-  [bullet/]Renovating public areas of the station
+  [bullet/]Займитесь перестройкой общественных зон станции.
 
-  [bullet/]Asking Cargo to buy toys for you
+  [bullet/]Отправьте в отдел снабжения заявку на покупку игрушек.
 
-  [bullet/]Watching whatever antics the Clown and/or Mime get up to
+  [bullet/]Понаблюдайте за выходками клоуна или мима.
 
-  If all else fails, you can always flag down a member of Command and ask for an actual job.
+  Если ничего не приглянулось, найдите кого-нибудь из командования и попросите настоящую работу.
 
 </Document>

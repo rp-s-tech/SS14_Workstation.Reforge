@@ -11,8 +11,8 @@ namespace Content.Server.Administration.Commands
         [Dependency] private IEntityManager _entities = default!;
 
         public string Command => "showghosts";
-        public string Description => "makes all of the currently present ghosts visible. Cannot be reversed.";
-        public string Help => "showghosts <visible>";
+        public string Description => Loc.GetString("ws-cmd-showghosts-desc");
+        public string Help => Loc.GetString("ws-cmd-showghosts-help", ("command", Command));
 
         public void Execute(IConsoleShell shell, string argStr, string[] args)
         {

@@ -1,60 +1,60 @@
 ﻿<Document>
-  # Inspecting Power
-  Engineers can inspect a power network to see useful statistics about it.
-  This can help engineers diagnose power issues and find root causes to problems.
+  # Проверка электропитания
+  Инженеры могут проверить показатели работы электросети.
+  По этим данным проще найти причину перебоев с питанием.
 
-  ## Power Monitoring Computer
-  The Power Monitoring Computer is a device that can be used to inspect all the power networks on the station.
+  ## Консоль контроля питания
+  Консоль контроля питания позволяет проверить все электросети станции.
 
   <Box>
     <GuideEntityEmbed Entity="ComputerPowerMonitoring"/>
   </Box>
 
-  The Power Monitoring Computer has two major sections, a station map and the power statistics.
+  У консоли два основных раздела — карта станции и статистика электропитания.
 
-  The station map shows:
-  - The station layout, with [color=green]low[/color], [color=yellow]medium[/color], and [color=orange]high[/color] [textlink="voltage networks" link="VoltageNetworks"] highlighted.
-  - [textlink="All APCs, SMES, and substations." link="VoltageNetworks"]
-  - All power [textlink="producers" link="Generators"] connected to the station (note that they don't have to be connected to a power network to be shown).
+  Карта содержит следующие сведения.
+  - План станции с выделенными линиями [color=green]низкого[/color], [color=yellow]среднего[/color] и [color=orange]высокого[/color] [textlink="напряжения" link="VoltageNetworks"].
+  - [textlink="Все ЛКП, СМЭС и подстанции" link="VoltageNetworks"].
+  - Все [textlink="генераторы" link="Generators"], установленные на станции. Они видны на карте даже без подключения к электросети.
 
-  The power statistics show:
-  - The total [textlink="generator" link="Generators"] output, which is what the generators are currently producing to match grid demand.
-  - The total [textlink="battery" link="PowerStorage"] usage, which is the amount of power being drawn from batteries. Grids completely powered by generators will show low battery usage.
-  - The total network loads, which is the amount of power being requested by the station.
+  В разделе статистики есть три основных показателя.
+  - «Общая выработка [textlink="генератора" link="Generators"]» — суммарная мощность, которую генераторы сейчас выдают для покрытия нагрузки сети.
+  - «Общее использование [textlink="батареи" link="PowerStorage"]» — мощность, которую сеть получает от батарей. Если генераторы покрывают всю нагрузку, это значение будет низким.
+  - «Общая нагрузка сети» — мощность, которая сейчас нужна станции.
 
-  In an ideal situation, the total generator output should match the total network load, and the total battery usage should be low.
-  Using these three statistics, engineers can get an accurate picture of the station's power situation.
-  For example:
-  - If the total generator output is lower than the total network load, the station is in a power deficit.
-  - If the total battery usage is high, the station is drawing power from batteries to make up the difference.
-  - If it is zero with the generator load below the total network load, then the station is actively in a brownout, as the batteries are fully discharged.
-  - If the total generator output is higher than the total network load, the SMESes are charging.
+  В идеале выработка генераторов соответствует нагрузке сети, а расход заряда батарей невелик.
+  Сопоставьте эти три показателя, чтобы оценить состояние электроснабжения.
+  Вот несколько типичных ситуаций.
+  - Выработка генераторов ниже нагрузки сети. Станции не хватает мощности.
+  - Батареи отдают много энергии. Станция расходует их заряд, чтобы восполнить нехватку мощности.
+  - Батареи ничего не отдают, хотя генераторы не покрывают нагрузку. Батареи разряжены, и на станции уже начались перебои с питанием.
+  - Выработка генераторов превышает нагрузку сети. Избыток энергии заряжает СМЭС.
 
-  ## Device Tabs
-  The Power Monitoring Computer has tabs for each device category on the station.
-  Navigating these power tabs will show the power statistics for each device category.
-  For example:
-  - Clicking on a source will show what that source is supplying the power to, and how much power it is supplying. It will also highlight the devices that are connected to that source.
-  - Clicking on an SMES, Substation, or APC will show the two power grids it is connected to, how much power it is receiving, and how much power it is distributing, as well as the exact devices that are making an exchange with the target device.
+  ## Вкладки устройств
+  Для каждой категории устройств на консоли предусмотрена отдельная вкладка.
+  Откройте нужную вкладку, чтобы посмотреть статистику по этой категории.
+  Выберите устройство, чтобы узнать подробности.
+  - Нажмите на источник питания, чтобы узнать, куда и какую мощность он подаёт. Консоль подсветит подключённые устройства.
+  - Нажмите на СМЭС, подстанцию или ЛКП, чтобы увидеть обе подключённые сети, входную и выходную мощность, а также устройства, с которыми идёт обмен энергией.
 
-  ## Inspecting via Multitool
-  The Multitool can be used to inspect power cables to see their power statistics.
+  ## Проверка с помощью мультитула
+  С помощью мультитула можно проверить показатели электросети прямо на силовом кабеле.
 
   <Box>
     <GuideEntityEmbed Entity="Multitool"/>
   </Box>
 
-  When you click on a cable with the Multitool, it will show the cable's power statistics. This includes:
-  - The current supply, which is the amount of power the source is providing.
-  - The current supply from batteries, which is the amount of power being drawn from batteries.
-  - The theoretical supply, which is the maximum amount of power the source could provide if demanded.
-  - The ideal consumption, which is the current demand on the cable.
-  - The input storage, which is the capacity of batteries that are currently charging.
-  - The output storage, which is the capacity of batteries that are currently discharging.
+  Нажмите мультитулом на кабель, чтобы увидеть следующие показатели.
+  - «Источник тока» — мощность, которую сейчас выдаёт источник.
+  - «От батарей» — мощность, которую отдают батареи.
+  - «Теоретическое снабжение» — максимальная мощность, которую источник может выдать при достаточном спросе.
+  - «Идеальное потребление» — текущая потребность в мощности на этом кабеле.
+  - «Входной запас» — ёмкость заряжающихся батарей.
+  - «Выходной запас» — ёмкость разряжающихся батарей.
 
-  Note that this information is relevant only to the voltage network you inspected.
-  A [color=green]low voltage[/color] cable (which likely only services a few rooms) will not show the same statistics as a [color=orange]high voltage[/color] cable (which services the entire station).
+  Показатели относятся только к сети того напряжения, которое вы проверяли.
+  [color=green]Низковольтный[/color] кабель обычно обслуживает несколько помещений, а [color=orange]высоковольтный[/color] — всю станцию. Поэтому их показатели различаются.
 
-  This is useful information to keep in mind, as it can help you troubleshoot why "this room is powered, but this one isn't!"
+  Сравните показания на разных участках, чтобы выяснить, почему в одной комнате есть электричество, а в соседней его нет.
 
 </Document>

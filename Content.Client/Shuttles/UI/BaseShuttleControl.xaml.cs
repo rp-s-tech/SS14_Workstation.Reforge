@@ -24,6 +24,7 @@ public partial class BaseShuttleControl : MapGridControl
     protected readonly SharedMapSystem Maps;
 
     protected readonly Font Font;
+    private readonly string _distanceUnit;
 
     private GridDrawJob _drawJob;
 
@@ -47,6 +48,7 @@ public partial class BaseShuttleControl : MapGridControl
     {
         RobustXamlLoader.Load(this);
         Maps = EntManager.System<SharedMapSystem>();
+        _distanceUnit = Loc.GetString("ws-ui-shuttle-distance-unit");
         Font = new VectorFont(IoCManager.Resolve<IResourceCache>().GetResource<FontResource>("/Fonts/NotoSans/NotoSans-Regular.ttf"), 12);
 
         _drawJob = new GridDrawJob()
@@ -96,7 +98,7 @@ public partial class BaseShuttleControl : MapGridControl
 
             var color = Color.ToSrgb(gridLines).WithAlpha(0.05f);
             var scaledRadius = MinimapScale * radius;
-            var text = $"{radius:0}m";
+            var text = $"{radius:0}{_distanceUnit}";
             var textDimensions = handle.GetDimensions(Font, text, UIScale);
 
             handle.DrawCircle(origin, scaledRadius, color, false);

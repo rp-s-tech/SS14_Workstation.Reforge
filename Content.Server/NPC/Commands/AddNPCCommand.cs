@@ -11,16 +11,14 @@ namespace Content.Server.NPC.Commands
         [Dependency] private IEntityManager _entities = default!;
 
         public string Command => "addnpc";
-        public string Description => "Add a HTN NPC component with a given root task";
-        public string Help => "Usage: addnpc <entityId> <rootTask>"
-                              + "\n    entityID: Uid of entity to add the AiControllerComponent to. Open its VV menu to find this."
-                              + "\n    rootTask: Name of a behaviorset to add to the component on initialize.";
+        public string Description => Loc.GetString("ws-cmd-addnpc-desc");
+        public string Help => Loc.GetString("ws-cmd-addnpc-help", ("command", Command));
 
         public void Execute(IConsoleShell shell, string argStr, string[] args)
         {
             if (args.Length != 2)
             {
-                shell.WriteError("Wrong number of args.");
+                shell.WriteError(Loc.GetString("shell-wrong-arguments-number"));
                 return;
             }
 
@@ -28,13 +26,13 @@ namespace Content.Server.NPC.Commands
 
             if (!_entities.TryGetEntity(nent, out var entId))
             {
-                shell.WriteError($"Unable to find entity {nent}");
+                shell.WriteError(Loc.GetString("shell-could-not-find-entity-with-uid", ("uid", nent.ToString())));
                 return;
             }
 
             if (_entities.HasComponent<HTNComponent>(entId))
             {
-                shell.WriteError("Entity already has an NPC component.");
+                shell.WriteError(Loc.GetString("ws-cmd-addnpc-exists"));
                 return;
             }
 
@@ -43,7 +41,7 @@ namespace Content.Server.NPC.Commands
             {
                 Task = args[1]
             };
-            shell.WriteLine("AI component added.");
+            shell.WriteLine(Loc.GetString("ws-cmd-addnpc-success"));
         }
     }
 }

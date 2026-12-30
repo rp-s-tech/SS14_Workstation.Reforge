@@ -1,29 +1,29 @@
 ﻿<Document>
-  # The Wizard
+  # Волшебник
 
   <Box>
-    [color=#999999][italic]IT'S WIZARD TIME MOTHERF-...[/italic][/color]
+    [color=#999999][italic]ВРЕМЯ ВОЛШЕБНИКА, МАТЬ ТВ…[/italic][/color]
   </Box>
   <Box>
     <GuideEntityEmbed Entity="ToyFigurineWizard" Caption=""/>
   </Box>
-  Wizards are a force of chaos and unpredictability, generally sent by the [color=#FF00FF]Space Wizards Federation[/color]. You never know when one is going to show up, or what they'll do!
-  Wizards generally do as they please, having [bold]no specific objectives[/bold] other than to cause chaos on the station. What form that chaos takes is up to you; you might elect to vaporize the Clown for telling a bad joke, steal valuable items just to prove that you can, turn the Captain into a monkey, or just indiscriminately throw fireballs at people.
+  Волшебник — воплощение хаоса и непредсказуемости. Обычно его посылает [color=#FF00FF]Федерация космических волшебников[/color]. Никогда не знаешь, когда он появится и что сделает в следующий момент!
+  У волшебников обычно [bold]нет конкретных целей[/bold], кроме как посеять хаос на станции. Как именно — решать вам. Испепелите клоуна за плохую шутку, украдите ценности просто потому, что можете, превратите капитана в обезьяну или закидайте всех подряд огненными шарами.
 
-  ## The Grimoire
+  ## Гримуар
   <Box>
-    <GuideEntityEmbed Entity="WizardsGrimoire" Caption="Wizards Grimoire"/>
+    <GuideEntityEmbed Entity="WizardsGrimoire" Caption="Гримуар волшебника"/>
   </Box>
 
-  [bold]By wizard law of eld your Grimoire is bound to you.[/bold] This means you cannot share your Grimoire with anyone else. The spells and equipment inside are for you and you alone.
-  The Wizard's Grimoire is used to get all sorts of magical spells, equipment, and creatures. What's available to you is [italic]extremely powerful[/italic] so you only have 10 [color=#FF0000]W[/color][color=#FFA500]i[/color][color=#FFFF00]z[/color][color=#00FF00]€[/color][color=#0000FF]o[/color][color=#4B0082]i[/color][color=#8F00FF]n[/color]™ to spend on them.
-  Your only limit, other than the price, is your creativity. Try to find some combinations!
+  [bold]По древнему закону волшебников гримуар привязан к вам.[/bold] Вы не можете ни с кем им поделиться. Заклинания и снаряжение внутри предназначены только для вас.
+  В гримуаре можно приобрести всевозможные заклинания, снаряжение и магических существ. Всё это [italic]чрезвычайно могущественно[/italic], поэтому у вас есть всего 10 [color=#FF0000]W[/color][color=#FFA500]i[/color][color=#FFFF00]z[/color][color=#00FF00]€[/color][color=#0000FF]o[/color][color=#4B0082]i[/color][color=#8F00FF]n[/color]™.
+  Единственное ваше ограничение, кроме стоимости, — это ваше воображение. Пробуйте создавать комбинации!
 
   <Box>
-    <GuideEntityEmbed Entity="PonderingOrbWizard" Caption="The Pondering Orb"/>
+    <GuideEntityEmbed Entity="PonderingOrbWizard" Caption="Шар размышлений"/>
   </Box>
 
-  If you ever find yourself wanting to ponder, look no further! The [bold]Pondering Orb[/bold] allows the Wizard to tap into the Station's camera network to spy on others unsuspectingly.
-  Could be useful if you're trying to plan something out or stay one step ahead of [color=red]Security[/color].
+  Захотелось поразмышлять? [bold]Шар размышлений[/bold] позволяет волшебнику подключиться к сети камер станции и незаметно наблюдать за окружающими.
+  Пригодится, если вы хотите что-то спланировать или быть на шаг впереди [color=red]службы безопасности[/color].
 
 </Document>

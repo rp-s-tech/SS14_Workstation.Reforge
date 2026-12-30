@@ -1,0 +1,6 @@
+- {"uid": 117, "proto": "VendingMachineCigs", "parent": "104", "pos": "7.5,0.5", "before": {"MetaData.name": "cigarette machine"}, "after": {"LocalizedMapEntity.name": "ws-maps-name-cigarette-machine"}}
+- {"uid": 1268, "proto": "SurveillanceCameraGeneral", "parent": "104", "pos": "15.5,-12.5", "after": {"SurveillanceCamera.id": "Equipment Lockers"}}
+- {"uid": 1272, "proto": "SurveillanceCameraGeneral", "parent": "104", "pos": "12.5,-1.5", "after": {"SurveillanceCamera.id": "Clothing Room"}}
+- {"uid": 1320, "proto": "SurveillanceCameraGeneral", "parent": "104", "pos": "11.5,-4.5", "after": {"SurveillanceCamera.id": "Cleaning Supplies Room"}}
+- {"uid": 1321, "proto": "SurveillanceCameraGeneral", "parent": "104", "pos": "14.5,-3.5", "after": {"SurveillanceCamera.id": "Syndicate Bedroom"}}
+- {"uid": 1737, "proto": "SignEscapePods", "parent": "104", "pos": "16.5,-8.5", "before": {"MetaData.name": "drop pod sign", "MetaData.desc": "steel rain babey"}, "after": {"LocalizedMapEntity.name": "ws-maps-name-drop-pod-sign", "LocalizedMapEntity.desc": "ws-maps-desc-signescapepods-steel-rain-babey"}}

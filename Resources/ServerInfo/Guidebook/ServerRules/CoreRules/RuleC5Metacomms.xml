@@ -1,18 +1,18 @@
 ﻿<Document>
-  # Core Rule 5 - Do not use out of game methods to communicate with other players
-  This is a zero tolerance rule.
+  # Основное правило 5 — Не общайтесь с другими игроками вне игры
+  Это правило действует без поблажек.
 
-  Do not utilize any external means of communication to talk to other players who are connected to the same server, or who were connected to the same server during the current round. This is referred to as "metacomming" and includes any means of communication including text, voice, images, and video. This includes applications such as Discord, Steam, and other platforms, along with in-person communication.
+  Не используйте внешние средства связи для общения с теми, кто сейчас подключён к тому же серверу, что и вы, или был подключён к нему в течение текущего раунда. Это называется метакоммуникацией. Запрет распространяется на все формы общения, включая текст, голос, изображения и видео, на Discord, Steam и другие платформы, а также на общение при личной встрече.
 
-  Even if information is not being shared or abused, it may still be considered a violation of this rule. Due to the difficulty of determining if information is being shared, it will almost always be presumed that people who message another player they are in a round with, or who are in a voice call with another player during a round are sharing round information. Due to the difficulty of determining if users are abusing information that they are sharing, it will almost always be presumed that the information is being abused.
+  Нарушение могут засчитать, даже если вы не передавали сведения и не пользовались ими. Проверить содержание разговоров сложно, поэтому при переписке или голосовой связи с другим участником раунда администрация почти всегда будет исходить из того, что вы обмениваетесь сведениями о раунде. Проверить, как вы их используете, тоже трудно, поэтому почти всегда будет считаться, что вы ими злоупотребляете.
 
-  The only exemption to this rule is when [color=#a4885c]all[/color] players are in the server lobby.
+  Единственное исключение — когда [color=#a4885c]все[/color] игроки находятся в лобби сервера.
 
-  ## Teaching new players
-  Teaching players is not exempt from this rule. If you want to teach a new player, it is recommended to either watch a stream of them playing the game while not playing yourself, or communicate with them using only in-game methods of communication.
+  ## Обучение новичков
+  Обучение не даёт исключения из правила. Если вы хотите помочь новичку, рекомендуем смотреть трансляцию его игры, когда вы сами не играете, либо общаться с ним только средствами самой игры.
 
-  ## Streaming
-  Public livestreams are not exempt from this rule, but have different liability. Using information from a public live stream of the game (stream sniping) is a violation of this rule. Watching a public live stream of the game while connected to the same server is a violation of this rule. Allowing people watching a public live stream to share information about the current round, for example through the stream's chat, is a violation of this rule. Using that information is also a violation of this rule. Sharing information about the current round with a streamer is a violation of this rule if that information was obtained from any source but the stream. The stream's moderators are expected to enforce this on the streaming platform in addition to any in-game enforcement done by game admins.
+  ## Трансляции
+  Публичные прямые трансляции тоже подпадают под это правило, но ответственность распределяется иначе. Нельзя пользоваться информацией из публичной трансляции игры (стримснайпинг) или смотреть её, пока вы подключены к тому же серверу. Нельзя позволять зрителям обмениваться сведениями о текущем раунде, например в чате трансляции. Пользоваться такими сведениями тоже запрещено. Нельзя передавать стримеру информацию о текущем раунде, если вы узнали её из любого источника, кроме самой трансляции. Модераторы трансляции должны следить за соблюдением этого правила на своей платформе, даже если в самой игре за ним уже следят администраторы.
 
-  Public livestreaming by itself is not a violation of the rule as long as the stream is sufficiently moderated. Streamers are encouraged, but not required, to use a stream delay.
+  Сама по себе публичная трансляция разрешена при достаточной модерации. Стримерам рекомендуется включать задержку трансляции, но это необязательно.
 </Document>

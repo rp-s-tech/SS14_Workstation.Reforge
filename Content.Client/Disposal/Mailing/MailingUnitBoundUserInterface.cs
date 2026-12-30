@@ -24,7 +24,21 @@ public sealed class MailingUnitBoundUserInterface : BoundUserInterface
     private void TargetSelected(ItemList.ItemListSelectedEventArgs args)
     {
         var item = args.ItemList[args.ItemIndex];
-        SendPredictedMessage(new TargetSelectedMessage(item.Text));
+        if (item.Metadata is string tag)
+            SendPredictedMessage(new TargetSelectedMessage(tag));
+    }
+
+    // Tags are routing addresses. Only localize the text shown to the user.
+    private readonly ILocalizationManager _loc = IoCManager.Resolve<ILocalizationManager>();
+
+    private string DisplayTag(string? tag)
+    {
+        if (string.IsNullOrEmpty(tag))
+            return string.Empty;
+
+        var key = tag.ToLowerInvariant().Replace(' ', '-');
+        return _loc.DefaultCulture?.TwoLetterISOLanguageName == "ru" &&
+               _loc.TryGetString($"ws-mail-target-{key}", out var name) ? name : tag;
     }
 
     protected override void Open()
@@ -65,15 +79,17 @@ public sealed class MailingUnitBoundUserInterface : BoundUserInterface
 
         _mailingUnitWindow.Title = string.IsNullOrEmpty(entity.Comp.Tag)
             ? Loc.GetString("ui-mailing-unit-window-title", ("name", name))
-            : Loc.GetString("ui-mailing-unit-window-title-tagged", ("tag", entity.Comp.Tag));
-        _mailingUnitWindow.Target.Text = entity.Comp.Target;
+            : Loc.GetString("ui-mailing-unit-window-title-tagged", ("tag", DisplayTag(entity.Comp.Tag)));
+        _mailingUnitWindow.Target.Text = DisplayTag(entity.Comp.Target);
 
         var entries = entity.Comp.TargetList.Select(target => new ItemList.Item(_mailingUnitWindow.TargetListContainer)
         {
-            Text = target,
+            Text = DisplayTag(target),
+            Metadata = target,
             Selected = target == entity.Comp.Target
         }).ToList();
-        _mailingUnitWindow.TargetListContainer.SetItems(entries);
+        _mailingUnitWindow.TargetListContainer.SetItems(entries, (a, b) =>
+            string.CompareOrdinal(a.Metadata as string, b.Metadata as string));
 
         if (!EntMan.TryGetComponent(entity.Owner, out DisposalUnitComponent? disposals))
             return;

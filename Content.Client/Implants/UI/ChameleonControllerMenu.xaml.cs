@@ -64,7 +64,7 @@ public sealed partial class ChameleonControllerMenu : FancyWindow
         {
             _prototypeManager.Resolve(outfit.Job, out var jobProto);
 
-            var name = outfit.LoadoutName ?? outfit.Name ?? jobProto?.Name ?? "Prototype has no name or job.";
+            var name = outfit.LoadoutName ?? outfit.Name ?? jobProto?.Name ?? "ws-ui-chameleon-missing-outfit";
 
             var jobIconId = outfit.Icon ?? jobProto?.Icon ?? UnknownIcon;
             var jobIconProto = _prototypeManager.Index(jobIconId);
@@ -112,13 +112,14 @@ public sealed partial class ChameleonControllerMenu : FancyWindow
     private BoxContainer CreateOutfitButton(bool disabled, string name, JobIconPrototype jobIconProto, ProtoId<ChameleonOutfitPrototype> outfitProto)
     {
         var outfitButton = new BoxContainer();
+        var label = Loc.GetString(name);
 
         var button = new Button
         {
             HorizontalExpand = true,
             StyleClasses = {StyleClass.ButtonSquare},
-            ToolTip = Loc.GetString(name),
-            Text = Loc.GetString(name),
+            ToolTip = label,
+            Text = label,
             Margin = new Thickness(0, 0, 15, 0),
             Disabled = disabled,
         };

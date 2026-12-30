@@ -36,8 +36,8 @@ public sealed partial class PricingSystem : EntitySystem
         SubscribeLocalEvent<RandomPriceComponent, PriceCalculationEvent>(CalculateRandomPrice);
 
         _consoleHost.RegisterCommand("appraisegrid",
-            "Calculates the total value of the given grids.",
-            "appraisegrid <grid Ids>", AppraiseGridCommand);
+            Loc.GetString("ws-cmd-appraisegrid-desc"),
+            Loc.GetString("ws-cmd-appraisegrid-help"), AppraiseGridCommand);
     }
 
     [AdminCommand(AdminFlags.Debug)]
@@ -45,7 +45,7 @@ public sealed partial class PricingSystem : EntitySystem
     {
         if (args.Length == 0)
         {
-            shell.WriteError("Not enough arguments.");
+            shell.WriteError(Loc.GetString("ws-cmd-appraisegrid-missing-args"));
             return;
         }
 
@@ -53,13 +53,13 @@ public sealed partial class PricingSystem : EntitySystem
         {
             if (!EntityManager.TryParseNetEntity(gid, out var gridId) || !gridId.Value.IsValid())
             {
-                shell.WriteError($"Invalid grid ID \"{gid}\".");
+                shell.WriteError(Loc.GetString("ws-cmd-appraisegrid-invalid-grid", ("grid", gid)));
                 continue;
             }
 
             if (!TryComp(gridId, out MapGridComponent? mapGrid))
             {
-                shell.WriteError($"Grid \"{gridId}\" doesn't exist.");
+                shell.WriteError(Loc.GetString("ws-cmd-appraisegrid-not-found", ("grid", gridId.Value.ToString())));
                 continue;
             }
 
@@ -73,11 +73,11 @@ public sealed partial class PricingSystem : EntitySystem
                     mostValuable.Pop();
             });
 
-            shell.WriteLine($"Grid {gid} appraised to {value} spesos.");
-            shell.WriteLine($"The top most valuable items were:");
+            shell.WriteLine(Loc.GetString("ws-cmd-appraisegrid-value", ("grid", gid), ("value", value)));
+            shell.WriteLine(Loc.GetString("ws-cmd-appraisegrid-top-items"));
             foreach (var (price, ent) in mostValuable)
             {
-                shell.WriteLine($"- {ToPrettyString(ent)} @ {price} spesos");
+                shell.WriteLine(Loc.GetString("ws-cmd-appraisegrid-item", ("item", ToPrettyString(ent, null).ToString()), ("price", price)));
             }
         }
     }

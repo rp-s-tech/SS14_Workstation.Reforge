@@ -23,6 +23,7 @@ namespace Content.Client.Medical.CrewMonitoring;
 [GenerateTypedNameReferences]
 public sealed partial class CrewMonitoringWindow : FancyWindow
 {
+    [Dependency] private ILocalizationManager _loc = default!;
     [Dependency] private IEntityManager _entManager = default!;
     [Dependency] private IPrototypeManager _prototypeManager = default!;
     private readonly SharedTransformSystem _transformSystem;
@@ -173,6 +174,9 @@ public sealed partial class CrewMonitoringWindow : FancyWindow
     private void PopulateDepartmentList(IEnumerable<SuitSensorStatus> departmentSensors)
     {
         // Populate departments
+        var statusPath = new ResPath(_loc.DefaultCulture?.TwoLetterISOLanguageName == "ru"
+            ? "Interface/Alerts/human_crew_monitoring_ru.rsi"
+            : "Interface/Alerts/human_crew_monitoring.rsi");
         foreach (var sensor in departmentSensors)
         {
             if (!string.IsNullOrEmpty(SearchLineEdit.Text)
@@ -210,7 +214,6 @@ public sealed partial class CrewMonitoringWindow : FancyWindow
             // User status container
             var statusContainer = new BoxContainer()
             {
-                SizeFlagsStretchRatio = 1.25f,
                 Orientation = LayoutOrientation.Horizontal,
                 HorizontalExpand = true,
             };
@@ -230,11 +233,11 @@ public sealed partial class CrewMonitoringWindow : FancyWindow
             statusContainer.AddChild(suitCoordsIndicator);
 
             // Specify texture for the user status icon
-            var specifier = new SpriteSpecifier.Rsi(new ResPath("Interface/Alerts/human_crew_monitoring.rsi"), "alive");
+            var specifier = new SpriteSpecifier.Rsi(statusPath, "alive");
 
             if (!sensor.IsAlive)
             {
-                specifier = new SpriteSpecifier.Rsi(new ResPath("Interface/Alerts/human_crew_monitoring.rsi"), "dead");
+                specifier = new SpriteSpecifier.Rsi(statusPath, "dead");
             }
 
             else if (sensor.DamagePercentage != null)
@@ -242,10 +245,10 @@ public sealed partial class CrewMonitoringWindow : FancyWindow
                 var index = MathF.Round(4f * sensor.DamagePercentage.Value);
 
                 if (index >= 5)
-                    specifier = new SpriteSpecifier.Rsi(new ResPath("Interface/Alerts/human_crew_monitoring.rsi"), "critical");
+                    specifier = new SpriteSpecifier.Rsi(statusPath, "critical");
 
                 else
-                    specifier = new SpriteSpecifier.Rsi(new ResPath("Interface/Alerts/human_crew_monitoring.rsi"), "health" + index);
+                    specifier = new SpriteSpecifier.Rsi(statusPath, "health" + index);
             }
 
             // Status icon
@@ -262,12 +265,12 @@ public sealed partial class CrewMonitoringWindow : FancyWindow
             statusContainer.AddChild(statusIcon);
 
             // User name
-            var nameLabel = new Label()
+            var nameLabel = new RichTextLabel
             {
-                Text = sensor.Name,
-                HorizontalExpand = true,
-                ClipText = true,
+                MaxWidth = 175f,
+                VerticalAlignment = VAlignment.Center,
             };
+            nameLabel.SetMessage(sensor.Name);
 
             statusContainer.AddChild(nameLabel);
 
@@ -295,12 +298,12 @@ public sealed partial class CrewMonitoringWindow : FancyWindow
             }
 
             // Job name
-            var jobLabel = new Label()
+            var jobLabel = new RichTextLabel
             {
-                Text = sensor.Job,
-                HorizontalExpand = true,
-                ClipText = true,
+                MaxWidth = 205f,
+                VerticalAlignment = VAlignment.Center,
             };
+            jobLabel.SetMessage(sensor.Job);
 
             jobContainer.AddChild(jobLabel);
 

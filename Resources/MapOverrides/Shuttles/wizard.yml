@@ -1,0 +1,1 @@
+- {"uid": 773, "proto": "DrinkAleBottleFull", "parent": "768", "pos": "1.9282424,-5.2112255", "before": {"MetaData.name": "wizard ale", "MetaData.desc": "Made fresh on the mountain by me... And my army of little owls."}, "after": {"LocalizedMapEntity.name": "ws-maps-name-wizard-ale", "LocalizedMapEntity.desc": "ws-maps-desc-drinkalebottlefull-made-fresh-on-the-mountain-by-m"}}

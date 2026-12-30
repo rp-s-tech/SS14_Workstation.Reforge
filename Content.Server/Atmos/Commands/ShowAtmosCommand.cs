@@ -11,15 +11,15 @@ namespace Content.Server.Atmos.Commands
         [Dependency] private IEntityManager _e = default!;
 
         public string Command => "showatmos";
-        public string Description => "Toggles seeing atmos debug overlay.";
-        public string Help => $"Usage: {Command}";
+        public string Description => Loc.GetString("ws-cmd-showatmos-desc");
+        public string Help => Loc.GetString("ws-cmd-showatmos-help", ("command", Command));
 
         public void Execute(IConsoleShell shell, string argStr, string[] args)
         {
             var player = shell.Player;
             if (player == null)
             {
-                shell.WriteLine("You must be a player to use this command.");
+                shell.WriteLine(Loc.GetString("shell-only-players-can-run-this-command"));
                 return;
             }
 
@@ -27,8 +27,8 @@ namespace Content.Server.Atmos.Commands
             var enabled = atmosDebug.ToggleObserver(player);
 
             shell.WriteLine(enabled
-                ? "Enabled the atmospherics debug overlay."
-                : "Disabled the atmospherics debug overlay.");
+                ? Loc.GetString("ws-cmd-showatmos-enabled")
+                : Loc.GetString("ws-cmd-showatmos-disabled"));
         }
     }
 }

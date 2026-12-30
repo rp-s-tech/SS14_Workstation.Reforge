@@ -1,0 +1,3 @@
+rule-restarting-in-seconds = Перезапуск через { $seconds } { MANY("секунду", $seconds) }.
+rule-time-has-run-out = Время вышло!
+rule-respawn-in-seconds = Возрождение через { $second } { MANY("секунду", $second) }...

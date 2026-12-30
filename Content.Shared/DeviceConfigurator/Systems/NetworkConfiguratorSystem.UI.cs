@@ -284,7 +284,7 @@ public sealed partial class NetworkConfiguratorSystem
         {
             DeviceListUpdateResult.TooManyDevices => Loc.GetString("network-configurator-too-many-devices"),
             DeviceListUpdateResult.UpdateOk => Loc.GetString("network-configurator-update-ok"),
-            _ => "error"
+            _ => Loc.GetString("ws-devices-network-configurator-error")
         };
 
         _popupSystem.PopupCursor(resultText, actor, PopupType.Medium);

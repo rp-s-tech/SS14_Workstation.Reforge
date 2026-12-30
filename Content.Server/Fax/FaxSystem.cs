@@ -152,6 +152,9 @@ public sealed partial class FaxSystem : EntitySystem
 
     private void OnComponentInit(EntityUid uid, FaxMachineComponent component, ComponentInit args)
     {
+        if (string.IsNullOrEmpty(component.FaxName))
+            component.FaxName = Loc.GetString(component.FaxNameId);
+
         _itemSlotsSystem.AddItemSlot(uid, PaperSlotId, component.PaperSlot);
         UpdateAppearance(uid, component);
     }

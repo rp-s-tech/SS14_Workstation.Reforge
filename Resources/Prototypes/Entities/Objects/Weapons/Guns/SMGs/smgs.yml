@@ -37,7 +37,7 @@
   - type: ItemSlots
     slots:
       gun_magazine:
-        name: Magazine
+        name: ws-resources-slot-magazine
         startingItem: MagazinePistolSubMachineGun
         insertSound: /Audio/Weapons/Guns/MagIn/smg_magin.ogg
         ejectSound: /Audio/Weapons/Guns/MagOut/smg_magout.ogg
@@ -47,7 +47,7 @@
             - MagazinePistolSubMachineGun
         whitelistFailPopup: gun-magazine-whitelist-fail
       gun_chamber:
-        name: Chamber
+        name: ws-resources-slot-chamber
         priority: 1
         whitelist:
           tags:
@@ -205,7 +205,7 @@
     - type: ItemSlots
       slots:
         gun_magazine:
-          name: Magazine
+          name: ws-resources-slot-magazine
           startingItem: MagazinePistolSubMachineGun
           insertSound: /Audio/Weapons/Guns/MagIn/smg_magin.ogg
           ejectSound: /Audio/Weapons/Guns/MagOut/smg_magout.ogg
@@ -215,7 +215,7 @@
               - MagazinePistolSubMachineGun
           whitelistFailPopup: gun-magazine-whitelist-fail
         gun_chamber:
-          name: Chamber
+          name: ws-resources-slot-chamber
           priority: 1
           whitelist:
             tags:
@@ -266,7 +266,7 @@
   - type: ItemSlots
     slots:
       gun_magazine:
-        name: Magazine
+        name: ws-resources-slot-magazine
         startingItem: MagazinePistolSubMachineGunTopMounted
         insertSound: /Audio/Weapons/Guns/MagIn/smg_magin.ogg
         ejectSound: /Audio/Weapons/Guns/MagOut/smg_magout.ogg
@@ -276,7 +276,7 @@
             - MagazinePistolSubMachineGunTopMounted
         whitelistFailPopup: gun-magazine-whitelist-fail
       gun_chamber:
-        name: Chamber
+        name: ws-resources-slot-chamber
         priority: 1
         whitelist:
           tags:

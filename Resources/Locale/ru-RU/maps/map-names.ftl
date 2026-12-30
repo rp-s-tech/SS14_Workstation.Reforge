@@ -1,0 +1,45 @@
+# Названия карт и станций сохраняем на английском, как в en-US и YAML.
+game-map-name-Bagel = Bagel Station
+game-map-name-Box = Box Station
+game-map-name-CentComm = Central Command
+game-map-name-Dev = Dev
+game-map-name-dm01-entryway = DM01 Entryway
+game-map-name-Elkridge = Elkridge Depot
+game-map-name-Empty = Empty
+game-map-name-Exo = Exo
+game-map-name-gear = Gear
+game-map-name-Hike = Hike Habitat
+game-map-name-Marathon = Marathon Station
+game-map-name-MeteorArena = Meteor Arena
+game-map-name-Packed = Packed
+game-map-name-Plasma = Plasma
+game-map-name-Relic = Relic
+game-map-name-Saltern = Saltern
+game-map-name-Snowball = Snowball Station
+game-map-name-Sushi = Sushi Station
+game-map-name-TestMap = Test Station
+game-map-name-TestTeg = Test TEG
+game-map-name-Tram2 = Tram2
+
+# Название внутри mapNameTemplate. Префикс и суффикс добавляет генератор станции.
+station-map-title-bagel-station = { game-map-name-Bagel }
+station-map-title-box-station = { game-map-name-Box }
+station-map-title-central-command = { game-map-name-CentComm }
+station-map-title-dev = { game-map-name-Dev }
+station-map-title-dm01-entryway = { game-map-name-dm01-entryway }
+station-map-title-elkridge-depot = { game-map-name-Elkridge }
+station-map-title-empty = { game-map-name-Empty }
+station-map-title-exomorph-vessel-conquest-exo = Exomorph Vessel "Conquest" EXO-
+station-map-title-gear = gear
+station-map-title-hike-habitat = { game-map-name-Hike }
+station-map-title-marathon-station = { game-map-name-Marathon }
+station-map-title-meteor-arena = { game-map-name-MeteorArena }
+station-map-title-packed = { game-map-name-Packed }
+station-map-title-plasma = { game-map-name-Plasma }
+station-map-title-relic-station-ss13 = Relic Station SS13
+station-map-title-saltern = { game-map-name-Saltern }
+station-map-title-snowball-station = { game-map-name-Snowball }
+station-map-title-sushi-station = { game-map-name-Sushi }
+station-map-title-test-station = { game-map-name-TestMap }
+station-map-title-teg = TEG
+station-map-title-tram2 = { game-map-name-Tram2 }

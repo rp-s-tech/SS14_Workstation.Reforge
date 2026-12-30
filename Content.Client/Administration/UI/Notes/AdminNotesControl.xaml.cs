@@ -32,6 +32,7 @@ public sealed partial class AdminNotesControl : Control
         RobustXamlLoader.Load(this);
         IoCManager.InjectDependencies(this);
         _sprites = _entitySystem.GetEntitySystem<SpriteSystem>();
+        PlayerName = Loc.GetString("ws-client-notes-player-error");
 
         // There should be a warning somewhere if fresh > stale
         // I thought about putting it here but then it would spam you every time you open notes
@@ -46,7 +47,7 @@ public sealed partial class AdminNotesControl : Control
     private bool CanCreate { get; set; }
     private bool CanDelete { get; set; }
     private bool CanEdit { get; set; }
-    private string PlayerName { get; set; } = "<Error>";
+    private string PlayerName { get; set; }
 
     public void SetPlayerName(string playerName)
     {

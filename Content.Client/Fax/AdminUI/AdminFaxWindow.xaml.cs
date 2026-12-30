@@ -24,7 +24,8 @@ public sealed partial class AdminFaxWindow : DefaultWindow
         RobustXamlLoader.Load(this);
         IoCManager.InjectDependencies(this);
 
-        PopulateStamps();
+        var loc = IoCManager.Resolve<ILocalizationManager>();
+        PopulateStamps(loc);
 
         FaxSelector.OnItemSelected += args => FaxSelector.SelectId(args.Id);
         StampSelector.OnItemSelected += args => StampSelector.SelectId(args.Id);
@@ -35,7 +36,6 @@ public sealed partial class AdminFaxWindow : DefaultWindow
         // what the fok
         StampColorSelector.OnColorChanged += (color) => {};
 
-        var loc = IoCManager.Resolve<ILocalizationManager>();
         MessageEdit.Placeholder = new Rope.Leaf(loc.GetString("admin-fax-message-placeholder")); // TextEdit work only with Nodes
     }
 
@@ -49,8 +49,9 @@ public sealed partial class AdminFaxWindow : DefaultWindow
         }
     }
 
-    private void PopulateStamps()
+    private void PopulateStamps(ILocalizationManager loc)
     {
+        const string prefix = "paper_stamp-";
         var rsi = _resCache.GetResource<RSIResource>(StampsRsiPath).RSI;
         using (var enumerator = rsi.GetEnumerator())
         {
@@ -59,10 +60,22 @@ public sealed partial class AdminFaxWindow : DefaultWindow
             {
                 var state = enumerator.Current;
                 var stateName = state.StateId.Name!;
-                if (!stateName.StartsWith("paper_stamp-"))
+                if (!stateName.StartsWith(prefix))
                     continue;
 
-                StampSelector.AddItem(stateName, i);
+                var stamp = stateName[prefix.Length..] switch
+                {
+                    "cap" => "captain",
+                    "ok" => "approved",
+                    "deny" => "denied",
+                    "generic" => "default",
+                    var name => name,
+                };
+
+                var label = loc.TryGetString($"stamp-component-stamped-name-{stamp}", out var localized)
+                    ? localized
+                    : stateName;
+                StampSelector.AddItem(label, i);
                 StampSelector.SetItemMetadata(i, stateName);
                 i++;
             }

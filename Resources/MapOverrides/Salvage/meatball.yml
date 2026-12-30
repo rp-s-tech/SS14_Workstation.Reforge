@@ -1,0 +1,1 @@
+- {"uid": 103, "proto": "WeldingFuelTank", "parent": "1", "pos": "-3.5,-4.5", "before": {"MetaData.name": "damaged fuel tank"}, "after": {"LocalizedMapEntity.name": "ws-maps-name-damaged-fuel-tank"}}

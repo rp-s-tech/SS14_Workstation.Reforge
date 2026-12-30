@@ -60,13 +60,13 @@ public sealed partial class BiomeDebugOverlay : Overlay
 
         if (_biomes.TryGetEntity(nodePos, biomeComp, (mapUid, grid), out var ent))
         {
-            var text = $"Entity: {ent}";
+            var text = Loc.GetString("ws-ui-biome-entity", ("entity", ent));
             sb.AppendLine(text);
         }
 
         if (_biomes.TryGetDecals(nodePos, biomeComp.Layers, biomeComp.Seed, (mapUid, grid), out var decals))
         {
-            var text = $"Decals: {decals.Count}";
+            var text = Loc.GetString("ws-ui-biome-decals", ("count", decals.Count));
             sb.AppendLine(text);
 
             foreach (var decal in decals)
@@ -78,7 +78,7 @@ public sealed partial class BiomeDebugOverlay : Overlay
 
         if (_biomes.TryGetBiomeTile(nodePos, biomeComp.Layers, biomeComp.Seed, (mapUid, grid), out var tile))
         {
-            var tileText = $"Tile: {_tileDefManager[tile.Value.TypeId].ID}";
+            var tileText = Loc.GetString("ws-ui-biome-tile", ("tile", _tileDefManager[tile.Value.TypeId].ID));
             sb.AppendLine(tileText);
         }
 

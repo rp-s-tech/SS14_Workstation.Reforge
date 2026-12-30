@@ -86,4 +86,4 @@
       - !type:HTNPrimitiveTask
         operator: !type:SpeakOperator
           speech: !type:SingleSpeakOperatorSpeech
-            line: "fuck!"
+            line: "ws-npc-debug-exclamation"

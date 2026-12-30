@@ -1,24 +1,24 @@
 <Document>
-  # Vox
+  # Вокс
 
   <Box>
     <GuideEntityEmbed Entity="MobVox" Caption=""/>
   </Box>
 
-  [color=#ffa500]Warning! This species is not recommended for new players due to their fatal allergy to oxygen![/color]
+  [color=#ffa500]Внимание! Из-за смертельной аллергии на кислород эта раса не рекомендуется новым игрокам.[/color]
 
-  ## General Information
+  ## Общая информация
 
-  Voxes' sharp talons make their unarmed attacks deal Slash damage.
+  Воксы используют когти в рукопашном бою, и их атаки наносят режущий урон вместо тупого.
 
-  The highly-efficient vox digestive system can [color=lightgreen]digest raw meat, blood, eggshells, banana peels,
-  snack packaging, and even welding fuel[/color] without ill effects.
+  Воксы без вреда для себя [color=lightgreen]переваривают сырое мясо, кровь, яичную скорлупу, банановую кожуру,
+  упаковки от закусок и даже сварочное топливо[/color].
 
-  Their ammonia-based blood is replenished when metabolizing iron.
+  Их кровь на основе аммиака восполняется при усвоении железа.
 
-  They [color=lightgreen]slowly recover from Poison damage[/color] on their own.
+  Воксы [color=lightgreen]постепенно восстанавливаются после отравления[/color] без посторонней помощи.
 
-  ## Oxygen Allergy
+  ## Аллергия на кислород
 
   <Box>
     <GuideEntityEmbed Entity="SignDanger" Caption=""/>
@@ -26,13 +26,13 @@
     <GuideEntityEmbed Entity="SignDanger" Caption=""/>
   </Box>
 
-  Vox breathe nitrogen, and [color=palevioletred]oxygen is poisonous to them[/color]. Unfortunately, Nanotrasen space stations
-  are designed for oxygen-breathing species, so Vox must breathe from a nitrogen tank at almost all times to avoid fatal exposure.
+  Воксы дышат азотом, а [color=palevioletred]кислород для них очень токсичен[/color]. Атмосфера на станциях Nanotrasen
+  рассчитана на тех, кто дышит кислородом. Чтобы избежать смертельного отравления, воксам почти постоянно нужен баллон с азотом.
 
-  Vox always spawn wearing working nitrogen internals. Similarly to most other species,
-  a spare breathing mask and emergency nitrogen tank is also provided in their survival box.
+  Воксы всегда начинают смену с подключённым баллоном азота.
+  В коробке для выживания у них также есть запасная дыхательная маска и аварийный баллон с азотом.
 
-  Vox's innate ability to heal Poison damage also applies to oxygen poisoning, giving them some leeway to briefly take
-  off their internals to eat, drink, take oral medication, and so on.
+  Воксы самостоятельно восстанавливаются и после отравления кислородом. Поэтому они могут ненадолго
+  снимать маску, чтобы поесть, попить или принять лекарство.
 
 </Document>

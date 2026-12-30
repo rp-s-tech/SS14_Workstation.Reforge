@@ -1,0 +1,4 @@
+- {"uid": 133, "proto": "SignalButton", "parent": "1", "pos": "12.039636,0.26498932", "before": {"MetaData.name": "bridge blast door control"}, "after": {"LocalizedMapEntity.name": "ws-maps-name-bridge-blast-door-control"}}
+- {"uid": 134, "proto": "SignalButton", "parent": "1", "pos": "12.476158,0.26498932", "before": {"MetaData.name": "Bridge Bolt Control"}, "after": {"LocalizedMapEntity.name": "ws-maps-name-bridge-bolt-control"}}
+- {"uid": 158, "proto": "SignalButtonDirectional", "parent": "1", "pos": "7.5,-3.5", "before": {"MetaData.name": "External Bolt Control"}, "after": {"LocalizedMapEntity.name": "ws-maps-name-external-bolt-control"}}
+- {"uid": 159, "proto": "SignalButtonDirectional", "parent": "1", "pos": "7.5,0.5", "before": {"MetaData.name": "external bolt control"}, "after": {"LocalizedMapEntity.name": "ws-maps-name-external-bolt-control-2"}}

@@ -1,0 +1,9 @@
+- {"uid": 148, "proto": "APCXenoborg", "parent": "1", "pos": "-8.5,2.5", "before": {"MetaData.name": "west APC"}, "after": {"LocalizedMapEntity.name": "ws-maps-name-west-apc"}}
+- {"uid": 240, "proto": "APCXenoborg", "parent": "1", "pos": "-1.5,-6.5", "before": {"MetaData.name": "docking APC"}, "after": {"LocalizedMapEntity.name": "ws-maps-name-docking-apc"}}
+- {"uid": 249, "proto": "TwoWayLever", "parent": "1", "pos": "-0.5,-4.5", "before": {"MetaData.name": "conveyor"}, "after": {"LocalizedMapEntity.name": "ws-maps-name-conveyor"}}
+- {"uid": 326, "proto": "DisposalUnit", "parent": "1", "pos": "1.5,-1.5", "before": {"MetaData.name": "external launch unit"}, "after": {"LocalizedMapEntity.name": "ws-maps-name-external-launch-unit"}}
+- {"uid": 328, "proto": "TwoWayLever", "parent": "1", "pos": "1.5,-4.5", "before": {"MetaData.name": "blast door"}, "after": {"LocalizedMapEntity.name": "ws-maps-name-blast-door-2"}}
+- {"uid": 338, "proto": "TwoWayLever", "parent": "1", "pos": "-8.5,1.5", "before": {"MetaData.name": "blast doors"}, "after": {"LocalizedMapEntity.name": "ws-maps-name-blast-doors"}}
+- {"uid": 369, "proto": "DisposalUnit", "parent": "1", "pos": "-3.5,-3.5", "before": {"MetaData.name": "external launch unit"}, "after": {"LocalizedMapEntity.name": "ws-maps-name-external-launch-unit"}}
+- {"uid": 584, "proto": "SignalButton", "parent": "1", "pos": "-2.5139039,1.3665509", "before": {"MetaData.name": "core blast doors"}, "after": {"LocalizedMapEntity.name": "ws-maps-name-core-blast-doors"}}
+- {"uid": 585, "proto": "SignalButton", "parent": "1", "pos": "-2.5139039,1.5795138", "before": {"MetaData.name": "engineering wing blast doors"}, "after": {"LocalizedMapEntity.name": "ws-maps-name-engineering-wing-blast-doors"}}

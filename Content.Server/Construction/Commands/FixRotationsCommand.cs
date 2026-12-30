@@ -20,8 +20,8 @@ public sealed partial class FixRotationsCommand : IConsoleCommand
 
     // ReSharper disable once StringLiteralTypo
     public string Command => "fixrotations";
-    public string Description => "Sets the rotation of all occluders, low walls and windows to south.";
-    public string Help => $"Usage: {Command} <gridId> | {Command}";
+    public string Description => Loc.GetString("ws-cmd-fixrotations-desc");
+    public string Help => Loc.GetString("ws-cmd-grid-help", ("command", Command));
 
     public void Execute(IConsoleShell shell, string argsOther, string[] args)
     {
@@ -35,7 +35,7 @@ public sealed partial class FixRotationsCommand : IConsoleCommand
             case 0:
                 if (player?.AttachedEntity is not { Valid: true } playerEntity)
                 {
-                    shell.WriteError("Only a player can run this command.");
+                    shell.WriteError(Loc.GetString("ws-cmd-grid-player-only"));
                     return;
                 }
 
@@ -44,7 +44,7 @@ public sealed partial class FixRotationsCommand : IConsoleCommand
             case 1:
                 if (!NetEntity.TryParse(args[0], out var idNet) || !_entManager.TryGetEntity(idNet, out var id))
                 {
-                    shell.WriteError($"{args[0]} is not a valid entity.");
+                    shell.WriteError(Loc.GetString("ws-cmd-grid-invalid-entity", ("id", args[0])));
                     return;
                 }
 
@@ -57,13 +57,15 @@ public sealed partial class FixRotationsCommand : IConsoleCommand
 
         if (!_entManager.TryGetComponent(gridId, out MapGridComponent? grid))
         {
-            shell.WriteError($"No grid exists with id {gridId}");
+            shell.WriteError(gridId is { } gridUid
+                ? Loc.GetString("ws-cmd-grid-not-found", ("grid", gridUid.ToString()))
+                : Loc.GetString("ws-cmd-grid-missing"));
             return;
         }
 
         if (!_entManager.EntityExists(gridId))
         {
-            shell.WriteError($"Grid {gridId} doesn't have an associated grid entity.");
+            shell.WriteError(Loc.GetString("ws-cmd-grid-no-entity", ("grid", gridId.Value.ToString())));
             return;
         }
 
@@ -110,6 +112,6 @@ public sealed partial class FixRotationsCommand : IConsoleCommand
             }
         }
 
-        shell.WriteLine($"Changed {changed} entities. If things seem wrong, reconnect.");
+        shell.WriteLine(Loc.GetString("ws-cmd-fixrotations-result", ("count", changed)));
     }
 }

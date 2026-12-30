@@ -353,8 +353,7 @@ public sealed partial class ServerApi : IPostInjectInit
                 return;
             }
 
-            var reason = body.Reason ?? "No reason supplied";
-            var info = new CreateServerBanInfo(reason);
+            var info = new CreateServerBanInfo(body.Reason ?? _loc.GetString("ws-administration-api-no-reason"));
 
             info.AddHWId(located.LastHWId);
             info.AddUser(located.UserId, located.Username);
@@ -380,6 +379,7 @@ public sealed partial class ServerApi : IPostInjectInit
             _bans.CreateServerBan(info);
             await RespondOk(context);
 
+            var reason = body.Reason ?? "No reason supplied";
             _sawmill.Info($"Banned player {located.Username} ({located.UserId}) for {reason} lasting {body.Minutes ?? 0} minutes by {FormatLogActor(actor)}");
         });
     }
@@ -405,12 +405,12 @@ public sealed partial class ServerApi : IPostInjectInit
                 return;
             }
 
-            var reason = body.Reason ?? "No reason supplied";
-            reason += " (kicked by admin)";
-
-            _netManager.DisconnectChannel(player.Channel, reason);
+            var kickReason = body.Reason ?? _loc.GetString("ws-administration-api-no-reason");
+            _netManager.DisconnectChannel(player.Channel, _loc.GetString("ws-administration-api-kick", ("reason", kickReason)));
             await RespondOk(context);
 
+            var reason = body.Reason ?? "No reason supplied";
+            reason += " (kicked by admin)";
             _sawmill.Info($"Kicked player {player.Name} ({player.UserId}) for {reason} by {FormatLogActor(actor)}");
         });
     }

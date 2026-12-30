@@ -859,7 +859,7 @@
   suffix: Not teleport point, CentComm
   components:
   - type: NavMapBeacon
-    text: CentComm
+    defaultText: ws-resources-beacon-centcom
 
 - type: entity
   parent: DefaultStationBeaconCentComm
@@ -867,7 +867,7 @@
   suffix: Not teleport point, CentComm Afterhours
   components:
   - type: NavMapBeacon
-    text: Afterhours
+    defaultText: ws-resources-beacon-afterhours
 
 - type: entity
   parent: DefaultStationBeaconCentComm
@@ -875,7 +875,7 @@
   suffix: Not teleport point, CentComm Thunder Dome
   components:
   - type: NavMapBeacon
-    text: Thunderdome
+    defaultText: ws-resources-beacon-thunderdome
 
 - type: entity
   parent: DefaultStationBeaconCentComm
@@ -883,4 +883,4 @@
   suffix: Not teleport point, CentComm ERT
   components:
   - type: NavMapBeacon
-    text: ERT
+    defaultText: ws-resources-beacon-ert

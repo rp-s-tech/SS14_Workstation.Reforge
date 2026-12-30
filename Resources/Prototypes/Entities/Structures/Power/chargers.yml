@@ -138,7 +138,7 @@
     slots:
       charger_slot:
         ejectOnInteract: true
-        name: Power cage
+        name: ws-resources-charger-power-cage
         whitelist:
           tags:
           - PowerCage

@@ -39,8 +39,8 @@ public sealed partial class MappingSystem : EntitySystem
         base.Initialize();
 
         _conHost.RegisterCommand("toggleautosave",
-            "Toggles autosaving for a map.",
-            "autosave <map> <path if enabling>",
+            Loc.GetString("ws-cmd-toggleautosave-desc"),
+            Loc.GetString("ws-cmd-toggleautosave-help"),
             ToggleAutosaveCommand);
 
         Subs.CVar(_cfg, CCVars.AutosaveEnabled, SetAutosaveEnabled, true);

@@ -1,26 +1,26 @@
 <Document>
-  # Roleplay Rule 13 - Stick to your role
-  Requesting job changes is not prohibited by this rule. This rule is loosened if the station is understaffed or if there is a significant threat to you.
+  # Правило отыгрыша 13 — Придерживайтесь своей роли
+  Можно просить о смене должности. При нехватке сотрудников на станции или серьёзной угрозе лично вам это правило применяется мягче.
 
-  Don't perform other people's jobs, especially where the relevance to you personally is low. This also covers performing the role of security.
+  Не выполняйте чужую работу, особенно если она вас почти не касается. Это относится и к исполнению обязанностей службы безопасности.
 
-  ## MRP Amendment
-  This is enforced more strictly on MRP.
+  ## Дополнение для МРП
+  На МРП-серверах за этим следят строже.
 
-  ## Examples
-  Acceptable:
-  - As an engineer, helping the bartender remodel the bar.
-  - As a bartender, remodeling the bar.
-  - As a passenger, building a maintenance bar.
-  - As an engineer, reinforcing substations.
-  - As an engineer, increasing the security of airlocks.
-  - As an atmospherics technician, improving atmospheric systems.
-  - As a passenger, fighting nuclear operatives.
-  - As a passenger, fighting or preparing to defend yourself from someone who has been trying to kill you.
-  - As a crewmember on a station with no engineering department, you complete engineering tasks.
+  ## Примеры
+  Допустимо
+  - Вы инженер и помогаете бармену перестроить бар.
+  - Вы бармен и перестраиваете бар.
+  - Вы пассажир и строите бар в технических тоннелях.
+  - Вы инженер и укрепляете подстанции.
+  - Вы инженер и усиливаете защиту шлюзов.
+  - Вы атмосферный техник и улучшаете атмосферные системы.
+  - Вы пассажир и сражаетесь с ядерными оперативниками.
+  - Вы пассажир и отбиваетесь от того, кто пытался вас убить, или готовитесь защищаться от него.
+  - Вы член экипажа станции без инженерного отдела и выполняете инженерные задачи.
 
-  Prohibited:
-  - As a passenger, reinforcing substations.
-  - As a passenger, hunting for antagonists or lawbreakers.
-  - As a passenger, fighting or preparing to defend someone else from someone who has been trying to kill a random crewmember.
+  Запрещено
+  - Вы пассажир и укрепляете подстанции.
+  - Вы пассажир и устраиваете охоту на антагонистов (валидхант) или нарушителей закона.
+  - Вы пассажир и вступаете в бой или готовитесь защищать кого-то от нападающего, который пытался убить случайного члена экипажа.
 </Document>

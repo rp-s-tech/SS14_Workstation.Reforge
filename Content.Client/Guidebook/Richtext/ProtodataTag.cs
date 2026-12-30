@@ -44,6 +44,6 @@ public sealed partial class ProtodataTag : IMarkupTagHandler
             return formattable.ToString(format.StringValue, CultureInfo.CurrentCulture);
 
         // No format string given, so just use default ToString
-        return value?.ToString() ?? "NULL";
+        return value?.ToString() ?? Loc.GetString("ws-ui-guidebook-no-value");
     }
 }

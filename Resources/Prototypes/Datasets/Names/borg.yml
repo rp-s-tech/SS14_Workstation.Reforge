@@ -4,3 +4,8 @@
   values:
     prefix: names-borg-dataset-
     count: 51
+    additional:
+    - workstation-borg-allen
+    - workstation-borg-walli
+    - workstation-borg-fixik
+    - workstation-borg-deceptiborg

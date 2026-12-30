@@ -1,0 +1,3 @@
+- {"uid": 571, "proto": "VendingMachineMedical", "parent": "1", "pos": "-1.5,-10.5", "before": {"MetaData.name": "Syndimed plus"}, "after": {"LocalizedMapEntity.name": "ws-maps-name-syndimed-plus"}}
+- {"uid": 572, "proto": "VendingMachineWallMedical", "parent": "1", "pos": "-1.5,-9.5", "before": {"MetaData.name": "Interdyne medical vendor"}, "after": {"LocalizedMapEntity.name": "ws-maps-name-interdyne-medical-vendor"}}
+- {"uid": 573, "proto": "VendingMachineWallMedical", "parent": "1", "pos": "2.5,-14.5", "before": {"MetaData.name": "Interdyne medical vendor"}, "after": {"LocalizedMapEntity.name": "ws-maps-name-interdyne-medical-vendor"}}

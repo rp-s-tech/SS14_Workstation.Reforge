@@ -1,37 +1,37 @@
 <Document>
-  # Space Law: Crime Listing
-  Crime codes are colored by linked crime groups, which are classifications of crimes that are similar in nature. These classifications are useful for differentiating violent criminals from anti-authoritarian ones, for example.
+  # Космический закон — список преступлений
+  Первая цифра кода статьи указывает на тяжесть преступления. Сходные по характеру преступления отмечены одним цветом и буквой. Так легко отличить, например, насильственные преступления от противодействия властям.
 
-  ## Quick Crime Guide
+  ## Краткий справочник по статьям
   <Table Columns="6">
     <ColorBox>
       <Box>
-        1-XX - Minor
+        1-XX — Малозначительные
       </Box>
     </ColorBox>
     <ColorBox>
       <Box>
-        2-XX - Moderate
+        2-XX — Средней тяжести
       </Box>
     </ColorBox>
     <ColorBox>
       <Box>
-        3-XX - Major
+        3-XX — Тяжкие
       </Box>
     </ColorBox>
     <ColorBox>
       <Box>
-        4-XX - Extreme
+        4-XX — Особо тяжкие
       </Box>
     </ColorBox>
     <ColorBox>
       <Box>
-        5-XX - Capital
+        5-XX — Высшая мера
       </Box>
     </ColorBox>
     <ColorBox>
       <Box>
-        Code
+        Код
       </Box>
     </ColorBox>
     <ColorBox>
@@ -40,22 +40,22 @@
     </ColorBox>
     <ColorBox Color="#593a4e">
       <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
-        Resisting a Lawful Search (E)
+        Сопротивление законному обыску (E)
       </Box>
     </ColorBox>
     <ColorBox Color="#593a4e">
       <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
-        Obstruction of Justice (E)
+        Воспрепятствование правосудию (E)
       </Box>
     </ColorBox>
     <ColorBox Color="#593a4e">
       <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
-        Breach of Custody (E)
+        Побег из-под стражи (E)
       </Box>
     </ColorBox>
     <ColorBox Color="#593a4e">
       <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
-        Breach of Permanent Confinement (E)
+        Побег из пермабрига (E)
       </Box>
     </ColorBox>
     <ColorBox>
@@ -65,12 +65,12 @@
     </ColorBox>
     <ColorBox Color="#2e422e">
       <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
-        Petty Theft (H)
+        Мелкая кража (H)
       </Box>
     </ColorBox>
     <ColorBox Color="#2e422e">
       <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
-        Grand Theft (H)
+        Кража в крупных размерах (H)
       </Box>
     </ColorBox>
     <ColorBox>
@@ -92,27 +92,27 @@
     </ColorBox>
     <ColorBox Color="#453a59">
       <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
-        Vandalism (D)
+        Вандализм (D)
       </Box>
     </ColorBox>
     <ColorBox Color="#453a59">
       <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
-        Damage of Property (D)
+        Порча имущества (D)
       </Box>
     </ColorBox>
     <ColorBox Color="#453a59">
       <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
-        Minor Sabotage/Destruction (D)
+        Саботаж или незначительные разрушения (D)
       </Box>
     </ColorBox>
     <ColorBox Color="#453a59">
       <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
-        Major Sabotage/Destruction (D)
+        Крупный саботаж или масштабные разрушения (D)
       </Box>
     </ColorBox>
     <ColorBox Color="#453a59">
       <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
-        Station-Wide Destruction (D)
+        Уничтожение станции (D)
       </Box>
     </ColorBox>
     <ColorBox>
@@ -122,12 +122,12 @@
     </ColorBox>
     <ColorBox Color="#59563a">
       <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
-        Trespass (T)
+        Проникновение (T)
       </Box>
     </ColorBox>
     <ColorBox Color="#59563a">
       <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
-        Secure Trespass (T)
+        Проникновение в зону ограниченного доступа (T)
       </Box>
     </ColorBox>
     <ColorBox>
@@ -149,27 +149,27 @@
     </ColorBox>
     <ColorBox Color="#4d2e2e">
       <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
-        Animal Cruelty (V)
+        Жестокое обращение с животными (V)
       </Box>
     </ColorBox>
     <ColorBox Color="#4d2e2e">
       <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
-        Assault (V)
+        Нападение (V)
       </Box>
     </ColorBox>
     <ColorBox Color="#4d2e2e">
       <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
-        Kidnapping (V)
+        Похищение (V)
       </Box>
     </ColorBox>
     <ColorBox Color="#4d2e2e">
       <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
-        Attempted Murder (V)
+        Покушение на убийство (V)
       </Box>
     </ColorBox>
     <ColorBox Color="#4d2e2e">
       <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
-        Murder (V)
+        Убийство (V)
       </Box>
     </ColorBox>
     <ColorBox>
@@ -179,12 +179,12 @@
     </ColorBox>
     <ColorBox Color="#4d2e2e">
       <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
-        Endangerment (V)
+        Создание опасности (V)
       </Box>
     </ColorBox>
     <ColorBox Color="#4d2e2e">
       <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
-        Gross Negligence (V)
+        Грубая халатность (V)
       </Box>
     </ColorBox>
     <ColorBox>
@@ -193,12 +193,12 @@
     </ColorBox>
     <ColorBox Color="#4d2e2e">
       <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
-        Manslaughter (V)
+        Непредумышленное убийство (V)
       </Box>
     </ColorBox>
     <ColorBox Color="#4d2e2e">
       <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
-        Mass Acts of Violence (V)
+        Массовое насилие (V)
       </Box>
     </ColorBox>
     <ColorBox>
@@ -208,7 +208,7 @@
     </ColorBox>
     <ColorBox Color="#3b4354">
       <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
-        Disturbance (R)
+        Нарушение порядка (R)
       </Box>
     </ColorBox>
     <ColorBox>
@@ -217,7 +217,7 @@
     </ColorBox>
     <ColorBox Color="#3b4354">
       <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
-        Rioting (R)
+        Массовые беспорядки (R)
       </Box>
     </ColorBox>
     <ColorBox>
@@ -226,7 +226,7 @@
     </ColorBox>
     <ColorBox Color="#3b4354">
       <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
-        Refusal of Mental Shielding (R)
+        Отказ от защиты разума (R)
       </Box>
     </ColorBox>
     <ColorBox>
@@ -236,46 +236,46 @@
     </ColorBox>
   </Table>
 
-  ## Minor Crimes
-  - Warnings should be issued for a first offense.
-  - If multiple minor crimes have been committed or it is a repeat offense, then 5 minutes is the maximum sentence for a minor crime.
+  ## Малозначительные преступления
+  - За первое нарушение следует вынести предупреждение.
+  - Если нарушитель совершил несколько малозначительных преступлений или повторил одно из них, максимальный срок за малозначительное преступление составляет 5 минут.
   <Table Columns="4">
     <ColorBox>
       <Box>
-        Offense
+        Преступление
       </Box>
     </ColorBox>
     <ColorBox>
       <Box>
-        Description
+        Описание
       </Box>
     </ColorBox>
     <ColorBox>
       <Box>
-        Notes
+        Примечания
       </Box>
     </ColorBox>
     <ColorBox>
       <Box>
-        Code
+        Код
       </Box>
     </ColorBox>
     <ColorBox Color="#2e422e">
       <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
-        Petty Theft (H)
+        Мелкая кража (H)
       </Box>
     </ColorBox>
     <ColorBox>
       <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
-        To take non-vital or inexpensive property of another individual, organization, or common property, without
-        consent.
+        Без разрешения присвоить чужое или общее имущество, которое недорого стоит
+        или не имеет жизненно важного значения. Это касается и имущества организаций.
       </Box>
     </ColorBox>
     <ColorBox>
       <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
-        Petty theft covers the possession of items that were not lawfully or consensually given to the holder.
-        This may include departmental contraband if the contraband was not approved for the holder.
-        Items covered by petty theft are usually easily replaceable, low-value, or low-danger.
+        Сюда относится владение предметами, полученными без законных оснований или без согласия владельца.
+        Это может быть и контрабанда отдела, если её обладатель не получил разрешения.
+        Обычно такие предметы легко заменить, они мало стоят или не представляют большой опасности.
       </Box>
     </ColorBox>
     <ColorBox>
@@ -285,18 +285,18 @@
     </ColorBox>
     <ColorBox Color="#453a59">
       <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
-        Vandalism (D)
+        Вандализм (D)
       </Box>
     </ColorBox>
     <ColorBox>
       <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
-        To intentionally deface or superficially damage public or private property.
+        Намеренно испортить внешний вид общественного или частного имущества либо нанести ему поверхностные повреждения.
       </Box>
     </ColorBox>
     <ColorBox>
       <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
-        Painting obscene graffiti, smashing bar glasses, breaking lights, and eating a crewmember's plushie is vandalism, breaking a window into
-        space or secure areas is not.
+        Непристойные граффити, разбитые стаканы в баре, сломанные лампы и съеденная плюшевая игрушка члена экипажа считаются вандализмом.
+        Разбить окно, выходящее в космос или в зону ограниченного доступа, — более серьёзное нарушение.
       </Box>
     </ColorBox>
     <ColorBox>
@@ -306,17 +306,17 @@
     </ColorBox>
     <ColorBox Color="#59563a">
       <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
-        Trespass (T)
+        Проникновение (T)
       </Box>
     </ColorBox>
     <ColorBox>
       <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
-        To enter a non-secured area without permission.
+        Без разрешения войти в помещение, которое не относится к зонам ограниченного доступа.
       </Box>
     </ColorBox>
     <ColorBox>
       <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
-        It's best to just remove them from the area unless this is a repeated crime.
+        При первом нарушении лучше просто вывести нарушителя из зоны.
       </Box>
     </ColorBox>
     <ColorBox>
@@ -326,18 +326,18 @@
     </ColorBox>
     <ColorBox Color="#4d2e2e">
       <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
-        Animal Cruelty (V)
+        Жестокое обращение с животными (V)
       </Box>
     </ColorBox>
     <ColorBox>
       <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
-        To inflict unnecessary suffering or harm on a non-sapient being with malicious intent.
+        Злонамеренно причинить неразумному существу неоправданные страдания или вред.
       </Box>
     </ColorBox>
     <ColorBox>
       <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
-        This doesn't include legitimate and authorized animal testing and usually doesn't extend to vermin such as mice, animals normally used in the process of food production, or creatures
-        that could pose a threat to the station.
+        Статья не распространяется на законные и разрешённые опыты над животными. Обычно она также не касается вредителей вроде мышей,
+        животных, которых принято использовать в производстве пищи, или существ, способных угрожать станции.
       </Box>
     </ColorBox>
     <ColorBox>
@@ -347,17 +347,17 @@
     </ColorBox>
     <ColorBox Color="#4d2e2e">
       <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
-        Endangerment (V)
+        Создание опасности (V)
       </Box>
     </ColorBox>
     <ColorBox>
       <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
-        To recklessly put yourself or others in danger, either through direct action or failure to act.
+        По неосторожности подвергнуть опасности себя или других своими действиями либо бездействием.
       </Box>
     </ColorBox>
     <ColorBox>
       <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
-        Covers industrial accidents, industrial negligence, self-experimentation, or even medical malpractice.
+        Сюда относятся несчастные случаи и халатность на производстве, эксперименты над собой и даже врачебные ошибки.
       </Box>
     </ColorBox>
     <ColorBox>
@@ -367,18 +367,18 @@
     </ColorBox>
     <ColorBox Color="#3b4354">
       <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
-        Disturbance (R)
+        Нарушение порядка (R)
       </Box>
     </ColorBox>
     <ColorBox>
       <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
-        To cause a public disturbance.
+        Нарушить общественный порядок.
       </Box>
     </ColorBox>
     <ColorBox>
       <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
-        Sometimes referred to as hooliganism. The catch-all for obnoxious crewmates. Covers things such as public
-        nudity, needless insults, obstructing authorities, and inciting crime or violence.
+        Эту статью также называют хулиганством. Она охватывает различные выходки членов экипажа, в том числе появление нагишом
+        в общественных местах, беспричинные оскорбления, создание помех властям и подстрекательство к преступлениям или насилию.
       </Box>
     </ColorBox>
     <ColorBox>
@@ -388,44 +388,44 @@
     </ColorBox>
   </Table>
 
-  ## Moderate Crimes
-  - The maximum sentence for a moderate crime is 5 minutes.
-  - Depending on the situation, you may want to issue a warning instead of detaining.
+  ## Преступления средней тяжести
+  - Максимальный срок за преступление средней тяжести составляет 5 минут.
+  - В зависимости от обстоятельств можно ограничиться предупреждением и не задерживать нарушителя.
   <Table Columns="4">
     <ColorBox>
       <Box>
-        Offense
+        Преступление
       </Box>
     </ColorBox>
     <ColorBox>
       <Box>
-        Description
+        Описание
       </Box>
     </ColorBox>
     <ColorBox>
       <Box>
-        Notes
+        Примечания
       </Box>
     </ColorBox>
     <ColorBox>
       <Box>
-        Code
+        Код
       </Box>
     </ColorBox>
   <ColorBox Color="#593a4e">
       <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
-        Resisting a Lawful Search (E)
+        Сопротивление законному обыску (E)
       </Box>
     </ColorBox>
     <ColorBox>
       <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
-        To resist a reasonable or lawful search or seizure by a member of the security department, or an authorized head of staff.
+        Воспротивиться обоснованному или законному обыску либо изъятию имущества сотрудником СБ или уполномоченным главой отдела.
       </Box>
     </ColorBox>
     <ColorBox>
       <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
-        The search or seizure must be legal, either through a valid warrant, evidence, or alert level.
-        The perpetrator must have made an active attempt to flee, resist restraint, or, if applicable, refuse to hand over contraband.
+        Законность обыска или изъятия должны подтверждать действующий ордер, улики или текущий код тревоги.
+        Необходима активная попытка скрыться, сопротивление при задержании или, если обнаружена контрабанда, отказ её выдать.
       </Box>
     </ColorBox>
     <ColorBox>
@@ -435,19 +435,19 @@
     </ColorBox>
     <ColorBox Color="#2e422e">
       <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
-        Grand Theft (H)
+        Кража в крупных размерах (H)
       </Box>
     </ColorBox>
     <ColorBox>
       <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
-        To take critical or unreplaceable property of another individual or organization without consent.
+        Без согласия владельца завладеть критически важным или незаменимым имуществом другого лица либо организации.
       </Box>
     </ColorBox>
     <ColorBox>
       <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
-        The difference between theft and grand theft is based on how crucial the stolen item is; this is mostly
-        used for the theft of command staff items, things like door remotes, hardsuits, jetpacks, and irreplaceable
-        machine parts. Additionally, stealing anything from the armory is grand theft, including seized contraband.
+        Тяжесть кражи определяется значимостью похищенного. Чаще всего речь идёт о вещах командования,
+        например пультах управления дверями, скафандрах и джетпаках, а также о незаменимых деталях машин.
+        По этой статье также квалифицируется кража любых предметов из оружейной, включая конфискованную контрабанду.
       </Box>
     </ColorBox>
     <ColorBox>
@@ -457,18 +457,18 @@
     </ColorBox>
     <ColorBox Color="#453a59">
       <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
-        Damage of Property (D)
+        Порча имущества (D)
       </Box>
     </ColorBox>
     <ColorBox>
       <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
-        To maliciously damage or deface public or private property or equipment.
+        Злонамеренно повредить или обезобразить общественное либо частное имущество или оборудование.
       </Box>
     </ColorBox>
     <ColorBox>
       <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
-        Includes destruction of job equipment, such as hydro trays, booze dispensers, and chemical dispensers. It is a step up from
-        vandalism but a step down from critical property destruction.
+        Сюда относится уничтожение рабочего оборудования, например гидропонных лотков, раздатчиков алкоголя и химикатов.
+        По тяжести это преступление находится между вандализмом и уничтожением критически важного имущества.
       </Box>
     </ColorBox>
     <ColorBox>
@@ -478,17 +478,17 @@
     </ColorBox>
     <ColorBox Color="#59563a">
       <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
-        Secure Trespass (T)
+        Проникновение в зону ограниченного доступа (T)
       </Box>
     </ColorBox>
     <ColorBox>
       <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
-        To enter a secured area without permission.
+        Без разрешения войти в зону ограниченного доступа.
       </Box>
     </ColorBox>
     <ColorBox>
       <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
-        This covers places like telecommunications, head offices, security zones, command areas, the vault, and the armory.
+        К таким зонам относятся узел телекоммуникаций, кабинеты глав, помещения СБ и командования, хранилище и оружейная.
       </Box>
     </ColorBox>
     <ColorBox>
@@ -498,18 +498,18 @@
     </ColorBox>
     <ColorBox Color="#4d2e2e">
       <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
-        Assault (V)
+        Нападение (V)
       </Box>
     </ColorBox>
     <ColorBox>
       <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
-        To threaten to or to use physical force against a member of the crew without the intent to kill.
+        Угрожать члену экипажа применением силы или применить к нему силу без намерения убить.
       </Box>
     </ColorBox>
     <ColorBox>
       <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
-        Attempted murder and assault are different; a fist fight is most likely assault. A shooting may be an
-        attempted murder. Ensure you have context before making the call.
+        Кулачная драка, скорее всего, считается нападением. Стрельба может быть покушением на убийство.
+        Прежде чем предъявить обвинение, разберитесь в обстоятельствах.
       </Box>
     </ColorBox>
     <ColorBox>
@@ -519,19 +519,19 @@
     </ColorBox>
     <ColorBox Color="#4d2e2e">
       <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
-        Gross Negligence (V)
+        Грубая халатность (V)
       </Box>
     </ColorBox>
     <ColorBox>
       <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
-        A conscious, reckless disregard for the safety or well-being of others.
+        Сознательно и безрассудно пренебречь безопасностью или благополучием других.
       </Box>
     </ColorBox>
     <ColorBox>
       <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
-        To cause an unreasonable amount of damage to a part of the station as a result of negligence. This
-        could be purposefully allowing anomalies to go critical, or causing an accidental but not permanent
-        death.
+        Статья применяется, если из-за халатности серьёзно пострадала часть станции. Например,
+        кто-то намеренно позволил аномалии перейти в критическое состояние
+        или случайно стал причиной смерти, после которой пострадавшего удалось реанимировать.
       </Box>
     </ColorBox>
     <ColorBox>
@@ -541,43 +541,43 @@
     </ColorBox>
   </Table>
 
-  ## Major Crimes
-  - The maximum sentence for a major crime is 10 minutes.
-  - It is recommended not to use maximum sentences for those who are compliant.
+  ## Тяжкие преступления
+  - Максимальный срок за тяжкое преступление составляет 10 минут.
+  - Тем, кто выполняет требования, не рекомендуется назначать максимальный срок.
   <Table Columns="4">
     <ColorBox>
       <Box>
-        Offense
+        Преступление
       </Box>
     </ColorBox>
     <ColorBox>
       <Box>
-        Description
+        Описание
       </Box>
     </ColorBox>
     <ColorBox>
       <Box>
-        Notes
+        Примечания
       </Box>
     </ColorBox>
     <ColorBox>
       <Box>
-        Code
+        Код
       </Box>
     </ColorBox>
     <ColorBox Color="#593a4e">
       <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
-        Obstruction of Justice (E)
+        Воспрепятствование правосудию (E)
       </Box>
     </ColorBox>
     <ColorBox>
       <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
-        To intentionally impede or otherwise prevent a member of the security department from enforcing the law.
+        Намеренно помешать сотруднику СБ обеспечить соблюдение закона или иным образом воспрепятствовать его действиям.
       </Box>
     </ColorBox>
     <ColorBox>
       <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
-        This applies to attempting to prevent an officer from making a lawful arrest, detainment, or execution.
+        Сюда относятся попытки помешать офицеру провести законный арест, задержание или казнь.
       </Box>
     </ColorBox>
     <ColorBox>
@@ -587,18 +587,18 @@
     </ColorBox>
     <ColorBox Color="#453a59">
       <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
-        Minor Sabotage/Destruction (D)
+        Саботаж или незначительные разрушения (D)
       </Box>
     </ColorBox>
     <ColorBox>
       <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
-        To cause minor damage to an area or a minor station system.
+        Нанести небольшой ущерб участку станции или одной из её второстепенных систем.
       </Box>
     </ColorBox>
     <ColorBox>
       <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
-        Includes destruction of station machinery such as ID card computers or telecommunications servers,
-        power devices such as substations, and non-hostile silicon units.
+        Сюда относится уничтожение станционного оборудования, например консолей ID-карт или серверов телекоммуникаций,
+        объектов энергосети вроде подстанций, а также неагрессивных кремниевых форм жизни.
       </Box>
     </ColorBox>
     <ColorBox>
@@ -608,17 +608,17 @@
     </ColorBox>
     <ColorBox Color="#4d2e2e">
       <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
-        Kidnapping (V)
+        Похищение (V)
       </Box>
     </ColorBox>
     <ColorBox>
       <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
-        To unlawfully restrain, transport, control, or confine a sapient being against that individual’s will.
+        Незаконно ограничить свободу движений разумного существа, переместить, подчинить себе или удерживать его против воли.
       </Box>
     </ColorBox>
     <ColorBox>
       <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
-        A large range of things, used mostly as a catch-all when dealing with unlawful control of another being.
+        Статья охватывает самые разные случаи, когда кто-либо незаконно распоряжается свободой другого существа.
       </Box>
     </ColorBox>
     <ColorBox>
@@ -628,17 +628,17 @@
     </ColorBox>
     <ColorBox Color="#3b4354">
       <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
-        Rioting (R)
+        Массовые беспорядки (R)
       </Box>
     </ColorBox>
     <ColorBox>
       <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
-        To take part in a large group of personnel creating an unlawful public disturbance.
+        Участвовать в массовом нарушении общественного порядка вместе с большой группой сотрудников.
       </Box>
     </ColorBox>
     <ColorBox>
       <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
-        Leaders of a riot can be charged with all crimes that happen under their leadership.
+        Организаторам беспорядков можно предъявить обвинения во всех преступлениях, совершённых под их руководством.
       </Box>
     </ColorBox>
     <ColorBox>
@@ -648,42 +648,42 @@
     </ColorBox>
   </Table>
 
-  ## Extreme Crimes
-  - The maximum sentence for an extreme crime is 15 minutes.
+  ## Особо тяжкие преступления
+  - Максимальный срок за особо тяжкое преступление составляет 15 минут.
   <Table Columns="4">
     <ColorBox>
       <Box>
-        Offense
+        Преступление
       </Box>
     </ColorBox>
     <ColorBox>
       <Box>
-        Description
+        Описание
       </Box>
     </ColorBox>
     <ColorBox>
       <Box>
-        Notes
+        Примечания
       </Box>
     </ColorBox>
     <ColorBox>
       <Box>
-        Code
+        Код
       </Box>
     </ColorBox>
     <ColorBox Color="#593a4e">
       <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
-        Breach of Custody (E)
+        Побег из-под стражи (E)
       </Box>
     </ColorBox>
     <ColorBox>
       <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
-        To break out of a cell or custody with the intention of escaping.
+        Самовольно покинуть камеру или выйти из-под стражи с намерением скрыться.
       </Box>
     </ColorBox>
     <ColorBox>
       <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
-        Includes breaking out other people.
+        Статья распространяется и на тех, кто помогает другим заключённым бежать.
       </Box>
     </ColorBox>
     <ColorBox>
@@ -693,18 +693,18 @@
     </ColorBox>
     <ColorBox Color="#453a59">
       <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
-        Major Sabotage/Destruction (D)
+        Крупный саботаж или масштабные разрушения (D)
       </Box>
     </ColorBox>
     <ColorBox>
       <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
-        To cause massive damage to an area or major station system.
+        Нанести огромный ущерб участку станции или одной из её основных систем.
       </Box>
     </ColorBox>
     <ColorBox>
       <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
-        This is mostly used for deadly departmental bombings or sabotage of major station systems
-        such as the TEG or hacking the ATS.
+        Чаще всего статью применяют, если взрыв в отделе привёл к гибели экипажа или кто-то вывел из строя важнейшие системы,
+        например повредил термоэлектрический генератор или взломал автоматическую торговую станцию.
       </Box>
     </ColorBox>
     <ColorBox>
@@ -714,17 +714,17 @@
     </ColorBox>
     <ColorBox Color="#4d2e2e">
       <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
-        Attempted Murder (V)
+        Покушение на убийство (V)
       </Box>
     </ColorBox>
     <ColorBox>
       <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
-        To try to use force against a crewmember with the clear intent to kill.
+        Попытаться применить силу к члену экипажа с явным намерением убить.
       </Box>
     </ColorBox>
     <ColorBox>
       <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
-        This covers any intentional but unsuccessful attempt to kill another member of the crew.
+        Сюда относится любая умышленная, но неудавшаяся попытка убить другого члена экипажа.
       </Box>
     </ColorBox>
     <ColorBox>
@@ -734,18 +734,18 @@
     </ColorBox>
     <ColorBox Color="#4d2e2e">
       <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
-        Manslaughter (V)
+        Непредумышленное убийство (V)
       </Box>
     </ColorBox>
     <ColorBox>
       <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
-        To incidentally kill a crewmember without intent.
+        Случайно лишить жизни члена экипажа без умысла на убийство.
       </Box>
     </ColorBox>
     <ColorBox>
       <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
-        Includes manslaughter in self-defense and negligent manslaughter.
-        If there is provable intent, then the subject should instead be charged with attempted murder.
+        Сюда относятся непредумышленное убийство при самообороне и причинение смерти по неосторожности.
+        Если умысел можно доказать, следует предъявить обвинение в покушении на убийство.
       </Box>
     </ColorBox>
     <ColorBox>
@@ -755,42 +755,42 @@
     </ColorBox>
   </Table>
 
-  ## Capital Crimes
-  - Capital crimes should usually lead to a death sentence or shift-lasting detainment.
+  ## Преступления, предусматривающие высшую меру наказания
+  - За эти преступления обычно назначают смертную казнь или заключение до конца смены.
   <Table Columns="4">
     <ColorBox>
       <Box>
-        Offense
+        Преступление
       </Box>
     </ColorBox>
     <ColorBox>
       <Box>
-        Description
+        Описание
       </Box>
     </ColorBox>
     <ColorBox>
       <Box>
-        Notes
+        Примечания
       </Box>
     </ColorBox>
     <ColorBox>
       <Box>
-        Code
+        Код
       </Box>
     </ColorBox>
     <ColorBox Color="#593a4e">
       <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
-        Breach of Permanent Confinement (E)
+        Побег из пермабрига (E)
       </Box>
     </ColorBox>
     <ColorBox>
       <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
-        To break someone sentenced to permanent confinement out of a cell or custody with the intention of escaping.
+        Самовольно покинуть камеру или выйти из-под стражи с намерением скрыться, отбывая заключение до конца смены.
       </Box>
     </ColorBox>
     <ColorBox>
       <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
-        Includes breaking out other people sentenced to permanent confinement.
+        Статья распространяется и на тех, кто помогает бежать другим заключённым, осуждённым до конца смены.
       </Box>
     </ColorBox>
     <ColorBox>
@@ -800,18 +800,18 @@
     </ColorBox>
     <ColorBox Color="#453a59">
       <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
-        Station-Wide Destruction (D)
+        Уничтожение станции (D)
       </Box>
     </ColorBox>
     <ColorBox>
       <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
-        To engage in maliciously destructive actions which threaten to destroy, or successfully destroy a vessel or habitat.
+        Злонамеренно уничтожить судно или обитаемый объект либо создать угрозу их уничтожения.
       </Box>
     </ColorBox>
     <ColorBox>
       <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
-        Summed up, extreme sabotage of station systems or setting off self-destruction systems. This includes any means that cause the 
-        entire station to become uninhabitable, releasing an active singularity, station-wide atmospherics sabotage, and destruction of the station AI all fall into this category.
+        Сюда относятся особо тяжкий саботаж систем станции, запуск самоуничтожения и любые действия, из-за которых вся станция становится непригодной для жизни.
+        В эту категорию входят высвобождение активной сингулярности, саботаж атмосферных систем всей станции и уничтожение станционного ИИ.
       </Box>
     </ColorBox>
     <ColorBox>
@@ -821,18 +821,18 @@
     </ColorBox>
     <ColorBox Color="#4d2e2e">
       <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
-        Murder (V)
+        Убийство (V)
       </Box>
     </ColorBox>
     <ColorBox>
       <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
-        To permanently kill a member of the crew.
+        Лишить члена экипажа жизни без возможности реанимации.
       </Box>
     </ColorBox>
     <ColorBox>
       <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
-        This covers any successful attempt to kill a member of the crew and prevent resuscitation.
-        If the victim was declared legally dead, but was able to be resuscitated, then it is only Attempted Murder.
+        Статья применяется, если преступник убил члена экипажа и воспрепятствовал его реанимации.
+        Если смерть официально констатировали, но пострадавшего можно было реанимировать, содеянное считается лишь покушением на убийство.
       </Box>
     </ColorBox>
     <ColorBox>
@@ -842,18 +842,18 @@
     </ColorBox>
     <ColorBox Color="#4d2e2e">
       <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
-        Mass Acts of Violence (V)
+        Массовое насилие (V)
       </Box>
     </ColorBox>
     <ColorBox>
       <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
-        To attempt to kill three or more sapient beings with malicious intent.
+        Злонамеренно попытаться убить трёх или более разумных существ.
       </Box>
     </ColorBox>
     <ColorBox>
       <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
-        Applies when there have been three or more Attempted Murders with the intention to kill,
-        or if the perpetrator has committed three or more acts of Manslaughter.
+        Статья применяется, если преступник совершил три или более покушения на убийство с намерением лишить жертв жизни
+        либо три или более непредумышленных убийства.
       </Box>
     </ColorBox>
     <ColorBox>
@@ -863,18 +863,18 @@
     </ColorBox>
     <ColorBox Color="#3b4354">
       <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
-        Refusal of Mental Shielding (R)
+        Отказ от защиты разума (R)
       </Box>
     </ColorBox>
     <ColorBox>
       <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
-        To refuse to comply with a reasonable Mind Shielding procedure.
+        Отказаться от обоснованной процедуры установки импланта «Защита разума».
       </Box>
     </ColorBox>
     <ColorBox>
       <Box HorizontalAlignment="Left" VerticalAlignment="Stretch" Margin="2">
-        Applies if the suspect is excessively uncooperative or the implant fails to function due to the mental state of the prisoner already being too far gone.
-        If the implant fails, execution is heavily recommended.
+        Статья применяется, если подозреваемый упорно отказывается сотрудничать или имплант не срабатывает из-за слишком сильных изменений в психике заключённого.
+        Если имплант не сработал, настоятельно рекомендуется казнь.
       </Box>
     </ColorBox>
     <ColorBox>

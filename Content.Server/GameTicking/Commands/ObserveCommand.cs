@@ -27,7 +27,7 @@ namespace Content.Server.GameTicking.Commands
 
             if (ticker.RunLevel == GameRunLevel.PreRoundLobby)
             {
-                shell.WriteError("Wait until the round starts.");
+                shell.WriteError(Loc.GetString("ws-game-ticking-wait-for-start"));
                 return;
             }
 
@@ -45,7 +45,7 @@ namespace Content.Server.GameTicking.Commands
             }
             else
             {
-                shell.WriteError($"{player.Name} is not in the lobby.   This incident will be reported.");
+                shell.WriteError(Loc.GetString("ws-game-ticking-not-in-lobby", ("player", player.Name)));
             }
         }
     }

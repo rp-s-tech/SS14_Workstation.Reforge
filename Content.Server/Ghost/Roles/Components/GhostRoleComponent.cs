@@ -9,9 +9,9 @@ namespace Content.Server.Ghost.Roles.Components;
 [Access(typeof(GhostRoleSystem))]
 public sealed partial class GhostRoleComponent : Component
 {
-    [DataField("name")] private string _roleName = "Unknown";
+    [DataField("name")] private string _roleName = "ws-roles-ghost-unknown-name";
 
-    [DataField("description")] private string _roleDescription = "Unknown";
+    [DataField("description")] private string _roleDescription = "ws-roles-ghost-unknown-description";
 
     [DataField("rules")] private string _roleRules = "ghost-role-component-default-rules";
 
@@ -28,13 +28,19 @@ public sealed partial class GhostRoleComponent : Component
     [DataField("prob")]
     public float Probability = 1f;
 
+    // Prototypes use LocIds. Admin commands and event-generated roles can supply literal text.
+    private static string ResolveText(string text)
+    {
+        return IoCManager.Resolve<ILocalizationManager>().TryGetString(text, out var value) ? value : text;
+    }
+
     // We do this so updating RoleName and RoleDescription in VV updates the open EUIs.
 
     [ViewVariables(VVAccess.ReadWrite)]
     [Access(typeof(GhostRoleSystem), Other = AccessPermissions.ReadWriteExecute)] // FIXME Friends
     public string RoleName
     {
-        get => Loc.GetString(_roleName);
+        get => ResolveText(_roleName);
         set
         {
             _roleName = value;
@@ -46,7 +52,7 @@ public sealed partial class GhostRoleComponent : Component
     [Access(typeof(GhostRoleSystem), Other = AccessPermissions.ReadWriteExecute)] // FIXME Friends
     public string RoleDescription
     {
-        get => Loc.GetString(_roleDescription);
+        get => ResolveText(_roleDescription);
         set
         {
             _roleDescription = value;
@@ -58,7 +64,7 @@ public sealed partial class GhostRoleComponent : Component
     [Access(typeof(GhostRoleSystem), Other = AccessPermissions.ReadWriteExecute)] // FIXME Friends
     public string RoleRules
     {
-        get => Loc.GetString(_roleRules);
+        get => ResolveText(_roleRules);
         set
         {
             _roleRules = value;

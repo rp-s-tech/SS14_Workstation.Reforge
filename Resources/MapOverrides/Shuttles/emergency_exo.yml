@@ -1,0 +1,1 @@
+- {"uid": 513, "proto": "FuelDispenser", "parent": "2", "pos": "1.5,-2.5", "before": {"MetaData.name": "beer dispenser", "MetaData.desc": "Glory to Nanotresen!"}, "after": {"LocalizedMapEntity.name": "ws-maps-name-beer-dispenser", "LocalizedMapEntity.desc": "ws-maps-desc-fueldispenser-glory-to-nanotresen"}}

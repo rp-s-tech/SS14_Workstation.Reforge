@@ -119,11 +119,8 @@ public sealed partial class CriminalRecordsConsoleSystem : SharedCriminalRecords
 
         // will probably never fail given the checks above
         var name = _records.RecordName(key.Value);
-        var jobName = "Unknown";
-
         _records.TryGetRecord<GeneralStationRecord>(key.Value, out var entry);
-        if (entry != null)
-            jobName = entry.JobTitle;
+        var jobName = entry?.JobTitle ?? Loc.GetString("ws-server-criminal-records-unknown-job");
 
         _criminalRecords.TryChangeStatus(key.Value, msg.Status, msg.Reason, officer);
 

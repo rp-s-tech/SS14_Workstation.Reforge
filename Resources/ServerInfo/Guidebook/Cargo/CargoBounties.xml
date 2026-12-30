@@ -1,21 +1,21 @@
 <Document>
-  # Cargo Bounties
-  While [textlink="Cargo" link="Cargo"] can make [color=cyan]spesos[color] selling just about anything, more spesos can be made by fulfilling [color=cyan]bounties[/color] found through the Cargo Bounty Computer.
+  # Запросы отдела снабжения
+  [textlink="Отдел снабжения" link="Cargo"] может заработать [color=cyan]кредиты[/color] на продаже почти любых товаров. Но если вы хотите получить за них больше, загляните в консоль и посмотрите, какие [color=cyan]запросы[/color] доступны.
 
-  ## Starting Bounties
+  ## Как взять запрос
 
   <Box>
     <GuideEntityEmbed Entity="ComputerCargoBounty"/>
     <GuideEntityEmbed Entity="PaperCargoBountyManifest"/>
   </Box>
 
-  To start a bounty, open the bounty screen by interacting with the [color=cyan]Cargo Bounty Computer[/color]. The Cargo Bounty Computer maintains a list of all the current bounties and lets you either print out a label or skip it.
+  На [color=cyan]консоли запросов[/color] можно посмотреть список доступных запросов, узнать, какие предметы нужны для выполнения каждого из них, и проверить размер награды. Выберите «Распечатать этикетку» или «Пропустить».
 
-  - Printing the label gives you a [color=cyan]Bounty Manifest[/color] listing the goods that need to be acquired. You can print out infinite Bounty Manifests, so ensure you are not repeating the same work as another Cargo Technician.
+  - Нажмите «Распечатать этикетку», чтобы получить [color=cyan]этикетку запроса[/color] со списком товаров. Число копий не ограничено, поэтому уточните у других грузчиков, не собирает ли уже кто-нибудь этот груз.
 
-  - Skipping a bounty replaces that bounty with a new one, as there can only be six active bounties at any time. Skipping has a 15-minute cooldown and voids that bounty, which may anger other Cargo Technicians working on it.
+  - Одновременно доступно до шести запросов. Если нажать «Пропустить», выбранный запрос отменится и на его месте появится новый. В следующий раз пропустить запрос можно будет через 15 минут. Посоветуйтесь с коллегами, чтобы их работа не пропала зря.
 
-  ## Fulfilling Bounties
+  ## Выполнение запросов
 
   <Box>
     <GuideEntityEmbed Entity="PaperCargoBountyManifest"/>
@@ -23,13 +23,13 @@
     <GuideEntityEmbed Entity="AppraisalTool"/>
   </Box>
 
-  With the [color=cyan]Bounty Manifest[/color], it is now up to you to collect the required goods, but most departments will give you what you need if you ask for it with a Bounty Manifest.
+  Соберите предметы, перечисленные на [color=cyan]этикетке запроса[/color]. Покажите её сотрудникам других отделов. Обычно они охотно делятся всем необходимым.
 
-  Once you have collected the goods, return to the cargo bay and put the goods inside an empty [color=cyan]Crate[/color]. After everything is in the crate, close it, and then apply the Bounty Manifest to it.
+  Как только вы соберёте нужные предметы, вернитесь в грузовой отсек. Поместите их в пустой [color=cyan]ящик[/color], закройте его и прикрепите этикетку запроса.
 
-  To verify the completion of a bounty, use the [color=cyan]Appraisal Tool[/color] on it. It should show a confirmation that the bounty has been completed.
+  Проверьте ящик [color=cyan]оценочным инструментом[/color]. Если вы всё собрали правильно, он покажет, что условия запроса выполнены.
 
-  ## Selling Bounties
+  ## Продажа груза
 
   <Box>
     <GuideEntityEmbed Entity="PaperCargoBountyManifest"/>
@@ -37,9 +37,9 @@
     <GuideEntityEmbed Entity="CargoPalletSell"/>
   </Box>
 
-  Once you have verified that you have completed the bounty, follow the same steps as selling anything else.
+  После проверки продайте ящик точно так же, как любой другой груз.
 
-  Just transport it to the [color=cyan]Trading Station[/color], sell it, and you are done!
+  Переместите ящик на грузовой шаттл, доставьте его на [color=cyan]торговую станцию[/color] и продайте.
 
-  When you return, there should be a new bounty to take its place.
+  Вот и всё! К вашему возвращению выполненный запрос должен исчезнуть с консоли, а на его месте появится новый.
 </Document>

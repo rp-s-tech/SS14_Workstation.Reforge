@@ -1,64 +1,64 @@
 <Document>
-# Speech and Text Channels
-Talking is a key part of Space Station 14. You can press [keybind="FocusChatInputWindow"/] to jump to the text box.
+# Общение и текстовые каналы
+Общение — важная часть Space Station 14. Нажмите [keybind="FocusChatInputWindow"/], чтобы перейти к вводу сообщения.
 
-The word next to the text box is the [color=#a4885c]text channel[/color] you're about to send the message to, or rather how you're about to say what you've typed.
+Рядом с полем ввода указан [color=#a4885c]текстовый канал[/color]. От него зависит, как персонаж произнесёт написанное и кто его услышит.
 
-Local is normal speech at normal volume.
+«Рядом» — обычный разговор в полный голос.
 
-Whisper can only be heard when nearby somebody. You automatically whisper into your radio to send messages over it.
+Шёпот слышен только вблизи. При передаче сообщения по радио персонаж автоматически шепчет в гарнитуру.
 
-Emotes are gestures that you make. Can be received by anyone who is not blinded. You will often see mimes do many emotes.
+Эмоции — это жесты. Их видят все, кто не ослеп. Особенно часто жестами пользуются мимы.
 
-Whisper messages can be sent by starting your message with [color=#a4885c][keybind="FocusWhisperChatWindow"/][/color] and Emotes can be sent by starting your message with ([color=#a4885c]@[/color]).
-You can also cycle through all of these text channels by pressing [keybind="CycleChatChannelForward"/].
+Чтобы прошептать сообщение, нажмите [color=#a4885c][keybind="FocusWhisperChatWindow"/][/color]. Чтобы описать жест, начните сообщение с символа [color=#a4885c]@[/color].
+Переключаться между каналами можно клавишей [keybind="CycleChatChannelForward"/].
 
-People may not be able to make out all of what you're saying if you're standing too far away from them. This is especially important if you're whispering.
+На расстоянии собеседникам трудно разобрать ваши слова, особенно если вы шепчете.
 
-## Radio
+## Радиосвязь
 
-Your radio allows you to communicate across the entire station and to your specific [color=#a4885c]department[/color].
+Ваша гарнитура позволяет вам общаться как со всей станцией, так и с вашим [color=#a4885c]отделом[/color].
 
 <Box>
   <GuideEntityEmbed Entity="ClothingHeadsetGrey"/>
 </Box>
 
-To send a [color=#a4885c]station-wide[/color] message over the radio preface, use the [color=#32cd32]Common[/color] channel by beginning your text with [color=#32cd32]semi-colon (;)[/color].
-People standing right next to you might catch bits of your radio message, even if they don't have the access to the relevant radio channel. Watch for eavesdroppers.
+Чтобы вас услышали [color=#a4885c]на всей станции[/color], используйте [color=#32cd32]общий канал[/color]. Для этого начните сообщение с [color=#32cd32]точки с запятой (;)[/color].
+Стоящие рядом люди могут расслышать часть сообщения даже без доступа к радиоканалу. Следите, чтобы вас не подслушивали.
 
-## Departmental Radio
+## Радиоканалы отделов
 
-You are able to send messages over your departmental radio channels using [color=#32cd32]colon (:)[/color] followed by the department letter as long as you're wearing a headset with your department's encryption key.
+Чтобы отправить сообщение в радиоканал отдела, начните его с [color=#32cd32]двоеточия (:)[/color] и буквы отдела. Доступ к каналу зависит от того, какие ключи шифрования установлены в вашей гарнитуре.
 
-Examine your headset to see the department channels available to you.
+Осмотрите гарнитуру, чтобы узнать, каналы каких отделов вам доступны.
 
 <Box>
   <GuideEntityEmbed Entity="ClothingHeadsetEngineering"/>
 </Box>
 
-Examining an unmodified engineering headset would show you the prefixes for the [color=#32cd32]Common[/color] and [color=#f37746]Engineering[/color] channels.
+Осмотрев стандартную инженерную гарнитуру, вы увидите префиксы для [color=#32cd32]общего[/color] и [color=#f37746]инженерного[/color] радиоканалов.
 
-It is also possible to use [color=#a4885c]:h[/color]. This hotkey will automatically default to your department radio channel.
-For example, if you're a Station Engineer then [color=#a4885c]:h[/color] will default to [color=#f37746]:e[/color].
+Префикс [color=#a4885c]:h[/color] автоматически выбирает основной канал вашего отдела.
+Например, для станционного инженера [color=#a4885c]:h[/color] действует так же, как [color=#f37746]:e[/color].
 
-## Encryption Keys
-[color=#a4885c]Encryption keys[/color] give you access to their respective channel.
+## Ключи шифрования
+[color=#a4885c]Ключи шифрования[/color] открывают доступ к соответствующим каналам.
 
-Examining our engineering headset from earlier shows us [color=#32cd32]Common[/color] and [color=#f37746]Engineering[/color] because an engineer's headset starts with those [color=#a4885c]encryption keys[/color].
+В инженерной гарнитуре доступны [color=#32cd32]общий[/color] и [color=#f37746]инженерный[/color] каналы, потому что в неё уже вставлены оба [color=#a4885c]ключа шифрования[/color].
 
 <Box>
   <GuideEntityEmbed Entity="EncryptionKeyCommon"/>
   <GuideEntityEmbed Entity="EncryptionKeyEngineering"/>
 </Box>
 
-You can take out encryption keys by using a [color=#a4885c]screwdriver[/color] on a headset. New encryption keys are put into headsets by clicking on one with an encryption key in your hand.
+Чтобы извлечь ключи, примените к гарнитуре [color=#a4885c]отвёртку[/color]. Чтобы вставить новый ключ, возьмите его в руку и нажмите на гарнитуру.
 
-All command members have extras of their relevant encryption key, but you can also request one at the HoP's office when you're getting your job changed.
+У глав отделов есть запасные ключи. При смене должности ключ можно попросить и в кабинете главы персонала.
 
-## OOC Channels
-OOC (out-of-character) channels exist outside of the game world. They are LOOC, OOC and Dead chat.
+## Внеигровые каналы
+LOOC, OOC и чат мёртвых предназначены для общения вне роли.
 
-LOOC is on during the rounds, OOC is typically off until the round ends and you can only see and talk in Dead chat when you are, well, dead.
+Во время смены работает локальный LOOC. Общий OOC обычно отключён до конца раунда. Читать чат мёртвых и писать туда можно только после смерти.
 
-Do not discuss the current round in the Discord or in OOC if it's on during the round.
+Не обсуждайте текущий раунд в Discord или в OOC, даже если этот канал включён во время смены.
 </Document>

@@ -28,7 +28,7 @@
                 <Control /> <!-- Empty control to act as a spacer in the grid. -->
 
                 <Label Name="PowerLabel"
-                    Text="0 / 0 W" />
+                    Text="{Loc 'power-charge-window-power-initial'}" />
 
                 <!-- Status -->
                 <Label
@@ -42,7 +42,7 @@
                     Text="{Loc 'power-charge-window-eta'}"
                     StyleClasses="highlight" />
                 <Label Name="EtaLabel"
-                    Text="N/A" />
+                    Text="{Loc 'power-charge-window-eta-none'}" />
 
                 <!-- Charge -->
                 <Label

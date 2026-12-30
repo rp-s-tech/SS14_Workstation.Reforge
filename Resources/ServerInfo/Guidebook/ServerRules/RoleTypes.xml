@@ -1,22 +1,22 @@
 ﻿<Document>
-  # Role Types
+  # Виды ролей
 
-  ## Crew Aligned/Non-antagonist
-  In most rounds, a majority of players will be non-antagonists, meaning that they are crew aligned. This is the "default" role, if the game doesn't tell you that you are one of the other roles defined here, then you are a non-antagonist. Overall, non-antagonists are intended to work towards a net positive effect on the round.
+  ## Экипаж или его союзник (не антагонист)
+  Обычно большинство игроков выступает на стороне экипажа. Это роль по умолчанию. Если игра не сообщила, что вам досталась одна из описанных ниже ролей, вы не антагонист. В целом ваши действия должны идти раунду на пользу.
 
-  ## Solo Antagonist
-  Certain roles are intended to cause problems for the round or for non-antagonists. You are only a solo antagonist if the game clearly and explicitly tells you that you are a solo antagonist. Antagonists are exempt from many but not all roleplay rules.
+  ## Одиночный антагонист
+  Задача некоторых ролей — создавать трудности по ходу раунда или мешать тем, кто играет на стороне экипажа. Вы считаетесь одиночным антагонистом, только если игра прямо и однозначно сообщила вам об этом. На антагонистов не распространяются многие правила отыгрыша, но часть из них остаётся в силе.
 
-  ## Team Antagonist
-  Team antagonists are like solo antagonists but they have other antagonists who they are expected to not hinder, and who they may be expected to help. You are only a team antagonist if the game clearly and explicitly tells you that you are a team antagonist.
+  ## Командный антагонист
+  Командный антагонист действует примерно так же, как одиночный, но у него есть союзники среди других антагонистов. Нельзя мешать союзникам, а иногда вы обязаны им помогать. Вы считаетесь командным антагонистом, только если игра прямо и однозначно сообщила вам об этом.
 
-  ## Free Agent
-  Certain roles are free to choose if they want to behave as an antagonist or as a non-antagonist, and may change their mind whenever they'd like. You are only free agent if the game clearly and explicitly tells you that you are a free agent.
+  ## Свободный агент
+  Некоторые роли позволяют выбирать, вести себя как антагонист или как член экипажа. Решение можно изменить в любой момент. Вы считаетесь свободным агентом, только если игра прямо и однозначно сообщила вам об этом.
 
-  ## Familiar
-  Familiars are considered non-antagonists, but have instructions to obey someone. They must obey this person even if it causes them to violate roleplay rules or die. You are only a familiar if the game clearly and explicitly tells you that you are a familiar. You are only the familiar of the person the game tells you.
+  ## Фамильяр
+  Фамильяры не считаются антагонистами, но обязаны подчиняться конкретному лицу. Приказы нужно выполнять, даже если это приведёт к нарушению правил отыгрыша или вашей гибели. Вы считаетесь фамильяром, только если игра прямо и однозначно сообщила вам об этом. Ваш хозяин — только тот, кого указала игра.
 
-  ## Silicon / Altered Silicon
-  Silicons have a set of laws that they must follow above all else except the core rules. You are only silicon if the game clearly and explicitly tells you that you are a silicon.
-  Altered Silicons are functionally identical, this role is used to highlight law-sets that have been hacked, corrupted or are otherwise considered non-standard or dangerous.
+  ## Синтетик и изменённый синтетик
+  У синтетиков есть набор законов. Выше этих законов стоят только основные правила. Вы считаетесь синтетиком, только если игра прямо и однозначно сообщила вам об этом.
+  Изменённые синтетики действуют так же. Отдельное обозначение указывает на взломанный, повреждённый или по иной причине нестандартный либо опасный набор законов.
 </Document>

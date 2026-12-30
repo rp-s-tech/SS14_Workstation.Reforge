@@ -20,6 +20,7 @@ public sealed partial class AtmosMonitoringEntryContainer : BoxContainer
 
     private readonly IEntityManager _entManager;
     private readonly IResourceCache _cache;
+    private readonly ILocalizationManager _loc;
     private readonly SharedAtmosphereSystem _atmosphere;
 
     public AtmosMonitoringEntryContainer(AtmosMonitoringConsoleEntry data)
@@ -27,6 +28,7 @@ public sealed partial class AtmosMonitoringEntryContainer : BoxContainer
         RobustXamlLoader.Load(this);
         _entManager = IoCManager.Resolve<IEntityManager>();
         _cache = IoCManager.Resolve<IResourceCache>();
+        _loc = IoCManager.Resolve<ILocalizationManager>();
         _atmosphere = _entManager.System<SharedAtmosphereSystem>();
 
         Data = data;
@@ -61,7 +63,9 @@ public sealed partial class AtmosMonitoringEntryContainer : BoxContainer
             NetworkNameLabel.Text = Loc.GetString("atmos-alerts-window-alarm-label", ("name", updatedData.EntityName), ("address", updatedData.Address));
 
         else
-            NetworkNameLabel.Text = Loc.GetString(updatedData.EntityName);
+            NetworkNameLabel.Text = _loc.TryGetString(updatedData.EntityName, out var networkName)
+                ? networkName
+                : updatedData.EntityName;
 
         Data = updatedData;
 

@@ -424,7 +424,7 @@ namespace Content.Client.Administration.UI
 
                     var inherit = new Button
                     {
-                        Text = "I",
+                        Text = Loc.GetString("ws-client-permissions-inherit-short"),
                         StyleClasses = { StyleClass.ButtonOpenRight },
                         Disabled = disable,
                         Group = group,

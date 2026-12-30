@@ -34,6 +34,11 @@ public interface IGameMapManager
     GameMapPrototype? GetSelectedMap();
 
     /// <summary>
+    /// Localized player-facing label. Use the original MapName for external APIs and replays.
+    /// </summary>
+    string GetMapDisplayName(GameMapPrototype map);
+
+    /// <summary>
     /// Clears the selected map, if any
     /// </summary>
     void ClearSelectedMap();

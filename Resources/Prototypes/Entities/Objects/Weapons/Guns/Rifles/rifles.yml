@@ -31,7 +31,7 @@
   - type: ItemSlots
     slots:
       gun_magazine:
-        name: Magazine
+        name: ws-resources-slot-magazine
         startingItem: MagazineLightRifle
         insertSound: /Audio/Weapons/Guns/MagIn/batrifle_magin.ogg
         ejectSound: /Audio/Weapons/Guns/MagOut/batrifle_magout.ogg
@@ -41,7 +41,7 @@
             - MagazineLightRifle
         whitelistFailPopup: gun-magazine-whitelist-fail
       gun_chamber:
-        name: Chamber
+        name: ws-resources-slot-chamber
         priority: 1
         whitelist:
           tags:
@@ -80,7 +80,7 @@
   - type: ItemSlots
     slots:
       gun_magazine:
-        name: Magazine
+        name: ws-resources-slot-magazine
         startingItem: MagazineLightRifle
         insertSound: /Audio/Weapons/Guns/MagIn/ltrifle_magin.ogg
         ejectSound: /Audio/Weapons/Guns/MagOut/ltrifle_magout.ogg
@@ -90,7 +90,7 @@
             - MagazineLightRifle
         whitelistFailPopup: gun-magazine-whitelist-fail
       gun_chamber:
-        name: Chamber
+        name: ws-resources-slot-chamber
         priority: 1
         whitelist:
           tags:
@@ -131,7 +131,7 @@
   - type: ItemSlots
     slots:
       gun_magazine:
-        name: Magazine
+        name: ws-resources-slot-magazine
         startingItem: MagazineRifle
         insertSound: /Audio/Weapons/Guns/MagIn/ltrifle_magin.ogg
         ejectSound: /Audio/Weapons/Guns/MagOut/ltrifle_magout.ogg
@@ -141,7 +141,7 @@
             - MagazineRifle
         whitelistFailPopup: gun-magazine-whitelist-fail
       gun_chamber:
-        name: Chamber
+        name: ws-resources-slot-chamber
         priority: 1
         whitelist:
           tags:
@@ -215,7 +215,7 @@
   - type: ItemSlots
     slots:
       gun_magazine:
-        name: Magazine
+        name: ws-resources-slot-magazine
         startingItem: MagazineRifle
         insertSound: /Audio/Weapons/Guns/MagIn/ltrifle_magin.ogg
         ejectSound: /Audio/Weapons/Guns/MagOut/ltrifle_magout.ogg
@@ -225,7 +225,7 @@
           - MagazineRifle
         whitelistFailPopup: gun-magazine-whitelist-fail
       gun_chamber:
-        name: Chamber
+        name: ws-resources-slot-chamber
         priority: 1
         whitelist:
           tags:

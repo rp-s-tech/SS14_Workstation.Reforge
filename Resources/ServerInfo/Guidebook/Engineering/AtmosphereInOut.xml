@@ -1,6 +1,6 @@
 ﻿<Document>
-  #Atmosphere Input and Output
-  Inserting and extracting gasses from a present (or non-present) atmosphere is an essential part of Atmos' job.
+  # Подача и откачка газов
+  Подача и откачка газов — важная часть работы атмосферного техника. Иногда приходится создавать атмосферу в пустом отсеке с нуля.
   <Box>
     <GuideEntityEmbed Entity="GasVentPump"/>
     <GuideEntityEmbed Entity="GasPassiveVent"/>
@@ -9,12 +9,12 @@
     <GuideEntityEmbed Entity="PortableScrubber"/>
   </Box>
 
-  With these devices, Atmos can insert, extract, or scrub unwanted gasses from any atmosphere they would like.
-  This allows the maintaining of a safe, breathable atmosphere.
+  Вентиляция и инжекторы наполняют отсеки газом, а скрубберы удаляют нежелательные примеси. Для удаления всей смеси служит режим откачки.
+  Вместе эти устройства поддерживают безопасную, пригодную для дыхания атмосферу.
 
-  Some of these devices require [textlink="power" link="Power"] to function, and can be linked to an [textlink="air alarm." link="AirAlarms"]
+  Некоторым устройствам требуется [textlink="питание" link="Power"]. Их можно подключить к [textlink="воздушной сигнализации" link="AirAlarms"].
 
-  [textlink="Linking" link="Networking"] compatible devices to an air alarm unlocks more configuration options and functionality. Otherwise, these devices follow their default behavior as defined in the subguides.
+  [textlink="Подключение" link="Networking"] совместимых устройств к воздушной сигнализации открывает дополнительные настройки. Стандартные режимы работы описаны в руководствах к отдельным устройствам.
 
   <Box>
     <GuideEntityEmbed Entity="AirAlarm"/>

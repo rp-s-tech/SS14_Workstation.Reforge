@@ -1,34 +1,34 @@
 ﻿<Document>
-  # Singularity Engine
-  The Singularity Engine is a powerful generator that uses a contained singularity to produce energy for the station.
+  # Генератор сингулярности
+  Сингулярный двигатель — мощная установка, которая вырабатывает электроэнергию для станции с помощью сингулярности, заключённой в сдерживающее поле.
 
   <Box>
     <GuideEntityEmbed Entity="SingularityGenerator"/>
     <GuideEntityEmbed Entity="Singularity"/>
   </Box>
 
-  It generates power by collecting the radiation emitted by the singularity using Radiation Collectors and gaseous plasma.
+  Коллекторы радиации улавливают излучение сингулярности и с помощью газообразной плазмы преобразуют его в электроэнергию.
 
-  ## Starting the Singularity Engine
-  To start the Singularity Engine, engineers must follow these steps:
-  - Place the Singularity Generator in the middle of the containment field. Some stations start with the generator already in place, while others require engineers to bring it from cold storage.
-  - Turn on the four Containment Field Generators.
-  - Turn on and lock the Emitters.
-  - Confirm that the Containment Field Generators have created a Containment Field around the Singularity.
-  - Turn on the Radiation Collectors. These require plasma to produce power. They might not come fueled, so be sure to refill them.
-  - Construct the Particle Accelerator.
-  - Turn on the Particle Accelerator Control Computer and set the power level to the desired power level.
+  ## Запуск сингулярного двигателя
+  Запускайте двигатель в следующем порядке.
+  - Закрепите генератор гравитационной сингулярности в центре сдерживающего поля. На некоторых станциях он уже установлен, на других его нужно доставить из хранилища.
+  - Включите четыре генератора сдерживающего поля.
+  - Включите и заблокируйте эмиттеры.
+  - Убедитесь, что генераторы создали замкнутое сдерживающее поле вокруг места появления сингулярности.
+  - Включите коллекторы радиации. Для выработки энергии им нужна плазма. Проверьте баллоны и при необходимости заправьте их.
+  - Соберите ускоритель частиц.
+  - Включите консоль управления УЧ и установите нужный уровень мощности.
 
-  Once these steps are complete, the Singularity Engine will start producing power for the station.
-  Be sure to monitor the singularity's power level and containment field to prevent it from escaping and destroying the station.
-  Check in to refill the collectors often, as they will run out of plasma over time.
+  Теперь двигатель начнёт снабжать станцию электроэнергией.
+  Следите за уровнем мощности сингулярности и сдерживающим полем, чтобы она не вырвалась наружу и не уничтожила станцию.
+  Коллекторы расходуют плазму. Регулярно проверяйте и заправляйте баллоны.
 
-  ## Containment Field
-  To prevent the singularity from escaping and destroying the station, engineers must contain it within a Containment Field.
+  ## Сдерживающее поле
+  Сдерживающее поле отталкивает сингулярность, не давая ей вырваться и разрушить станцию.
 
-  It is suggested to use a max size containment field for the singularity. Any smaller and the singularity may outgrow its field and escape.
+  Для сингулярности рекомендуется поле максимального размера. Если оно окажется слишком тесным, растущая сингулярность может вырваться наружу.
 
-  Containment field generators should be arranged in a square, with 7 tiles of spacing between each field generator.
+  Расставьте генераторы сдерживающего поля по углам квадрата. Между соседними генераторами оставьте по 7 клеток.
 
   <Box>
     <GuideEntityEmbed Entity="ContainmentFieldGenerator" Caption=""/>
@@ -36,42 +36,42 @@
     <GuideEntityEmbed Entity="ContainmentFieldGenerator" Caption=""/>
   </Box>
 
-  ## Power Levels and Decay
-  Because singularities emit radiation, they decay, losing power over time.
+  ## Уровни мощности и распад
+  Сингулярность постоянно излучает радиацию, поэтому со временем она распадается и теряет мощность.
 
-  To counter this decay, the Particle Accelerator emits particles that collide with the singularity, feeding and sustaining it.
+  Ускоритель частиц (УЧ) выпускает частицы, которые сталкиваются с сингулярностью и подпитывают её, компенсируя распад.
 
-  Singularities have defined power levels, which determine their radiation output.
-  Engineers can increase or decrease the singularity's power level by adjusting the power level on the Particle Accelerator Control Computer.
+  От уровня мощности сингулярности зависит интенсивность её излучения.
+  Инженеры могут увеличить или уменьшить мощность сингулярности, изменив настройки на консоли управления УЧ.
 
-  Particle Accelerators normally operate between power levels 1 and 3, which translate to a power level of 1 to 3 on the singularity.
+  Обычно ускоритель работает на уровнях от 1 до 3. Им соответствуют уровни мощности сингулярности от 1 до 3.
 
-  Power levels also determine how big the singularity is, with higher power levels sustaining larger singularities capable of producing more power.
+  От мощности зависит и размер сингулярности. Чем выше уровень, тем крупнее сингулярность и тем больше энергии она может дать.
 
-  ## Producing Power
-  The Singularity Engine produces power by capturing the radiation emitted by it using Radiation Collectors.
+  ## Производство электроэнергии
+  Коллекторы радиации вырабатывают электроэнергию из излучения сингулярности.
   <Box>
     <GuideEntityEmbed Entity="RadiationCollector"/>
     <GuideEntityEmbed Entity="PlasmaTank"/>
   </Box>
-  They require gaseous plasma to function. The plasma containers attached to the collectors must be filled with plasma to produce power.
+  Для нормальной работы в коллекторах должны стоять баллоны, заправленные газообразной плазмой.
 
-  You can turn on the collectors by interacting with them using [color=yellow][bold][keybind="Use"][/bold][/color].
+  Чтобы включить коллектор, нажмите [color=yellow][bold][keybind="Use"][/bold][/color].
 
-  You can also eject the tank by interacting with the collector using [color=yellow][bold][keybind="AltActivateItemInWorld"][/bold][/color].
-  From here, you can refill the tank with plasma using a plasma canister and reinsert it into the collector.
+  Чтобы извлечь баллон из коллектора, нажмите [color=yellow][bold][keybind="AltActivateItemInWorld"][/bold][/color].
+  Заправьте баллон из канистры с плазмой и вставьте его обратно в коллектор.
 
-  The maximum power the radiation collector can produce is determined by:
-  - The amount of radiation it is capturing (which is effectively the Singularity's power level)
-  - The amount of plasma it has in its connected tank
+  Максимальная мощность коллектора зависит от двух факторов.
+  - Сколько радиации он улавливает. Это зависит от уровня мощности сингулярности.
+  - Сколько плазмы осталось в подключённом баллоне.
 
-  Over time the collector will drain the tank of plasma, which reduces it's effective power output.
-  Eventually the tank will be empty, and the collector will stop producing power. Be sure to refill the tank often!
+  При постоянном облучении коллектор постепенно расходует плазму из баллона. Чем меньше её остаётся, тем ниже выходная мощность.
+  Когда баллон опустеет, коллектор перестанет вырабатывать энергию. Не забывайте его заправлять!
 
-  ## Radiation Protection
-  The singularity emits a massive amount of radiation, which can kill crew members who are not wearing proper protection.
-  Be sure to wear a radiation suit or an engineering hardsuit when working near the singularity.
-  This won't completely negate the radiation, but it will reduce the damage you take.
+  ## Радиационная защита
+  Сингулярность излучает огромное количество радиации. Без надлежащей защиты члены экипажа могут погибнуть.
+  Заранее позаботьтесь о защите от радиации. При работе вблизи сингулярности надевайте противорадиационный костюм или инженерный скафандр.
+  Такая защита уменьшает урон от радиации, но не устраняет его полностью.
 
   <Box>
     <GuideEntityEmbed Entity="ClothingOuterHardsuitEngineering"/>
@@ -83,23 +83,23 @@
     <GuideEntityEmbed Entity="GeigerCounter"/>
   </Box>
 
-  The Chief Engineer has a special hardsuit that negates all radiation damage, which allows them to work near the singularity without fear of accumulating radiation damage over time.
+  Специальный скафандр старшего инженера полностью защищает от радиации. В нём можно долго работать рядом с сингулярностью, не накапливая урон от облучения.
 
-  ## Singularity Properties
-  The Singularity has several properties, which both make it dangerous and useful for power generation:
-  - It has a strong gravitational pull that can suck in objects and crew members.
-  - It has an event horizon, which can permanently destroy any object that touches it, whether it be a crew member or station equipment. Any object swallowed by the singularity is lost forever, and feeds the singularity.
-  - It constantly emits radiation that can harm crew members who aren't wearing proper protection.
-  - The singularity can decay over time, losing power and radiation output.
+  ## Свойства сингулярности
+  Свойства сингулярности делают её одновременно полезной и опасной.
+  - Она обладает сильным гравитационным притяжением, способным засасывать предметы и членов экипажа.
+  - Всё, что касается горизонта событий, исчезает навсегда и подпитывает сингулярность. Это касается и оборудования, и членов экипажа.
+  - Постоянное излучение вредит членам экипажа без надлежащей защиты.
+  - Со временем сингулярность может распадаться. При этом её мощность и интенсивность излучения снижаются.
 
-  ## Loosed Singularity (Singuloose)
-  If the singularity escapes its containment field, it will begin to consume the station, destroying everything in its path.
-  The more it consumes, the larger it grows, making it harder to potentially contain it again.
+  ## Сбежавшая сингулярность (сингалуз)
+  Если сингулярность вырвется за пределы сдерживающего поля, она начнёт поглощать станцию, уничтожая всё на своём пути.
+  Чем больше она поглощает, тем сильнее разрастается и тем труднее вновь её сдержать.
 
-  The singularity can be destroyed by firing antiparticles at it using a Portable Particle Decelerator, but this is a risky and dangerous operation that requires careful planning and execution.
-  Often multiple decelerators firing at once are needed to destroy a singularity.
+  Сингулярность можно уничтожить потоком античастиц из портативного замедлителя частиц. Операция опасна и требует тщательной подготовки.
+  Часто для этого приходится одновременно стрелять из нескольких замедлителей.
 
-  Portable Particle Decelerators can be either researched and made by the Research Department, or they can be bought from Cargo.
+  Портативные замедлители частиц можно исследовать и изготовить в научном отделе или заказать в отделе снабжения.
 
   <Box>
     <GuideEntityEmbed Entity="WeaponParticleDecelerator"/>

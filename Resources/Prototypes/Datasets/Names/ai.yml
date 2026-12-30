@@ -3,3 +3,4 @@
   values:
     prefix: names-ai-dataset-
     count: 103
+    additional: [workstation-ai-shrekva]

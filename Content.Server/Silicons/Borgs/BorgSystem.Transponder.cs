@@ -15,6 +15,14 @@ namespace Content.Server.Silicons.Borgs;
 /// <inheritdoc/>
 public sealed partial class BorgSystem
 {
+    [SubscribeLocalEvent]
+    private void OnTransponderInit(Entity<BorgTransponderComponent> ent, ref ComponentInit args)
+    {
+        // Only prototype names need resolving. Module selection supplies an already localized name.
+        if (Loc.TryGetString(ent.Comp.Name, out var name))
+            ent.Comp.Name = name;
+    }
+
     public void UpdateTransponder(float frameTime)
     {
         var now = _timing.CurTime;

@@ -55,11 +55,9 @@ public sealed partial class TargetObjectiveSystem : EntitySystem
 
     private string GetTitle(EntityUid target, string title)
     {
-        var targetName = "Unknown";
-        if (TryComp<MindComponent>(target, out var mind) && mind.CharacterName != null)
-        {
-            targetName = mind.CharacterName;
-        }
+        var targetName = TryComp<MindComponent>(target, out var mind) && mind.CharacterName != null
+            ? mind.CharacterName
+            : Loc.GetString("ws-objectives-unknown-target");
 
         var jobName = _job.MindTryGetJobName(target);
 

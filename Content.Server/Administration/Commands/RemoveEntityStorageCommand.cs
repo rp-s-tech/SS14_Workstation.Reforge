@@ -11,8 +11,8 @@ namespace Content.Server.Administration.Commands
         [Dependency] private IEntityManager _entManager = default!;
 
         public string Command => "rmstorage";
-        public string Description => "Removes a given entity from it's containing storage, if any.";
-        public string Help => "Usage: rmstorage <uid>";
+        public string Description => Loc.GetString("ws-cmd-rmstorage-desc");
+        public string Help => Loc.GetString("ws-cmd-remove-uid-help", ("command", Command));
 
         public void Execute(IConsoleShell shell, string argStr, string[] args)
         {
@@ -42,7 +42,7 @@ namespace Content.Server.Administration.Commands
             }
             else
             {
-                shell.WriteError("Could not remove from storage.");
+                shell.WriteError(Loc.GetString("ws-cmd-rmstorage-failed"));
             }
         }
     }

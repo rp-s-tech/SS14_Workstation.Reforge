@@ -54,7 +54,7 @@ public sealed partial class CryoPodSystem : SharedCryoPodSystem
             return;
 
         var patient = entity.Comp.BodyContainer.ContainedEntity;
-        var gasMix = _gasAnalyzerSystem.GenerateGasMixEntry("Cryo pod", air.Air);
+        var gasMix = _gasAnalyzerSystem.GenerateGasMixEntry(Loc.GetString("ws-medical-cryo-pod"), air.Air);
         var (beakerCapacity, beaker) = GetBeakerInfo(entity);
         var injecting = GetInjectingReagents(entity);
         var health = _healthAnalyzerSystem.GetHealthAnalyzerUiState(patient, true);

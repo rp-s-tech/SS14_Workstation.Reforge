@@ -13,8 +13,8 @@ namespace Content.Server.Atmos.Commands
         [Dependency] private IEntityManager _entManager = default!;
 
         public string Command => "fillgas";
-        public string Description => "Adds gas to all tiles in a grid.";
-        public string Help => "fillgas <GridEid> <Gas> <moles>";
+        public string Description => Loc.GetString("ws-cmd-fillgas-desc");
+        public string Help => Loc.GetString("ws-cmd-fillgas-help");
 
         public void Execute(IConsoleShell shell, string argStr, string[] args)
         {
@@ -31,7 +31,7 @@ namespace Content.Server.Atmos.Commands
 
             if (!_entManager.HasComponent<MapGridComponent>(gridId))
             {
-                shell.WriteLine("Invalid grid ID.");
+                shell.WriteLine(Loc.GetString("ws-cmd-atmos-invalid-grid-id"));
                 return;
             }
 

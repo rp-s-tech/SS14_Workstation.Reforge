@@ -31,7 +31,7 @@ namespace Content.Server.Administration.Commands
 
             if (ban == null)
             {
-                shell.WriteLine($"No ban found with id {banId}");
+                shell.WriteLine(Loc.GetString("ws-cmd-pardon-not-found", ("id", banId.ToString())));
                 return;
             }
 

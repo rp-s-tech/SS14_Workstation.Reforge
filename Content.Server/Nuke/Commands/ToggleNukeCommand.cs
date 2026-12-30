@@ -50,7 +50,7 @@ public sealed partial class ToggleNukeCommand : LocalizedCommands
         {
             if (!float.TryParse(args[0], out var timer))
             {
-                shell.WriteError("shell-argument-must-be-number");
+                shell.WriteError(Loc.GetString("shell-argument-must-be-number"));
                 return;
             }
 

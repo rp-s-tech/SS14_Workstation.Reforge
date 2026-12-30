@@ -14,11 +14,16 @@ namespace Content.Shared.Speech.Components;
 public sealed partial class VoiceOverrideComponent : Component
 {
     /// <summary>
-    ///     The name that will be used instead of an entities default one.
-    ///     Uses the localized version of the string and if null wont do anything.
+    ///     Literal speaker name, including names already resolved at runtime.
     /// </summary>
     [DataField]
     public string? NameOverride;
+
+    /// <summary>
+    ///     Localized speaker name used when no literal override is set.
+    /// </summary>
+    [DataField]
+    public LocId? NameOverrideId;
 
     /// <summary>
     ///     The verb that will be used insteand of an entities default one.

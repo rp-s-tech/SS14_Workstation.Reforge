@@ -1,9 +1,9 @@
 ﻿<Document>
-  # Voltage Networks
-  In Space Station 14, power distribution is divided into three separate voltage networks.
-  These networks are the [color=green]Low Voltage[/color] Network, the [color=Yellow]Medium Voltage[/color] Network, and the [color=orange]High Voltage[/color] Network.
+  # Сети разного напряжения
+  В Space Station 14 электроэнергия распределяется по трём отдельным сетям с разным напряжением.
+  Это [color=green]низковольтная[/color] сеть (НВ), сеть [color=Yellow]среднего напряжения[/color] (СВ) и [color=orange]высоковольтная[/color] сеть (ВВ).
 
-  These networks power different types of machinery on the station.
+  Эти сети обеспечивают электропитанием различные виды оборудования на станции.
 
   <Box>
     <GuideEntityEmbed Entity="CableHVStack"/>
@@ -11,8 +11,8 @@
     <GuideEntityEmbed Entity="CableApcStack"/>
   </Box>
 
-  ## Low Voltage Network
-  The [color=green]Low Voltage[/color] Network is used for powering almost all small machines on the station. This includes things like lights, computers, and other small devices.
+  ## Низковольтная сеть
+  [color=green]Низковольтная[/color] сеть используется для питания почти всех небольших устройств на станции, в том числе светильников и компьютеров.
 
   <Box>
     <GuideEntityEmbed Entity="PoweredSmallLight" Caption=""/>
@@ -24,18 +24,18 @@
     <GuideEntityEmbed Entity="AlwaysPoweredWallLight" Caption=""/>
   </Box>
 
-  [color=green]Low Voltage[/color] power is provided by APCs, which are wall-mounted devices that convert power from the [color=Yellow]Medium Voltage[/color] Network to [color=green]Low Voltage[/color].
+  [color=green]Низковольтную[/color] сеть питают локальные контроллеры питания (ЛКП). Эти настенные преобразователи понижают напряжение со [color=Yellow]среднего[/color] до [color=green]низкого[/color].
 
   <Box>
     <GuideEntityEmbed Entity="APCBasic"/>
   </Box>
 
-  [color=green]Low Voltage[/color] wire doesn't have to be directly run to every machine, as it can power multiple machines as long as the wire is close enough to the machine.
-  It can power machines within 2 tiles radially, and 3 tiles in each cardinal direction.
+  [color=green]Низковольтный[/color] кабель необязательно прокладывать прямо к каждому устройству. Он может питать несколько приборов, если они находятся достаточно близко.
+  Кабель питает устройства в радиусе 2 клеток, а по каждому из четырёх основных направлений — на расстоянии до 3 клеток.
 
-  ## Medium Voltage Network
-  The [color=Yellow]Medium Voltage[/color] Network is used for powering APCs and other power-hungry machinery that can only accept [color=Yellow]Medium Voltage[/color] power.
-  The Particle Accelerator is an example, as it operates on [color=Yellow]Medium Voltage[/color] power.
+  ## Сеть среднего напряжения
+  Сеть [color=Yellow]среднего напряжения[/color] питает ЛКП и другие мощные устройства, которым требуется именно [color=Yellow]среднее напряжение[/color].
+  Один из примеров — ускоритель частиц, который работает от сети [color=Yellow]среднего напряжения[/color].
 
   <Box>
     <GuideEntityEmbed Entity="ParticleAcceleratorEndCap" Caption="" Margin="0"/>
@@ -58,12 +58,12 @@
   </Box>
 
   <Box>
-    [color=#999999][italic]The Particle Accelerator[italic][/color]
+    [color=#999999][italic]Ускоритель частиц[/italic][/color]
   </Box>
 
-  [color=Yellow]Medium Voltage[/color] power is provided by Substations, which are large machines that convert power from the [color=Orange]High Voltage[/color] Network to [color=Yellow]Medium Voltage[/color].
+  Сеть [color=Yellow]среднего напряжения[/color] питают подстанции. Эти крупные устройства понижают напряжение с [color=Orange]высокого[/color] до [color=Yellow]среднего[/color].
 
-  There are also wallmount variants of these substations for compact spaces, like shuttles.
+  Для тесных помещений, например на шаттлах, существуют настенные варианты таких подстанций.
   <Box HorizontalAlignment="Stretch">
     <Box>
       <GuideEntityEmbed Entity="SubstationBasic"/>
@@ -73,10 +73,10 @@
     </Box>
   </Box>
 
-  ## High Voltage Network
-  The [color=Orange]High Voltage[/color] Network is used for moving large amount of power across the station. It is used to power most power handling equipment, such as SMES units and Substations.
+  ## Сеть высокого напряжения
+  Сеть [color=Orange]высокого напряжения[/color] передаёт большие объёмы энергии по всей станции. От неё работает большинство устройств накопления и распределения энергии, в том числе СМЭС и подстанции.
 
-  Most high-output generators output power to the [color=Orange]High Voltage[/color] Network.
+  Большинство мощных генераторов подают электроэнергию в [color=Orange]высоковольтную[/color] сеть.
 
   <Box>
     <GuideEntityEmbed Entity="SMESBasic"/>
@@ -85,11 +85,11 @@
     <GuideEntityEmbed Entity="SubstationBasic"/>
   </Box>
 
-  ## Shock Damage
-  If you are shocked by a cable carrying power, you will take damage. The amount of damage you take is based on the voltage of the cable that shocked you.
+  ## Удар током
+  Удар током от кабеля под напряжением наносит урон. Его величина зависит от напряжения в кабеле.
 
-  [color=green]Low Voltage[/color] cables will deal less damage than [color=Yellow]Medium Voltage[/color] cables, which will deal less damage than [color=Orange]High Voltage[/color] cables.
+  [color=green]Низковольтный[/color] кабель наносит меньше урона, чем кабель [color=Yellow]среднего напряжения[/color]. Больше всего урона наносит [color=Orange]высоковольтный[/color] кабель.
 
-  Energized [color=Orange]High Voltage[/color] and [color=Yellow]Medium Voltage[/color] cabling hurts, so be sure to wear insulated gloves when working with it.
+  При работе с подключёнными кабелями [color=Orange]высокого[/color] и [color=Yellow]среднего[/color] напряжения обязательно надевайте изолированные перчатки.
 
 </Document>

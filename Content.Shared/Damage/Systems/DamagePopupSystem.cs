@@ -29,7 +29,7 @@ public sealed partial class DamagePopupSystem : EntitySystem
                 DamagePopupType.Total => damageTotal.ToString(),
                 DamagePopupType.Combined => damageDelta + " | " + damageTotal,
                 DamagePopupType.Hit => "!",
-                _ => "Invalid type",
+                _ => Loc.GetString("ws-damage-popup-invalid-type"),
             };
 
             _popupSystem.PopupEntity(msg, ent.Owner);

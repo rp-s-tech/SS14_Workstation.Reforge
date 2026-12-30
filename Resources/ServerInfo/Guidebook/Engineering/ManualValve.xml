@@ -1,15 +1,15 @@
 ﻿<Document>
-  # Manual Valve
-  The manual valve is as simple as it gets.
-  Allows or blocks the flow of gasses depending on if it's open or closed.
+  # Ручной клапан
+  Управлять ручным клапаном просто.
+  Откройте клапан, чтобы пропустить газ, или закройте, чтобы остановить поток.
   <Box>
     <GuideEntityEmbed Entity="GasValve"/>
   </Box>
 
-  Gas can freely flow between both sides with no restrictions.
+  Через открытый клапан газ свободно проходит в обоих направлениях.
 
-  Manual valves are used in a variety of applications, for example:
-  - Allowing or blocking the bypass of a recyclernet, to space waste gas directly
-  - Connecting or isolating heaters/coolers from the station's distro
+  Вот два примера применения ручного клапана.
+  - Открывайте или перекрывайте линию сброса отработанных газов прямо в космос в обход системы рециркуляции.
+  - Подключайте нагреватели и охладители к системе распределения воздуха или изолируйте их от неё.
 
 </Document>

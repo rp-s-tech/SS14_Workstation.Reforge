@@ -1,8 +1,8 @@
-Welcome to Space Station 14! You have just started your shift aboard a Nanotrasen space station and along with your crewmates should cooperate, perform your job role to the best of your ability and have fun (not at the expense of others hopefully).
+Добро пожаловать на Космическую станцию 14! Вы только что заступили на смену на борту космической станции NanoTrasen. Работайте вместе с остальными членами экипажа, старайтесь как можно лучше выполнять свои обязанности и получайте удовольствие от игры. Пусть другим тоже будет весело!
 
-Please make sure you understand the server rules (F1) and if you have any questions, consult this guide, your colleagues on shift in person or over radio or via discord. You can also ask admins for help (ahelp) by hitting the escape key > admin help and typing a message to any online admins. Especially do this if you witness someone breaking rules.
+Ознакомьтесь с правилами сервера. Нажмите Esc и выберите «Правила». Если возникнут вопросы, загляните в это руководство, спросите коллег по смене лично или по рации либо обратитесь за советом в Discord. Чтобы попросить помощи у администрации (AHelp), нажмите F1 и напишите сообщение администраторам, которые сейчас в игре. Обязательно сообщите им, если заметите нарушение правил.
 
-To reiterate, you are all a crew of people who work together (even the clown) and you should not be harming each other unless you have an extremely good reason (self defence) and even then, call security over radio, stun and detain, do not commit murder as a non antagonist (see antagonist further down).
+Весь экипаж работает сообща, даже клоун! Не причиняйте друг другу вреда без веской причины. Даже если вам приходится защищаться, вызовите службу безопасности по рации, оглушите нападающего и задержите его. Если вы не антагонист, не убивайте других членов экипажа. Подробнее об антагонистах читайте ниже.
 
 
-Instead of intents, we have combat mode. Check controls below for its keybind. You can't attack anybody with it off, so no more hitting yourself with your own crowbar.
+Вместо системы намерений в игре есть боевой режим. Ниже в разделе управления указано, какой клавишей его переключать. Пока боевой режим выключен, вы никого не атакуете и случайно не ударите себя собственной монтировкой.

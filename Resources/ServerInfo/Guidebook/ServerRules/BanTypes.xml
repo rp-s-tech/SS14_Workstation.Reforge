@@ -1,11 +1,11 @@
 ﻿<Document>
-  # Ban Types
+  # Виды банов
 
-  Bans can be appealed at forum.ss14.io in the ban appeals section.
+  Обжаловать бан можно на forum.ss14.io в разделе апелляций на баны.
 
-  ## Role Ban
-  Also called a "job ban", this ban prevents your character from joining or late-joining a round as one or more jobs or roles. These are often used in response to problematic behavior in particular departments or address gross inexperience in important roles such as heads of staff. These bans do not mechanically prevent you from switching to the role during a round or acting as that role, but doing so is considered ban evasion.
+  ## Бан на роль
+  Его также называют баном на профессию. Он запрещает вашему персонажу войти в раунд на одной или нескольких должностях или ролях как в начале раунда, так и позже. Часто его выдают за проблемы с поведением в определённых отделах или за явную нехватку опыта на ответственной должности, например должности главы отдела. Технически вы всё ещё можете сменить должность в ходе раунда или взять на себя её обязанности, но это считается обходом бана.
 
-  ## Game Ban
-  Also called a "server ban", this ban prevents you from connecting to all Wizard's Den servers.
+  ## Игровой бан
+  Его также называют серверным баном. Он закрывает доступ ко всем серверам Wizard's Den.
 </Document>

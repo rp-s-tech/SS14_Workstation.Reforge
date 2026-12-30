@@ -71,8 +71,9 @@ public sealed partial class ServerGameTicker
 
         if (!foundOne)
         {
-            stationNames.Append(_gameMapManager.GetSelectedMap()?.MapName ??
-                                Loc.GetString("game-ticker-no-map-selected"));
+            stationNames.Append(_gameMapManager.GetSelectedMap() is { } map
+                ? _gameMapManager.GetMapDisplayName(map)
+                : Loc.GetString("game-ticker-no-map-selected"));
         }
 
         var gmTitle = (Decoy == null) ? Loc.GetString(preset.ModeTitle) : Loc.GetString(Decoy.ModeTitle);

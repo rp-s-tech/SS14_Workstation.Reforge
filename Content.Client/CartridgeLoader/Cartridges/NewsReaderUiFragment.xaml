@@ -26,10 +26,10 @@
             ToolTip="{Loc 'news-read-ui-next-tooltip'}"/>
     </BoxContainer>
     <controls:StripeBack Name="ArticleNameContainer">
-        <PanelContainer>
-            <Label Name="PageNum" VerticalAlignment="Center" HorizontalAlignment="Left" Margin="4,0,0,0"/>
-            <Label Name="PageName" Align="Center"/>
-        </PanelContainer>
+        <BoxContainer Orientation="Horizontal" SeparationOverride="8" Margin="4 0">
+            <Label Name="PageNum" VerticalAlignment="Center"/>
+            <RichTextLabel Name="PageName" HorizontalExpand="True"/>
+        </BoxContainer>
     </controls:StripeBack>
     <PanelContainer VerticalExpand="True">
         <PanelContainer.PanelOverride>

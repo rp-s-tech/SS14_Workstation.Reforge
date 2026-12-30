@@ -1,0 +1,10 @@
+ws-store-listing-debug-2-description = debug desc 2
+ws-store-listing-debug-2-name = debug name 2
+ws-store-listing-debug-3-description = debug desc 3
+ws-store-listing-debug-3-name = debug name 3
+ws-store-listing-debug-4-description = debug desc 4
+ws-store-listing-debug-4-name = debug name 4
+ws-store-listing-debug-5-description = debug desc 5
+ws-store-listing-debug-5-name = debug name 5
+ws-store-listing-debug-description = debug desc
+ws-store-listing-debug-name = debug name

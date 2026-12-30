@@ -1,24 +1,24 @@
 <Document>
-  # Do not Powergame
+  # Повергейм запрещён
 
-  You must have an In-Character justification for your actions. The Research Director does not need a gun when the station is code-green. The Head of Security does not need All Access at shift start when no threat is identified.
+  Повергейм — попытка получить преимущество без обоснования в рамках роли. Действия персонажа должны иметь понятную ему причину. Научному руководителю не нужен пистолет при зелёном коде. Главе службы безопасности не нужен полный доступ в начале смены, когда никаких угроз ещё не выявлено.
 
-  ## Examples
+  ## Примеры
 
- Acceptable:
- - Command carrying non-lethals when there is a plausible threat
- - Command carrying lethals when there is a confirmed threat
- - Command carrying (non-)lethals they start with in their rooms at any time
- - Captain hiding the spare ID in a properly secure location
- - Increasing security (such as bolting doors, adding walls, etc) during Red or Blue alert
- - Several minutes into the round, Captain promotes Warden to HoS because there isn’t one on station
- - General situations where a character is reacting to information during a round in a way that makes logical sense
+ Допустимо
+ - Члены командования при правдоподобной угрозе носят с собой нелетальное оружие.
+ - При подтверждённой угрозе члены командования носят с собой летальное оружие.
+ - Члены командования в любое время носят с собой летальное или нелетальное оружие, которое уже находилось в их кабинетах в начале смены.
+ - Капитан прячет запасную ID-карту в надёжно защищённом месте.
+ - При красном или синем коде экипаж усиливает защиту, например блокирует двери болтами или возводит дополнительные стены.
+ - Через несколько минут после начала раунда капитан назначает смотрителя главой службы безопасности, поскольку на станции нет ГСБ.
+ - В целом персонаж логично реагирует на сведения, полученные по ходу раунда.
 
-  Not Acceptable:
-  - Roundstart Captain granting all heads AA
-  - Roundstart HoP takes Ian to ATS because “He’s a high profile target”
-  - Creating duplicates of high-value or unique items to hand off to others
-  - Bolting doors to areas to increase their security before a threat is confirmed that makes that security inefficient
-  - Setting the alert level to Blue or Red when the situation does not have a need for the severity implied (this includes maintaining these levels far past when said threats have been confirmed as no longer in play)
-  - General situations where a character is preemptively preparing for situations that have yet to happen in ways that logically do not make sense
+  Недопустимо
+  - В начале раунда капитан выдаёт всем главам полный доступ.
+  - В начале раунда глава персонала увозит Иана на автоматизированную торговую станцию (АТС), потому что «он слишком важная цель».
+  - Кто-то создаёт копии особо ценных или уникальных предметов, чтобы раздать их другим.
+  - Кто-то блокирует двери болтами для усиления защиты помещений, хотя ещё не подтверждена угроза, с которой не справятся имеющиеся меры безопасности.
+  - Кто-то объявляет синий или красный код, когда обстановка не требует таких мер, либо надолго оставляет этот уровень тревоги после подтверждения того, что угроза миновала.
+  - В целом персонаж нелогично готовится заранее к событиям, которые ещё не произошли.
 </Document>

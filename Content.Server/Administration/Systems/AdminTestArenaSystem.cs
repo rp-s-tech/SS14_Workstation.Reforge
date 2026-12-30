@@ -1,4 +1,4 @@
-using Robust.Shared.EntitySerialization.Systems;
+using Content.Server.Maps;
 using Robust.Shared.Network;
 using Robust.Shared.Player;
 using Robust.Shared.Utility;
@@ -10,7 +10,7 @@ namespace Content.Server.Administration.Systems;
 /// </summary>
 public sealed partial class AdminTestArenaSystem : EntitySystem
 {
-    [Dependency] private MapLoaderSystem _loader = default!;
+    [Dependency] private MapOverrideSystem _loader = default!;
     [Dependency] private MetaDataSystem _metaDataSystem = default!;
     [Dependency] private SharedMapSystem _maps = default!;
 

@@ -6,7 +6,7 @@
                 Title="{Loc 'ui-escape-title'}"
                 Resizable="False">
 
-    <BoxContainer Orientation="Vertical" SeparationOverride="4" MinWidth="150">
+    <BoxContainer Orientation="Vertical" SeparationOverride="4" MinWidth="215">
         <ui:VoteCallMenuButton />
         <controls:Separator StyleClasses="LowDivider" Margin="0 2.5 0 2.5"/>
         <Button Access="Public" Name="RulesButton" Text="{Loc 'ui-escape-rules'}" StyleClasses="OpenLeft" />

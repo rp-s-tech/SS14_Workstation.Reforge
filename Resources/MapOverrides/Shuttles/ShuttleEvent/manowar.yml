@@ -1,0 +1,1 @@
+- {"uid": 97, "proto": "CratePirate", "parent": "1", "pos": "0.5,3.5", "before": {"MetaData.name": "chest", "MetaData.desc": "Oh boy! Treasure!"}, "after": {"LocalizedMapEntity.name": "ws-maps-name-chest", "LocalizedMapEntity.desc": "ws-maps-desc-cratepirate-oh-boy-treasure"}}

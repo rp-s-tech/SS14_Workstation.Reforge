@@ -1,0 +1,7 @@
+# DungeonSystem spawns room entities by prototype, without the atlas component overrides.
+- type: entity
+  parent: SurveillanceCameraSupply
+  id: SurveillanceCameraBagelTheater
+  components:
+  - type: SurveillanceCamera
+    id: Theater

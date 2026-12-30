@@ -1,13 +1,13 @@
 <Document>
-  # Salvage
+  # Утилизация обломков
 
-  [color=cyan]Salvage[/color] is one of Cargo's key, but also most dangerous, sources of income. Salvage extracts money from [color=cyan]Space Debris[/color] and the enigmatic [color=cyan]Mining Asteroid[/color].
+  [color=cyan]Утилизация[/color] — один из главных и самых опасных источников дохода отдела снабжения. Утилизаторы ищут ценности среди [color=cyan]космических обломков[/color] и добывают ресурсы на загадочном [color=cyan]шахтёрском астероиде[/color].
 
-  While the void of space is full of terrors, with proper preparation and coordination any Salvage Team can make a lot of money for Cargo.
+  В открытом космосе хватает опасностей. Зато хорошо подготовленная команда, которая действует сообща, может принести отделу снабжения целое состояние.
 
-  ## Preparations
+  ## Подготовка к утилизации
 
-  Before leaving the station, ensure you are prepared with all the required equipment. Otherwise, you will likely die before seeing any profits!
+  Прежде чем приступить к утилизации обломков, вам понадобится несколько вещей. Проверьте снаряжение до выхода в космос, иначе рискуете не дожить до первой прибыли!
 
   <Box>
     <GuideEntityEmbed Entity="SuitStorageSalv"/>
@@ -15,7 +15,7 @@
     <GuideEntityEmbed Entity="VendingMachineSalvage"/>
   </Box>
 
-  Everything needed before leaving the station is provided inside Salvage's starting room. While Science can research better weapons and equipment, it is best to be equipped with your starting gear rather than nothing.
+  В начале смены в отсеке утилизаторов есть всё необходимое для выхода в космос. Позже учёные смогут разработать оружие и снаряжение получше, а пока возьмите то, что есть.
 
   <Box>
     <GuideEntityEmbed Entity="ClothingOuterHardsuitSpatio"/>
@@ -23,29 +23,29 @@
     <GuideEntityEmbed Entity="VendingMachineTankDispenserEVA"/>
   </Box>
 
-  The most basic equipment you need is the EVA setup.
+  Прежде всего вам понадобится комплект для выхода в открытый космос.
 
-  - [color=cyan]Spationaut Hardsuit[/color]: This keeps you alive in space. [italic]Remember to activate the helmet so you can breathe and turn on its built-in flashlight[/italic].
-  - [color=cyan]Magboots[/color]: These provide you with gravity when exploring space debris while also making you slip-proof.
-  - [color=cyan]Oxygen/Nitrogen[/color]: Depending on your species, you will need [color=cyan]Nitrogen[/color] (slimes & vox) or [color=cyan]Oxygen[/color] (every other species). The [color=cyan]Gas Tank Dispenser[/color] has all the tanks needed, so stock up.
+  - [color=cyan]Лёгкий скафандр утилизатора[/color] защищает от вакуума и холода. [italic]Не забудьте активировать шлем, чтобы дышать, и включить встроенный фонарик[/italic].
+  - Включённые [color=cyan]магнитные ботинки[/color] позволяют ходить по обломкам в невесомости и защищают от скольжения.
+  - Выбирайте [color=cyan]кислород или азот[/color] в зависимости от вида вашего персонажа. Слаймолюдам и воксам нужен [color=cyan]азот[/color], всем остальным — [color=cyan]кислород[/color]. Запаситесь баллонами в [color=cyan]раздатчике газовых баллонов[/color].
 
   <Box>
     <GuideEntityEmbed Entity="WeaponProtoKineticAccelerator"/>
   </Box>
 
-  All Salvage Specialists must be armed, in case they need to defend themselves from hostiles.
+  Все утилизаторы должны быть вооружены, чтобы защититься от космической фауны и других угроз.
 
-  - [color=cyan]Proto-Kinetic Accelerator[/color]: This gun has infinite ammunition, allowing you to slowly mine and fly through space. Science can print upgrades to make it hit harder, shoot farther, and cycle faster.
+  - [color=cyan]Протокинетический ускоритель[/color] (ПКУ) — оружие дальнего боя с автоматической перезарядкой и бесконечным боезапасом. Им можно понемногу добывать руду, а за счёт отдачи — перемещаться в космосе. Учёные могут напечатать модули, которые увеличивают урон, дальность стрельбы и скорострельность.
 
   <Box>
     <GuideEntityEmbed Entity="Pickaxe"/>
     <GuideEntityEmbed Entity="OreBag"/>
   </Box>
 
-  While you can technically mine and gather ore with just a PKA and a Backpack, Salvagers start with more specialized gear for the task.
+  Для добычи и сбора руды хватит ПКУ и рюкзака, но у утилизаторов с начала смены есть специальные инструменты.
 
-  - [color=cyan]Pickaxe[/color]: This is required for mining at any reasonable speed when wielded. It also works as a handy melee weapon!
-  - [color=cyan]Ore Bag[/color]: When equipped in your belt slot, this magnetizes nearby ore and automatically picks it up for you.
+  - [color=cyan]Кирка[/color] ускоряет добычу руды, если взять её в обе руки. Заодно это неплохое оружие ближнего боя!
+  - [color=cyan]Сумка для руды[/color] автоматически подбирает ближайшую руду, если носить её на поясе.
 
   <Box>
     <GuideEntityEmbed Entity="FireExtinguisher"/>
@@ -54,12 +54,12 @@
     <GuideEntityEmbed Entity="ComputerRadar"/>
   </Box>
 
-  Although you can acquire more advanced forms of travel, you'll begin with more humble methods.
+  Позже вы сможете приобрести более совершенные средства передвижения, а пока пригодится самое простое снаряжение.
 
-  - [color=cyan]Fire Extinguisher[/color]: The poor man's Jetpack. While in space, you can use a Fire Extinguisher's knockback to propel yourself in the opposite direction. It can be refilled with any liquid.
-  - [color=cyan]Grappling Gun[/color]: A movement tool with infinite potential. It's fired like any other gun, and can be retracted by reloading. Once you hook onto something, click [color=yellow][bold][keybind="UseSecondary"][/bold][/color] to reel yourself in.
-  - [color=cyan]Salvage PDA[/color]: Your PDA spawns with the AstroNav GPS program installed, allowing you to use it as a GPS when held in hand. Be sure to note the station's coordinates before you head out!
-  - [color=cyan]Mass Scanner Computer[/color]: A computer console which provides a top-down view of the station and nearby entities in space. Use it to double-check the location and direction of debris or asteroids before you travel to them.
+  - [color=cyan]Огнетушитель[/color] — джетпак для бедных. В космосе отдача толкает вас в сторону, противоположную струе. Его можно заправить любой жидкостью.
+  - [color=cyan]Крюк-пушка[/color] — инструмент для передвижения с безграничным потенциалом. Стреляйте как из обычного оружия. Чтобы вернуть крюк, перезарядитесь. Как только зацепитесь за что-нибудь, нажмите [color=yellow][bold][keybind="UseSecondary"][/bold][/color], чтобы подтянуться.
+  - [color=cyan]КПК утилизатора[/color] поставляется с программой «АстроНав». Возьмите КПК в руку, чтобы использовать его как GPS-навигатор. Не забудьте записать координаты станции перед вылетом!
+  - [color=cyan]Консоль сканера массы[/color] показывает станцию и ближайшие космические объекты сверху. Перед вылетом уточните расположение обломков или астероидов и направление полёта.
 
   <Box>
     <GuideEntityEmbed Entity="RadioHandheld"/>
@@ -67,27 +67,27 @@
     <GuideEntityEmbed Entity="ClothingBeltUtilityFilled"/>
   </Box>
 
-  Finally, there are also some helpful but not required equipment that is available to Salvage.
+  Есть и другое полезное снаряжение, без которого при желании можно обойтись.
 
-  - [color=cyan]Handheld Radio[/color]: This lets you communicate with other Salvage Specialists even if regular radio communications are unavailable.
-  - [color=cyan]Global Positioning System[/color]: A spare GPS system, identical to the one pre-installed in your PDA. Useful as a backup option or as equipment from newly-hired Salvagers.
-  - [color=cyan]Utility Belt[/color]: This holds all the equipment you will need to loot machines and the like from Salvage Wrecks and the Mining Asteroid. Wear it anytime you aren't planning on mining.
+  - [color=cyan]Портативная рация[/color] позволяет общаться с другими утилизаторами, даже если обычная радиосвязь недоступна.
+  - [color=cyan]Система глобального позиционирования[/color] работает так же, как GPS в вашем КПК. Пригодится в качестве запасного навигатора или для нового сотрудника.
+  - [color=cyan]Пояс для инструментов[/color] вмещает всё необходимое для демонтажа техники на обломках и шахтёрском астероиде. Надевайте его, когда не собираетесь добывать руду.
 
-  ## Salvage Magnet Pulls
+  ## Работа с магнитом обломков
 
-  Once prepared, it is time to go and explore the stars.
+  После подготовки настало время отправиться исследовать звёзды.
 
   <Box>
     <GuideEntityEmbed Entity="SalvageMagnet"/>
   </Box>
 
-  The [color=cyan]Salvage Magnet[/color] is the machine that brings space debris into nearby space.
+  [color=cyan]Магнит обломков[/color] притягивает космические обломки к станции.
 
-  The Salvage Magnet provides five offers: they will be a random mix of [color=cyan]Asteroids[/color], [color=cyan]Salvage Wrecks[/color], and [color=cyan]Space Debris[/color]. After choosing one of the offers, the selected chunk will be pulled in for the next [bold]6 minutes[/bold]. At the end of this time, any loot remaining on the pulled grid will disappear. If none of the offers look appealing to you, they refresh every [bold]3 minutes[/bold] if unclaimed.
+  Магнит обломков даёт на выбор пять случайных объектов. Среди них встречаются [color=cyan]астероиды[/color], [color=cyan]обломки для утилизации[/color] и [color=cyan]космические обломки[/color]. Магнит удерживает выбранный объект [bold]6 минут[/bold]. Затем объект исчезает вместе с оставшейся на нём добычей. Если ничего не выбирать, предложения обновляются каждые [bold]3 минуты[/bold].
 
-  During the 6 minutes, fly to the pulled grid, extract all profit possible, and then fly back to the station.
+  За эти 6 минут нужно долететь до объекта, собрать всё ценное и вернуться на станцию.
 
-### Asteroids
+### Астероиды
 
   <Box>
     <GuideEntityEmbed Entity="Pickaxe"/>
@@ -95,13 +95,13 @@
     <GuideEntityEmbed Entity="OreProcessor"/>
   </Box>
 
-  The Salvage Magnet provides information on the types of resources on an asteroid, which can help you decide which to prioritize based on the current needs of the station. This is a relatively safe option for mining as there are no hostile creatures on asteroids - though there are certainly still threats...
+  Магнит показывает, какие ресурсы есть на астероиде. Выбирайте тот, где больше всего нужных станции материалов. На таких астероидах нет враждебных существ, но кое-какие опасности всё же подстерегают вас и здесь.
 
-  All you need to do is fly around and mine the ore with your [color=cyan]Pickaxe[/color] and [color=cyan]Ore Bag[/color]. Once you have collected all the ore, you can refine it into materials through the [color=cyan]Ore Processor[/color].
+  Перемещайтесь между месторождениями с [color=cyan]киркой[/color] и [color=cyan]сумкой для руды[/color]. Собранную руду превратите в материалы с помощью [color=cyan]переработчика руды[/color].
 
-  Tread lightly - hidden in seemingly normal rock, chunks of [color=red]Gibtonite[/color] hide, ready to explode at the slightest disturbance.
+  Будьте внимательны! Даже в обычной на вид породе могут скрываться залежи [color=red]гибтонита[/color], способные взорваться от малейшего толчка.
 
-### Space Debris
+### Космические обломки
 
   <Box>
     <GuideEntityEmbed Entity="Wrench"/>
@@ -109,13 +109,13 @@
     <GuideEntityEmbed Entity="Recycler"/>
   </Box>
 
-  [color=cyan]Space Debris[/color] is a versatile option, providing vital basic materials (such as steel, glass, etc.) in short supply at the start of the shift. Items and scrap are scattered across the debris, and must be collected. Consider dragging along one of the lockers or crates aboard the debris for easier storage.
+  [color=cyan]Космические обломки[/color] — хороший источник стали, стекла и других материалов, которых часто не хватает в начале смены. Вещи и металлолом разбросаны повсюду. Возьмите на буксир найденный шкаф или ящик и складывайте добычу туда.
 
-  Debris is sprinkled with numerous threats. Bloodthirsty [color=red]Space Carp[/color] and [color=red]Sharkminnows[/color] infest them, eager to rush any Salvagers that come nearby. [color=red]Landmines[/color] are also rarely found aboard debris, capable of incapacitating the unwary explorer.
+  Кровожадные [color=red]космические карпы[/color] и [color=red]карпоакулы[/color] набрасываются на любого утилизатора, который окажется поблизости. Изредка на обломках встречаются и [color=red]мины[/color], способные вывести из строя неосторожного исследователя.
 
-  Once you return from the Debris, place any scrap you found aboard the debris into your department's [color=cyan]Recycler[/color] to transform it into useful materials and give it to Cargo to distribute to the station. Should you find valuables aboard the Debris, like [color=yellow]Coins, Rings, and Watches,[/color] give them to Cargo so they can be sold at the [color=cyan]Automated Trade Station[/color] for profit.
+  Вернувшись, загрузите металлолом в [color=cyan]переработчик мусора[/color] своего отдела. Полученные материалы передайте грузчикам для распределения по станции. Ценные находки, например [color=yellow]монеты, кольца и часы[/color], тоже отдайте грузчикам. Их можно выгодно продать на [color=cyan]автоматизированной торговой станции[/color].
 
-  ### Salvage Wrecks
+  ### Обломки для утилизации
 
   <Box>
     <GuideEntityEmbed Entity="SurvivalKnife"/>
@@ -123,21 +123,21 @@
     <GuideEntityEmbed Entity="WeaponProtoKineticAccelerator"/>
   </Box>
 
-  The Salvage Magnet provides information on the size of a Wreck. Salvage Wrecks vary wildly in both threat and value, but they often have more diverse threats than [color=cyan]Space Debris[/color]. Keep your distance from hostiles and shoot at them with the [color=cyan]Proto-Kinetic Accelerator[/color]. Look out for valuable loot and machinery, and use your [color=cyan]Appraisal Tool[/color] to check the value of different things.
+  Магнит обломков показывает размер объекта. Обломки для утилизации сильно различаются по уровню опасности и ценности добычи. Обычно на них встречается больше разных угроз, чем на [color=cyan]космических обломках[/color]. Держитесь на расстоянии от врагов и стреляйте по ним из [color=cyan]протокинетического ускорителя[/color]. Ищите ценную технику и проверяйте стоимость находок с помощью [color=cyan]оценочного инструмента[/color].
 
-  ## Progression & Upgrades
+  ## Развитие и улучшения
 
-  While your starting equipment is all you need to do your job at a basic level, advanced gear makes your work far easier, and gives you the equipment necessary to let you tackle the dreaded [color=red]Mining Asteroid[/color]
+  Начального снаряжения хватит для обычной работы. Продвинутая экипировка значительно её упростит и подготовит вас к вылазке на опасный [color=red]шахтёрский астероид[/color].
 
-  ### Salvage Job Board
+  ### Доска утилизаторских работ
 
   <Box>
     <GuideEntityEmbed Entity="ComputerSalvageJobBoard"/>
   </Box>
 
-  The [color=cyan]Salvage Job Board[/color] is a computer located in the Salvage Bay. It serves as Salvage's version of the [color=cyan]Cargo Bounty Computer[/color], allowing Salvagers to fulfill specific jobs with Salvage-specific materials in order to earn Spesos and unlock [color=yellow]Advanced Salvage Gear[/color].
+  [color=cyan]Доска утилизаторских работ[/color] — консоль в отсеке утилизаторов. Она работает как [color=cyan]консоль запросов[/color], но здесь заказывают материалы, которые добывают утилизаторы. Выполняйте задания, чтобы заработать кредиты и открыть доступ к [color=yellow]продвинутому снаряжению[/color].
 
-  Once you gather the supplies necessary to complete a job, print out a [color=cyan]Salvage Job Shipment Label[/color] and attach it to the crate or locker containing the goods. You can use your [color=cyan]Appraisal Tool[/color] to double-check that it's ready for sale. The prepared bounty can then be brought to the [color=cyan]Automated Trade Station[/color] to earn Cargo Spesos and to unlock new Salvage-specific crates in the [color=cyan]Cargo Request Computer[/color].
+  Собрав необходимые материалы для выполнения заказа, распечатайте [color=cyan]этикетку поставки утилизаторской работы[/color] и прикрепите её к ящику или шкафу с товаром. Используйте [color=cyan]оценочный инструмент[/color], чтобы убедиться, что груз готов к продаже. Отвезите его на [color=cyan]автоматизированную торговую станцию[/color]. После продажи Карго получит кредиты, а в [color=cyan]консоли заказа грузов[/color] станут доступны новые ящики со снаряжением для утилизаторов.
 
   <Box>
     <GuideEntityEmbed Entity="Fulton1"/>
@@ -145,22 +145,22 @@
     <GuideEntityEmbed Entity="SeismicCharge"/>
   </Box>
 
-  Completing Salvage Jobs will upgrade your rank and unlock new equipment purchases in the [color=cyan]Cargo Request Computer[/color], including:
+  Выполняя задания, вы повышаете свой ранг. В [color=cyan]консоли заказа грузов[/color] можно будет приобрести новое снаряжение.
 
-  - [color=cyan]Fultons[/color]: Once a Fulton has been linked to a Fulton Beacon, they can be attached to unanchored structures like crates or machines to teleport them back to the Beacon after a short wait. Exceptionally useful for moving both items and people.
-  - [color=cyan]Crusher Weapons[/color]: A series of upgraded melee options for Salvagers to purchase. The [color=red]Crusher Dagger[/color] is an upgrade to your Survival knife, swinging automatically and far faster than a regular knife. The [color=red]Crusher[/color] and upgraded [color=red]Crusher Glaive[/color] are gigantic polearms which can fire special projectiles when wielded. These projectiles do no damage on their own, but if a marked enemy is meleed quickly enough, you'll leech some of their life away to heal yourself. All Crusher weaponry comes with a built-in floodlamp.
-  - [color=cyan]Seismic Charges[/color]: Mining explosives intended to be used to break up asteroids or breach into dangerous wrecks. Remember that you can link them to a remote detonator or set them to start detonating when attached to a wall for safer demolition.
+  - [color=cyan]Фултоны[/color] помогают перевозить и грузы, и людей. Сначала привяжите фултон к маяку, затем прикрепите к незакреплённому объекту, например ящику или машине. Через короткое время объект телепортируется к маяку.
+  - [color=cyan]Крушители[/color] — серия усовершенствованных орудий ближнего боя. [color=red]Кинжал-крушитель[/color] заменяет нож для выживания. Удерживайте кнопку атаки, чтобы автоматически наносить удары гораздо быстрее, чем обычным ножом. [color=red]Крушитель[/color] и улучшенная [color=red]глефа-крушитель[/color] — огромное древковое оружие. Если взять его в обе руки, можно выстрелить особым снарядом. Сам снаряд не наносит урона, но если быстро ударить отмеченного врага в ближнем бою, вы отнимете у него часть здоровья и восстановите своё. У всех крушителей есть встроенный прожектор.
+  - [color=cyan]Сейсмические заряды[/color] помогают дробить породу на астероидах и пробивать проходы в опасные отсеки кораблей. Для безопасного подрыва привяжите заряд к дистанционному детонатору или настройте запуск отсчёта при установке на стену.
 
-  ### Working with Science
+  ### Работа с учёными
 
   <Box>
     <GuideEntityEmbed Entity="ToyFigurineScientist"/>
     <GuideEntityEmbed Entity="ResearchDisk"/>
   </Box>
 
-  The [color=purple]Science Department[/color] is a crucial partner for Salvage. Science depends on Salvage for both basic materials (steel, plastic, glass) and advanced materials (silver, gold, plasma, and uranium), and Salvage relies on Science for the upgraded equipment that makes their work easier.
+  [color=purple]Научный отдел[/color] — ключевой партнёр утилизаторов. Учёные нуждаются в поставках как базовых материалов (сталь, пластик, стекло), так и редких ресурсов (серебро, золото, плазма, уран). Взамен они создают для утилизаторов более эффективное снаряжение.
 
-  Whenever possible, communicate with Science and try to prioritize their requests. While Science will need large quantities of basic materials, they rely entirely on you for their supply of [color=yellow]Gold, Silver and Uranium,[/color] all of which are required for your advanced gear. If you want Science to help you, you have to help them - and vice versa.
+  Поддерживайте связь с учёными и по возможности выполняйте их просьбы в первую очередь. Помимо большого количества обычных материалов, им нужны [color=yellow]золото, серебро и уран[/color]. Эти ресурсы можете добыть только вы, а без них учёные не изготовят для вас продвинутое снаряжение. Помогайте друг другу!
 
   <Box>
     <GuideEntityEmbed Entity="MiningDrill"/>
@@ -168,15 +168,15 @@
     <GuideEntityEmbed Entity="PKAUpgradeRange"/>
   </Box>
 
-  Science is the only source for a variety of extremely useful gear, including:
+  Некоторое особенно полезное снаряжение можно получить только в научном отделе.
 
-  - [color=cyan]Mining Gear[/color]: Science can provide you with [color=yellow]Mining Drills and Mineral Scanners[/color], which make mining faster and easier. They can also build you an [color=yellow]Industrial Ore Processor[/color], which processes ore into finished materials at a much better rate.
-  - [color=cyan]Handheld Mass Scanner[/color]: A pocket-portable Mass Scanner Computer. Though it requires a battery to use, it lets you view your position anywhere in space.
-  - [color=cyan]PKA Upgrades[/color]: You can upgrade your PKA with up to two unique upgrades from a pool of three: [color=red]Damage,[/color] [color=yellow]Fire Rate,[/color] and [color=green]Range[/color].
+  - За [color=cyan]шахтёрским снаряжением[/color] обращайтесь в научный отдел. Там вас обеспечат [color=yellow]шахтёрскими бурами и сканерами минералов[/color], которые упрощают и ускоряют добычу. Учёные также могут создать [color=yellow]промышленный переработчик руды[/color]. Он даёт больше материалов из того же количества сырья.
+  - [color=cyan]Ручной сканер массы[/color] — карманный аналог консоли сканера массы. Работает от батареи и показывает ваше местоположение в любой точке космоса.
+  - Из трёх доступных [color=cyan]модулей для ПКУ[/color] можно установить до двух разных. Они увеличивают [color=red]урон[/color], [color=yellow]скорострельность[/color] или [color=green]дальность стрельбы[/color].
 
-  ## The Mining Asteroid
+  ## Шахтёрский астероид
 
-  Once you feel that you've mastered the Salvage Magnet, the distant [color=red]Mining Asteroid[/color] serves as the next step in a Salvager's journey. Reaching the Mining Asteroid generally requires a shuttle or jetpacks, and it should generally not be explored alone due to the exceptional dangers within.
+  Когда освоите магнит обломков, следующим этапом для вас станет удалённый [color=red]шахтёрский астероид[/color]. Добраться до него обычно можно на шаттле или с помощью джетпака. Из-за высокой опасности не стоит исследовать его в одиночку.
 
   <Box>
     <GuideEntityEmbed Entity="MobGoliath"/>
@@ -184,11 +184,11 @@
     <GuideEntityEmbed Entity="MobBasilisk"/>
   </Box>
 
-  The Mining Asteroid consists of two sections: the [color=cyan]Dungeon[/color], a randomly-generated structure filled with enemies and material loot, and the [color=cyan]Asteroid[/color], which contains vast deposits of mineral wealth dotted with pockets of loot and monsters.
+  На шахтёрском астероиде две зоны. [color=cyan]Комплекс[/color] — случайно сгенерированное сооружение с врагами и добычей. На самом [color=cyan]астероиде[/color] есть обширные залежи минералов, а среди них встречаются тайники с добычей и чудовища.
 
-  Beware of the monsters aboard the Mining Asteroid, as they stand head and shoulders above the threats present on Wrecks and Debris.
+  Будьте начеку! Чудовища на шахтёрском астероиде гораздо опаснее тех, что встречаются на обломках.
 
-  - [color=cyan]Goliaths[/color]: Titanic beasts which can incapacitate targets with writhing tendrils, leaving them helpless against their massive claws and gnashing teeth. They're a pain to take down, but they can be butchered for valuable [color=cyan]Goliath Hide Plating,[/color] useful in both completing Salvage Jobs and upgrading your Spationaut Suit.
-  - [color=cyan]Hivelords[/color]: Fast moving and erratic anomalies. They prefer to keep their distance in combat, spewing out small [color=cyan]Hivelord Brood[/color] to swarm Salvagers. They're not especially tough, so ambush them quickly before they can summon a horde to drown you in. They can be butchered for the quick-rotting [color=cyan]Hivelord Cores,[/color] which are used to complete Salvage Jobs and can also be eaten raw for quick healing.
-  - [color=cyan]Basilisks[/color]: An ice-encrusted terror that lurks in the shadows. Basilisks can fire freezing energy bolts which damage and slow their targets, and will often use them to soften up a target before moving in for the kill. Once defeated, they can be butchered for invaluable [color=cyan]Diamond Ore[/color].
+  - [color=cyan]Голиафы[/color] — огромные звери. Они обездвиживают жертву извивающимися щупальцами, а затем пускают в ход когти и зубы. Справиться с ними непросто, зато при разделке можно получить ценные [color=cyan]пластины голиафа[/color]. Они пригодятся для выполнения заданий утилизаторов и улучшения лёгкого скафандра.
+  - [color=cyan]Повелители роя[/color] — быстрые и непредсказуемые аномалии. В бою держатся на расстоянии и выпускают мелких [color=cyan]отпрысков повелителя роя[/color], чтобы взять утилизаторов числом. Сами повелители довольно хрупки. Нападите внезапно и расправьтесь с ними, пока они не призвали целую орду. При разделке можно получить [color=cyan]остатки повелителя роя[/color]. Они быстро портятся, но пригодятся для выполнения заданий. Их также можно съесть сырыми, чтобы быстро восстановить здоровье.
+  - [color=cyan]Василиски[/color] — покрытые льдом хищники, скрывающиеся в тени. Они атакуют замораживающими энергетическими зарядами, нанося урон и замедляя цель, прежде чем добить её. При разделке василиска можно получить ценную [color=cyan]алмазную руду[/color].
 </Document>

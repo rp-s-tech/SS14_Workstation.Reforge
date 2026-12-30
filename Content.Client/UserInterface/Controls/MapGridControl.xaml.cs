@@ -20,6 +20,88 @@ public partial class MapGridControl : LayoutContainer
     [Dependency] protected IEntityManager EntManager = default!;
     [Dependency] protected IGameTiming Timing = default!;
 
+    protected readonly List<UIBox2> LabelBounds = new();
+
+    // Keep annotations inside the viewport without moving the actual map targets.
+    protected Vector2 PlaceLabel(Vector2 anchor, Vector2 size, Vector2 viewport, bool horizontal = false)
+    {
+        var limit = Vector2.Max(Vector2.Zero, viewport - size);
+        var origin = Vector2.Clamp(anchor, Vector2.Zero, limit);
+        var best = origin;
+        var distance = float.PositiveInfinity;
+
+        void Consider(Vector2 pos)
+        {
+            var delta = Vector2.DistanceSquared(pos, origin);
+            if (delta >= distance || pos.X < 0 || pos.Y < 0 || pos.X > limit.X || pos.Y > limit.Y)
+                return;
+
+            var box = UIBox2.FromDimensions(pos, size);
+            foreach (var other in LabelBounds)
+            {
+                if (other.Intersects(box))
+                    return;
+            }
+
+            distance = delta;
+            best = pos;
+        }
+
+        Consider(origin);
+        if (distance > 0)
+        {
+            foreach (var other in LabelBounds)
+            {
+                if (horizontal)
+                {
+                    Consider(new Vector2(other.Left - size.X - 3, origin.Y));
+                    Consider(new Vector2(other.Right + 3, origin.Y));
+                }
+
+                Consider(new Vector2(origin.X, other.Top - size.Y - 3));
+                Consider(new Vector2(origin.X, other.Bottom + 3));
+            }
+        }
+
+        // A dense cluster may leave no room on either axis through the anchor.
+        // Look for a free gap below each occupied row, including the viewport edges.
+        if (horizontal && float.IsPositiveInfinity(distance))
+        {
+            void FindGap(float y)
+            {
+                if (y > limit.Y || (y - origin.Y) * (y - origin.Y) >= distance)
+                    return;
+
+                var x = 0f;
+                while (x <= limit.X)
+                {
+                    var candidate = UIBox2.FromDimensions(new Vector2(x, y), size);
+                    var next = x;
+                    foreach (var other in LabelBounds)
+                    {
+                        if (other.Intersects(candidate))
+                            next = Math.Max(next, other.Right + 1);
+                    }
+
+                    if (next == x)
+                    {
+                        Consider(new Vector2(x, y));
+                        return;
+                    }
+
+                    x = next;
+                }
+            }
+
+            FindGap(0);
+            foreach (var other in LabelBounds)
+                FindGap(other.Bottom + 1);
+        }
+
+        LabelBounds.Add(UIBox2.FromDimensions(best, size));
+        return best;
+    }
+
     protected static readonly Color BackingColor = new Color(0.08f, 0.08f, 0.08f);
 
     private Font _largerFont;
@@ -49,6 +131,7 @@ public partial class MapGridControl : LayoutContainer
     /// UI pixel radius.
     /// </summary>
     public const int UIDisplayRadius = 320;
+    private readonly int _displayRadius;
     protected const int MinimapMargin = 4;
 
     protected float WorldMinRange;
@@ -73,8 +156,8 @@ public partial class MapGridControl : LayoutContainer
     protected Vector2 MidPointVector => new Vector2(MidPoint, MidPoint);
 
     protected int MidPoint => SizeFull / 2;
-    protected int SizeFull => (int) ((UIDisplayRadius + MinimapMargin) * 2 * UIScale);
-    protected int ScaledMinimapRadius => (int) (UIDisplayRadius * UIScale);
+    protected int SizeFull => (int) ((_displayRadius + MinimapMargin) * 2 * UIScale);
+    protected int ScaledMinimapRadius => (int) (_displayRadius * UIScale);
     protected float MinimapScale => WorldRange != 0 ? ScaledMinimapRadius / WorldRange : 0f;
 
     public event Action<float>? WorldRangeChanged;
@@ -82,9 +165,13 @@ public partial class MapGridControl : LayoutContainer
     public MapGridControl() : this(32f, 32f, 32f) {}
 
     public MapGridControl(float minRange, float maxRange, float range)
+        : this(minRange, maxRange, range, UIDisplayRadius) { }
+
+    protected MapGridControl(float minRange, float maxRange, float range, int displayRadius)
     {
         RobustXamlLoader.Load(this);
         IoCManager.InjectDependencies(this);
+        _displayRadius = displayRadius;
         SetSize = new Vector2(SizeFull, SizeFull);
         RectClipContent = true;
         MouseFilter = MouseFilterMode.Stop;

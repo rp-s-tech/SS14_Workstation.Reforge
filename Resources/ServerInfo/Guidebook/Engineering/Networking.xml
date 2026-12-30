@@ -1,12 +1,12 @@
 <Document>
-  # Networking
-  On the station, devices need to communicate to each other to perform their functions.
-  [textlink="Air alarms" link="AirAlarms"] need to talk to their respective devices, [textlink="doors" link="Airlocks"] need to be linked to form proper airlocks, and much more.
+  # Сетевые соединения
+  Многие устройства на станции обмениваются данными по сети. Некоторым нужно явно указать, с какими устройствами взаимодействовать.
+  Например, [textlink="воздушные сигнализации" link="AirAlarms"] управляют подключёнными устройствами, а [textlink="двери" link="Airlocks"] связывают друг с другом, чтобы они работали как шлюз.
 
-  This is done through two systems, the Link system and the List system.
+  Для этого есть два режима — «Соединение» и «Список».
 
-  You can use either the Multitool or Network Configurator to interact with these systems.
-  You can switch between the different systems using [color=yellow][bold][keybind="AltActivateItemInHand"][/bold][/color] or by hovering your cursor over the device and using [color=yellow][bold][keybind="AltActivateItemInWorld"][/bold][/color].
+  Управлять списками устройств и связывать устройства друг с другом можно с помощью мультитула или конфигуратора сетей.
+  Чтобы переключить режим, нажмите [color=yellow][bold][keybind="AltActivateItemInHand"][/bold][/color] с инструментом в руке или наведите на него курсор и нажмите [color=yellow][bold][keybind="AltActivateItemInWorld"][/bold][/color].
 
   <Box HorizontalAlignment="Stretch">
     <Box>
@@ -17,12 +17,12 @@
     </Box>
   </Box>
 
-  Some devices will require access to link devices to them.
-  For example, you need Atmospherics access to link devices to an [textlink="air alarm" link="AirAlarms"].
-  For doors, you'll need the access level of the door you're linking to.
+  Для настройки некоторых устройств нужны права доступа.
+  Например, чтобы подключить устройства к [textlink="воздушной сигнализации" link="AirAlarms"], нужен доступ в атмосферный отдел.
+  Для соединения с дверью вам нужен доступ к этой двери.
 
-  ## Link System
-  The link system is used for explicitly linking two devices, such as linking a door to another door.
+  ## Соединение
+  В этом режиме можно связать два устройства напрямую, например соединить одну дверь с другой.
 
   <Box>
     <GuideEntityEmbed Entity="AirlockExternal"/>
@@ -31,13 +31,13 @@
     <GuideEntityEmbed Entity="SignalButton"/>
   </Box>
 
-  Under the link system, devices have [bold]ports[/bold] that are capable of either sending or receiving signals.
+  Для обмена сигналами соедините выходной и входной [bold]порты[/bold] устройств. Первое устройство станет источником сигнала, второе — получателем.
 
-  Hovering over a port using your cursor will show a tooltip that tells you what the port does.
-  For example, output ports will state the conditions under which they will invoke a signal, and input ports will state what the device will do if it receives a signal.
+  Наведите курсор на порт, чтобы узнать его назначение.
+  Подсказка выходного порта объясняет, когда он отправит сигнал. Подсказка входного порта показывает, что устройство сделает при получении сигнала.
 
-  ## List System
-  The list system is used for linking multiple devices to a single primary device, such as linking multiple atmospherics devices to an air alarm.
+  ## Списки устройств
+  В режиме «Список» можно сохранить несколько устройств в инструменте, а затем разом связать их с главным устройством. Так для воздушной сигнализации задают список вентиляций, скрубберов, датчиков и пожарных шлюзов.
 
   <Box>
     <GuideEntityEmbed Entity="AirAlarm" Caption=""/>
@@ -47,18 +47,18 @@
     <GuideEntityEmbed Entity="Firelock" Caption=""/>
   </Box>
 
-  Each device has its own unique address, which is used to identify it in the list system. When you link a device to a primary device, you are adding the device's address to a list of devices that the primary device will communicate with.
+  У каждого устройства есть уникальный адрес. При подключении он попадает в список адресов, с которыми обменивается данными главное устройство.
 
-  You can save a device's address to your tool by interacting with the device using [color=yellow][bold][keybind="Use"][/bold][/color].
+  Чтобы сохранить адрес в инструменте, наведите его на устройство и нажмите [color=yellow][bold][keybind="Use"][/bold][/color].
 
-  Once you have a list of devices saved to your tool, you can link them to a primary device by interacting with the primary device using [color=yellow][bold][keybind="Use"][/bold][/color], which will bring up a UI.
+  Собрав список адресов, наведите инструмент на главное устройство и нажмите [color=yellow][bold][keybind="Use"][/bold][/color]. Откроется окно настройки.
 
-  The UI has multiple options:
-  - Set: Overwrites the current list of linked devices with the devices saved on the tool.
-  - Add: Adds the devices saved on the tool to the current list of linked devices.
-  - Clear: Removes all linked devices from the air alarm.
-  - Copy: Copies the list of currently linked devices to the tool.
-  - Show: Draws a line between the primary device and all linked devices. This is useful for visualizing the area the air alarm covers.
+  В окне доступны следующие команды.
+  - «Установить» заменяет список подключённых устройств списком из инструмента.
+  - «Добавить» дополняет текущий список устройствами из инструмента.
+  - «Очистить» отключает все устройства от воздушной сигнализации.
+  - «Копировать» сохраняет текущий список подключённых устройств в инструменте.
+  - «Отображать» показывает связи главного устройства со всеми подключёнными в виде линий. Так удобно проверить зону действия воздушной сигнализации.
 
-  If you need to clear your tool, you can press [color=yellow][bold][keybind="Use"][/bold][/color] on the tool or use [color=yellow][bold][keybind="ActivateItemInHand"][/bold][/color] to bring up a list of saved devices, and then press the "Clear" button.
+  Чтобы очистить память инструмента, нажмите [color=yellow][bold][keybind="Use"][/bold][/color] на нём или [color=yellow][bold][keybind="ActivateItemInHand"][/bold][/color] с инструментом в руке. Откроется список сохранённых устройств. Нажмите «Очистить».
 </Document>

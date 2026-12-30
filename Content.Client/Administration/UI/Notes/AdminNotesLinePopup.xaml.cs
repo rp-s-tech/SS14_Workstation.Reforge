@@ -30,8 +30,10 @@ public sealed partial class AdminNotesLinePopup : Popup
 
         PlayerNameLabel.Text = Loc.GetString("admin-notes-for", ("player", playerName));
         IdLabel.Text = Loc.GetString("admin-notes-id", ("id", note.Id));
-        TypeLabel.Text = Loc.GetString("admin-notes-type", ("type", note.NoteType));
-        SeverityLabel.Text = Loc.GetString("admin-notes-severity", ("severity", note.NoteSeverity ?? NoteSeverity.None));
+        var type = Loc.GetString("ws-client-notes-type", ("type", note.NoteType.ToString()));
+        var severity = Loc.GetString("ws-client-notes-severity", ("severity", (note.NoteSeverity ?? NoteSeverity.None).ToString()));
+        TypeLabel.Text = Loc.GetString("admin-notes-type", ("type", type));
+        SeverityLabel.Text = Loc.GetString("admin-notes-severity", ("severity", severity));
         RoundIdLabel.Text = note.Rounds.Length == 0
             ? Loc.GetString("admin-notes-round-id-unknown")
             : Loc.GetString("admin-notes-round-id", ("id", string.Join(',', note.Rounds)));

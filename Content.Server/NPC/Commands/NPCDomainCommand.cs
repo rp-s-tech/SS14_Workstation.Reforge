@@ -16,20 +16,20 @@ public sealed partial class NPCDomainCommand : IConsoleCommand
     [Dependency] private IPrototypeManager _protoManager = default!;
 
     public string Command => "npcdomain";
-    public string Description => "Lists the domain of a particular HTN compound task";
-    public string Help => $"{Command} <htncompoundtask>";
+    public string Description => Loc.GetString("ws-cmd-npcdomain-desc");
+    public string Help => Loc.GetString("ws-cmd-npcdomain-help", ("command", Command));
 
     public void Execute(IConsoleShell shell, string argStr, string[] args)
     {
         if (args.Length != 1)
         {
-            shell.WriteError("shell-need-exactly-one-argument");
+            shell.WriteError(Loc.GetString("shell-need-exactly-one-argument"));
             return;
         }
 
         if (!_protoManager.HasIndex<HTNCompoundPrototype>(args[0]))
         {
-            shell.WriteError($"Unable to find HTN compound task for '{args[0]}'");
+            shell.WriteError(Loc.GetString("ws-cmd-npcdomain-missing", ("task", args[0])));
             return;
         }
 
@@ -46,6 +46,8 @@ public sealed partial class NPCDomainCommand : IConsoleCommand
         if (args.Length > 1)
             return CompletionResult.Empty;
 
-        return CompletionResult.FromHintOptions(CompletionHelper.PrototypeIDs<HTNCompoundPrototype>(proto: _protoManager), "compound task");
+        return CompletionResult.FromHintOptions(
+            CompletionHelper.PrototypeIDs<HTNCompoundPrototype>(proto: _protoManager),
+            Loc.GetString("ws-cmd-npcdomain-hint"));
     }
 }

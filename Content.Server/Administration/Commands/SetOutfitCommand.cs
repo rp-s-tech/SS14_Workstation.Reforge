@@ -40,7 +40,7 @@ namespace Content.Server.Administration.Commands
 
             if (!EntityManager.HasComponent<InventoryComponent>(target))
             {
-                shell.WriteLine(Loc.GetString("shell-target-entity-does-not-have-message", ("missing", "inventory")));
+                shell.WriteLine(Loc.GetString("ws-cmd-setoutfit-no-inventory"));
                 return;
             }
 

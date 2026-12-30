@@ -1,0 +1,4 @@
+- {"uid": 116, "proto": "CratePirate", "parent": "1", "pos": "1.5,-2.5", "before": {"MetaData.name": "Pirate drip chest"}, "after": {"LocalizedMapEntity.name": "ws-maps-name-pirate-drip-chest"}}
+- {"uid": 121, "proto": "CratePirate", "parent": "1", "pos": "1.5,-3.5", "before": {"MetaData.name": "cannonball chest"}, "after": {"LocalizedMapEntity.name": "ws-maps-name-cannonball-chest"}}
+- {"uid": 122, "proto": "CratePirate", "parent": "1", "pos": "-0.5,-2.5", "before": {"MetaData.name": "Magnum chest"}, "after": {"LocalizedMapEntity.name": "ws-maps-name-magnum-chest"}}
+- {"uid": 123, "proto": "CratePirate", "parent": "1", "pos": "-0.5,-3.5", "before": {"MetaData.name": "Shotgun chest"}, "after": {"LocalizedMapEntity.name": "ws-maps-name-shotgun-chest"}}

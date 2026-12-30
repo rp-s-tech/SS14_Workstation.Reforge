@@ -28,7 +28,7 @@ using Content.Shared.Station.Systems;
 using Content.Shared.Tiles;
 using Robust.Shared.Collections;
 using Robust.Shared.Console;
-using Robust.Shared.EntitySerialization.Systems;
+using Content.Server.Maps;
 using Robust.Shared.Map;
 using Robust.Shared.Player;
 using Robust.Shared.Prototypes;
@@ -47,7 +47,7 @@ public sealed partial class ServerArrivalsSystem : ArrivalsSystem
     [Dependency] private AntagSelectionSystem _antag = default!;
     [Dependency] private BiomeSystem _biomes = default!;
     [Dependency] private DeviceNetworkSystem _deviceNetworkSystem = default!;
-    [Dependency] private MapLoaderSystem _loader = default!;
+    [Dependency] private MapOverrideSystem _loader = default!;
     [Dependency] private MetaDataSystem _metaData = default!;
     [Dependency] private ShuttleSystem _shuttles = default!;
     [Dependency] private SharedMapSystem _mapSystem = default!;
@@ -502,6 +502,6 @@ public sealed partial class ServerArrivalsSystem : ArrivalsSystem
             new("returns", Loc.GetString("cmd-arrivals-returns-hint")),
             new ("force", Loc.GetString("cmd-arrivals-force-hint"))
         },
-            "Option");
+            Loc.GetString("ws-cmd-arrivals-option"));
     }
 }

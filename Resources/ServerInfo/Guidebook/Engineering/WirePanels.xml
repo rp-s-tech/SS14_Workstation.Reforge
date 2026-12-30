@@ -1,8 +1,8 @@
 ﻿<Document>
-  # Wire Panels
-  Some station devices like airlocks, vending machines, and arcade consoles have wire panels, which control certain aspects of their functionality.
+  # Панели с проводами
+  Некоторые устройства на станции, такие как шлюзы, торговые и игровые автоматы, оснащены панелями с проводами. Провода управляют отдельными функциями устройства.
 
-  These panels can be opened using a screwdriver to access the wiring inside.
+  Чтобы получить доступ к внутренней проводке, откройте панель отвёрткой.
 
   <Box>
     <GuideEntityEmbed Entity="Wirecutter"/>
@@ -10,20 +10,20 @@
     <GuideEntityEmbed Entity="Multitool"/>
   </Box>
 
-  From here you can use wirecutters and a multitool to interact with the wiring. Note that interacting with the wiring often requires insulated gloves, as if the wire is live, you can get shocked.
+  Для работы с проводкой используйте кусачки и мультитул. Не забудьте про изолированные перчатки. Если провод под напряжением, вас может ударить током.
 
   <Box>
     <GuideEntityEmbed Entity="ClothingHandsGlovesColorYellow"/>
   </Box>
 
-  You can cut and mend wires using the wirecutters and pulse wires using the multitool.
+  С помощью кусачек можно резать и чинить провода, а с помощью мультитула — подавать на них импульсы.
 
-  Cutting wires often completely disables or restores functionality to a device.
-  It may also trigger unintended functionality like shocking people, dropping door bolts, or exploding.
+  Перерезав провод, часто можно полностью отключить или восстановить одну из функций устройства.
+  Это может привести и к неожиданным последствиям, таким как удар током, блокировка шлюза болтами или взрыв.
 
-  Pulsing wires can have a variety of effects, but oftentimes it either temporarily disables or enables functionality.
+  Импульс может давать разные эффекты, но чаще всего он временно отключает или включает какую-либо функцию.
 
-  You can't pulse wires if the wire you're trying to pulse is cut. You have to mend the wire first.
+  Подать импульс на перерезанный провод нельзя. Сначала его нужно починить.
 
 
 </Document>

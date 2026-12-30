@@ -16,13 +16,15 @@ public sealed class AddAccessLogCommand : ToolshedCommand
 
         var accessLogCount = accessReader.AccessLog.Count;
         if (accessLogCount >= accessReader.AccessLogLimit)
-            ctx.WriteLine($"WARNING: Surpassing the limit of the log by {accessLogCount - accessReader.AccessLogLimit+1} entries!");
+            ctx.WriteLine(Loc.GetString("ws-cmd-access-limit",
+                ("count", accessLogCount - accessReader.AccessLogLimit + 1)));
 
         var accessTime = TimeSpan.FromSeconds(seconds);
         EntityManager.System<AccessReaderSystem>().LogAccess((input, accessReader), accessor, accessTime, true);
-        ctx.WriteLine($"Successfully added access log to {input} with this information inside:\n " +
-                      $"Time of access: {accessTime}\n " +
-                      $"Accessed by: {accessor}");
+        ctx.WriteLine(Loc.GetString("ws-cmd-access-added",
+            ("entity", input.ToString()),
+            ("time", accessTime.ToString()),
+            ("accessor", accessor)));
     }
 
     [CommandImplementation]

@@ -232,18 +232,11 @@ namespace Content.Client.NPC
                         {
                             var text = new StringBuilder();
 
-                            // Sandbox moment
-                            var coords = $"Point coordinates: {nearest.Value.Coordinates.ToString()}";
-                            var gridCoords =
-                                $"Grid coordinates: {_system.GetCoordinate(chunk.Key, nearest.Value.Coordinates).ToString()}";
-                            var layer = $"Layer: {nearest.Value.Data.CollisionLayer.ToString()}";
-                            var mask = $"Mask: {nearest.Value.Data.CollisionMask.ToString()}";
-
-                            text.AppendLine(coords);
-                            text.AppendLine(gridCoords);
-                            text.AppendLine(layer);
-                            text.AppendLine(mask);
-                            text.AppendLine($"Flags:");
+                            text.AppendLine(Loc.GetString("ws-ui-pathfinding-overlay",
+                                ("point", nearest.Value.Coordinates.ToString()),
+                                ("grid", _system.GetCoordinate(chunk.Key, nearest.Value.Coordinates).ToString()),
+                                ("layer", nearest.Value.Data.CollisionLayer.ToString()),
+                                ("mask", nearest.Value.Data.CollisionMask.ToString())));
 
                             foreach (var flag in Enum.GetValues<PathfindingBreadcrumbFlag>())
                             {

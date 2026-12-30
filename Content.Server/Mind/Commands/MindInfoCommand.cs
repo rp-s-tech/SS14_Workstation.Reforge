@@ -38,11 +38,13 @@ namespace Content.Server.Mind.Commands
             }
 
             var builder = new StringBuilder();
-            builder.AppendFormat("player: {0}, mob: {1}\nroles: ", mind.UserId, mind.OwnedEntity);
+            builder.Append(Loc.GetString("ws-cmd-mindinfo-header",
+                ("player", mind.UserId?.ToString() ?? string.Empty),
+                ("mob", mind.OwnedEntity?.ToString() ?? string.Empty))).Append(' ');
 
             foreach (var role in _roles.MindGetAllRoleInfo(mindId))
             {
-                builder.AppendFormat("{0} ", role.Name);
+                builder.Append(Loc.TryGetString(role.Name, out var name) ? name : role.Name).Append(' ');
             }
 
             shell.WriteLine(builder.ToString());

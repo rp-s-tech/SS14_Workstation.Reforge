@@ -109,7 +109,7 @@ public sealed partial class RoboticsConsoleWindow : FancyWindow
     {
         if (_selected is not {} selected)
         {
-            SelectCyborg.Visible = true;
+            SelectCyborg.Visible = _cyborgs.Count > 0;
             BorgContainer.Visible = false;
             return;
         }

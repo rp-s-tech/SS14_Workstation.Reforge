@@ -1,0 +1,1 @@
+- {"uid": 9, "proto": "ComputerShuttleCargo", "parent": "1", "pos": "13.5,-1.5", "before": {"MetaData.desc": "Used to pilot the prison shuttle.", "MetaData.name": "prison shuttle console"}, "after": {"LocalizedMapEntity.desc": "ws-maps-desc-computershuttlecargo-used-to-pilot-the-prison-shuttl", "LocalizedMapEntity.name": "ws-maps-name-prison-shuttle-console"}}

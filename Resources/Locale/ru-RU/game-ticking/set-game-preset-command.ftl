@@ -1,0 +1,10 @@
+set-game-preset-command-description = Задаёт игровой пресет на указанное число следующих раундов. В лобби можно показать название и описание другого пресета, чтобы ввести игроков в заблуждение.
+set-game-preset-command-help-text = setgamepreset <id> [число раундов, по умолчанию 1] [пресет для показа в лобби]
+set-game-preset-command-hint-1 = <id>
+set-game-preset-command-hint-2 = [количество раундов]
+set-game-preset-command-hint-3 = [пресет для обмана]
+set-game-preset-optional-argument-not-integer = Второй аргумент, если он указан, должен быть целым числом.
+set-game-preset-preset-error = Не удаётся найти игровой пресет "{ $preset }"
+set-game-preset-decoy-error = Если третий аргумент предоставлен, он должен быть валидным пресетом. Не удаётся найти игровой пресет "{ $preset }"
+set-game-preset-preset-set-finite = Пресет «{ $preset }» установлен на { $rounds } { RU-PLURAL($rounds, "раунд", "раунда", "раундов") }.
+set-game-preset-preset-set-finite-with-decoy = Пресет «{ $preset }» установлен на { $rounds } { RU-PLURAL($rounds, "раунд", "раунда", "раундов") }. В лобби будет показан пресет «{ $decoy }».

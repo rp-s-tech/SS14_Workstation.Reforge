@@ -94,8 +94,8 @@ namespace Content.Client.Construction.UI
 
         public ConstructionMenu()
         {
-            SetSize = new Vector2(560, 450);
-            MinSize = new Vector2(560, 320);
+            SetSize = new Vector2(880, 610);
+            MinSize = new Vector2(740, 450);
 
             IoCManager.InjectDependencies(this);
             RobustXamlLoader.Load(this);

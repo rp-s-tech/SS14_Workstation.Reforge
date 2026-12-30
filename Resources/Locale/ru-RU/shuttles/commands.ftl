@@ -1,0 +1,11 @@
+cmd-ftldisk-desc = Создаёт диск с координатами для сверхсветового прыжка. Укажите ID карты или ID сущности на ней.
+cmd-ftldisk-help = ftldisk [EntityID]
+cmd-ftldisk-no-transform = У сущности { $destination } нет компонента TransformComponent!
+cmd-ftldisk-no-map = Сущность { $destination } не привязана к карте!
+cmd-ftldisk-no-map-comp = Сущность { $destination } находится на карте { $map } без компонента MapComponent.
+cmd-ftldisk-map-not-init = Сущность { $destination } находится на карте { $map }, которая ещё не инициализирована. Убедитесь, что карту можно безопасно инициализировать, и сделайте это до прыжка, иначе игроки застрянут!
+cmd-ftldisk-map-paused = Сущность { $destination } находится на карте { $map }. Снимите карту с паузы до прыжка, иначе игроки застрянут.
+cmd-ftldisk-planet = Сущность { $destination } находится на планетарной карте { $map }. Для прыжка потребуется точка выхода из сверхсвета. Возможно, она уже есть.
+cmd-ftldisk-already-dest-not-enabled = Сущность { $destination } находится на карте { $map }. На карте уже есть компонент FTLDestinationComponent, но он отключён. В целях безопасности включите его вручную.
+cmd-ftldisk-requires-ftl-point = Сущность { $destination } находится на карте { $map }. Для прыжка на эту карту нужна точка выхода из сверхсвета. Возможно, она уже есть.
+cmd-ftldisk-hint = Сетевой ID карты

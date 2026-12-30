@@ -10,8 +10,8 @@ namespace Content.Server.Administration.Commands
         [Dependency] private IEntityManager _entManager = default!;
 
         public string Command => "rmbodypart";
-        public string Description => "Removes a given entity from it's containing body, if any.";
-        public string Help => "Usage: rmbodypart <uid>";
+        public string Description => Loc.GetString("ws-cmd-rmbodypart-desc");
+        public string Help => Loc.GetString("ws-cmd-remove-uid-help", ("command", Command));
 
         public void Execute(IConsoleShell shell, string argStr, string[] args)
         {
@@ -30,7 +30,8 @@ namespace Content.Server.Administration.Commands
             // TODO: THIS IS JUST A MECHANISM COPYPASTE
             var xformSystem = _entManager.System<SharedTransformSystem>();
             xformSystem.AttachToGridOrMap(entityUid.Value);
-            shell.WriteLine($"Removed body part {_entManager.ToPrettyString(entityUid.Value)}");
+            shell.WriteLine(Loc.GetString("ws-cmd-rmbodypart-success",
+                ("entity", _entManager.ToPrettyString(entityUid.Value).ToString())));
         }
     }
 }

@@ -1,28 +1,28 @@
 <Document>
   
-  # Specialized Brute Chemicals
+  # Специализированные химикаты от механических повреждений
 
-  Nanotrasen's greatest scientists have synthesized three more specific brute chemicals! Each one heals a specific damage subtype.
+  Учёные Nanotrasen синтезировали три специализированных химиката от механических повреждений. Каждый из них лечит определённый подтип повреждений.
 
   <GuideReagentEmbed Reagent="Bruizine"/>
   <GuideReagentEmbed Reagent="Puncturase"/>
   <GuideReagentEmbed Reagent="Lacerinol"/>
 
-  # Razorium
+  # Бритвиум
 
-  [color=red]USE CAUTION[/color] when using the aforementioned specialized brute chemicals. Should one mix together with a different type of brute chemical, the resulting mixture will create a dangerous chemical known as Razorium!
+  [color=red]БУДЬТЕ ОСТОРОЖНЫ[/color] при использовании этих химикатов. Если смешать один из них с другим средством от механических повреждений, образуется опасное вещество — бритвиум!
   <GuideReagentEmbed Reagent="Razorium"/>
-  To avoid this, make sure the patient is done metabolizing one brute medication before giving them another. Keep an eye on the rate their health is changing.
+  Прежде чем давать пациенту другое лекарство, убедитесь, что организм полностью переработал предыдущее. Следите за тем, как быстро меняется состояние пациента.
 
-  [bold]Some examples of mixtures that create Razorium are as follows:[/bold]
+  [bold]Примеры смесей, при которых образуется бритвиум[/bold]
 
-  Bicaridine and Puncturase
+  Бикаридин и Пунктураз
 
-  Puncturase and Lacerinol
+  Пунктураз и Лацеринол
 
-  Bruizine and Bicaridine
+  Бруизин и Бикаридин
 
-  Lacerinol and Bruizine
+  Лацеринол и Бруизин
 
-  Please note that [bold]any[/bold] combination of these 4 chemicals will likely mix and create Razorium! Be careful when creating these chemicals, as they contain Bicaridine. Any leftover Bicaridine will likely mix to create Razorium!
+  Обратите внимание, что [bold]любая[/bold] комбинация этих четырёх химикатов может привести к образованию бритвиума! Будьте осторожны и при синтезе препаратов. Для каждого из них требуется бикаридин, и его остатки могут вступить в реакцию с готовым лекарством.
 </Document>

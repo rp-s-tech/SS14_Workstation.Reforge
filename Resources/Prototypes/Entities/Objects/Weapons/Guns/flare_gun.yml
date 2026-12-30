@@ -18,7 +18,7 @@
   - type: ItemSlots
     slots:
       gun_chamber:
-        name: Chamber
+        name: ws-resources-slot-chamber
         startingItem: ShellShotgunFlare
         priority: 1
         whitelist:
@@ -68,7 +68,7 @@
   - type: ItemSlots
     slots:
       gun_chamber:
-        name: Chamber
+        name: ws-resources-slot-chamber
         priority: 1
         whitelist:
           tags:

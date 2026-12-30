@@ -571,19 +571,15 @@ public abstract partial class GameTicker
     public string RuleToString(EntityUid rule, GameRuleLifeStage stage)
     {
         if (!TryComp(rule, out MetaDataComponent? meta))
-            return "Deleted Rule";
+            return Loc.GetString("ws-game-rules-game-rule-deleted");
 
-        var str = $"{meta.EntityPrototype?.ID ?? "Unknown Rule"} ({rule.Id})";
-        switch (stage)
+        var name = meta.EntityPrototype?.ID ?? Loc.GetString("ws-game-rules-game-rule-unknown");
+        var str = $"{name} ({rule.Id})";
+        return stage switch
         {
-            case GameRuleLifeStage.Added:
-                str += " - Pending";
-                break;
-            case GameRuleLifeStage.Ended:
-                str += " - Ended";
-                break;
-        }
-
-        return str;
+            GameRuleLifeStage.Added => Loc.GetString("ws-game-rules-game-rule-pending", ("rule", str)),
+            GameRuleLifeStage.Ended => Loc.GetString("ws-game-rules-game-rule-ended", ("rule", str)),
+            _ => str,
+        };
     }
 }

@@ -43,16 +43,16 @@
         </Control>
         <BoxContainer Orientation="Horizontal" Margin="12 5 12 8">
             <Control>
-                <Button Name="ButtonCancel" SetHeight="32" SetWidth="85"
+                <Button Name="ButtonCancel" SetHeight="32" MinWidth="85"
                         StyleClasses="negative" Text="{Loc news-write-ui-cancel-text}"/>
             </Control>
-            <Control HorizontalExpand="True"/>
+            <Control HorizontalExpand="True" MinWidth="8"/>
             <BoxContainer Orientation="Horizontal">
-                <Button Name="ButtonSaveDraft" SetHeight="32" SetWidth="85"
+                <Button Name="ButtonSaveDraft" SetHeight="32" MinWidth="85"
                         StyleClasses="OpenRight" Text="{Loc news-write-ui-save-text}"/>
-                <Button Name="ButtonPreview" SetHeight="32" SetWidth="85"
+                <Button Name="ButtonPreview" SetHeight="32" MinWidth="85"
                         StyleClasses="OpenBoth" Text="{Loc news-write-ui-preview-text}"/>
-                <Button Name="ButtonPublish" SetHeight="32" SetWidth="85" Text="{Loc news-write-ui-publish-text}" Access="Public"/>
+                <Button Name="ButtonPublish" SetHeight="32" MinWidth="85" Text="{Loc news-write-ui-publish-text}" Access="Public"/>
             </BoxContainer>
         </BoxContainer>
     </BoxContainer>

@@ -1,0 +1,10 @@
+deployable-turret-component-activating = Развёртывание...
+deployable-turret-component-deactivating = Деактивация...
+deployable-turret-component-activate = Активировать
+deployable-turret-component-deactivate = Деактивировать
+deployable-turret-component-access-denied = Доступ запрещён
+deployable-turret-component-no-ammo = У турели закончились боеприпасы
+deployable-turret-component-is-broken = Турель сильно повреждена и требует ремонта
+deployable-turret-component-cannot-access-wires = Вы не можете добраться до панели обслуживания, пока турель активна
+station-ai-turret-component-name = { $name } ({ $address })
+station-ai-turret-component-is-attacking-warning = { CAPITALIZE($source) } вступила в бой с враждебной целью.

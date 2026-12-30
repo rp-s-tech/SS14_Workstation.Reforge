@@ -15,7 +15,13 @@ public sealed partial class FaxMachineComponent : Component
     /// Name with which the fax will be visible to others on the network
     /// </summary>
     [DataField("name")]
-    public string FaxName { get; set; } = "Unknown";
+    public string FaxName { get; set; } = string.Empty;
+
+    /// <summary>
+    /// Default name to localize on initialization if the map hasn't supplied a name.
+    /// </summary>
+    [DataField]
+    public LocId FaxNameId = "ws-fax-unknown";
 
     /// <summary>
     /// Sprite to use when inserting an object.

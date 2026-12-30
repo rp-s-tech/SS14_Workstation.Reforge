@@ -85,9 +85,11 @@ public readonly record struct BankAccount(
     {
         if (!Cargo.TryGetAccount(Station, Account, out var money))
         {
-            return $"{EntityManager.ToPrettyString(Station)} Account {Account} : (not a account)";
+            return Loc.GetString("ws-cmd-account-missing",
+                ("station", EntityManager.ToPrettyString(Station)), ("account", Account));
         }
 
-        return $"{EntityManager.ToPrettyString(Station)} Account {Account} : {money}";
+        return Loc.GetString("ws-cmd-account",
+            ("station", EntityManager.ToPrettyString(Station)), ("account", Account), ("money", money.ToString()));
     }
 }

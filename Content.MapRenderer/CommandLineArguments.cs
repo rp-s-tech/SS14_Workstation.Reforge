@@ -38,7 +38,7 @@ public sealed class CommandLineArguments
 
                     if (!Enum.TryParse<OutputFormat>(enumerator.Current, out var format))
                     {
-                        Console.WriteLine("Invalid format specified for option: {0}", argument);
+                        Console.WriteLine(RendererText.Get("format", ("option", argument)));
                         parsed = null;
                         return false;
                     }
@@ -78,7 +78,7 @@ public sealed class CommandLineArguments
                 default:
                     if (argument.StartsWith('-'))
                     {
-                        Console.WriteLine($"Unknown argument: {argument}");
+                        Console.WriteLine(RendererText.Get("unknown", ("option", argument)));
                         return false;
                     }
 
@@ -89,7 +89,7 @@ public sealed class CommandLineArguments
 
         if (parsed.ArgumentsAreFileNames && parsed.Maps.Count == 0)
         {
-            Console.WriteLine("No file names specified!");
+            Console.WriteLine(RendererText.Get("files"));
             PrintHelp();
             return false;
         }
@@ -99,25 +99,7 @@ public sealed class CommandLineArguments
 
     public static void PrintHelp()
     {
-        Console.WriteLine(@"Content.MapRenderer <options> [map names]
-Options:
-    --format <png|webp>
-        Specifies the format the map images will be exported as.
-        Defaults to: png
-    --viewer
-        Causes the map renderer to create the map.json files required for use with the map viewer.
-    -o / --output <output path>
-        Changes the path the rendered maps will get saved to.
-        Defaults to Resources/MapImages
-    -f / --files
-        This option tells the map renderer that you supplied a list of map file names instead of their ids.
-        Example: Content.MapRenderer -f /Maps/box.yml /Maps/bagel.yml
-    -m / --markers
-        Show hidden markers on map render. Defaults to false.
-    --parallax
-        Output images and data used for map viewer parallax.
-    -h / --help
-        Displays this help text");
+        Console.WriteLine(RendererText.Get("help"));
     }
 }
 

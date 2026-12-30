@@ -1,84 +1,84 @@
 <Document>
-  # Space Ninja
+  # Космический ниндзя
   
   <Box>
-    [color=#999999][italic]"Spider of the night, silent is my bite."[/italic][/color]
+    [color=#999999][italic]«Я паук в ночи. Мой укус беззвучен».[/italic][/color]
   </Box>
 
-  You are an elite mercenary that [color=#66FF00]The Spider Clan[/color] has sent to wreak all kinds of havoc on the station. You are equipped to keep it silent-but-deadly.
+  Вы — элитный наёмник. [color=#66FF00]Клан Паука[/color] отправил вас на станцию устроить хаос. Ваша экипировка позволяет действовать бесшумно и смертоносно.
 
-  Whether you get bloody or stay out of trouble, your discipline has taught you that [italic]your objectives must be at least attempted[/italic]. For honor!
+  Прольёте ли вы кровь или обойдётесь без неприятностей, долг требует [italic]хотя бы попытаться выполнить каждое задание[/italic]. Во имя чести!
 
-  ## Standard Equipment
-  You begin implanted with a [color=cyan]death acidifier[/color], so if you are captured or KIA all your precious equipment is kept out of enemy hands.
+  ## Ваша экипировка
+  Вам заранее вживили [color=cyan]имплант растворения[/color], чтобы при пленении или гибели ваше ценное снаряжение не досталось врагу.
 
-  Your bag is full of [bold]tools[/bold] and a [bold]survival box[/bold]. You also carry a [color=cyan]jetpack[/color] and a [color=cyan]pinpointer[/color] that will lead you to the station.
+  В вашем рюкзаке полно [bold]инструментов[/bold], а ещё там лежит [bold]коробка для выживания[/bold]. У вас также есть [color=cyan]джетпак[/color] и [color=cyan]пинпоинтер[/color], который поможет найти станцию.
 
   <Box>
     <GuideEntityEmbed Entity="JetpackBlack"/>
     <GuideEntityEmbed Entity="PinpointerStation"/>
   </Box>
   
-  ## Your Suit
+  ## Костюм ниндзя
   
   <Box>
-    <GuideEntityEmbed Entity="ClothingEyesVisorNinja" Caption="your visor"/>
-    <GuideEntityEmbed Entity="ClothingOuterSuitSpaceNinja" Caption="your suit"/>
-    <GuideEntityEmbed Entity="ClothingShoesSpaceNinja" Caption="your boots"/>
+    <GuideEntityEmbed Entity="ClothingEyesVisorNinja" Caption="Визор"/>
+    <GuideEntityEmbed Entity="ClothingOuterSuitSpaceNinja" Caption="Костюм"/>
+    <GuideEntityEmbed Entity="ClothingShoesSpaceNinja" Caption="Ботинки"/>
   </Box>
 
-  Your single most important item is [color=cyan]your suit[/color], without it none of your abilities would work.
-  Your suit requires power to function, which is supplied by its [bold]internal battery[/bold]. It can be replaced, and [italic]high capacity batteries[/italic] mean a [italic]highly effective ninja[/italic].
+  Самый важный предмет — [color=cyan]ваш костюм[/color]. Без него не работает ни одна из ваших способностей.
+  Костюм питается от [bold]встроенной батареи[/bold]. Её можно заменить. Чем [italic]выше ёмкость батареи[/italic], тем [italic]эффективнее ниндзя[/italic].
 
-  [bold]You can recharge your internal battery directly[/bold] by using [color=cyan]your gloves[/color]. You can see the current charge by examining the suit or checking the nifty battery alert on your screen.
+  [bold]Встроенную батарею можно заряжать напрямую[/bold] с помощью [color=cyan]перчаток[/color]. Чтобы узнать заряд, осмотрите костюм или взгляните на индикатор батареи на экране.
 
-  Your outfit also includes [color=cyan]special boots[/color] that keep you agile, upright and grounded without using energy. You've also got flash protection thanks to your [color=cyan]visor[/color].
+  [color=cyan]Особые ботинки[/color] помогают сохранять скорость, равновесие и сцепление с поверхностью без затрат энергии. [color=cyan]Визор[/color] защищает глаза от вспышек.
 
-  ## Ninja Gloves
+  ## Перчатки ниндзя
 
   <Box>
-    <GuideEntityEmbed Entity="ClothingHandsGlovesSpaceNinja" Caption="your gloves"/>
+    <GuideEntityEmbed Entity="ClothingHandsGlovesSpaceNinja" Caption="Перчатки"/>
   </Box>
 
-  [color=#66FF00]These bad boys are your bread and butter.[/color] They are made from [bold]insulated nanomachines[/bold] to allow you to gracefully break into restricted areas without leaving behind fingerprints.
+  [color=#66FF00]Перчатки — ваш главный инструмент.[/color] Они состоят из [bold]изолированных наномашин[/bold] и позволяют проникать в закрытые помещения, не оставляя отпечатков пальцев.
 
-  You have an action to toggle gloves. When the gloves are turned on, they allow you to use [bold]special abilities[/bold], which are triggered by interacting with things with an empty hand and with combat mode disabled.
+  Для включения перчаток есть отдельное действие. Включённые перчатки дают [bold]особые способности[/bold], которые срабатывают при взаимодействии с предметами пустой рукой и отключённом боевом режиме.
 
-  Your glove abilities include:
-  - Emagging doors and airlocks.
-  - Draining power from [bold]transformers[/bold] such as APCs, substations, or SMESes (higher voltage transformers drain more efficiently).
-  - Applying an electrical shock to a mob, stunning and slightly damaging them.
-  - Tampering with [bold]station equipment[/bold] to complete [color=#66FF00]objectives[/color].
+  Что умеют перчатки?
+  - Взламывать двери и шлюзы, как эмаг.
+  - Заряжать костюм от [bold]источников энергии[/bold], таких как ЛКП, подстанции и СМЭСы. Чем выше напряжение источника, тем эффективнее заряжается костюм.
+  - Ударить любое существо током, оглушив и слегка поранив его.
+  - Вмешиваться в работу [bold]оборудования станции[/bold] для выполнения [color=#66FF00]заданий[/color].
 
-  ## Energy Katana
+  ## Энергетическая катана
 
   <Box>
     <GuideEntityEmbed Entity="EnergyKatana"/>
   </Box>
 
-  [bold]You have sworn yourself to the sword and refuse to use firearms.[/bold] Luckily, you've got a pretty cool sword.
+  [bold]Вы поклялись хранить верность мечу и отказываетесь от огнестрельного оружия.[/bold] К счастью, меч у вас отличный.
 
-  Your [color=cyan]energy katana[/color] hurts plenty and can be [bold]recalled at will[/bold] at the cost of suit power. The farther away it is from you, the more energy required to recall it.
+  [color=cyan]Энергетическая катана[/color] наносит большой урон. Её можно [bold]в любой момент призвать в руку[/bold], потратив энергию костюма. Чем дальше катана, тем дороже обойдётся призыв.
 
-  While in hand you may also [color=cyan]teleport[/color] to anywhere that you can see, [bold]including through windows[/bold]. The charges required to do this regenerate slowly, so keep a charge or two spare in case you need a quick getaway.
+  С катаной в руке вы можете [color=cyan]телепортироваться[/color] в любую видимую точку, [bold]даже сквозь окна[/bold]. Заряды восстанавливаются медленно. Держите один-два про запас на случай срочного отступления.
 
-  ## Spider Clan Charge
+  ## Бомба клана Паука
   
   <Box>
     <GuideEntityEmbed Entity="SpiderCharge"/>
   </Box>
   
-  This is a [color=cyan]modified C-4 explosive[/color] which can be found in your pocket. Creates a large explosion but [bold]must be armed in your target area[/bold] as it is one of your objectives.
+  У вас в кармане лежит [color=cyan]модифицированный заряд C-4[/color]. Он создаёт мощный взрыв. По условиям задания его [bold]нужно взвести в указанной зоне[/bold].
 
-  It can't be activated manually, so simply plant it on a wall near your assigned target. Choose wisely, it can't be unstuck once planted.
+  Активировать заряд вручную нельзя. Прикрепите его к стене рядом с целью. Тщательно выбирайте место, после установки заряд уже не снять.
 
-  ## Objectives
+  ## Цели
 
-  - Download \[9-13\] research nodes: Use your gloves on an R&D server with a number of unlocked technologies. You may have to unlock technologies yourself if there aren't enough to steal already.
-  - Doorjack \[15-40\] doors on the station: Use your gloves to emag a number of doors.
-  - Detonate the spider clan charge: Plant your spider clan charge at the specified location and watch it go boom!
-  - Call in a [textlink="threat" link="MinorAntagonists"]: Use your gloves on a communications console.
-  - Set everyone to wanted: Use your gloves on a criminal records console.
-  - Survive: Don't die.
+  - Скачать \[9-13\] технологий. Примените перчатки к серверу РНД с открытыми технологиями. Если их недостаточно, придётся самостоятельно провести исследования.
+  - Взломать \[15-40\] дверей станции. Используйте перчатки как эмаг.
+  - Взорвать заряд клана Паука. Установите его в указанном месте и любуйтесь взрывом!
+  - Вызвать [textlink="угрозу" link="MinorAntagonists"]. Примените перчатки к консоли связи.
+  - Объявить всех в розыск. Примените перчатки к консоли криминальных записей.
+  - Выжить. Не умирайте.
 
 </Document>

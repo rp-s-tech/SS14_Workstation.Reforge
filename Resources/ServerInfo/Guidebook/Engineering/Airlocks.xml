@@ -1,20 +1,20 @@
 ﻿<Document>
-  # Airlocks
-  Airlocks are used to control access to different areas of the station.
+  # Шлюзы
+  Шлюзы используются для контроля доступа к различным зонам станции.
 
   <Box>
     <GuideEntityEmbed Entity="Airlock" Caption=""/>
     <GuideEntityEmbed Entity="AirlockGlass" Caption=""/>
   </Box>
 
-  Airlocks can be opened using either [color=yellow][bold][keybind="Use"][/bold][/color] with an empty hand, [color=yellow][bold][keybind="ActivateItemInWorld"][/bold][/color] if hands are full, or by colliding with the airlock.
+  Чтобы открыть шлюз, нажмите [color=yellow][bold][keybind="Use"][/bold][/color] пустой рукой или [color=yellow][bold][keybind="ActivateItemInWorld"][/bold][/color], если руки заняты. Можно также просто подойти вплотную к шлюзу.
 
-  Airlocks will only open if you have an ID card with the correct access level.
-  The ID card must be in your hand or in your ID slot.
-  In the case of having multiple IDs, the airlock will check them all when you try to open it.
-  This behavior is also the same for IDs in a PDA.
+  Для открытия шлюза нужна ID-карта с подходящими правами доступа.
+  Держите карту в руке или поместите в слот для ID-карты.
+  Если у вас несколько ID-карт, шлюз проверит каждую.
+  Карты, вставленные в КПК, тоже учитываются.
 
-  The access level required to open the door can be modified using an Access Configurator, or by using a Multitool on the door electronics for the airlock (which requires deconstruction).
+  Уровень доступа можно изменить с помощью конфигуратора доступа. Другой способ — разобрать шлюз и применить мультитул к его электронике.
 
   <Box>
     <GuideEntityEmbed Entity="AccessConfigurator" Caption=""/>
@@ -22,21 +22,21 @@
     <GuideEntityEmbed Entity="DoorElectronics" Caption=""/>
   </Box>
 
-  Airlocks block gas flow, so they can be used to seal off areas in case of a [textlink="hull breach" link="Spacing"] or a [textlink="fire." link="Fires"]
-  They also store gas on their tile, even when closed, so be careful when opening them during or after a gas leak.
+  Закрытые шлюзы блокируют поток газа. С их помощью можно изолировать помещения при [textlink="разгерметизации" link="Spacing"] или [textlink="пожаре" link="Fires"].
+  Даже закрытый шлюз удерживает газ на своей клетке. Будьте осторожны, открывая его во время утечки или после неё.
 
-  ## Bolting and Emergency Access
-  Airlocks can be bolted to prevent them from being opened or pried open by hand. When this occurs, the airlock will display red lights on the top of the door.
+  ## Болтирование и аварийный доступ
+  Заболтированный шлюз нельзя открыть или взломать вручную. Когда болты опущены, на дверях горят красные индикаторы.
 
-  Airlocks can also be set to emergency access. In this mode, anyone can open the airlock, regardless of access level. When this occurs, the airlock will display flashing yellow lights on the top of the door.
+  В режиме аварийного доступа шлюз может открыть любой член экипажа независимо от прав на ID-карте. В этом режиме индикаторы мигают жёлтым.
 
-  ## Remote Control
-  Airlocks can be controlled remotely, either by the station AI or by using a Door Remote.
+  ## Дистанционное управление
+  Шлюзами можно управлять дистанционно с помощью станционного ИИ или пульта.
   <Box>
     <GuideEntityEmbed Entity="PlayerStationAiEmpty" Caption=""/>
   </Box>
   <Box>
-    [color=#999999][italic]The Station AI, which has remote control over all airlocks[italic][/color]
+    [color=#999999][italic]Станционный ИИ может дистанционно управлять всеми шлюзами.[/italic][/color]
   </Box>
 
   <Box>
@@ -48,20 +48,20 @@
     <GuideEntityEmbed Entity="DoorRemoteResearch" Caption=""/>
   </Box>
   <Box>
-    [color=#999999][italic]Precious door remotes. With unlimited power...[italic][/color]
+    [color=#999999][italic]Заветные пульты от шлюзов. Безграничная власть…[/italic][/color]
   </Box>
 
 
-  Department heads usually get door remotes for their respective department.
+  Главы отделов обычно носят с собой пульты от шлюзов своих отделов.
 
-  They can open, close, bolt, and set to emergency access using these remotes.
+  Пульт позволяет открывать, закрывать и болтировать шлюзы, а также включать аварийный доступ.
 
-  ## Linking
-  Airlocks can be linked using the [textlink="Link" link="Networking"] system to other devices.
-  This allows for proper station airlocks to space, or to link multiple airlocks together.
+  ## Соединения
+  Шлюзы можно соединять с другими устройствами с помощью системы [textlink="связи" link="Networking"].
+  Так можно оборудовать шлюзовую камеру для выхода в космос или синхронизировать несколько дверей.
 
-  ## Styling
-  Airlocks can come in different styles to match station departments. The department style commonly reflects the required access level.
+  ## Покраска
+  Цвет шлюза обычно соответствует отделу и подсказывает, какой доступ понадобится, чтобы его открыть.
 
   <Box>
     <GuideEntityEmbed Entity="Airlock" Caption=""/>
@@ -82,56 +82,56 @@
     <GuideEntityEmbed Entity="AirlockSecurityGlass" Caption=""/>
   </Box>
 
-  Airlocks can be repainted using a spray painter.
+  Шлюзы можно перекрасить с помощью краскопульта.
   <Box>
     <GuideEntityEmbed Entity="SprayPainter" Caption=""/>
   </Box>
 
-  ## Wiring
-  Airlocks have internal wiring under their maintenance panel, which can be opened using a screwdriver.
-  Each wire controls some aspect of the airlock's functionality.
-  When you either pulse, cut, or mend the wire, it will affect the airlock in different ways.
+  ## Проводка
+  Откройте панель обслуживания отвёрткой, чтобы добраться до проводки шлюза.
+  Каждый провод отвечает за определённую функцию.
+  Эффект зависит от того, подаёте ли вы импульс, перерезаете провод или восстанавливаете его.
 
-  The lights next to the wires will indicate the status of the wire:
-  - A steady light indicates that the system is functioning as normal.
-  - A flashing light indicates that the system is malfunctioning. It is either not working or is behaving not as intended.
-  - No light indicates that the system is not powered.
+  По индикаторам рядом с проводами можно определить состояние системы.
+  - Индикатор горит постоянно — система работает нормально.
+  - Индикатор мигает — система неисправна или работает неправильно.
+  - Если индикатор не горит, система не получает питание.
 
-  Below is a list of the wires and their functions:
+  Ниже приведён список проводов и их функций:
 
-  [color=#a4885c]Bolt Wire (BOLT)[/color]
-  - [color=yellow]Pulse the wire[/color]: Bolts or unbolts the door.
-  - [color=red]Cut the wire[/color]: Bolts the door.
-  - [color=green]Mend the wire[/color]: Does nothing.
+  [color=#a4885c]Провод болтов (БОЛТ)[/color]
+  - [color=yellow]Импульс[/color]: болтирует или разболтирует шлюз.
+  - [color=red]Перерезание провода[/color]: болтирует шлюз.
+  - [color=green]Восстановление провода[/color]: ничего не делает.
 
-  [color=#a4885c]Power Wire (POWR)[/color]
-  - [color=yellow]Pulse the wire[/color]: Cuts power to the door for a short time.
-  - [color=red]Cut the wire[/color]: Either cuts power to the door if both power wires are cut, or causes a short circuit if only one is cut, shocking people without insulated gloves.
-  - [color=green]Mend the wire[/color]: Either restores power to the door if both power wires are cut, or stops the short circuit if only one is cut.
+  [color=#a4885c]Силовой провод (ПИТН)[/color]
+  - [color=yellow]Импульс[/color]: на короткое время обесточивает шлюз.
+  - [color=red]Перерезание провода[/color]: при перерезании обоих силовых проводов происходит либо отключение питания шлюза, либо короткое замыкание при перерезании только одного провода, что может привести к поражению электрическим током людей без изолирующих перчаток.
+  - [color=green]Восстановление провода[/color]: либо восстанавливает питание шлюза, если перерезаны оба силовых провода, либо предотвращает короткое замыкание, если перерезан только один из них.
 
-  [color=#a4885c]Log Wire (LOG)[/color]
-  - [color=yellow]Pulse the wire[/color]: Temporary disables door logging.
-  - [color=red]Cut the wire[/color]: Disables door logging.
-  - [color=green]Mend the wire[/color]: Re-enables door logging.
+  [color=#a4885c]Провод журнала доступа (ЛОГ)[/color]
+  - [color=yellow]Импульс[/color] временно отключает запись в журнал доступа.
+  - [color=red]Перерезание провода[/color] отключает запись в журнал.
+  - [color=green]Восстановление провода[/color] возобновляет запись в журнал.
 
-  [color=#a4885c]Bolt Light (BLIT)[/color]
-  - [color=yellow]Pulse the wire[/color]: Turns the system off temporarily, or turns it back on.
-  - [color=red]Cut the wire[/color]: Prevents the bolt light from turning on, which communicates if the door is bolted or not.
-  - [color=green]Mend the wire[/color]: Turns the system back on.
+  [color=#a4885c]Провод индикации болтов (СВЕТ)[/color]
+  - [color=yellow]Импульс[/color]: временно выключает или включает систему.
+  - [color=red]Перерезание провода[/color]: предотвращает включение индикатора болтов, который показывает, заболтирована дверь или нет.
+  - [color=green]Восстановление провода[/color]: включает систему обратно.
 
-  [color=#a4885c]Timer Light (TIMR)[/color]
-  - [color=yellow]Pulse the wire[/color]: Reduces the door timer temporarily.
-  - [color=red]Cut the wire[/color]: Disables the timer. The door will close as soon as it is safe to do so.
-  - [color=green]Mend the wire[/color]: Re-enables the timer.
+  [color=#a4885c]Провод таймера (ТЙМР)[/color]
+  - [color=yellow]Импульс[/color]: временно уменьшает время таймера шлюза. Шлюз закроется быстрее.
+  - [color=red]Перерезание провода[/color]: отключает таймер. Шлюз закроется, как только это станет безопасно.
+  - [color=green]Восстановление провода[/color]: включает таймер повторно.
 
-  [color=#a4885c]Safety Light (SAFE)[/color]
-  - [color=yellow]Pulse the wire[/color]: Disables the safety system temporarily.
-  - [color=red]Cut the wire[/color]: Disables the safety system. The door will close even if there is an obstruction.
-  - [color=green]Mend the wire[/color]: Re-enables the safety system.
+  [color=#a4885c]Провод безопасности (БЕЗП)[/color]
+  - [color=yellow]Импульс[/color]: временно отключает систему безопасности.
+  - [color=red]Перерезание провода[/color]: отключает систему безопасности. Шлюз закроется, даже если есть препятствие.
+  - [color=green]Восстановление провода[/color]: восстанавливает работу системы безопасности.
 
-  [color=#a4885c]AI Access Light (AIA)[/color]
-  - [color=yellow]Pulse the wire[/color]: Does nothing.
-  - [color=red]Cut the wire[/color]: Disables AI access. The AI can no longer control the door.
-  - [color=green]Mend the wire[/color]: Re-enables AI access.
+  [color=#a4885c]Провод доступа ИИ (ИИС)[/color]
+  - [color=yellow]Импульс[/color]: ничего не делает.
+  - [color=red]Перерезание провода[/color]: отключает доступ для ИИ. ИИ больше не может управлять дверью.
+  - [color=green]Восстановление провода[/color]: восстанавливает доступ для ИИ.
 
 </Document>

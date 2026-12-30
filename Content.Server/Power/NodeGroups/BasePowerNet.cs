@@ -59,5 +59,26 @@ public abstract class BasePowerNet<TNetType> : BaseNetConnectorNodeGroup<TNetTyp
         QueueNetworkReconnect();
     }
 
+    public override string? GetDebugData()
+    {
+        if (PowerNetSystem == null)
+            return null;
+
+        var ps = PowerNetSystem.GetNetworkStatistics(NetworkNode);
+        var storageRatio = ps.InStorageCurrent / Math.Max(ps.InStorageMax, 1.0f);
+        var outStorageRatio = ps.OutStorageCurrent / Math.Max(ps.OutStorageMax, 1.0f);
+        return Loc.GetString("ws-power-statistics",
+            ("supply", ps.SupplyCurrent.ToString("G3")),
+            ("batteries", ps.SupplyBatteries.ToString("G3")),
+            ("theoretical", ps.SupplyTheoretical.ToString("G3")),
+            ("consumption", ps.Consumption.ToString("G3")),
+            ("input", ps.InStorageCurrent.ToString("G3")),
+            ("inputMax", ps.InStorageMax.ToString("G3")),
+            ("inputRatio", storageRatio.ToString("P1")),
+            ("output", ps.OutStorageCurrent.ToString("G3")),
+            ("outputMax", ps.OutStorageMax.ToString("G3")),
+            ("outputRatio", outStorageRatio.ToString("P1")));
+    }
+
     public abstract void QueueNetworkReconnect();
 }

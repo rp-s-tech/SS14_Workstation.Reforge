@@ -371,7 +371,7 @@ public sealed partial class AdminLogsControl : Control
         {
             var button = new AdminLogImpactButton(impact)
             {
-                Text = impact.ToString()
+                Text = Loc.GetString("ws-client-logs-impact", ("impact", impact.ToString()))
             };
 
             SelectedImpacts.Add(impact);

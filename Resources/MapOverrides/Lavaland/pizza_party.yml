@@ -1,0 +1,4 @@
+- {"uid": 36, "proto": "PresentRandom", "parent": "1", "pos": "-3.2893493,-1.4472996", "before": {"MetaData.name": "birthday present"}, "after": {"LocalizedMapEntity.name": "ws-maps-name-birthday-present"}}
+- {"uid": 37, "proto": "PresentRandomCash", "parent": "1", "pos": "0.5,1.5", "before": {"MetaData.name": "birthday present"}, "after": {"LocalizedMapEntity.name": "ws-maps-name-birthday-present"}}
+- {"uid": 38, "proto": "PresentRandom", "parent": "1", "pos": "-1.5289326,-1.218133", "before": {"MetaData.name": "birthday present"}, "after": {"LocalizedMapEntity.name": "ws-maps-name-birthday-present"}}
+- {"uid": 79, "proto": "ClothingHeadHatXmasCrown", "parent": "1", "pos": "-0.5,2.5", "before": {"MetaData.desc": "Happy birthday!", "MetaData.name": "birthday crown"}, "after": {"LocalizedMapEntity.desc": "ws-maps-desc-clothingheadhatxmascrown-happy-birthday", "LocalizedMapEntity.name": "ws-maps-name-birthday-crown"}}

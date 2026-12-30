@@ -49,8 +49,8 @@ public sealed partial class ResaveCommand : LocalizedCommands
 
             if (result.Maps.Count != 1)
             {
-                shell.WriteError(
-                    $"Multi-map or multi-grid files like {fn} are not yet supported by the {Command} command");
+                shell.WriteError(Loc.GetString("ws-cmd-resave-unsupported",
+                    ("file", fn.ToString()), ("command", Command)));
                 loader.Delete(result);
                 continue;
             }
@@ -70,12 +70,12 @@ public sealed partial class ResaveCommand : LocalizedCommands
             }
             else
             {
-                shell.WriteError($"Failed to resave {fn}");
+                shell.WriteError(Loc.GetString("ws-cmd-resave-failed", ("file", fn.ToString())));
             }
 
             loader.Delete(result);
         }
 
-        shell.WriteLine($"Resaved all maps");
+        shell.WriteLine(Loc.GetString("ws-cmd-resave-done"));
     }
 }

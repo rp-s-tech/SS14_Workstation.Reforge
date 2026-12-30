@@ -1,8 +1,8 @@
 <Document>
-  # Power
-  Power is the lifeblood of the station.
-  Without it, the station will quickly fall into chaos.
-  Engineers are responsible for maintaining the station's power grid, ensuring that power is supplied, distributed, and all departments are satisfied.
+  # Электропитание
+  От электропитания зависит работа всей станции.
+  Без электричества на станции быстро наступит хаос.
+  Инженеры поддерживают электросеть в рабочем состоянии и следят, чтобы всем отделам хватало энергии.
 
   <Box>
     <GuideEntityEmbed Entity="SingularityGenerator" Caption=""/>
@@ -13,23 +13,23 @@
     <GuideEntityEmbed Entity="APCBasic" Caption=""/>
   </Box>
 
-  There are many different aspects to Space Station 14's power system simulation, as well as Engineering's intended gameplay.
+  Чтобы наладить электроснабжение в начале смены, нужно понимать, как в игре устроена электросеть.
 
-  Some important information to keep in mind includes:
-  - Station [textlink="generators" link="Generators"] are tiered and follow a hierarchy. The lower the tier, the less they are sustainable, but the easier they are to setup. The higher the tier, the more sustainable they are, but the more complex they are to setup.
-  - Space Station 14 features [textlink="voltage networks" link="VoltageNetworks"], which distribute power across the station and are stepped down in voltage by machines, so they can be used by other machines.
-  - Power [textlink="generators" link="Generators"] have [textlink="ramping" link="Ramping"], which means they take time to match the grid's demand to their supply.
+  Запомните три основных принципа.
+  - Чем проще станционные [textlink="генераторы" link="Generators"], тем легче их запустить, но тем труднее поддерживать их работу долгое время. Сложные генераторы требуют больше подготовки, зато дольше обеспечивают станцию энергией.
+  - Станция использует три [textlink="электросети" link="VoltageNetworks"] — высоковольтную (ВВ), средневольтную (СВ) и низковольтную (НВ). Трансформаторы понижают напряжение для подключённых устройств.
+  - [textlink="Генераторам" link="Generators"] нужно время на [textlink="наращивание мощности" link="Ramping"] при росте потребления. Если нагрузка резко возрастёт, возможны перебои с питанием.
 
-  ## Starting Out
-  At the start of the shift, the station is running off of purely [textlink="battery" link="PowerStorage"] power.
-  This will at most last 5-10 minutes, depending on the station's power draw.
+  ## Начало смены
+  В начале смены станция работает исключительно от [textlink="батарей" link="PowerStorage"].
+  В зависимости от нагрузки их хватит максимум на 5–10 минут.
 
-  To extend this, you can start up the station's [textlink="Antimatter Engine" link="AME"], or [textlink="AME." link="AME"]
-  This will extend the runtime of the station's batteries by a significant amount, giving you more time to setup the station's higher-tier [textlink="generators." link="Generators"]
-  You can extend this even further by setting up [textlink="solar panels" link="SolarPanels"], which generate power for free.
+  Чтобы выиграть время, запустите [textlink="двигатель антиматерии" link="AME"] ([textlink="ДАМ" link="AME"]).
+  Батареи продержатся гораздо дольше, и у вас будет время настроить более сложные [textlink="генераторы" link="Generators"].
+  Ещё больше времени дадут [textlink="солнечные панели" link="SolarPanels"], вырабатывающие энергию без затрат топлива.
 
-  After setting up the [textlink="AME" link="AME"] and [textlink="Solars" link="SolarPanels"], you should be generating a decent amount of power.
+  После запуска [textlink="ДАМ" link="AME"] и настройки [textlink="солнечных панелей" link="SolarPanels"] станция уже будет получать достаточно много энергии.
 
-  Now that you've bought yourself time, you can focus on setting up higher-tier [textlink="generators" link="Generators"] like the [textlink="Singularity Engine" link="SingularityEngine"], which can provide power for the rest of the shift.
+  Теперь можно заняться настройкой более сложных [textlink="генераторов" link="Generators"]. Например, [textlink="генератор сингулярности" link="SingularityEngine"] обеспечит станцию энергией до конца смены.
 
 </Document>

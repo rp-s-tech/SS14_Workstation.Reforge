@@ -1,0 +1,1 @@
+- {"uid": 50, "proto": "hydroponicsSoil", "parent": "1", "pos": "5.5,8.5", "before": {"MetaData.desc": "Someone died here...", "MetaData.name": "grave"}, "after": {"LocalizedMapEntity.desc": "ws-maps-desc-hydroponicssoil-someone-died-here", "LocalizedMapEntity.name": "ws-maps-name-grave"}}

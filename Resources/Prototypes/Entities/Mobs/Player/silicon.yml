@@ -108,7 +108,7 @@
   - type: ItemSlots
   - type: StationAiHolder
     slot:
-      name: station-ai-mind-slot
+      name: ws-resources-slot-station-ai
       locked: false
       disableEject: true
       whitelist:

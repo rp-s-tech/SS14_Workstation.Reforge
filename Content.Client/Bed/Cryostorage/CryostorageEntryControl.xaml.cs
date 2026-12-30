@@ -8,6 +8,8 @@ namespace Content.Client.Bed.Cryostorage;
 [GenerateTypedNameReferences]
 public sealed partial class CryostorageEntryControl : BoxContainer
 {
+    [Dependency] private ILocalizationManager _loc = default!;
+
     public event Action<string>? SlotRemoveButtonPressed;
     public event Action<string>? HandRemoveButtonPressed;
 
@@ -17,6 +19,7 @@ public sealed partial class CryostorageEntryControl : BoxContainer
     public CryostorageEntryControl(CryostorageContainedPlayerData data)
     {
         RobustXamlLoader.Load(this);
+        IoCManager.InjectDependencies(this);
         Entity = data.PlayerEnt;
         Update(data);
     }
@@ -30,7 +33,7 @@ public sealed partial class CryostorageEntryControl : BoxContainer
         ItemsContainer.Children.Clear();
         foreach (var (slotId, slotName, itemName) in data.ItemSlots)
         {
-            var control = new CryostorageSlotControl(slotName, itemName);
+            var control = new CryostorageSlotControl(_loc.TryGetString(slotName, out var slotLabel) ? slotLabel : slotName, itemName);
             control.Button.OnPressed += _ => SlotRemoveButtonPressed?.Invoke(slotId);
             ItemsContainer.AddChild(control);
         }

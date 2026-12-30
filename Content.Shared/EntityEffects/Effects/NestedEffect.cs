@@ -39,7 +39,9 @@ public sealed partial class NestedEffect : EntityEffectBase<NestedEffect>
                 }
             }
 
-            var desc = Loc.GetString("guidebook-nested-effect-description",
+            var desc = Loc.GetString("guidebook-reagent-effect-description",
+                ("quantity", 0),
+                ("reagent", string.Empty),
                 ("effect", text),
                 ("chance", effect.Probability),
                 ("conditionCount", _conditions.Count),

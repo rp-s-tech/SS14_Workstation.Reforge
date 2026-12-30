@@ -1,0 +1,13 @@
+ent-BriefcaseBase = { ent-BaseStorageItem }
+    .desc = Пригодится для переноски предметов в руках.
+ent-BriefcaseBrown = коричневый чемодан
+    .desc = { ent-BriefcaseBase.desc }
+ent-BriefcaseSyndie = { ent-BriefcaseBrown }
+    .suffix = Синдикат, Пустой
+    .desc = { ent-BriefcaseBrown.desc }
+ent-BriefcaseWeapon = защищённый оружейный кейс
+    .desc = Пригодится начинающим наёмникам, за кого бы вы ни сражались — за компанию, за страну или за кого-то ещё. Или если вы просто готовите очень большой омлет.
+    .suffix = Оружие, Пустой
+ent-BriefcaseWeaponSmall = { ent-BriefcaseWeapon }
+    .desc = { ent-BriefcaseWeapon.desc }
+    .suffix = Оружие, Малый, Пустой

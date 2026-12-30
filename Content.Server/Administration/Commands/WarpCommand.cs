@@ -16,26 +16,25 @@ namespace Content.Server.Administration.Commands
     public sealed partial class WarpCommand : IConsoleCommand
     {
         [Dependency] private IEntityManager _entManager = default!;
+        [Dependency] private ILocalizationManager _loc = default!;
 
         public string Command => "warp";
-        public string Description => "Teleports you to predefined areas on the map.";
+        public string Description => _loc.GetString("ws-cmd-warp-desc");
 
-        public string Help =>
-            "warp <location>\nLocations you can teleport to are predefined by the map. " +
-            "You can specify '?' as location to get a list of valid locations.";
+        public string Help => _loc.GetString("ws-cmd-warp-help", ("command", Command));
 
         public void Execute(IConsoleShell shell, string argStr, string[] args)
         {
             var player = shell.Player;
             if (player == null)
             {
-                shell.WriteLine("Only players can use this command");
+                shell.WriteLine(_loc.GetString("shell-only-players-can-run-this-command"));
                 return;
             }
 
             if (args.Length != 1)
             {
-                shell.WriteLine("Expected a single argument.");
+                shell.WriteLine(_loc.GetString("shell-need-exactly-one-argument"));
                 return;
             }
 
@@ -50,7 +49,7 @@ namespace Content.Server.Administration.Commands
             {
                 if (player.Status != SessionStatus.InGame || player.AttachedEntity is not { Valid: true } playerEntity)
                 {
-                    shell.WriteLine("You are not in-game!");
+                    shell.WriteLine(_loc.GetString("ws-cmd-warp-not-in-game"));
                     return;
                 }
 
@@ -109,7 +108,7 @@ namespace Content.Server.Administration.Commands
 
                 if (coords.EntityId == EntityUid.Invalid)
                 {
-                    shell.WriteError("That location does not exist!");
+                    shell.WriteError(_loc.GetString("ws-cmd-warp-location"));
                     return;
                 }
 
@@ -128,30 +127,46 @@ namespace Content.Server.Administration.Commands
             }
         }
 
+        private string? GetLocalizedName(WarpPointComponent warp)
+        {
+            // Configurable beacons can store custom text instead of a localization ID.
+            if (!warp.CustomLabel && warp.Location is { } location &&
+                _loc.TryGetString(location, out var name) &&
+                !string.IsNullOrWhiteSpace(name))
+                return name;
+
+            return null;
+        }
+
         private IEnumerable<string> GetWarpPointNames()
         {
-            List<string> points = new(_entManager.Count<WarpPointComponent>());
+            var points = new HashSet<string>();
             var query = _entManager.AllEntityQueryEnumerator<WarpPointComponent, MetaDataComponent>();
             while (query.MoveNext(out _, out var warp, out var meta))
             {
-                points.Add(warp.Location ?? meta.EntityName);
+                points.Add(warp.Location?.Id ?? meta.EntityName);
+                if (GetLocalizedName(warp) is { } localized)
+                    points.Add(localized);
             }
 
-            points.Sort();
-            return points;
+            return points.Order();
         }
 
         private List<(EntityCoordinates, bool)> GetWarpPointByName(string name)
         {
             List<(EntityCoordinates, bool)> points = new();
+            List<(EntityCoordinates, bool)> localized = new();
             var query = _entManager.AllEntityQueryEnumerator<WarpPointComponent, MetaDataComponent, TransformComponent>();
             while (query.MoveNext(out var uid, out var warp, out var meta, out var xform))
             {
-                if (name == (warp.Location ?? meta.EntityName))
+                if (name == (warp.Location?.Id ?? meta.EntityName))
                     points.Add((xform.Coordinates, warp.Follow));
+                else if (name == GetLocalizedName(warp))
+                    localized.Add((xform.Coordinates, warp.Follow));
             }
 
-            return points;
+            // An existing ID must keep working even if another point translates to it.
+            return points.Count > 0 ? points : localized;
         }
 
         public CompletionResult GetCompletion(IConsoleShell shell, string[] args)
@@ -160,7 +175,7 @@ namespace Content.Server.Administration.Commands
             {
                 var options = new[] { "?" }.Concat(GetWarpPointNames());
 
-                return CompletionResult.FromHintOptions(options, "<warp point | ?>");
+                return CompletionResult.FromHintOptions(options, _loc.GetString("ws-cmd-warp-hint"));
             }
 
             return CompletionResult.Empty;

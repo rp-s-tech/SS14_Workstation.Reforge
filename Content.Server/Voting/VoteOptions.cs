@@ -8,10 +8,17 @@ namespace Content.Server.Voting
     /// </summary>
     public sealed class VoteOptions
     {
+        private string? _initiatorText;
+        private string? _title;
+
         /// <summary>
         ///     The text that is shown for "who called the vote".
         /// </summary>
-        public string InitiatorText { get; set; } = "<placeholder>";
+        public string InitiatorText
+        {
+            get => _initiatorText ?? Loc.GetString("ws-voting-vote-initiator-placeholder");
+            set => _initiatorText = value;
+        }
 
         /// <summary>
         ///     The player that started the vote. Used to keep track of player cooldowns to avoid vote spam.
@@ -21,7 +28,11 @@ namespace Content.Server.Voting
         /// <summary>
         ///     The shown title of the vote.
         /// </summary>
-        public string Title { get; set; } = "<somebody forgot to fill this in lol>";
+        public string Title
+        {
+            get => _title ?? Loc.GetString("ws-voting-vote-title-placeholder");
+            set => _title = value;
+        }
 
         /// <summary>
         ///     How long the vote lasts.

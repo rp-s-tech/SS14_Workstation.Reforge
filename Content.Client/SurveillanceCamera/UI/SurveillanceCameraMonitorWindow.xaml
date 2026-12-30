@@ -1,10 +1,11 @@
 <DefaultWindow xmlns="https://spacestation14.io"
                xmlns:viewport="clr-namespace:Content.Client.Viewport"
                xmlns:local="clr-namespace:Content.Client.SurveillanceCamera.UI"
+               MinHeight="690"
                Title="{Loc 'surveillance-camera-monitor-ui-window'}">
     <BoxContainer>
         <!-- Panel with tabs -->
-        <BoxContainer Orientation="Vertical" MinWidth="350">
+        <BoxContainer Orientation="Vertical" MinWidth="500">
             <TabContainer Name="ViewModeTabs" VerticalExpand="True">
                 <!-- Camera list tab -->
                 <BoxContainer Name="{Loc 'surveillance-camera-monitor-ui-tab-list'}" Orientation="Vertical">

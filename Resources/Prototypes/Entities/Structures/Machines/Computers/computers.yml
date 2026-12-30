@@ -109,7 +109,7 @@
   - type: ItemSlots
     slots:
       disk_slot:
-        name: Disk
+        name: ws-resources-slot-disk
         insertSound:
           path: /Audio/Machines/terminal_insert_disc.ogg
         ejectSound:
@@ -1349,7 +1349,7 @@
   - type: ItemSlots
     slots:
       circuit_holder:
-        name: circuit-holder
+        name: ws-resources-slot-law-board
         insertSuccessPopup: silicon-laws-updated
         whitelist:
           requireAll: true

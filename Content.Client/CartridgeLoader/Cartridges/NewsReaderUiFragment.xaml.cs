@@ -34,7 +34,7 @@ public sealed partial class NewsReaderUiFragment : BoxContainer
         ShareTime.Visible = true;
         Author.Visible = true;
 
-        PageName.Text = article.Title;
+        PageName.SetMessage(FormattedMessage.FromUnformatted(article.Title));
         PageText.SetMessage(FormattedMessage.FromMarkupPermissive(article.Content), UserFormattableTags.BaseAllowedTags);
 
         PageNum.Text = $"{targetNum}/{totalNum}";
@@ -58,7 +58,7 @@ public sealed partial class NewsReaderUiFragment : BoxContainer
         ShareTime.Visible = false;
         Author.Visible = false;
 
-        PageName.Text = Loc.GetString("news-read-ui-not-found-text");
+        PageName.SetMessage(FormattedMessage.FromUnformatted(Loc.GetString("news-read-ui-not-found-text")));
 
         NotificationSwitch.Text = Loc.GetString(notificationOn ? "news-read-ui-notification-on" : "news-read-ui-notification-off");
     }

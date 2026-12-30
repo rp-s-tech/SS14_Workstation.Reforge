@@ -20,7 +20,7 @@ using Robust.Server.GameObjects;
 using Robust.Server.GameStates;
 using Robust.Shared.Audio.Systems;
 using Robust.Shared.Configuration;
-using Robust.Shared.EntitySerialization.Systems;
+using Content.Server.Maps;
 using Robust.Shared.Map.Components;
 using Robust.Shared.Physics;
 using Robust.Shared.Physics.Components;
@@ -44,7 +44,7 @@ public sealed partial class ShuttleSystem : SharedShuttleSystem
     [Dependency] private DockingSystem _dockSystem = default!;
     [Dependency] private DungeonSystem _dungeon = default!;
     [Dependency] private EntityLookupSystem _lookup = default!;
-    [Dependency] private MapLoaderSystem _loader = default!;
+    [Dependency] private MapOverrideSystem _loader = default!;
     [Dependency] private MapSystem _mapSystem = default!;
     [Dependency] private MetaDataSystem _metadata = default!;
     [Dependency] private PvsOverrideSystem _pvs = default!;

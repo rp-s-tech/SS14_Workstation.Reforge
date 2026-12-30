@@ -24,14 +24,14 @@ public sealed partial class RoleBanListCommand : IConsoleCommand
     {
         if (args.Length != 1 && args.Length != 2)
         {
-            shell.WriteLine($"Invalid amount of args. {Help}");
+            shell.WriteLine(Loc.GetString("ws-cmd-rolebanlist-args", ("help", Help)));
             return;
         }
 
         var includeUnbanned = true;
         if (args.Length == 2 && !bool.TryParse(args[1], out includeUnbanned))
         {
-            shell.WriteLine($"Argument two ({args[1]}) is not a boolean.");
+            shell.WriteLine(Loc.GetString("ws-cmd-rolebanlist-boolean", ("value", args[1])));
             return;
         }
 
@@ -39,7 +39,7 @@ public sealed partial class RoleBanListCommand : IConsoleCommand
 
         if (data == null)
         {
-            shell.WriteError("Unable to find a player with that name or id.");
+            shell.WriteError(Loc.GetString("ws-cmd-rolebanlist-player"));
             return;
         }
 
@@ -50,13 +50,16 @@ public sealed partial class RoleBanListCommand : IConsoleCommand
 
             if (bans.Count == 0)
             {
-                shell.WriteLine("That user has no bans in their record.");
+                shell.WriteLine(Loc.GetString("ws-cmd-rolebanlist-empty"));
                 return;
             }
 
             foreach (var ban in bans)
             {
-                var msg = $"ID: {ban.Id}: Role(s): {string.Join(",", ban.Roles ?? [])} Reason: {ban.Reason}";
+                var msg = Loc.GetString("ws-cmd-rolebanlist-record",
+                    ("id", ban.Id?.ToString() ?? string.Empty),
+                    ("roles", string.Join(",", ban.Roles ?? [])),
+                    ("reason", ban.Reason));
                 shell.WriteLine(msg);
             }
             return;

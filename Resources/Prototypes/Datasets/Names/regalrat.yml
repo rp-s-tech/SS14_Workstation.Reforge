@@ -3,9 +3,11 @@
   values:
     prefix: names-regal-rat-kingdom-dataset-
     count: 15
+    additional: [workstation-regalrat-steel]
 
 - type: localizedDataset
   id: NamesRegalratTitle
   values:
     prefix: names-regal-rat-title-dataset-
     count: 17
+    additional: [workstation-regalrat-shrekva, workstation-regalrat-allen]

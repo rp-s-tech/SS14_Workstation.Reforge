@@ -97,7 +97,10 @@ public sealed partial class PowerMonitoringWindow
         // Update name
         // no Loc.GetString, as the name already gets localized in PowerMonitoringConsoleSystem
         var name = entry.MetaData.Value.EntityName;
-        button.NameLocalized.Text = name;
+        // Reserve room for power and charge even on indented rows.
+        button.NameLocalized.MaxWidth = entry.BatteryLevel == null ? 190f : 132f;
+        if (button.ToolTip != name)
+            button.NameLocalized.SetMessage(name);
 
         // Update tool tip
         button.ToolTip = name;
@@ -439,7 +442,7 @@ public sealed class PowerMonitoringButton : Button
 {
     public BoxContainer MainContainer;
     public TextureRect TextureRect;
-    public Label NameLocalized;
+    public RichTextLabel NameLocalized;
 
     public ProgressBar BatteryLevel;
     public PanelContainer BackgroundPanel;
@@ -457,7 +460,7 @@ public sealed class PowerMonitoringButton : Button
         {
             Orientation = BoxContainer.LayoutOrientation.Horizontal,
             HorizontalExpand = true,
-            SetHeight = 32f,
+            MinHeight = 32f,
         };
 
         AddChild(MainContainer);
@@ -472,13 +475,13 @@ public sealed class PowerMonitoringButton : Button
 
         MainContainer.AddChild(TextureRect);
 
-        NameLocalized = new Label()
+        NameLocalized = new RichTextLabel
         {
-            HorizontalExpand = true,
-            ClipText = true,
+            VerticalAlignment = VAlignment.Center,
         };
 
         MainContainer.AddChild(NameLocalized);
+        MainContainer.AddChild(new Robust.Client.UserInterface.Control { HorizontalExpand = true });
 
         BatteryLevel = new ProgressBar()
         {

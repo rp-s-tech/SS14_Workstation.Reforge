@@ -1,0 +1,100 @@
+- {"uid": 2313, "proto": "GasPressurePumpAlt1", "parent": "1", "pos": "8.5,7.5", "before": {"MetaData.name": "gas pump (retrieve)", "Label.currentLabel": "retrieve", "NameModifier.baseName": "gas pump"}, "after": {"Label.localizedLabel": "ws-maps-label-retrieve"}}
+- {"uid": 2314, "proto": "GasPressurePumpAlt2", "parent": "1", "pos": "8.5,7.5", "before": {"MetaData.name": "gas pump (inject)", "Label.currentLabel": "inject", "NameModifier.baseName": "gas pump"}, "after": {"Label.localizedLabel": "ws-maps-label-inject"}}
+- {"uid": 2315, "proto": "GasPortAlt1", "parent": "1", "pos": "6.5,8.5", "before": {"MetaData.name": "connector port (out)", "Label.currentLabel": "out", "NameModifier.baseName": "connector port"}, "after": {"Label.localizedLabel": "ws-maps-label-out"}}
+- {"uid": 2328, "proto": "GasPortAlt2", "parent": "1", "pos": "6.5,6.5", "before": {"MetaData.name": "connector port (in)", "Label.currentLabel": "in", "NameModifier.baseName": "connector port"}, "after": {"Label.localizedLabel": "ws-maps-label-in"}}
+- {"uid": 2350, "proto": "GasValveAlt2", "parent": "1", "pos": "7.5,5.5", "before": {"MetaData.name": "manual valve (distro)", "Label.currentLabel": "distro", "NameModifier.baseName": "manual valve"}, "after": {"Label.localizedLabel": "ws-maps-label-distro"}}
+- {"uid": 2351, "proto": "GasPassiveGateAlt2", "parent": "1", "pos": "6.5,5.5", "before": {"MetaData.name": "passive gate (distro)", "Label.currentLabel": "distro", "NameModifier.baseName": "passive gate"}, "after": {"Label.localizedLabel": "ws-maps-label-distro"}}
+- {"uid": 2355, "proto": "GasVolumePumpAlt1", "parent": "1", "pos": "7.5,9.5", "before": {"MetaData.name": "volumetric gas pump (drain)", "Label.currentLabel": "drain", "NameModifier.baseName": "volumetric gas pump"}, "after": {"Label.localizedLabel": "ws-maps-label-drain"}}
+- {"uid": 2560, "proto": "SurveillanceCameraGeneral", "parent": "1", "pos": "-26.5,-29.5", "after": {"SurveillanceCamera.id": "AI Core"}}
+- {"uid": 4433, "proto": "SurveillanceCameraGeneral", "parent": "1", "pos": "-23.5,-32.5", "after": {"SurveillanceCamera.id": "AI Core East"}}
+- {"uid": 4435, "proto": "SurveillanceCameraGeneral", "parent": "1", "pos": "-28.5,-25.5", "after": {"SurveillanceCamera.id": "AI Satellite North Entrance"}}
+- {"uid": 4439, "proto": "SurveillanceCameraGeneral", "parent": "1", "pos": "-31.5,-32.5", "after": {"SurveillanceCamera.id": "AI Core West"}}
+- {"uid": 4440, "proto": "SurveillanceCameraGeneral", "parent": "1", "pos": "-24.5,-26.5", "after": {"SurveillanceCamera.id": "AI Upload"}}
+- {"uid": 4441, "proto": "SurveillanceCameraGeneral", "parent": "1", "pos": "-30.5,-26.5", "after": {"SurveillanceCamera.id": "AI Satellite Borg Charging"}}
+- {"uid": 4442, "proto": "SurveillanceCameraGeneral", "parent": "1", "pos": "-28.5,-32.5", "after": {"SurveillanceCamera.id": "AI Core South"}}
+- {"uid": 4443, "proto": "SurveillanceCameraGeneral", "parent": "1", "pos": "-30.5,-35.5", "after": {"SurveillanceCamera.id": "AI Satellite Southwest"}}
+- {"uid": 4445, "proto": "SurveillanceCameraGeneral", "parent": "1", "pos": "-24.5,-35.5", "after": {"SurveillanceCamera.id": "AI Satellite Southeast"}}
+- {"uid": 5472, "proto": "SurveillanceCameraConstructed", "parent": "1", "pos": "26.5,18.5", "after": {"SurveillanceCamera.id": "Bridge South Approach"}}
+- {"uid": 5473, "proto": "SurveillanceCameraConstructed", "parent": "1", "pos": "24.5,22.5", "after": {"SurveillanceCamera.id": "Head of Personnel Office"}}
+- {"uid": 5474, "proto": "SurveillanceCameraConstructed", "parent": "1", "pos": "17.5,22.5", "after": {"SurveillanceCamera.id": "Command Hall West"}}
+- {"uid": 5475, "proto": "SurveillanceCameraConstructed", "parent": "1", "pos": "9.5,15.5", "after": {"SurveillanceCamera.id": "Telecoms"}}
+- {"uid": 5476, "proto": "SurveillanceCameraConstructed", "parent": "1", "pos": "-2.5,24.5", "after": {"SurveillanceCamera.id": "Supply Lobby"}}
+- {"uid": 5483, "proto": "SurveillanceCameraConstructed", "parent": "1", "pos": "1.5,32.5", "after": {"SurveillanceCamera.id": "Cargo Dock Entrance"}}
+- {"uid": 5484, "proto": "SurveillanceCameraConstructed", "parent": "1", "pos": "6.5,26.5", "after": {"SurveillanceCamera.id": "Cargo Office"}}
+- {"uid": 5485, "proto": "SurveillanceCameraConstructed", "parent": "1", "pos": "0.5,35.5", "after": {"SurveillanceCamera.id": "Cargo Dock North"}}
+- {"uid": 5509, "proto": "SurveillanceCameraConstructed", "parent": "1", "pos": "-14.5,19.5", "after": {"SurveillanceCamera.id": "Tool Storage"}}
+- {"uid": 5510, "proto": "SurveillanceCameraConstructed", "parent": "1", "pos": "-22.5,7.5", "after": {"SurveillanceCamera.id": "Atmospherics"}}
+- {"uid": 5511, "proto": "SurveillanceCameraConstructed", "parent": "1", "pos": "-27.5,1.5", "after": {"SurveillanceCamera.id": "SMES East"}}
+- {"uid": 5512, "proto": "SurveillanceCameraConstructed", "parent": "1", "pos": "-33.5,1.5", "after": {"SurveillanceCamera.id": "SMES West"}}
+- {"uid": 5513, "proto": "SurveillanceCameraConstructed", "parent": "1", "pos": "-22.5,-6.5", "after": {"SurveillanceCamera.id": "Engineering Lobby Area"}}
+- {"uid": 5540, "proto": "SurveillanceCameraConstructed", "parent": "1", "pos": "1.5,-7.5", "after": {"SurveillanceCamera.id": "Brig Infirmary"}}
+- {"uid": 5541, "proto": "SurveillanceCameraConstructed", "parent": "1", "pos": "-10.5,-8.5", "after": {"SurveillanceCamera.id": "Janitor Closet"}}
+- {"uid": 5542, "proto": "SurveillanceCameraConstructed", "parent": "1", "pos": "10.5,-10.5", "after": {"SurveillanceCamera.id": "Security Hall South"}}
+- {"uid": 5543, "proto": "SurveillanceCameraConstructed", "parent": "1", "pos": "14.5,-14.5", "after": {"SurveillanceCamera.id": "Armory"}}
+- {"uid": 5544, "proto": "SurveillanceCameraConstructed", "parent": "1", "pos": "12.5,-5.5", "after": {"SurveillanceCamera.id": "Security Hall North"}}
+- {"uid": 5545, "proto": "SurveillanceCameraConstructed", "parent": "1", "pos": "5.5,-2.5", "after": {"SurveillanceCamera.id": "Head of Security Office"}}
+- {"uid": 5546, "proto": "SurveillanceCameraConstructed", "parent": "1", "pos": "17.5,-3.5", "after": {"SurveillanceCamera.id": "Security East Entrance"}}
+- {"uid": 5553, "proto": "SurveillanceCameraConstructed", "parent": "1", "pos": "21.5,-6.5", "after": {"SurveillanceCamera.id": "Kitchen"}}
+- {"uid": 5554, "proto": "SurveillanceCameraConstructed", "parent": "1", "pos": "24.5,-12.5", "after": {"SurveillanceCamera.id": "Chemistry"}}
+- {"uid": 5555, "proto": "SurveillanceCameraConstructed", "parent": "1", "pos": "30.5,-15.5", "after": {"SurveillanceCamera.id": "Chemistry East"}}
+- {"uid": 5556, "proto": "SurveillanceCameraConstructed", "parent": "1", "pos": "21.5,-20.5", "after": {"SurveillanceCamera.id": "Medbay West"}}
+- {"uid": 5557, "proto": "SurveillanceCameraConstructed", "parent": "1", "pos": "40.5,3.5", "after": {"SurveillanceCamera.id": "Evacuation Hall"}}
+- {"uid": 5558, "proto": "SurveillanceCameraConstructed", "parent": "1", "pos": "44.5,-6.5", "after": {"SurveillanceCamera.id": "Dorms"}}
+- {"uid": 5563, "proto": "SurveillanceCameraConstructed", "parent": "1", "pos": "28.5,6.5", "after": {"SurveillanceCamera.id": "Hydroponics"}}
+- {"uid": 5568, "proto": "SurveillanceCameraConstructed", "parent": "1", "pos": "29.5,9.5", "after": {"SurveillanceCamera.id": "Botany Storage"}}
+- {"uid": 5569, "proto": "SurveillanceCameraConstructed", "parent": "1", "pos": "22.5,9.5", "after": {"SurveillanceCamera.id": "Bar"}}
+- {"uid": 5570, "proto": "SurveillanceCameraConstructed", "parent": "1", "pos": "14.5,6.5", "after": {"SurveillanceCamera.id": "Bar West Hall"}}
+- {"uid": 5571, "proto": "SurveillanceCameraConstructed", "parent": "1", "pos": "12.5,9.5", "after": {"SurveillanceCamera.id": "Artifact Analysis"}}
+- {"uid": 5572, "proto": "SurveillanceCameraConstructed", "parent": "1", "pos": "5.5,9.5", "after": {"SurveillanceCamera.id": "Research and Development"}}
+- {"uid": 5573, "proto": "SurveillanceCameraConstructed", "parent": "1", "pos": "-7.5,6.5", "after": {"SurveillanceCamera.id": "Anomaly Lab"}}
+- {"uid": 5577, "proto": "SurveillanceCameraConstructed", "parent": "1", "pos": "-10.5,5.5", "after": {"SurveillanceCamera.id": "Anomaly Lab West Entrance"}}
+- {"uid": 5578, "proto": "SurveillanceCameraConstructed", "parent": "1", "pos": "-8.5,21.5", "after": {"SurveillanceCamera.id": "Cargo West Walkway"}}
+- {"uid": 5579, "proto": "SurveillanceCameraGeneral", "parent": "1", "pos": "14.5,38.5", "after": {"SurveillanceCamera.id": "Arrivals Hall"}}
+- {"uid": 5580, "proto": "SurveillanceCameraConstructed", "parent": "1", "pos": "8.5,21.5", "after": {"SurveillanceCamera.id": "Cargo East Walkway"}}
+- {"uid": 5581, "proto": "SurveillanceCameraGeneral", "parent": "1", "pos": "18.5,26.5", "after": {"SurveillanceCamera.id": "Personnel Reception"}}
+- {"uid": 5827, "proto": "FoodExtradimensionalOrange", "parent": "1", "pos": "67.53329,-11.48447", "before": {"MetaData.desc": "I wonder what it's doing."}, "after": {"LocalizedMapEntity.desc": "ws-maps-desc-foodextradimensionalorange-i-wonder-what-it-s-doing"}}
+- {"uid": 5922, "proto": "FaxMachineBase", "parent": "1", "pos": "20.5,22.5", "before": {"FaxMachine.name": "HOP"}, "after": {"FaxMachine.faxNameId": "ws-maps-fax-hop"}}
+- {"uid": 6697, "proto": "SurveillanceCameraGeneral", "parent": "1", "pos": "39.5,12.5", "after": {"SurveillanceCamera.id": "Cryosleep"}}
+- {"uid": 7478, "proto": "FaxMachineBase", "parent": "1", "pos": "10.5,-10.5", "before": {"FaxMachine.name": "Security"}, "after": {"FaxMachine.faxNameId": "ws-maps-fax-security"}}
+- {"uid": 7760, "proto": "FaxMachineBase", "parent": "1", "pos": "0.5,9.5", "before": {"FaxMachine.name": "R&D"}, "after": {"FaxMachine.faxNameId": "ws-maps-fax-r-d"}}
+- {"uid": 7764, "proto": "FaxMachineBase", "parent": "1", "pos": "3.5,32.5", "before": {"FaxMachine.name": "Supply"}, "after": {"FaxMachine.faxNameId": "ws-maps-fax-supply"}}
+- {"uid": 7767, "proto": "FaxMachineBase", "parent": "1", "pos": "22.5,-24.5", "before": {"FaxMachine.name": "Medical"}, "after": {"FaxMachine.faxNameId": "ws-maps-fax-medical"}}
+- {"uid": 7775, "proto": "FaxMachineBase", "parent": "1", "pos": "-31.5,-6.5", "before": {"FaxMachine.name": "Engineering"}, "after": {"FaxMachine.faxNameId": "ws-maps-fax-engineering"}}
+- {"uid": 7776, "proto": "FaxMachineBase", "parent": "1", "pos": "-6.5,-22.5", "before": {"FaxMachine.name": "Very Secret Syndicate Hideout"}, "after": {"FaxMachine.faxNameId": "ws-maps-fax-very-secret-syndicate-hideout"}}
+- {"uid": 7808, "proto": "FaxMachineBase", "parent": "1", "pos": "27.5,25.5", "before": {"FaxMachine.name": "Bridge"}, "after": {"FaxMachine.faxNameId": "ws-maps-fax-bridge"}}
+- {"uid": 8008, "proto": "GasPressurePump", "parent": "1", "pos": "-35.5,11.5", "before": {"MetaData.name": "gas pump (nitrogen)", "Label.currentLabel": "nitrogen", "NameModifier.baseName": "gas pump"}, "after": {"Label.localizedLabel": "ws-maps-label-nitrogen"}}
+- {"uid": 8009, "proto": "GasPressurePump", "parent": "1", "pos": "-37.5,11.5", "before": {"MetaData.name": "gas pump (oxygen)", "Label.currentLabel": "oxygen", "NameModifier.baseName": "gas pump"}, "after": {"Label.localizedLabel": "ws-maps-label-oxygen"}}
+- {"uid": 8010, "proto": "GasPressurePump", "parent": "1", "pos": "-39.5,11.5", "before": {"MetaData.name": "gas pump (water vapor)", "Label.currentLabel": "water vapor", "NameModifier.baseName": "gas pump"}, "after": {"Label.localizedLabel": "ws-maps-label-water-vapor"}}
+- {"uid": 8011, "proto": "GasPressurePump", "parent": "1", "pos": "-41.5,11.5", "before": {"MetaData.name": "gas pump (plasma)", "Label.currentLabel": "plasma", "NameModifier.baseName": "gas pump"}, "after": {"Label.localizedLabel": "ws-maps-label-plasma"}}
+- {"uid": 8012, "proto": "GasPressurePump", "parent": "1", "pos": "-43.5,11.5", "before": {"MetaData.name": "gas pump (carbon dioxide)", "Label.currentLabel": "carbon dioxide", "NameModifier.baseName": "gas pump"}, "after": {"Label.localizedLabel": "ws-maps-label-carbon-dioxide"}}
+- {"uid": 8456, "proto": "SurveillanceCameraGeneral", "parent": "1", "pos": "-40.5,-3.5", "after": {"SurveillanceCamera.id": "Engineering Tech Vault"}}
+- {"uid": 8457, "proto": "SurveillanceCameraGeneral", "parent": "1", "pos": "-35.5,0.5", "after": {"SurveillanceCamera.id": "Generator Walkway"}}
+- {"uid": 10268, "proto": "SurveillanceCameraGeneral", "parent": "1", "pos": "-15.5,-8.5", "after": {"SurveillanceCamera.id": "Janitor West Walkway"}}
+- {"uid": 10269, "proto": "SurveillanceCameraGeneral", "parent": "1", "pos": "-1.5,-19.5", "after": {"SurveillanceCamera.id": "Maintenance Junction South"}}
+- {"uid": 10270, "proto": "SurveillanceCameraGeneral", "parent": "1", "pos": "7.5,-26.5", "after": {"SurveillanceCamera.id": "Garden Walkway East"}}
+- {"uid": 10271, "proto": "SurveillanceCameraGeneral", "parent": "1", "pos": "21.5,-26.5", "after": {"SurveillanceCamera.id": "CMO Office South"}}
+- {"uid": 10272, "proto": "SurveillanceCameraGeneral", "parent": "1", "pos": "22.5,-22.5", "after": {"SurveillanceCamera.id": "chief medical officer office"}}
+- {"uid": 10273, "proto": "SurveillanceCameraGeneral", "parent": "1", "pos": "27.5,-22.5", "after": {"SurveillanceCamera.id": "Medbay Cryogenics"}}
+- {"uid": 10274, "proto": "SurveillanceCameraGeneral", "parent": "1", "pos": "-28.5,9.5", "after": {"SurveillanceCamera.id": "Atmos North Walkway"}}
+- {"uid": 10275, "proto": "SurveillanceCameraGeneral", "parent": "1", "pos": "-42.5,6.5", "after": {"SurveillanceCamera.id": "Atmos West Walkway"}}
+- {"uid": 10276, "proto": "SurveillanceCameraGeneral", "parent": "1", "pos": "-31.5,-5.5", "after": {"SurveillanceCamera.id": "Chief Engineer Office"}}
+- {"uid": 10423, "proto": "Paper", "parent": "1", "pos": "30.516186,30.62097", "before": {"Paper.content": "The sacrifice of oneself in pursuit of knowledge is the highest tribute to the gods"}, "after": {"Paper.content": "ws-maps-paper-sacrifice"}}
+- {"uid": 11839, "proto": "DefaultStationBeaconEscapePodSE", "parent": "1", "pos": "-20.5,-15.5", "replaceProto": "DefaultStationBeaconEscapePodSW"}
+- {"uid": 12356, "proto": "SurveillanceCameraGeneral", "parent": "1", "pos": "3.5,-31.5", "after": {"SurveillanceCamera.id": "Garden South"}}
+- {"uid": 12357, "proto": "SurveillanceCameraGeneral", "parent": "1", "pos": "1.5,-22.5", "after": {"SurveillanceCamera.id": "Garden North"}}
+- {"uid": 12358, "proto": "SurveillanceCameraGeneral", "parent": "1", "pos": "17.5,-13.5", "after": {"SurveillanceCamera.id": "Armory East Walkway"}}
+- {"uid": 12359, "proto": "SurveillanceCameraGeneral", "parent": "1", "pos": "23.5,-4.5", "after": {"SurveillanceCamera.id": "Kitchen Counter"}}
+- {"uid": 12360, "proto": "SurveillanceCameraGeneral", "parent": "1", "pos": "34.5,-3.5", "after": {"SurveillanceCamera.id": "Vault"}}
+- {"uid": 12361, "proto": "SurveillanceCameraGeneral", "parent": "1", "pos": "15.5,14.5", "after": {"SurveillanceCamera.id": "Telecoms East Hall"}}
+- {"uid": 12362, "proto": "SurveillanceCameraGeneral", "parent": "1", "pos": "21.5,33.5", "after": {"SurveillanceCamera.id": "Arrivals East Walkway"}}
+- {"uid": 12364, "proto": "SurveillanceCameraGeneral", "parent": "1", "pos": "29.5,38.5", "after": {"SurveillanceCamera.id": "Arrivals Airlock"}}
+- {"uid": 12371, "proto": "SurveillanceCameraGeneral", "parent": "1", "pos": "-12.5,-0.5", "after": {"SurveillanceCamera.id": "Engineering East Entrance"}}
+- {"uid": 12372, "proto": "SurveillanceCameraGeneral", "parent": "1", "pos": "-29.5,16.5", "after": {"SurveillanceCamera.id": "Containment Walkway"}}
+- {"uid": 12373, "proto": "SurveillanceCameraGeneral", "parent": "1", "pos": "7.5,-38.5", "after": {"SurveillanceCamera.id": "Salvage Outpost"}}
+- {"uid": 12374, "proto": "SurveillanceCameraCommand", "parent": "1", "pos": "28.5,-28.5", "after": {"SurveillanceCamera.id": "Morgue"}}
+- {"uid": 12375, "proto": "SurveillanceCameraGeneral", "parent": "1", "pos": "9.5,-28.5", "after": {"SurveillanceCamera.id": "Garden Substation"}}
+- {"uid": 12376, "proto": "SurveillanceCameraGeneral", "parent": "1", "pos": "-21.5,-10.5", "after": {"SurveillanceCamera.id": "Swimming Pool"}}
+- {"uid": 12377, "proto": "SurveillanceCameraGeneral", "parent": "1", "pos": "12.5,33.5", "after": {"SurveillanceCamera.id": "Arrivals West Substation"}}
+- {"uid": 12378, "proto": "SurveillanceCameraGeneral", "parent": "1", "pos": "26.5,29.5", "after": {"SurveillanceCamera.id": "Command Substation East"}}
+- {"uid": 12379, "proto": "SurveillanceCameraGeneral", "parent": "1", "pos": "26.5,-11.5", "after": {"SurveillanceCamera.id": "Chemistry Substation"}}
+- {"uid": 12380, "proto": "SurveillanceCameraGeneral", "parent": "1", "pos": "48.5,-13.5", "after": {"SurveillanceCamera.id": "Waste Recycler"}}

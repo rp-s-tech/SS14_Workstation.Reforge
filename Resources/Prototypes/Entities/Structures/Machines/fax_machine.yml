@@ -108,7 +108,7 @@
     - state:
       map: [ "enum.FaxMachineVisuals.VisualState" ]
   - type: FaxMachine
-    name: "Central Command"
+    faxNameId: ws-fax-centcom
     notifyAdmins: true
 
 - type: entity
@@ -142,7 +142,7 @@
   suffix: NukeCodes
   components:
     - type: FaxMachine
-      name: "Captain's Office"
+      faxNameId: ws-fax-captain
       receiveNukeCodes: true
     - type: StealTarget
       stealGroup:

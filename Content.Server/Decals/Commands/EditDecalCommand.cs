@@ -13,27 +13,20 @@ public sealed partial class EditDecalCommand : IConsoleCommand
     [Dependency] private IEntityManager _entManager = default!;
 
     public string Command => "editdecal";
-    public string Description => "Edits a decal.";
-    public string Help => $@"{Command} <gridId> <chunkX> <chunkY> <uid> <mode>\n
-Possible modes are:\n
-- position <x position> <y position>\n
-- color <color>\n
-- id <id>\n
-- rotation <degrees>\n
-- zindex <zIndex>\n
-- clean <cleanable>
-";
+    public string Description => Loc.GetString("ws-cmd-editdecal-desc");
+    public string Help => Loc.GetString("ws-cmd-editdecal-help", ("command", Command));
+
     public void Execute(IConsoleShell shell, string argStr, string[] args)
     {
         if (args.Length < 6)
         {
-            shell.WriteError("Expected at least 6 arguments.");
+            shell.WriteError(Loc.GetString("ws-cmd-editdecal-min-args"));
             return;
         }
 
         if (!NetEntity.TryParse(args[0], out var gridIdNet) || !_entManager.TryGetEntity(gridIdNet, out var gridId))
         {
-            shell.WriteError($"Failed parsing gridId '{args[3]}'.");
+            shell.WriteError(Loc.GetString("ws-cmd-decal-grid-id", ("grid", args[0])));
             return;
         }
 
@@ -41,7 +34,7 @@ Possible modes are:\n
             !int.TryParse(args[2], out var chunkY) ||
             !ushort.TryParse(args[3], out var uid))
         {
-            shell.WriteError("Failed parsing decal index.");
+            shell.WriteError(Loc.GetString("ws-cmd-decal-invalid-index"));
             return;
         }
 
@@ -49,7 +42,7 @@ Possible modes are:\n
 
         if (!_entManager.HasComponent<MapGridComponent>(gridId))
         {
-            shell.WriteError($"No grid with gridId {gridId} exists.");
+            shell.WriteError(Loc.GetString("ws-cmd-grid-not-found", ("grid", gridId.Value.ToString())));
             return;
         }
 
@@ -59,107 +52,107 @@ Possible modes are:\n
             case "position":
                 if(args.Length != 7)
                 {
-                    shell.WriteError("Expected 7 arguments.");
+                    shell.WriteError(Loc.GetString("ws-cmd-editdecal-args", ("count", 7)));
                     return;
                 }
 
                 if (!float.TryParse(args[5], out var x) || !float.TryParse(args[6], out var y))
                 {
-                    shell.WriteError("Failed parsing position.");
+                    shell.WriteError(Loc.GetString("ws-cmd-editdecal-parse-position"));
                     return;
                 }
 
                 if (!decalSystem.SetDecalPosition(gridId.Value, index, new(gridId.Value, new Vector2(x, y))))
                 {
-                    shell.WriteError("Failed changing decalposition.");
+                    shell.WriteError(Loc.GetString("ws-cmd-editdecal-set-position"));
                 }
                 break;
             case "color":
                 if(args.Length != 6)
                 {
-                    shell.WriteError("Expected 6 arguments.");
+                    shell.WriteError(Loc.GetString("ws-cmd-editdecal-args", ("count", 6)));
                     return;
                 }
 
                 if (!Color.TryFromName(args[5], out var color))
                 {
-                    shell.WriteError("Failed parsing color.");
+                    shell.WriteError(Loc.GetString("ws-cmd-editdecal-parse-color"));
                     return;
                 }
 
                 if (!decalSystem.SetDecalColor(gridId.Value, index, color))
                 {
-                    shell.WriteError("Failed changing decal color.");
+                    shell.WriteError(Loc.GetString("ws-cmd-editdecal-set-color"));
                 }
                 break;
             case "id":
                 if(args.Length != 6)
                 {
-                    shell.WriteError("Expected 6 arguments.");
+                    shell.WriteError(Loc.GetString("ws-cmd-editdecal-args", ("count", 6)));
                     return;
                 }
 
                 if (!decalSystem.SetDecalId(gridId.Value, index, args[5]))
                 {
-                    shell.WriteError("Failed changing decal id.");
+                    shell.WriteError(Loc.GetString("ws-cmd-editdecal-set-id"));
                 }
                 break;
             case "rotation":
                 if(args.Length != 6)
                 {
-                    shell.WriteError("Expected 6 arguments.");
+                    shell.WriteError(Loc.GetString("ws-cmd-editdecal-args", ("count", 6)));
                     return;
                 }
 
                 if (!double.TryParse(args[5], out var degrees))
                 {
-                    shell.WriteError("Failed parsing degrees.");
+                    shell.WriteError(Loc.GetString("ws-cmd-editdecal-parse-rotation"));
                     return;
                 }
 
                 if (!decalSystem.SetDecalRotation(gridId.Value, index, Angle.FromDegrees(degrees)))
                 {
-                    shell.WriteError("Failed changing decal rotation.");
+                    shell.WriteError(Loc.GetString("ws-cmd-editdecal-set-rotation"));
                 }
                 break;
             case "zindex":
                 if(args.Length != 6)
                 {
-                    shell.WriteError("Expected 6 arguments.");
+                    shell.WriteError(Loc.GetString("ws-cmd-editdecal-args", ("count", 6)));
                     return;
                 }
 
                 if (!int.TryParse(args[5], out var zIndex))
                 {
-                    shell.WriteError("Failed parsing zIndex.");
+                    shell.WriteError(Loc.GetString("ws-cmd-editdecal-parse-zindex"));
                     return;
                 }
 
                 if (!decalSystem.SetDecalZIndex(gridId.Value, index, zIndex))
                 {
-                    shell.WriteError("Failed changing decal zIndex.");
+                    shell.WriteError(Loc.GetString("ws-cmd-editdecal-set-zindex"));
                 }
                 break;
             case "clean":
                 if(args.Length != 6)
                 {
-                    shell.WriteError("Expected 6 arguments.");
+                    shell.WriteError(Loc.GetString("ws-cmd-editdecal-args", ("count", 6)));
                     return;
                 }
 
                 if (!bool.TryParse(args[5], out var cleanable))
                 {
-                    shell.WriteError("Failed parsing cleanable.");
+                    shell.WriteError(Loc.GetString("ws-cmd-editdecal-parse-cleanable"));
                     return;
                 }
 
                 if (!decalSystem.SetDecalCleanable(gridId.Value, index, cleanable))
                 {
-                    shell.WriteError("Failed changing decal cleanable flag.");
+                    shell.WriteError(Loc.GetString("ws-cmd-editdecal-set-cleanable"));
                 }
                 break;
             default:
-                shell.WriteError("Invalid mode.");
+                shell.WriteError(Loc.GetString("ws-cmd-editdecal-mode"));
                 return;
         }
     }

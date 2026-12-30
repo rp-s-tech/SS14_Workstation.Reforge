@@ -40,6 +40,9 @@ public sealed partial class ShuttleDockControl : BaseShuttleControl
     private readonly HashSet<DockingPortState> _drawnDocks = new();
     private readonly Dictionary<DockingPortState, Button> _dockButtons = new();
 
+    internal static string PortLabel(int index) =>
+        Loc.GetString("shuttle-console-port-number", ("number", index));
+
     private readonly Color _fallbackHighlightedColor = Color.Magenta;
 
     /// <summary>
@@ -120,7 +123,7 @@ public sealed partial class ShuttleDockControl : BaseShuttleControl
         var selectedDockToView = Matrix3x2.CreateScale(new Vector2(MinimapScale, -MinimapScale)) * Matrix3x2.CreateTranslation(MidPointVector);
 
         // Draw nearby grids
-        var controlBounds = PixelSizeBox;
+        LabelBounds.Clear();
         _grids.Clear();
         _maps.FindGridsIntersecting(gridXform.MapID, viewBoundsWorld, ref _grids);
 
@@ -295,7 +298,10 @@ public sealed partial class ShuttleDockControl : BaseShuttleControl
                     container.Arrange(PixelRect);
                     var dockPositionInView = Vector2.Transform(dock.Coordinates.Position, curGridToView);
                     var containerPos = dockPositionInView / UIScale - container.DesiredSize / 2 - new Vector2(0f, 0.75f) * MinimapScale;
-                    SetPosition(container, containerPos);
+                    var anchor = dockPositionInView / UIScale;
+                    container.Visible = anchor.X >= 0 && anchor.X <= Width && anchor.Y >= 0 && anchor.Y <= Height;
+                    if (container.Visible)
+                        SetPosition(container, PlaceLabel(containerPos, container.DesiredSize, Size, horizontal: true));
                 }
 
                 _drawnDocks.Add(dock);
@@ -361,10 +367,11 @@ public sealed partial class ShuttleDockControl : BaseShuttleControl
 
         foreach (var (otherShuttle, docks) in DockState.Docks)
         {
-            // If it's our shuttle we add a view button
+            var portIndex = 0;
 
             foreach (var dock in docks)
             {
+                portIndex++;
                 if (dock.Entity == viewedEnt)
                 {
                     _viewedState = dock;
@@ -439,7 +446,8 @@ public sealed partial class ShuttleDockControl : BaseShuttleControl
 
                 container.AddChild(new Label()
                 {
-                    Text = dock.Name,
+                    Text = otherShuttle == gridNent ? PortLabel(portIndex) : dock.Name,
+                    ToolTip = dock.Name,
                     HorizontalAlignment = HAlignment.Center,
                 });
 

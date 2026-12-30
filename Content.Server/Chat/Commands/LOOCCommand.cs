@@ -12,8 +12,8 @@ namespace Content.Server.Chat.Commands
         [Dependency] private IEntityManager _e = default!;
 
         public string Command => "looc";
-        public string Description => "Send Local Out Of Character chat messages.";
-        public string Help => "looc <text>";
+        public string Description => Loc.GetString("ws-cmd-looc-desc");
+        public string Help => Loc.GetString("ws-cmd-looc-help", ("command", Command));
 
         public void Execute(IConsoleShell shell, string argStr, string[] args)
         {

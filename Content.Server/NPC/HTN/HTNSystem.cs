@@ -261,7 +261,7 @@ public sealed partial class HTNSystem : EntitySystem
                         if (comp.Plan != null)
                         {
                             text.AppendLine($"BTR: {string.Join(", ", comp.Plan.BranchTraversalRecord)}");
-                            text.AppendLine($"tasks:");
+                            text.AppendLine(Loc.GetString("ws-npc-htn-tasks"));
                             var root = comp.RootTask;
                             var btr = new List<int>();
                             var level = -1;
@@ -322,7 +322,8 @@ public sealed partial class HTNSystem : EntitySystem
             {
                 var branch = branches[i];
                 btr.Add(i);
-                text.AppendLine($" branch {string.Join(", ", btr)}:");
+                text.Append(' ').AppendLine(Loc.GetString("ws-npc-htn-branch-number",
+                    ("number", string.Join(", ", btr))));
 
                 foreach (var sub in branch.Tasks)
                 {
@@ -511,19 +512,22 @@ public sealed partial class HTNSystem : EntitySystem
 
         if (task is HTNPrimitiveTask primitive)
         {
-            builder.AppendLine(buffer + $"Primitive: {task}");
-            builder.AppendLine(buffer + $"  operator: {primitive.Operator.GetType().Name}");
+            builder.AppendLine(buffer + Loc.GetString("ws-npc-htn-primitive",
+                ("task", task.ToString() ?? string.Empty)));
+            builder.AppendLine(buffer + "  " + Loc.GetString("ws-npc-htn-operator",
+                ("name", primitive.Operator.GetType().Name)));
         }
         else if (task is HTNCompoundTask compTask)
         {
             var compound = ProtoMan.Index<HTNCompoundPrototype>(compTask.Task);
-            builder.AppendLine(buffer + $"Compound: {task}");
+            builder.AppendLine(buffer + Loc.GetString("ws-npc-htn-compound",
+                ("task", task.ToString() ?? string.Empty)));
 
             for (var i = 0; i < compound.Branches.Count; i++)
             {
                 var branch = compound.Branches[i];
 
-                builder.AppendLine(buffer + "  branch:");
+                builder.AppendLine(buffer + "  " + Loc.GetString("ws-npc-htn-branch"));
                 indent++;
 
                 foreach (var branchTask in branch.Tasks)

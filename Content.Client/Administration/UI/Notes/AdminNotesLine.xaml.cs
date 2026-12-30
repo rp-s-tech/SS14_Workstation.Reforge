@@ -71,10 +71,12 @@ public sealed partial class AdminNotesLine : BoxContainer
         }
 
         TimeLabel.Text = Note.CreatedAt.ToLocalTime().ToString("yyyy-MM-dd HH:mm:ss");
-        ServerLabel.Text = Note.ServerName ?? "Unknown";
-        RoundLabel.Text = Note.Rounds.Length == 0 ? "Unknown round" : "Round " + string.Join(',', Note.Rounds);
+        ServerLabel.Text = Note.ServerName ?? Loc.GetString("generic-unknown-title");
+        RoundLabel.Text = Note.Rounds.Length == 0
+            ? Loc.GetString("ws-client-notes-unknown-round")
+            : Loc.GetString("ws-client-notes-rounds", ("count", Note.Rounds.Length), ("rounds", string.Join(',', Note.Rounds)));
         AdminLabel.Text = Note.CreatedByName;
-        PlaytimeLabel.Text = $"{Note.PlaytimeAtNote.TotalHours: 0.0}h";
+        PlaytimeLabel.Text = Loc.GetString("ws-client-notes-playtime", ("hours", Note.PlaytimeAtNote.TotalHours.ToString(" 0.0")));
 
         if (Note.Secret)
         {
@@ -86,7 +88,7 @@ public sealed partial class AdminNotesLine : BoxContainer
         {
             ExtraLabel.Text = Loc.GetString(
                 "admin-notes-unbanned",
-                ("admin", Note.UnbannedByName ?? "[error]"),
+                ("admin", Note.UnbannedByName ?? Loc.GetString("ws-client-notes-admin-error")),
                 ("date", Note.UnbannedTime.Value.ToLocalTime().ToString("yyyy-MM-dd HH:mm:ss"))
             );
             ExtraLabel.Visible = true;
@@ -96,9 +98,13 @@ public sealed partial class AdminNotesLine : BoxContainer
             // Notes should never be visible when expired, bans should
             if (Note.ExpiryTime.Value > DateTime.UtcNow)
             {
+                var remaining = Note.ExpiryTime.Value - DateTime.UtcNow;
+                var expiresIn = Loc.GetString("ws-client-notes-expiry",
+                    ("days", remaining.Days),
+                    ("time", remaining.ToString("hh':'mm")));
                 ExpiresLabel.Text = Loc.GetString("admin-note-editor-expiry-label-params",
                     ("date", Note.ExpiryTime.Value.ToLocalTime().ToString("yyyy-MM-dd HH:mm:ss")),
-                    ("expiresIn", (Note.ExpiryTime.Value - DateTime.UtcNow).ToString("d'd 'hh':'mm")));
+                    ("expiresIn", expiresIn));
                 ExpiresLabel.Modulate = Color.FromHex("#86DC3D");
             }
             else
@@ -145,10 +151,10 @@ public sealed partial class AdminNotesLine : BoxContainer
 
     private string FormatRoleBanMessage()
     {
-        var rolesText = string.Join(
-            ", ",
-            // Explicit cast here to avoid sandbox violation.
-            (IEnumerable<BanRoleDef>?)Note.BannedRoles ?? [new BanRoleDef("what", "You should not be seeing this")]);
+        // Explicit cast here to avoid sandbox violation.
+        var rolesText = Note.BannedRoles is { } roles
+            ? string.Join(", ", (IEnumerable<BanRoleDef>) roles)
+            : Loc.GetString("ws-client-notes-missing-roles");
 
         var banMessage = new StringBuilder($"{Loc.GetString("admin-notes-banned-from")} {rolesText} ");
         return FormatBanMessageCommon(banMessage);
@@ -162,7 +168,7 @@ public sealed partial class AdminNotesLine : BoxContainer
         }
         else
         {
-            sb.Append("for ");
+            sb.Append(Loc.GetString("ws-client-notes-ban-for")).Append(' ');
             var banLength = Note.ExpiryTime.Value - Note.CreatedAt;
             if (banLength.Days > 0)
                 sb.Append(Loc.GetString("admin-notes-days", ("days", banLength.TotalDays.ToString(".00"))));

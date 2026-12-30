@@ -1,5 +1,6 @@
 using System.Numerics;
 using Content.Server.GameTicking;
+using Content.Server.Maps;
 using Content.Shared.Administration;
 using Content.Shared.Maps;
 using Robust.Shared.Console;
@@ -27,7 +28,7 @@ namespace Content.Server.Administration.Commands
 
             if (!_prototypeManager.TryIndex<GameMapPrototype>(args[1], out var gameMap))
             {
-                shell.WriteError($"The given map prototype {args[0]} is invalid.");
+                shell.WriteError(Loc.GetString("ws-cmd-loadgamemap-invalid-prototype", ("mapId", args[0])));
                 return;
             }
 
@@ -46,7 +47,7 @@ namespace Content.Server.Administration.Commands
                 ? _gameTicker.MergeGameMap(gameMap, id, stationName: stationName, offset: offset)
                 : _gameTicker.LoadGameMapWithId(gameMap, id, stationName: stationName, offset: offset);
 
-            shell.WriteLine($"Loaded {grids.Count} grids.");
+            shell.WriteLine(Loc.GetString("ws-cmd-loadgamemap-loaded", ("count", grids.Count)));
         }
 
         public override CompletionResult GetCompletion(IConsoleShell shell, string[] args)
@@ -76,6 +77,7 @@ namespace Content.Server.Administration.Commands
     public sealed partial class ListGameMaps : LocalizedCommands
     {
         [Dependency] private IPrototypeManager _prototypeManager = default!;
+        [Dependency] private IGameMapManager _gameMapManager = default!;
 
         public override string Command => "listgamemaps";
 
@@ -88,7 +90,7 @@ namespace Content.Server.Administration.Commands
             }
             foreach (var prototype in _prototypeManager.EnumeratePrototypes<GameMapPrototype>())
             {
-                shell.WriteLine($"{prototype.ID} - {prototype.MapName}");
+                shell.WriteLine($"{prototype.ID} - {_gameMapManager.GetMapDisplayName(prototype)}");
             }
         }
     }

@@ -11,8 +11,8 @@ namespace Content.Server.Administration.Commands
         [Dependency] private IEntityManager _entManager = default!;
 
         public string Command => "addstorage";
-        public string Description => "Adds a given entity to a containing storage.";
-        public string Help => "Usage: addstorage <entity uid> <storage uid>";
+        public string Description => Loc.GetString("ws-cmd-addstorage-desc");
+        public string Help => Loc.GetString("ws-cmd-addstorage-help", ("command", Command));
 
         public void Execute(IConsoleShell shell, string argStr, string[] args)
         {
@@ -41,7 +41,7 @@ namespace Content.Server.Administration.Commands
             }
             else
             {
-                shell.WriteError("Could not insert into non-storage.");
+                shell.WriteError(Loc.GetString("ws-cmd-addstorage-not-storage"));
             }
         }
     }

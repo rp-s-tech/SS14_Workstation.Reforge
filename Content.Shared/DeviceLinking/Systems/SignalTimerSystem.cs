@@ -34,6 +34,9 @@ public sealed partial class SignalTimerSystem : EntitySystem
     [SubscribeLocalEvent]
     private void OnInit(Entity<SignalTimerComponent> ent, ref ComponentInit args)
     {
+        if (ent.Comp.LocalizedLabel is { } label && string.IsNullOrEmpty(ent.Comp.Label))
+            ent.Comp.Label = Loc.GetString(label);
+
         if (_appearanceQuery.TryComp(ent, out var appearance))
         {
             _appearance.SetData(ent, TextScreenVisuals.DefaultText, ent.Comp.Label, appearance);

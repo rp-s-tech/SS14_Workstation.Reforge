@@ -49,7 +49,9 @@ public sealed partial class JobSystem : SharedJobSystem
             return;
 
         _chat.DispatchServerMessage(session, Loc.GetString("job-greet-introduce-job-name",
-            ("jobName", CultureInfo.CurrentCulture.TextInfo.ToTitleCase(prototype.LocalizedName))));
+            ("jobName", CultureInfo.CurrentCulture.TwoLetterISOLanguageName == "ru"
+                ? prototype.LocalizedName
+                : CultureInfo.CurrentCulture.TextInfo.ToTitleCase(prototype.LocalizedName))));
 
         if (prototype.RequireAdminNotify)
             _chat.DispatchServerMessage(session, Loc.GetString("job-greet-important-disconnect-admin-notify"));

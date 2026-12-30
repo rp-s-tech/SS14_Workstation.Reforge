@@ -1,0 +1,15 @@
+placement-mode-Default = По умолчанию
+placement-mode-AlignAtmosPipeLayers = Слои труб
+placement-mode-AlignRCDConstruction = Строительство РСУ
+placement-mode-AlignSimilar = По образцу
+placement-mode-AlignTileAny = Любая плитка
+placement-mode-AlignTileDense = Плотная плитка
+placement-mode-AlignTileEmpty = Пустая плитка
+placement-mode-AlignTileNonDense = Проходимая плитка
+placement-mode-AlignWall = На стене
+placement-mode-AlignWallProper = По краю стены
+placement-mode-PlaceFree = Свободно
+placement-mode-PlaceNearby = Рядом
+placement-mode-SnapgridBorder = Край сетки
+placement-mode-SnapgridCenter = Центр сетки
+placement-mode-WallmountLight = Настенный светильник

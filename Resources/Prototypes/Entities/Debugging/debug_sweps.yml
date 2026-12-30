@@ -53,7 +53,7 @@
   - type: ItemSlots
     slots:
       gun_magazine:
-        name: Magazine
+        name: ws-resources-slot-magazine
         startingItem: MagazinePistolDebug
         insertSound: /Audio/Weapons/Guns/MagIn/smg_magin.ogg
         ejectSound: /Audio/Weapons/Guns/MagOut/smg_magout.ogg
@@ -62,7 +62,7 @@
           tags:
             - MagazineDebug
       gun_chamber:
-        name: Chamber
+        name: ws-resources-slot-chamber
         startingItem: CartridgeDebug
         priority: 1
         whitelist:

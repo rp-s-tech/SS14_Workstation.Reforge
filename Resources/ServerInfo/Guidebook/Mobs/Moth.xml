@@ -1,21 +1,21 @@
 <Document>
-  # Moth People
+  # Ниан
 
   <Box>
     <GuideEntityEmbed Entity="AppearanceMoth" Caption=""/>
   </Box>
 
-  ## General Information
+  ## Общая информация
 
-  Moths' wings give them [color=lightgreen]better acceleration in zero-gravity environments[/color], though they still can't move without equipment or a nearby surface
-  when floating out in space.
+  Крылья дают нианам [color=lightgreen]лучшее ускорение в невесомости[/color], но в открытом космосе
+  они всё равно не могут передвигаться без оборудования или поверхности, от которой можно оттолкнуться.
 
-  The moth digestive system [color=palevioletred]can only process cotton and fiber-based items[/color] (such as cloth, clothing, towels, and MRE wrappers),
-  rather than any food that other species would consider edible.
+  Нианы [color=palevioletred]переваривают только хлопок и другие волокнистые материалы[/color], например ткань, одежду, полотенца и обёртки сухпайков.
+  Обычная пища других видов им не подходит.
 
-  Their insect blood is iron-based, and is replenished when metabolizing iron.
+  Кровь этих насекомых содержит железо и восполняется при его усвоении.
 
-  They take [color=lightgreen]30% less Cold damage[/color], but [color=palevioletred]20% more Heat damage[/color].
-  Their fluff makes them prefer a somewhat cooler temperature range than humans, and also makes them [color=palevioletred]extremely vulnerable to fire[/color].
+  Они получают [color=lightgreen]на 30% меньше урона холодом[/color], но [color=palevioletred]на 20% больше термического урона[/color].
+  Из-за густого пуха нианы любят более прохладные помещения, чем люди, и [color=palevioletred]крайне уязвимы к огню[/color].
 
 </Document>

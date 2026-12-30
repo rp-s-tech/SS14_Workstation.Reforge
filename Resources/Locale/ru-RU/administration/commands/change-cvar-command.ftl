@@ -1,0 +1,13 @@
+cmd-changecvar-no-arguments = Укажите переменную конфигурации (CVar).
+cmd-changecvar-cvar-not-registered = Переменная { $cvar } не зарегистрирована.
+cmd-changecvar-cvar-not-allowed = У вас нет прав на изменение этой переменной.
+cmd-changecvar-value-out-of-range = Значение вне допустимого диапазона от { $min } до { $max }.
+cmd-changecvar-desc = Изменяет значение переменной конфигурации (CVar).
+cmd-changecvar-help = Использование: changecvar <имя | ? | search> <значение>
+cmd-changecvar-available-cvars = Доступные переменные конфигурации:
+cmd-changecvar-no-cvars = Нет переменных конфигурации, которые вы можете изменить.
+cmd-changecvar-success = Значение переменной { $cvar } изменено с «{ $old }» на «{ $value }».
+cmd-changecvar-search-no-arguments = Укажите строку поиска.
+cmd-changecvar-search-no-matches = По запросу не найдено ни одной переменной конфигурации.
+cmd-changecvar-search-matches = Найдено переменных по запросу: { $count }.
+cmd-changecvar-arg-name = <имя | ? | search>

@@ -14,7 +14,6 @@ using Content.Shared.Station.Systems;
 using Robust.Server;
 using Robust.Server.GameStates;
 using Robust.Shared.Console;
-using Robust.Shared.EntitySerialization.Systems;
 using Robust.Shared.Map;
 using Robust.Shared.Utility;
 #if EXCEPTION_TOLERANCE
@@ -38,7 +37,7 @@ namespace Content.Server.GameTicking
         [Dependency] private IServerDbManager _db = default!;
         [Dependency] private ChatSystem _chatSystem = default!;
         [Dependency] private GhostSystem _ghost = default!;
-        [Dependency] private MapLoaderSystem _loader = default!;
+        [Dependency] private MapOverrideSystem _loader = default!;
         [Dependency] private PlayTimeTrackingSystem _playTimeTrackings = default!;
         [Dependency] private PvsOverrideSystem _pvsOverride = default!;
         [Dependency] private ServerDbEntryManager _dbEntryManager = default!;

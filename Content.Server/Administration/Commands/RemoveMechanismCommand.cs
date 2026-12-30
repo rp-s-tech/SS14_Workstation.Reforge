@@ -10,8 +10,8 @@ namespace Content.Server.Administration.Commands
         [Dependency] private IEntityManager _entManager = default!;
 
         public string Command => "rmmechanism";
-        public string Description => "Removes a given entity from it's containing bodypart, if any.";
-        public string Help => "Usage: rmmechanism <uid>";
+        public string Description => Loc.GetString("ws-cmd-rmmechanism-desc");
+        public string Help => Loc.GetString("ws-cmd-remove-uid-help", ("command", Command));
 
         public void Execute(IConsoleShell shell, string argStr, string[] args)
         {
@@ -29,7 +29,8 @@ namespace Content.Server.Administration.Commands
 
             var xformSystem = _entManager.System<SharedTransformSystem>();
             xformSystem.AttachToGridOrMap(entityUid.Value);
-            shell.WriteLine($"Removed organ {_entManager.ToPrettyString(entityUid.Value)}");
+            shell.WriteLine(Loc.GetString("ws-cmd-rmmechanism-success",
+                ("entity", _entManager.ToPrettyString(entityUid.Value).ToString())));
         }
     }
 }

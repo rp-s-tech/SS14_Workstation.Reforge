@@ -1,0 +1,1 @@
+- {"uid": 955, "proto": "WarpPoint", "parent": "2", "pos": "7.5,-4.5", "before": {"WarpPoint.location": "Automated Trade Station"}, "after": {"WarpPoint.location": "ws-maps-beacon-automated-trade-station"}}

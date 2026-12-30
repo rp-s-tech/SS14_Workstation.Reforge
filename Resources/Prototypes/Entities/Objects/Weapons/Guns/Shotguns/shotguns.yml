@@ -86,7 +86,7 @@
   - type: ItemSlots
     slots:
       gun_magazine:
-        name: Magazine
+        name: ws-resources-slot-magazine
         startingItem: MagazineShotgun
         priority: 2
         whitelist:

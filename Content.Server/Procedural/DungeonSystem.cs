@@ -13,7 +13,7 @@ using Content.Shared.Procedural;
 using Robust.Shared.Configuration;
 using Robust.Shared.Console;
 using Robust.Shared.EntitySerialization;
-using Robust.Shared.EntitySerialization.Systems;
+using Content.Server.Maps;
 using Robust.Shared.Map;
 using Robust.Shared.Map.Components;
 using Robust.Shared.Prototypes;
@@ -33,7 +33,7 @@ public sealed partial class DungeonSystem : SharedDungeonSystem
     [Dependency] private EntityLookupSystem _lookup = default!;
     [Dependency] private TileSystem _tile = default!;
     [Dependency] private TurfSystem _turf = default!;
-    [Dependency] private MapLoaderSystem _loader = default!;
+    [Dependency] private MapOverrideSystem _loader = default!;
     [Dependency] private SharedMapSystem _maps = default!;
     [Dependency] private SharedTransformSystem _transform = default!;
 

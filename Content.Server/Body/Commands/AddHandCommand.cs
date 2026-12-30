@@ -14,8 +14,8 @@ namespace Content.Server.Body.Commands
         private static int _handIdAccumulator;
 
         public string Command => "addhand";
-        public string Description => "Adds a hand to your entity.";
-        public string Help => $"Usage: {Command} <entityUid>";
+        public string Description => Loc.GetString("ws-cmd-addhand-desc");
+        public string Help => Loc.GetString("ws-cmd-addhand-help", ("command", Command));
 
         public void Execute(IConsoleShell shell, string argStr, string[] args)
         {
@@ -28,13 +28,13 @@ namespace Content.Server.Body.Commands
                 case 0:
                     if (player == null)
                     {
-                        shell.WriteLine("Only a player can run this command without arguments.");
+                        shell.WriteLine(Loc.GetString("ws-cmd-addhand-player-only"));
                         return;
                     }
 
                     if (player.AttachedEntity == null)
                     {
-                        shell.WriteLine("You don't have an entity to add a hand to.");
+                        shell.WriteLine(Loc.GetString("ws-cmd-addhand-no-entity"));
                         return;
                     }
 
@@ -46,7 +46,8 @@ namespace Content.Server.Body.Commands
                         {
                             if (!_entManager.EntityExists(uid))
                             {
-                                shell.WriteLine($"No entity found with uid {uid}");
+                                shell.WriteLine(Loc.GetString("ws-cmd-addhand-missing-entity",
+                                    ("uid", uid.Value.ToString())));
                                 return;
                             }
 
@@ -56,13 +57,13 @@ namespace Content.Server.Body.Commands
                         {
                             if (player == null)
                             {
-                                shell.WriteLine("You must specify an entity to add a hand to when using this command from the server terminal.");
+                                shell.WriteLine(Loc.GetString("ws-cmd-addhand-require-entity"));
                                 return;
                             }
 
                             if (player.AttachedEntity == null)
                             {
-                                shell.WriteLine("You don't have an entity to add a hand to.");
+                                shell.WriteLine(Loc.GetString("ws-cmd-addhand-no-entity"));
                                 return;
                             }
 
@@ -78,7 +79,8 @@ namespace Content.Server.Body.Commands
 
             _entManager.System<HandsSystem>().AddHand(entity, $"cmd-{_handIdAccumulator++}", HandLocation.Middle);
 
-            shell.WriteLine($"Added hand to entity {_entManager.GetComponent<MetaDataComponent>(entity).EntityName}");
+            shell.WriteLine(Loc.GetString("ws-cmd-addhand-added",
+                ("entity", _entManager.GetComponent<MetaDataComponent>(entity).EntityName)));
         }
     }
 }

@@ -19,7 +19,7 @@ public sealed partial class GridDraggingCommand : LocalizedEntityCommands
     {
         if (shell.Player == null)
         {
-            shell.WriteError("shell-only-players-can-run-this-command");
+            shell.WriteError(Loc.GetString("shell-only-players-can-run-this-command"));
             return;
         }
 

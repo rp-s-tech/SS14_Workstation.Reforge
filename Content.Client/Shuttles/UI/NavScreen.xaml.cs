@@ -83,6 +83,9 @@ public sealed partial class NavScreen : BoxContainer
         NavRadar.SetMatrix(coordinates, angle);
     }
 
+    internal static string FormatReading(double value) =>
+        (Math.Abs(value) < 0.05 ? 0d : value).ToString("0.0");
+
     protected override void Draw(DrawingHandleScreen handle)
     {
         base.Draw(handle);
@@ -100,18 +103,18 @@ public sealed partial class NavScreen : BoxContainer
         var displayRot = -worldRot.Reduced();
 
         GridPosition.Text = Loc.GetString("shuttle-console-position-value",
-            ("X", $"{worldPos.X:0.0}"),
-            ("Y", $"{worldPos.Y:0.0}"));
+            ("X", FormatReading(worldPos.X)),
+            ("Y", FormatReading(worldPos.Y)));
         GridOrientation.Text = Loc.GetString("shuttle-console-orientation-value",
-            ("angle", $"{displayRot.Degrees:0.0}"));
+            ("angle", FormatReading(displayRot.Degrees)));
 
         var gridVelocity = gridBody.LinearVelocity;
         gridVelocity = displayRot.RotateVec(gridVelocity);
         // Get linear velocity relative to the console entity
         GridLinearVelocity.Text = Loc.GetString("shuttle-console-linear-velocity-value",
-            ("X", $"{gridVelocity.X + 10f * float.Epsilon:0.0}"),
-            ("Y", $"{gridVelocity.Y + 10f * float.Epsilon:0.0}"));
+            ("X", FormatReading(gridVelocity.X)),
+            ("Y", FormatReading(gridVelocity.Y)));
         GridAngularVelocity.Text = Loc.GetString("shuttle-console-angular-velocity-value",
-            ("angularVelocity", $"{-MathHelper.RadiansToDegrees(gridBody.AngularVelocity) + 10f * float.Epsilon:0.0}"));
+            ("angularVelocity", FormatReading(-MathHelper.RadiansToDegrees(gridBody.AngularVelocity))));
     }
 }

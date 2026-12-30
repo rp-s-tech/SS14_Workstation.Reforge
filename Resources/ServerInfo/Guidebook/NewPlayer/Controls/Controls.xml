@@ -1,183 +1,183 @@
 <Document>
-  # Controls
+  # Управление
 
-  <Box>You can change your keybinds at any time here:</Box>
+  <Box>Здесь можно в любой момент изменить привязки клавиш.</Box>
   <Box Orientation="Vertical"><CommandButton Text="ui-options-tab-controls" Command="options 2"/></Box>
 
-  ## Interface
-  At the top left you'll see all the [bold]menu buttons[/bold] with their corresponding hotkeys.
-  Take a look at what they do, especially the emotes menu.
-  Notably, the [color=red]Admin Help[/color] ([italic]ahelp[/italic]) menu button will become [color=red][bold]red[/bold][/color] if an admin is trying to contact you.
+  ## Интерфейс
+  В левом верхнем углу вы увидите все [bold]кнопки меню[/bold] с соответствующими горячими клавишами.
+  Посмотрите, за что они отвечают. Обратите внимание на меню эмоций.
+  Кнопка [color=red]помощи администратора[/color] ([italic]ахелп[/italic]) станет [color=red][bold]красной[/bold][/color], если с вами свяжется администратор.
 
-  ### Action bar
-  Below the menu buttons, there's the [bold]action bar[/bold] that shows buttons for generic and equipment-dependent [color=cyan]actions[/color] your character can perform.
-  Hover over them to learn their function.
+  ### Панель действий
+  Под кнопками меню находится [bold]панель действий[/bold], на которой отображаются кнопки для выполнения как универсальных, так и зависящих от экипировки [color=cyan]действий[/color], доступных вашему персонажу.
+  Наведите на них курсор, чтобы узнать их функцию.
 
-  It's also a [bold]hotbar[/bold] — perform those actions by pressing their corresponding [color=yellow][bold]number keys[/bold][/color] on your keyboard.
-  Rearrange them by [bold]dragging[/bold] one icon over another, or remove icons temporarily by dragging them away.
+  Она же служит [bold]панелью быстрого доступа[/bold]. Для выполнения действий нажимайте соответствующие [color=yellow][bold]цифровые клавиши[/bold][/color].
+  Измените их расположение, [bold]перетащив[/bold] один значок на другой, или временно уберите значки, перетащив их в сторону.
 
-  ### Status bar
-  Below the chat window on the right, there's the [bold]status bar[/bold] showing your character's statuses.
-  As with the action bar, hover over those icons to see what they mean.
+  ### Панель состояния
+  Под окном чата справа находится [bold]панель состояния[/bold], отображающая статусы вашего персонажа.
+  Как и в случае с панелью действий, наведите курсор на эти значки, чтобы узнать их значение.
 
-  Some of those icons can also be clicked.
-  For example, if your character ever [color=orangered]catches on fire[/color], a fire icon will appear.
-  You would click [color=yellow][bold][keybind="Use"][/bold][/color] on it to [color=cyan]drop and roll[/color].
-  The same applies to [color=cyan]breaking handcuffs[/color] if you need to escape restraint.
+  На некоторые из этих значков также можно нажать.
+  Например, если ваш персонаж когда-нибудь [color=orangered]загорится[/color], появится значок огня.
+  Нажмите [color=yellow][bold][keybind="Use"][/bold][/color] на значке, чтобы [color=cyan]упасть и перекатиться[/color].
+  Таким же способом можно попытаться [color=cyan]освободиться от наручников[/color].
 
-  ### Inventory bar
-  Along the bottom you’ll find the [bold]inventory bar[/bold] that contains all the icons related to your equipment and storage, left to right:
-  - [color=cyan]clothing inventory[/color] (bottom left corner) — opened with [color=yellow][bold][keybind="OpenInventoryMenu"][/bold][/color] — has slots for eyes, head, neck, face, ears, body, external, hands, and shoes,
-  - [bold]PDA[/bold] slot — used to store a usable PDA that holds an ID and a pen,
-  - [bold]belt[/bold] slot — used for toolbelts and jetpacks,
-  - [bold]back[/bold] slot — normally used for satchels, backpacks and duffel bags, but it can also store medium to large weapons, and full-sized air tanks.
-  - [bold]hand[/bold] slots — you can think of them as transfer slots,
-  - [bold]pocket[/bold] slots — useful for storing small items for easy access,
-  - [bold]suit storage[/bold] slot — usable only when wearing a space suit, hardsuit or armor.
-  Meant for air tanks and jetpacks, but can also hold guns.
+  ### Панель инвентаря
+  Внизу экрана расположена [bold]панель инвентаря[/bold]. Рассмотрим её ячейки слева направо.
+  - [color=cyan]Инвентарь одежды[/color] (в левом нижнем углу) — открывается с помощью [color=yellow][bold][keybind="OpenInventoryMenu"][/bold][/color] — имеет слоты для глаз, головы, шеи, лица, ушей, тела, верхней одежды, рук и обуви.
+  - Слот для [bold]КПК[/bold] — используется для хранения исправного КПК, в котором размещаются ID-карта и ручка.
+  - Слот [bold]пояса[/bold] — используется для поясов с инструментами и джетпаков.
+  - Слот [bold]спины[/bold] — обычно используется для сумок, рюкзаков и вещмешков, но в нем также можно переносить оружие средних и крупных размеров, а также полноразмерные баллоны с воздухом.
+  - Ячейки [bold]рук[/bold] позволяют брать предметы и перекладывать их.
+  - Слоты [bold]карманов[/bold] — удобны для хранения мелких предметов для быстрого доступа.
+  - Слот [bold]костюма[/bold] — доступен только при ношении скафандра или брони.
+  Предназначен для баллонов с воздухом и реактивных ранцев, но также может вмещать оружие.
 
-  [italic]Note: non-humanoid species may have slightly different slots.[/italic]
+  [italic]Примечание: у негуманоидных видов слоты могут несколько отличаться.[/italic]
 
-  ## Movement
-  To move your character around, use [color=yellow][bold][keybind="MoveUp"][keybind="MoveLeft"][keybind="MoveDown"][keybind="MoveRight"][/bold][/color].
+  ## Перемещение
+  Вы можете перемещаться по игровому миру с помощью [color=yellow][bold][keybind="MoveUp"][keybind="MoveLeft"][keybind="MoveDown"][keybind="MoveRight"][/bold][/color].
 
-  Carried objects and afflictions influence your movement speed, but you can also hold [color=yellow][bold][keybind="Walk"][/bold][/color] to [color=cyan]walk[/color].
-  This reduces your speed and helps you avoid [color=cyan]slipping[/color] and falling over when walking over slippery hazards like banana peels or spills.
-  \n[italic]Note: walking can be switched to a [bolditalic]toggle[/bolditalic] in the controls menu.[/italic]
+  Переносимые предметы и эффекты влияют на скорость вашего передвижения, но вы также можете удерживать [color=yellow][bold][keybind="Walk"][/bold][/color], чтобы [color=cyan]идти медленно[/color].
+  При ходьбе меньше риск [color=cyan]поскользнуться[/color] и упасть, наступив на банановую кожуру или лужу.
+  \n[italic]В настройках управления для ходьбы можно включить режим [bolditalic]переключения[/bolditalic].[/italic]
 
-  ### Spacewalks
-  If you find yourself in [color=#EB2D3A]zero gravity[/color], you'll still be able to move — although with reduced friction — as long as you're within reach of any structure.
+  ### В открытом космосе
+  Если вы окажетесь в [color=#EB2D3A]невесомости[/color], то всё равно сможете перемещаться, пусть и без сцепления, пока находитесь в пределах досягаемости какой-либо конструкции.
 
-  If you drift completely off station and into [color=#EB2D3A]space[/color], you'll need to use the laws of motion, such as by [bold]throwing[/bold] objects in the opposite direction.
+  Если вы оказались в [color=#EB2D3A]открытом космосе[/color] далеко от станции, воспользуйтесь законами физики. Чтобы полететь в нужную сторону, [bold]бросайте[/bold] предметы в противоположную.
 
-  ## Hands
-  Your character’s hands are represented by [bold]hand slots[/bold], which are centered along the bottom of the screen.
-  - One of your hands is always the [color=cyan]active hand[/color].
-  - [color=cyan]Swap[/color] hands with [color=yellow][bold][keybind="SwapHands"][/bold][/color] to control which one is active.
-  - [color=cyan]Take[/color] items into your active, empty hand with [color=yellow][bold][keybind="Use"][/bold][/color].
-  - Use [color=yellow][bold][keybind="Use"][/bold][/color] to [color=cyan]put[/color] a held item from your active hand somewhere else, or to [color=cyan]use it[/color] on something or someone, depending on the context.
-  - Pay attention to your active hand when interacting with the world to prevent accidentally using held items.
+  ## Руки
+  Руки вашего персонажа представлены [bold]слотами рук[/bold], расположенными по центру в нижней части экрана.
+  - Одна из ваших рук всегда является [color=cyan]активной рукой[/color].
+  - [color=cyan]Меняйте[/color] руки с помощью [color=yellow][bold][keybind="SwapHands"][/bold][/color], чтобы выбрать активную руку.
+  - [color=cyan]Возьмите[/color] предметы в активную свободную руку с помощью [color=yellow][bold][keybind="Use"][/bold][/color].
+  - Используйте [color=yellow][bold][keybind="Use"][/bold][/color], чтобы [color=cyan]переместить[/color] предмет из активной руки в другое место или [color=cyan]применить его[/color] к объекту или персонажу, в зависимости от контекста.
+  - Следите за своей активной рукой при взаимодействии с окружающим миром, чтобы случайно не использовать предметы, которые вы держите.
 
-  [bold]Items cannot be transferred by drag and drop.[/bold]
+  [bold]Предметы нельзя перемещать методом перетаскивания.[/bold]
 
-  ### Dropping and throwing
-  Use [color=yellow][bold][keybind="Drop"][/bold][/color] to [color=cyan]drop[/color] (or place) an item from your hand within arm's reach.
-  \n[color=cyan]Throw[/color] items to your cursor with [color=yellow][bold][keybind="ThrowItemInHand"][/bold][/color].
+  ### Как положить или бросить предмет
+  Нажмите [color=yellow][bold][keybind="Drop"][/bold][/color], чтобы [color=cyan]положить[/color] предмет из руки рядом с собой.
+  \n[color=cyan]Бросьте[/color] предмет в сторону курсора с помощью [color=yellow][bold][keybind="ThrowItemInHand"][/bold][/color].
 
-  ### Pulling and pushing
-  You can pull movable [bold]entities[/bold] — items, objects, and mobs such as players, as long as you have an empty hand.
-  - Use [color=yellow][bold][keybind="TryPullObject"][/bold][/color] to start [color=cyan]pulling[/color].
-  - [color=cyan]Push[/color] pulled entities to your cursor with [color=yellow][bold][keybind="MovePulledObject"][/bold][/color].
-  - To [color=cyan]release[/color], press [color=yellow][bold][keybind="ReleasePulledObject"][/bold][/color] or pull the same entity again.
+  ### Как тянуть и передвигать объекты
+  Свободной рукой можно тянуть за собой подвижные [bold]объекты[/bold], в том числе предметы, существ и других игроков.
+  - Используйте [color=yellow][bold][keybind="TryPullObject"][/bold][/color], чтобы начать [color=cyan]тянуть[/color].
+  - [color=cyan]Передвигайте[/color] захваченные объекты к курсору с помощью [color=yellow][bold][keybind="MovePulledObject"][/bold][/color].
+  - Чтобы [color=cyan]отпустить[/color], нажмите [color=yellow][bold][keybind="ReleasePulledObject"][/bold][/color] или снова потяните тот же объект.
 
-  You can also use [color=yellow][bold][keybind="Drop"][/bold][/color] to release pulled entities from your active hand.
+  Нажатием [color=yellow][bold][keybind="Drop"][/bold][/color] можно отпустить объект, который вы тянете активной рукой.
 
-  ## Interactions
-  The game features [bold]six[/bold] types of context-sensitive interactions, accessible through different methods.
+  ## Взаимодействия
+  В игре есть [bold]шесть[/bold] способов взаимодействия. Результат каждого зависит от ситуации.
 
-  ### Standard and alternative
-  Clicking [color=yellow][bold][keybind="Use"][/bold][/color] performs [color=cyan]standard interactions[/color].
-  They heavily depend on the item you're holding and what you click on.
+  ### Стандартные и альтернативные
+  Нажатие [color=yellow][bold][keybind="Use"][/bold][/color] выполняет [color=cyan]стандартные действия[/color].
+  Они сильно зависят от того, какой предмет вы держите в руках и на что нажимаете.
 
-  Standard interactions range from clicking [bold]tables[/bold] to put held items onto them, to [bold]using[/bold] objects in the world with empty hands, and most commonly, using held items to interact with mobs and with other items.
+  Например, нажмите на [bold]стол[/bold], чтобы положить предмет из руки, или [bold]воспользуйтесь[/bold] устройством с пустой рукой. Чаще всего вы будете применять предмет в руке к существам или другим предметам.
 
-  In some situations, you can directly [color=cyan]swap items[/color] by clicking on a machine while holding an item.
-  For example, while holding a beaker, click on a machine storing another beaker. This also works with air tanks and canisters.
+  Иногда можно [color=cyan]поменять предметы местами[/color], нажав на устройство с предметом в руке.
+  Например, удерживая мензурку, нажмите на устройство, в котором находится другая мензурка. Это также работает с баллонами и канистрами.
 
-  Some items have [color=cyan]alternative interactions[/color] — use [color=yellow][bold][keybind="AltActivateItemInWorld"][/bold][/color] to [bold]lock[/bold] lockers, [bold]eject[/bold] subitems such as batteries from other items, etc.
+  У ряда предметов есть [color=cyan]альтернативные действия[/color]. С помощью [color=yellow][bold][keybind="AltActivateItemInWorld"][/bold][/color] можно [bold]запирать[/bold] шкафчики, [bold]извлекать[/bold] батарейки из приборов и многое другое.
 
-  ### Activation
-  Interact with objects such as containers even when your hands are full by performing [color=cyan]activation interactions[/color] with [color=yellow][bold][keybind="ActivateItemInWorld"][/bold][/color].
-  This allows you to, for example, [bold]open containers[/bold] without picking them up, [bold]open doors[/bold] without using the item you're holding, and to [bold]cycle guns[/bold].
+  ### Активация
+  Даже с занятыми руками можно [color=cyan]активировать[/color] объекты с помощью [color=yellow][bold][keybind="ActivateItemInWorld"][/bold][/color].
+  Так можно [bold]открыть контейнер[/bold], не поднимая его, [bold]открыть дверь[/bold], не применяя к ней предмет в руке, или [bold]передёрнуть затвор оружия[/bold].
 
-  Notably, press [color=yellow][bold][keybind="ActivateItemInWorld"][/bold][/color] on a mob to open the [color=cyan]strip menu[/color], allowing you to view their inventory — which lets you try to take off or steal items from them.
+  Нажмите [color=yellow][bold][keybind="ActivateItemInWorld"][/bold][/color] на существе, чтобы открыть [color=cyan]меню обыска[/color]. Там можно посмотреть содержимое его инвентаря и попытаться снять или украсть предметы.
 
-  ### In-hand
-  Many items also have [color=cyan]use-in-hand interactions[/color], such as [bold]opening[/bold] bottles, [bold]wielding[/bold] two-handed guns and big melee weapons with both hands (clubs, spears, axes, mops, shotguns, etc.), [bold]cycling[/bold] guns, or [bold]toggling[/bold] syringes between injecting and drawing.
+  ### В руке
+  Многие предметы также поддерживают [color=cyan]действия в руке[/color], например, [bold]открывание[/bold] бутылок, [bold]использование[/bold] двуручного огнестрельного и крупного оружия ближнего боя (бит, копий, топоров, швабр, дробовиков и т. д.), [bold]передёргивание затвора[/bold] огнестрела или [bold]переключение[/bold] режима работы шприца между введением или забором жидкостей.
 
-  You may just perform in-hand interactions by clicking [color=yellow][bold][keybind="Use"][/bold][/color] or [color=yellow][bold][keybind="AltActivateItemInWorld"][/bold][/color] on your active hand, but it's worth remembering the hotkeys — [color=yellow][bold][keybind="ActivateItemInHand"][/bold][/color] and [color=yellow][bold][keybind="AltActivateItemInHand"][/bold][/color] for [color=cyan]standard[/color] and [color=cyan]alternative[/color] in-hand interactions, respectively.
+  Вы можете выполнять действия с предметом в руке, просто нажав [color=yellow][bold][keybind="Use"][/bold][/color] или [color=yellow][bold][keybind="AltActivateItemInWorld"][/bold][/color] на активной руке, но стоит запомнить и горячие клавиши: [color=yellow][bold][keybind="ActivateItemInHand"][/bold][/color] и [color=yellow][bold][keybind="AltActivateItemInHand"][/bold][/color] для [color=cyan]стандартного[/color] и [color=cyan]альтернативного[/color] взаимодействия с предметом в руке соответственно.
 
-  ### Click and drag
-  You can "use" an entity on another entity by dragging one onto another with [color=yellow][bold][keybind="Use"][/bold][/color]. (Not to be confused with [italic]pulling[/italic].)
+  ### Нажмите и перетащите
+  Чтобы применить один объект к другому, перетащите его с помощью [color=yellow][bold][keybind="Use"][/bold][/color]. Это отличается от [italic]перемещения за собой[/italic].
 
-  Use it to:
-  - [color=cyan]Place[/color] or force a mob (player or NPC) on a chair, bed, into a cryogenic chamber, disposal unit, etc.
+  Вот что можно сделать перетаскиванием.
+  - [color=cyan]Переместить[/color] персонажа или другое существо на стул, кровать, в криокамеру или в блок утилизации.
 
-  - [color=cyan]Climb[/color] yourself onto a table — you can also click [color=yellow][bold][keybind="AltActivateItemInWorld"][/bold][/color] on the table.
+  - [color=cyan]Забраться[/color] на стол. Ещё один способ — нажать [color=yellow][bold][keybind="AltActivateItemInWorld"][/bold][/color] на столе.
 
-  - Open the [color=cyan]strip menu[/color] by dragging another mob onto your character — which is also doable with [color=yellow][bold][keybind="ActivateItemInWorld"][/bold][/color], as mentioned earlier.
+  - Открыть [color=cyan]меню обыска[/color], перетащив другое существо на своего персонажа. Для этого также можно нажать [color=yellow][bold][keybind="ActivateItemInWorld"][/bold][/color].
 
-  - [color=cyan]Pour[/color] the contents of a liquid container (janitorial trolley, bucket, beaker) into another container, a drain, a machine, etc. But first, remember to place the container on the ground — you can't do it from your inventory.
+  - [color=cyan]Перелить[/color] жидкость из тележки уборщика, ведра или мензурки в другую ёмкость, слив или устройство. Для этого сначала поставьте ёмкость на пол.
 
-  ### Pointing
-  Use [color=yellow][bold][keybind="Point"][/bold][/color] to [color=cyan]point[/color] at a location in the world, creating a temporary arrow visible to everyone.
+  ### Указание
+  Используйте [color=yellow][bold][keybind="Point"][/bold][/color], чтобы [color=cyan]указать[/color] на точку в игровом мире и создать временную стрелку, видимую всем.
 
-  ### Conclusion
-  The main interactions are:
-  - [bolditalic]standard[/bolditalic] ([color=yellow][bold][keybind="Use"][/bold][/color]),
-  - [italic]alternative[/italic] ([color=yellow][bold][keybind="AltActivateItemInWorld"][/bold][/color]),
-  - [bold]activation[/bold] ([color=yellow][bold][keybind="ActivateItemInWorld"][/bold][/color]),
-  - [bolditalic]use-in-hand[/bolditalic] ([color=yellow][bold][keybind="ActivateItemInHand"][/bold][/color]),
-  - [italic]alternative use-in-hand[/italic] ([color=yellow][bold][keybind="AltActivateItemInHand"][/bold][/color]),
-  - click and drag.
+  ### Заключение
+  Основные взаимодействия:
+  - [bolditalic]стандартное[/bolditalic] ([color=yellow][bold][keybind="Use"][/bold][/color]),
+  - [italic]альтернативное[/italic] ([color=yellow][bold][keybind="AltActivateItemInWorld"][/bold][/color]),
+  - [bold]активация[/bold] ([color=yellow][bold][keybind="ActivateItemInWorld"][/bold][/color]),
+  - [bolditalic]использование в руке[/bolditalic] ([color=yellow][bold][keybind="ActivateItemInHand"][/bold][/color]),
+  - [italic]альтернативное использование в руке[/italic] ([color=yellow][bold][keybind="AltActivateItemInHand"][/bold][/color]),
+  - нажатие с перетаскиванием.
 
-  Don't worry about having to memorize them — they're usually intuitive and consistent across entity categories, and you'll find that most entities only use one or two interactions.
+  Заучивать всё сразу необязательно. У похожих объектов действия обычно совпадают, а с большинством из них можно взаимодействовать всего одним или двумя способами.
 
-  [bold]Items stored in containers are still interactable.[/bold]
+  [bold]С предметами в сумке или другом контейнере по-прежнему можно выполнять обычные действия, в том числе осматривать их и открывать контекстное меню.[/bold]
 
-  ## Context menus
-  Click [color=yellow][bold][keybind="UIRightClick"/][/bold][/color] on any interactive entity to open the [color=cyan]context menu[/color], which shows you additional interaction you can currently perform.
-  The context menu can offer interactions such as:
-  - [bold]transferring all contents[/bold] from a container held in your active hand to another container,
-  - [bold]splitting item stacks[/bold] using presets,
-  - choosing more precise [bold]transfer amounts[/bold] for chemicals,
-  - showing [bold]deconstruction steps[/bold] for objects.
+  ## Контекстные меню
+  Нажмите [color=yellow][bold][keybind="UIRightClick"/][/bold][/color] на любом интерактивном объекте, чтобы открыть [color=cyan]контекстное меню[/color], в котором отображаются доступные на данный момент действия.
+  В контекстном меню можно, например, выполнить следующие действия.
+  - [bold]Переложить всё содержимое[/bold] контейнера в активной руке в другой контейнер.
+  - [bold]Разделить стопку предметов[/bold] на части заданного размера.
+  - Точнее выбрать [bold]объём переливаемых[/bold] реагентов.
+  - Посмотреть [bold]этапы разборки[/bold] объекта.
 
-  If you click [color=yellow][bold][keybind="UIRightClick"/][/bold][/color] on a pile of items, you'll open the [color=cyan]entity menu[/color], listing overlapping entities you can interact with normally.
+  Если нажать [color=yellow][bold][keybind="UIRightClick"/][/bold][/color] по куче предметов, откроется [color=cyan]меню объектов[/color], в котором перечислены накладывающиеся друг на друга объекты, с которыми можно взаимодействовать обычным образом.
 
-  ### Examining
-  If you're ever unsure about any entity, whether it's an object or a mob, [color=cyan]examine[/color] it with [color=yellow][bold][keybind="ExamineEntity"][/bold][/color].
-  You can also examine items listed in the entity menu.
+  ### Осмотр
+  Если сомневаетесь, что перед вами за предмет или существо, [color=cyan]осмотрите[/color] его с помощью [color=yellow][bold][keybind="ExamineEntity"][/bold][/color].
+  Вы также можете изучить элементы, перечисленные в меню объектов.
 
-  Besides viewing the entity's description, you'll see some icons in the bottom right of the menu:
-  - a question mark icon that links to the appropriate guidebook section,
-  - a lightning icon to view the item's statistics,
-  - a heart icon to view a mob's health,
-  - and more.
+  Помимо описания, в правом нижнем углу окна осмотра есть несколько значков.
+  - Вопросительный знак открывает соответствующий раздел руководства.
+  - Молния показывает характеристики предмета.
+  - Сердце показывает состояние здоровья существа.
+  - В зависимости от объекта доступны и другие сведения.
 
-  ## Inventory and clothing
-  All items can be equipped/unequipped by using [color=yellow][bold][keybind="Use"][/bold][/color] on the appropriate slot.
+  ## Снаряжение и одежда
+  Чтобы надеть или снять предмет, нажмите [color=yellow][bold][keybind="Use"][/bold][/color] на подходящей ячейке.
 
-  The easiest way to [color=cyan]wear[/color] (or equip) a piece of clothing is to [color=cyan]use[/color] it in your active hand with [color=yellow][bold][keybind="ActivateItemInHand"][/bold][/color].
-  Some items don't support this, so you may need to [color=cyan]manually equip them[/color] them in the appropriate slot.
+  Проще всего [color=cyan]надеть[/color] предмет одежды, если [color=cyan]активировать[/color] его в руке с помощью [color=yellow][bold][keybind="ActivateItemInHand"][/bold][/color].
+  Некоторые предметы не поддерживают эту функцию, поэтому вам может потребоваться [color=cyan]вручную экипировать их[/color] в соответствующий слот.
 
-  [bold]Some clothes have internal inventories and behave like containers.[/bold]
+  [bold]Некоторые предметы одежды имеют собственный инвентарь и работают как контейнеры.[/bold]
 
-  ### Item stacks
-  To [color=cyan]halve[/color] a stack of items, use [color=yellow][bold][keybind="AltActivateItemInWorld"][/bold][/color].
+  ### Стопки предметов
+  Чтобы [color=cyan]разделить[/color] стопку предметов пополам, используйте [color=yellow][bold][keybind="AltActivateItemInWorld"][/bold][/color].
 
-  ### Back and belt slots
-  If you have a bag or a belt, open their inventories with [color=yellow][bold][keybind="ActivateItemInWorld"][/bold][/color] or by clicking the mini-icons in the [bold]bottom right[/bold] of their icons.
-  You can also use the [color=yellow][bold][keybind="OpenBackpack"][/bold][/color] and [color=yellow][bold][keybind="OpenBelt"][/bold][/color] hotkeys for that.
+  ### Слот спины и пояса
+  Если у вас есть сумка или пояс, откройте их инвентарь с помощью [color=yellow][bold][keybind="ActivateItemInWorld"][/bold][/color] или нажав на мини-значки в [bold]правом нижнем углу[/bold] их иконок.
+  Для этого также можно использовать горячие клавиши [color=yellow][bold][keybind="OpenBackpack"][/bold][/color] и [color=yellow][bold][keybind="OpenBelt"][/bold][/color].
 
-  ### Smart-equipping
-  You can [color=cyan]quick-move[/color] items between your active hand and a corresponding slot. If that slot has a container in it, this action will [color=cyan]quick-store[/color] or [color=cyan]quick-take[/color] the most recent item from that container (signified with a golden star icon in the container).
+  ### Умная экипировка
+  Вы можете [color=cyan]быстро перемещать[/color] предметы между активной рукой и соответствующим слотом. Если в этом слоте находится контейнер, данное действие позволит [color=cyan]быстро поместить в него[/color] или [color=cyan]быстро забрать из него[/color] последний добавленный предмет (отмеченный в контейнере значком золотой звезды).
 
-  - [color=yellow][bold][keybind="SmartEquipBackpack"][/bold][/color] smart-equips the back slot.
-  - [color=yellow][bold][keybind="SmartEquipBelt"][/bold][/color] smart-equips the belt slot.
-  - [color=yellow][bold][keybind="SmartEquipPocket1"][/bold][/color], [color=yellow][bold][keybind="SmartEquipPocket2"][/bold][/color], and [color=yellow][bold][keybind="SmartEquipSuitStorage"][/bold][/color] smart-equip the left pocket, right pocket, and suit storage slots, respectively.
+  - [color=yellow][bold][keybind="SmartEquipBackpack"][/bold][/color] — ячейка спины.
+  - [color=yellow][bold][keybind="SmartEquipBelt"][/bold][/color] — ячейка пояса.
+  - [color=yellow][bold][keybind="SmartEquipPocket1"][/bold][/color], [color=yellow][bold][keybind="SmartEquipPocket2"][/bold][/color] и [color=yellow][bold][keybind="SmartEquipSuitStorage"][/bold][/color] — левый карман, правый карман и ячейка костюма соответственно.
 
-  ### Organizing grid inventories
-  [color=cyan]Rearrange[/color] items by dragging them with [color=yellow][bold][keybind="MoveStoredItem"][/bold][/color].
-  While dragging, [color=cyan]rotate[/color] them with [color=yellow][bold][keybind="RotateStoredItem"][/bold][/color].
+  ### Организация инвентаря по сетке
+  [color=cyan]Изменяйте порядок[/color] предметов, перетаскивая их с помощью [color=yellow][bold][keybind="MoveStoredItem"][/bold][/color].
+  Во время перетаскивания [color=cyan]поворачивайте[/color] их с помощью [color=yellow][bold][keybind="RotateStoredItem"][/bold][/color].
 
-  Click [color=yellow][bold][keybind="SaveItemLocation"][/bold][/color] on an item inside a container to [color=cyan]save[/color] its position, so it always goes back to that position when stored.
-  View saved positions by [color=yellow][bold]hovering[/bold][/color] over items.
+  Нажмите [color=yellow][bold][keybind="SaveItemLocation"][/bold][/color] на предмете внутри контейнера, чтобы [color=cyan]сохранить[/color] его положение: так он всегда будет возвращаться на это место при помещении в контейнер.
+  Сохранённые позиции видны, когда вы [color=yellow][bold]передвигаете[/bold][/color] предметы.
 
-  ## Camera
-  [color=cyan]Zoom[/color] the camera with [color=yellow][bold][keybind="ZoomIn"][/bold][/color] and [color=yellow][bold][keybind="ZoomOut"][/bold][/color] and reset with [color=yellow][bold][keybind="ResetZoom"][/bold][/color].
-  \n[color=cyan]Rotate[/color] it with [color=yellow][bold][keybind="CameraRotateLeft"][/bold][/color] and [color=yellow][bold][keybind="CameraRotateRight"][/bold][/color] and reset with [color=yellow][bold][keybind="CameraReset"][/bold][/color].
-  \n[italic]Note: maps are generally designed to be played with the default camera rotation.[/italic]
+  ## Камера
+  Изменяйте [color=cyan]масштаб[/color] камеры с помощью [color=yellow][bold][keybind="ZoomIn"][/bold][/color] и [color=yellow][bold][keybind="ZoomOut"][/bold][/color]. Чтобы сбросить масштаб, нажмите [color=yellow][bold][keybind="ResetZoom"][/bold][/color].
+  \n[color=cyan]Поворачивайте камеру[/color] с помощью [color=yellow][bold][keybind="CameraRotateLeft"][/bold][/color] и [color=yellow][bold][keybind="CameraRotateRight"][/bold][/color]. Чтобы вернуть исходный угол, нажмите [color=yellow][bold][keybind="CameraReset"][/bold][/color].
+  \n[italic]Большинство карт рассчитано на стандартный угол поворота камеры.[/italic]
 
-  For more details about controls, you can refer to the [color=cyan]Wiki[/color].
+  Подробнее об управлении можно прочесть на [color=cyan]вики[/color].
 </Document>

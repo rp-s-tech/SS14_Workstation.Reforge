@@ -268,14 +268,13 @@ public sealed partial class RoleLoadout : IEquatable<RoleLoadout>
 
         if (!protoManager.TryIndex(loadout, out var loadoutProto))
         {
-            // Uhh
-            reason = FormattedMessage.FromMarkupOrThrow("");
+            reason = FormattedMessage.FromUnformatted(Loc.GetString("ws-preferences-loadout-item-missing"));
             return false;
         }
 
         if (!protoManager.HasIndex(Role))
         {
-            reason = FormattedMessage.FromUnformatted("loadouts-prototype-missing");
+            reason = FormattedMessage.FromUnformatted(Loc.GetString("ws-preferences-loadout-role-missing"));
             return false;
         }
 

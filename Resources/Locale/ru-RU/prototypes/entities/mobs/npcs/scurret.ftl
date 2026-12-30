@@ -1,0 +1,11 @@
+ent-MobBaseScurret = слизенёк
+    .desc = { ent-MobBaseAncestor.desc }
+    .suffix = { ent-MobBaseAncestor.suffix }
+ent-MobScurret = слизенёк
+    .desc = Этих обитателей болот планеты Вава чаще называют Ва́ва. Они составляют основу «лояльной рабочей силы» пиццерии Арнольда.
+    .suffix = { ent-MobBaseScurret.suffix }
+ent-MobBaseEmotionalSupportScurret = слизенёк эмоциональной поддержки
+    .desc = { ent-MobBaseScurret.desc }
+ent-MobEmotionalSupportScurret = слизенёк эмоциональной поддержки
+    .desc = { ent-MobScurret.desc } Этот здесь на подмене.
+    .suffix = { ent-MobScurret.suffix }

@@ -63,6 +63,7 @@ public sealed partial class BanListEui : BaseEui
 
     private async Task LoadBansCore(NetUserId userId, BanType banType, List<SharedBan> list)
     {
+        var hidden = Loc.GetString("ws-administration-ban-hidden");
         foreach (var ban in await _db.GetBansAsync(null, userId, null, null, type: banType))
         {
             SharedUnban? unban = null;
@@ -74,8 +75,8 @@ public sealed partial class BanListEui : BaseEui
                 unban = new SharedUnban(unbanningAdmin, ban.Unban.UnbanTime.UtcDateTime);
             }
 
-            ImmutableArray<(string, int cidrMask)> ips = [("*Hidden*", 0)];
-            ImmutableArray<string> hwids = ["*Hidden*"];
+            ImmutableArray<(string, int cidrMask)> ips = [(hidden, 0)];
+            ImmutableArray<string> hwids = [hidden];
 
             if (_admins.HasAdminFlag(Player, AdminFlags.Pii))
             {

@@ -1,0 +1,40 @@
+- {"uid": 33, "proto": "MapText", "parent": "1", "pos": "35.5,26.5", "before": {"MapText.text": "Cargo & Salv"}, "after": {"MapText.locText": "ws-map-text-cargo-salv"}}
+- {"uid": 39, "proto": "PortalGatewayBlue", "parent": "1", "pos": "35.5,27.5", "before": {"MetaData.name": "to cargo"}, "after": {"LocalizedMapEntity.name": "ws-map-name-to-cargo"}}
+- {"uid": 67, "proto": "Paper", "parent": "1", "pos": "70.49184,63.095356", "before": {"Paper.content": "Soon:tm: to be new salvage testing area"}, "after": {"Paper.content": "ws-map-paper-salvage-testing"}}
+- {"uid": 121, "proto": "PortalGatewayBlue", "parent": "1", "pos": "54.5,22.5", "before": {"MetaData.name": "to back"}, "after": {"LocalizedMapEntity.name": "ws-map-name-to-back"}}
+- {"uid": 611, "proto": "MapText", "parent": "1", "pos": "31.5,23.5", "before": {"MapText.text": "Service"}, "after": {"MapText.locText": "ws-map-text-service"}}
+- {"uid": 612, "proto": "MapText", "parent": "1", "pos": "29.5,22.5", "before": {"MapText.text": "Medical"}, "after": {"MapText.locText": "ws-map-text-medical"}}
+- {"uid": 613, "proto": "MapText", "parent": "1", "pos": "35.5,23.5", "before": {"MapText.text": "Engi & Atmos"}, "after": {"MapText.locText": "ws-map-text-engi-atmos"}}
+- {"uid": 614, "proto": "MapText", "parent": "1", "pos": "37.5,22.5", "before": {"MapText.text": "R&D"}, "after": {"MapText.locText": "ws-map-text-r-d"}}
+- {"uid": 615, "proto": "PortalGatewayBlue", "parent": "1", "pos": "35.5,24.5", "before": {"MetaData.name": "to engi & atmos"}, "after": {"LocalizedMapEntity.name": "ws-map-name-to-engi-atmos"}}
+- {"uid": 616, "proto": "PortalGatewayBlue", "parent": "1", "pos": "37.5,23.5", "before": {"MetaData.name": "to r&d"}, "after": {"LocalizedMapEntity.name": "ws-map-name-to-r-d"}}
+- {"uid": 617, "proto": "PortalGatewayBlue", "parent": "1", "pos": "31.5,24.5", "before": {"MetaData.name": "to service"}, "after": {"LocalizedMapEntity.name": "ws-map-name-to-service"}}
+- {"uid": 618, "proto": "PortalGatewayBlue", "parent": "1", "pos": "29.5,23.5", "before": {"MetaData.name": "to medical"}, "after": {"LocalizedMapEntity.name": "ws-map-name-to-medical"}}
+- {"uid": 739, "proto": "SignalButton", "parent": "1", "pos": "28.5,14.5", "before": {"MetaData.desc": "It's a button for toggle lights."}, "after": {"LocalizedMapEntity.desc": "ws-map-desc-its-a-button-for-toggle-lights"}}
+- {"uid": 740, "proto": "SignalButton", "parent": "1", "pos": "52.5,14.5", "before": {"MetaData.desc": "It's a button for toggle lights."}, "after": {"LocalizedMapEntity.desc": "ws-map-desc-its-a-button-for-toggle-lights"}}
+- {"uid": 753, "proto": "SignalButton", "parent": "1", "pos": "59.5,27.5", "before": {"MetaData.desc": "It's a button for toggle blastdoors."}, "after": {"LocalizedMapEntity.desc": "ws-map-desc-its-a-button-for-toggle-blastdoors"}}
+- {"uid": 984, "proto": "PortalGatewayBlue", "parent": "1", "pos": "33.5,36.5", "before": {"MetaData.name": "to back"}, "after": {"LocalizedMapEntity.name": "ws-map-name-to-back"}}
+- {"uid": 1201, "proto": "PortalGatewayBlue", "parent": "1", "pos": "54.5,36.5", "before": {"MetaData.name": "to back"}, "after": {"LocalizedMapEntity.name": "ws-map-name-to-back"}}
+- {"uid": 1376, "proto": "PortalGatewayBlue", "parent": "1", "pos": "77.5,14.5", "before": {"MetaData.name": "to back"}, "after": {"LocalizedMapEntity.name": "ws-map-name-to-back"}}
+- {"uid": 1593, "proto": "SignalButton", "parent": "1", "pos": "91.5,4.5", "before": {"MetaData.desc": "It's a button for activating igniter."}, "after": {"LocalizedMapEntity.desc": "ws-map-desc-its-a-button-for-activating-igniter"}}
+- {"uid": 1594, "proto": "SignalButton", "parent": "1", "pos": "86.5,6.5", "before": {"MetaData.desc": "It's a button for toggle blast door."}, "after": {"LocalizedMapEntity.desc": "ws-map-desc-its-a-button-for-toggle-blast-door"}}
+- {"uid": 2257, "proto": "PortalGatewayBlue", "parent": "1", "pos": "70.5,33.5", "before": {"MetaData.name": "to back"}, "after": {"LocalizedMapEntity.name": "ws-map-name-to-back"}}
+- {"uid": 2523, "proto": "PortalGatewayBlue", "parent": "1", "pos": "43.5,50.5", "before": {"MetaData.name": "to back"}, "after": {"LocalizedMapEntity.name": "ws-map-name-to-back"}}
+- {"uid": 2642, "proto": "SignalButtonDirectional", "parent": "1", "pos": "33.5,14.5", "before": {"MetaData.desc": "It's a button for toggle airlock."}, "after": {"LocalizedMapEntity.desc": "ws-map-desc-its-a-button-for-toggle-airlock"}}
+- {"uid": 2673, "proto": "SurveillanceCameraMedical", "parent": "1", "pos": "56.5,41.5", "after": {"SurveillanceCamera.id": "Medbay"}}
+- {"uid": 2674, "proto": "SurveillanceCameraGeneral", "parent": "1", "pos": "46.5,52.5", "after": {"SurveillanceCamera.id": "Console Hall"}}
+- {"uid": 2675, "proto": "SurveillanceCameraScience", "parent": "1", "pos": "58.5,24.5", "after": {"SurveillanceCamera.id": "RND"}}
+- {"uid": 2677, "proto": "SurveillanceCameraGeneral", "parent": "1", "pos": "26.5,25.5", "after": {"SurveillanceCamera.id": "Teleporters"}}
+- {"uid": 2754, "proto": "GeneratorWallmountAPU", "parent": "2709", "pos": "-2.5,-2.5", "before": {"MetaData.desc": "An auxiliary power unit for a shuttle - 12kW."}, "after": {"LocalizedMapEntity.desc": "ws-map-desc-an-auxiliary-power-unit-for-a-shuttle-12kw"}}
+- {"uid": 2755, "proto": "GeneratorWallmountAPU", "parent": "2709", "pos": "3.5,-2.5", "before": {"MetaData.desc": "An auxiliary power unit for a shuttle - 12kW."}, "after": {"LocalizedMapEntity.desc": "ws-map-desc-an-auxiliary-power-unit-for-a-shuttle-12kw"}}
+- {"uid": 2794, "proto": "SignalButton", "parent": "2709", "pos": "-0.5,2.5", "before": {"MetaData.desc": "It's a button for toggle guns."}, "after": {"LocalizedMapEntity.desc": "ws-map-desc-its-a-button-for-toggle-guns"}}
+- {"uid": 2795, "proto": "SignalButton", "parent": "2709", "pos": "1.5,2.5", "before": {"MetaData.desc": "It's a button for toggle siren."}, "after": {"LocalizedMapEntity.desc": "ws-map-desc-its-a-button-for-toggle-siren"}}
+- {"uid": 2839, "proto": "SurveillanceCameraGeneral", "parent": "2709", "pos": "0.5,1.5", "after": {"SurveillanceCamera.id": "Shuttle Cabin"}}
+- {"uid": 3164, "proto": "MapText", "parent": "1", "pos": "31.5,26.5", "before": {"MapText.text": "Weapons"}, "after": {"MapText.locText": "ws-map-text-weapons"}}
+- {"uid": 3165, "proto": "PortalGatewayBlue", "parent": "1", "pos": "31.5,27.5", "before": {"MetaData.name": "to weapons"}, "after": {"LocalizedMapEntity.name": "ws-map-name-to-weapons"}}
+- {"uid": 3210, "proto": "MapText", "parent": "1", "pos": "33.5,27.5", "before": {"MapText.text": "Other"}, "after": {"MapText.locText": "ws-map-text-other"}}
+- {"uid": 3211, "proto": "PortalGatewayBlue", "parent": "1", "pos": "33.5,28.5", "before": {"MetaData.name": "to other"}, "after": {"LocalizedMapEntity.name": "ws-map-name-to-other"}}
+- {"uid": 3447, "proto": "PortalGatewayBlue", "parent": "1", "pos": "64.5,54.5", "before": {"MetaData.name": "to back"}, "after": {"LocalizedMapEntity.name": "ws-map-name-to-back"}}
+- {"uid": 3479, "proto": "ClothingHeadBandGrey", "parent": "1", "pos": "57.66091,52.54868", "before": {"MetaData.name": "Cool head"}, "after": {"LocalizedMapEntity.name": "ws-map-name-cool-head"}}
+- {"uid": 3480, "proto": "FoodCakeOrangeSlice", "parent": "1", "pos": "57.348656,52.569138", "before": {"MetaData.name": "Cool beak"}, "after": {"LocalizedMapEntity.name": "ws-map-name-cool-beak"}}
+- {"uid": 3481, "proto": "ClothingEyesGlassesSunglasses", "parent": "1", "pos": "57.55236,52.53673", "before": {"MetaData.name": "Cool sunglasses"}, "after": {"LocalizedMapEntity.name": "ws-map-name-cool-sunglasses"}}

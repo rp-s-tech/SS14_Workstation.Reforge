@@ -1,0 +1,124 @@
+- {"uid": 295, "proto": "APCBasic", "parent": "2", "pos": "34.5,-19.5", "before": {"MetaData.name": "Virology APC"}, "after": {"LocalizedMapEntity.name": "ws-maps-name-virology-apc"}}
+- {"uid": 474, "proto": "APCBasic", "parent": "2", "pos": "27.5,-26.5", "before": {"MetaData.name": "Morgue APC"}, "after": {"LocalizedMapEntity.name": "ws-maps-name-morgue-apc"}}
+- {"uid": 1126, "proto": "APCHighCapacity", "parent": "2", "pos": "31.5,-69.5", "before": {"MetaData.name": "Atmos Office APC"}, "after": {"LocalizedMapEntity.name": "ws-maps-name-atmos-office-apc"}}
+- {"uid": 1889, "proto": "FaxMachineBase", "parent": "2", "pos": "-0.5,-66.5", "before": {"FaxMachine.name": "Library"}, "after": {"FaxMachine.faxNameId": "ws-maps-fax-library"}}
+- {"uid": 2290, "proto": "FaxMachineBase", "parent": "2", "pos": "13.5,-15.5", "before": {"FaxMachine.name": "CMO's Office"}, "after": {"FaxMachine.faxNameId": "ws-maps-fax-cmo-s-office"}}
+- {"uid": 2711, "proto": "SubstationBasic", "parent": "2", "pos": "-62.5,-65.5", "before": {"MetaData.name": "Southwest Solars substation"}, "after": {"LocalizedMapEntity.name": "ws-maps-name-southwest-solars-substation"}}
+- {"uid": 2986, "proto": "DefaultStationBeaconTelecoms", "parent": "2", "pos": "34.5,-94.5", "before": {"NavMapBeacon.defaultText": "Cargo Telecoms"}, "after": {"NavMapBeacon.defaultText": "ws-maps-beacon-cargo-telecoms"}}
+- {"uid": 2987, "proto": "DefaultStationBeaconTelecoms", "parent": "2", "pos": "6.5,-24.5", "before": {"NavMapBeacon.defaultText": "Medical Telecoms"}, "after": {"NavMapBeacon.defaultText": "ws-maps-beacon-medical-telecoms"}}
+- {"uid": 3106, "proto": "APCBasic", "parent": "2", "pos": "-15.5,-16.5", "before": {"MetaData.name": "R&R Server APC"}, "after": {"LocalizedMapEntity.name": "ws-maps-name-r-r-server-apc"}}
+- {"uid": 3128, "proto": "SubstationBasic", "parent": "2", "pos": "46.5,-40.5", "before": {"MetaData.name": "Bar & Kitchen substation"}, "after": {"LocalizedMapEntity.name": "ws-maps-name-bar-kitchen-substation"}}
+- {"uid": 3209, "proto": "WallSolidChitin", "parent": "2", "pos": "24.5,-15.5", "before": {"MetaData.name": "Visitor Docks APC"}, "after": {"LocalizedMapEntity.name": "ws-maps-name-visitor-docks-apc"}}
+- {"uid": 3338, "proto": "APCBasic", "parent": "2", "pos": "72.5,-62.5", "before": {"MetaData.name": "Disposals APC"}, "after": {"LocalizedMapEntity.name": "ws-maps-name-disposals-apc"}}
+- {"uid": 3646, "proto": "FaxMachineBase", "parent": "2", "pos": "-11.5,-58.5", "before": {"FaxMachine.name": "Engineering"}, "after": {"FaxMachine.faxNameId": "ws-maps-fax-engineering"}}
+- {"uid": 3733, "proto": "APCBasic", "parent": "2", "pos": "58.5,-66.5", "before": {"MetaData.name": "D.I.Y. Bar APC"}, "after": {"LocalizedMapEntity.name": "ws-maps-name-d-i-y-bar-apc"}}
+- {"uid": 4279, "proto": "SurveillanceWirelessCameraMovableEntertainment", "parent": "2", "pos": "-32.5,-25.5", "after": {"SurveillanceCamera.id": "Reporter Camera 1"}}
+- {"uid": 4317, "proto": "SubstationBasic", "parent": "2", "pos": "-26.5,-65.5", "before": {"MetaData.name": "Engineering substation"}, "after": {"LocalizedMapEntity.name": "ws-maps-name-engineering-substation"}}
+- {"uid": 4389, "proto": "SurveillanceWirelessCameraMovableEntertainment", "parent": "2", "pos": "-31.5,-25.5", "after": {"SurveillanceCamera.id": "Reporter Camera 2"}}
+- {"uid": 4618, "proto": "APCBasic", "parent": "2", "pos": "54.5,-31.5", "before": {"MetaData.name": "Security Main APC"}, "after": {"LocalizedMapEntity.name": "ws-maps-name-security-main-apc"}}
+- {"uid": 4912, "proto": "APCBasic", "parent": "2", "pos": "53.5,-37.5", "before": {"MetaData.name": "Warden's Office APC"}, "after": {"LocalizedMapEntity.name": "ws-maps-name-warden-s-office-apc"}}
+- {"uid": 5014, "proto": "SubstationBasic", "parent": "2", "pos": "-25.5,-20.5", "before": {"MetaData.name": "Science substation"}, "after": {"LocalizedMapEntity.name": "ws-maps-name-science-substation-2"}}
+- {"uid": 5279, "proto": "FaxMachineBase", "parent": "2", "pos": "7.5,-19.5", "before": {"FaxMachine.name": "Medical"}, "after": {"FaxMachine.faxNameId": "ws-maps-fax-medical"}}
+- {"uid": 5423, "proto": "SubstationBasic", "parent": "2", "pos": "7.5,-24.5", "before": {"MetaData.name": "Medical substation"}, "after": {"LocalizedMapEntity.name": "ws-maps-name-medical-substation"}}
+- {"uid": 5553, "proto": "SubstationBasic", "parent": "2", "pos": "-33.5,-44.5", "before": {"MetaData.name": "Gravity Generator substation"}, "after": {"LocalizedMapEntity.name": "ws-maps-name-gravity-generator-substation"}}
+- {"uid": 5672, "proto": "APCBasic", "parent": "2", "pos": "-20.5,-42.5", "before": {"MetaData.name": "Chapel APC"}, "after": {"LocalizedMapEntity.name": "ws-maps-name-chapel-apc"}}
+- {"uid": 5833, "proto": "DisposalUnit", "parent": "2", "pos": "27.5,-65.5", "before": {"MetaData.name": "To Engineering"}, "after": {"LocalizedMapEntity.name": "ws-maps-name-to-engineering"}}
+- {"uid": 5867, "proto": "FaxMachineBase", "parent": "2", "pos": "-29.5,-59.5", "before": {"FaxMachine.name": "CE's Office"}, "after": {"FaxMachine.faxNameId": "ws-maps-fax-ce-s-office"}}
+- {"uid": 5884, "proto": "APCBasic", "parent": "2", "pos": "-23.5,-22.5", "before": {"MetaData.name": "RD's Office APC"}, "after": {"LocalizedMapEntity.name": "ws-maps-name-rd-s-office-apc"}}
+- {"uid": 6093, "proto": "FaxMachineBase", "parent": "2", "pos": "67.5,-50.5", "before": {"FaxMachine.name": "HoS"}, "after": {"FaxMachine.faxNameId": "ws-maps-fax-hos"}}
+- {"uid": 6590, "proto": "SubstationBasic", "parent": "2", "pos": "20.5,-60.5", "before": {"MetaData.name": "HoP & Chemistry substation"}, "after": {"LocalizedMapEntity.name": "ws-maps-name-hop-chemistry-substation"}}
+- {"uid": 6597, "proto": "SubstationBasic", "parent": "2", "pos": "4.5,-63.5", "before": {"MetaData.name": "Hydroponics & Library substation"}, "after": {"LocalizedMapEntity.name": "ws-maps-name-hydroponics-library-substation"}}
+- {"uid": 6617, "proto": "SubstationBasic", "parent": "2", "pos": "50.5,-28.5", "before": {"MetaData.name": "Security substation"}, "after": {"LocalizedMapEntity.name": "ws-maps-name-security-substation-2"}}
+- {"uid": 6757, "proto": "GunSafe", "parent": "2", "pos": "10.500173,-92.50021", "before": {"MetaData.name": "safe"}, "after": {"LocalizedMapEntity.name": "ws-maps-name-safe"}}
+- {"uid": 6929, "proto": "SubstationBasic", "parent": "2", "pos": "33.5,-95.5", "before": {"MetaData.name": "Cargo substation"}, "after": {"LocalizedMapEntity.name": "ws-maps-name-cargo-substation-2"}}
+- {"uid": 6966, "proto": "FaxMachineBase", "parent": "2", "pos": "8.5,-89.5", "before": {"FaxMachine.name": "QM's Office"}, "after": {"FaxMachine.faxNameId": "ws-maps-fax-qm-s-office"}}
+- {"uid": 7176, "proto": "FaxMachineBase", "parent": "2", "pos": "53.5,-54.5", "before": {"FaxMachine.name": "Lawyer"}, "after": {"FaxMachine.faxNameId": "ws-maps-fax-lawyer"}}
+- {"uid": 7227, "proto": "APCBasic", "parent": "2", "pos": "3.5,-72.5", "before": {"MetaData.name": "Psychology APC"}, "after": {"LocalizedMapEntity.name": "ws-maps-name-psychology-apc"}}
+- {"uid": 7248, "proto": "APCBasic", "parent": "2", "pos": "-50.5,-42.5", "before": {"MetaData.name": "Bridge APC"}, "after": {"LocalizedMapEntity.name": "ws-maps-name-bridge-apc"}}
+- {"uid": 7294, "proto": "DefaultStationBeaconTelecoms", "parent": "2", "pos": "-25.5,-21.5", "before": {"NavMapBeacon.defaultText": "Science Telecoms"}, "after": {"NavMapBeacon.defaultText": "ws-maps-beacon-science-telecoms"}}
+- {"uid": 8174, "proto": "SubstationBasic", "parent": "2", "pos": "82.5,-66.5", "before": {"MetaData.name": "Southeast Solars substation"}, "after": {"LocalizedMapEntity.name": "ws-maps-name-southeast-solars-substation"}}
+- {"uid": 8197, "proto": "APCBasic", "parent": "2", "pos": "-37.5,-66.5", "before": {"MetaData.name": "Dorms APC"}, "after": {"LocalizedMapEntity.name": "ws-maps-name-dorms-apc"}}
+- {"uid": 8228, "proto": "SubstationBasic", "parent": "2", "pos": "-54.5,-23.5", "before": {"MetaData.name": "Northwest Solars substation"}, "after": {"LocalizedMapEntity.name": "ws-maps-name-northwest-solars-substation"}}
+- {"uid": 8326, "proto": "CableHV", "parent": "2", "pos": "-54.5,-23.5", "before": {"MetaData.name": "Northwest Solars substation"}, "after": {"LocalizedMapEntity.name": "ws-maps-name-northwest-solars-substation"}}
+- {"uid": 8381, "proto": "FaxMachineBase", "parent": "2", "pos": "64.5,-45.5", "before": {"FaxMachine.name": "Security"}, "after": {"FaxMachine.faxNameId": "ws-maps-fax-security"}}
+- {"uid": 9215, "proto": "RemoteSignallerAdvanced", "parent": "2", "pos": "58.468006,-39.404644", "before": {"MetaData.name": "main armory remote signaller"}, "after": {"LocalizedMapEntity.name": "ws-maps-name-main-armory-remote-signaller"}}
+- {"uid": 9264, "proto": "APCBasic", "parent": "2", "pos": "38.5,-72.5", "before": {"MetaData.name": "Atmos Hall APC"}, "after": {"LocalizedMapEntity.name": "ws-maps-name-atmos-hall-apc"}}
+- {"uid": 10231, "proto": "FaxMachineBase", "parent": "2", "pos": "-24.5,-16.5", "before": {"FaxMachine.name": "RD's Office"}, "after": {"FaxMachine.faxNameId": "ws-maps-fax-rd-s-office"}}
+- {"uid": 10475, "proto": "APCBasic", "parent": "2", "pos": "-5.5,-60.5", "before": {"MetaData.name": "Library APC"}, "after": {"LocalizedMapEntity.name": "ws-maps-name-library-apc"}}
+- {"uid": 10482, "proto": "APCBasic", "parent": "2", "pos": "-18.5,-62.5", "before": {"MetaData.name": "Engineering APC"}, "after": {"LocalizedMapEntity.name": "ws-maps-name-engineering-apc"}}
+- {"uid": 10484, "proto": "APCBasic", "parent": "2", "pos": "-57.5,-64.5", "before": {"MetaData.name": "Clown & Mime Room APC"}, "after": {"LocalizedMapEntity.name": "ws-maps-name-clown-mime-room-apc"}}
+- {"uid": 10486, "proto": "APCBasic", "parent": "2", "pos": "-43.5,-56.5", "before": {"MetaData.name": "Captain's Office APC"}, "after": {"LocalizedMapEntity.name": "ws-maps-name-captain-s-office-apc"}}
+- {"uid": 10488, "proto": "APCBasic", "parent": "2", "pos": "-34.5,-22.5", "before": {"MetaData.name": "Newsroom APC"}, "after": {"LocalizedMapEntity.name": "ws-maps-name-newsroom-apc"}}
+- {"uid": 10490, "proto": "APCBasic", "parent": "2", "pos": "-7.5,-44.5", "before": {"MetaData.name": "AME Room APC"}, "after": {"LocalizedMapEntity.name": "ws-maps-name-ame-room-apc"}}
+- {"uid": 10492, "proto": "APCBasic", "parent": "2", "pos": "-6.5,-48.5", "before": {"MetaData.name": "Janitor APC"}, "after": {"LocalizedMapEntity.name": "ws-maps-name-janitor-apc"}}
+- {"uid": 10493, "proto": "APCBasic", "parent": "2", "pos": "16.5,-61.5", "before": {"MetaData.name": "HoP's Office APC"}, "after": {"LocalizedMapEntity.name": "ws-maps-name-hop-s-office-apc"}}
+- {"uid": 10495, "proto": "APCBasic", "parent": "2", "pos": "13.5,-91.5", "before": {"MetaData.name": "Cargo Break Room APC"}, "after": {"LocalizedMapEntity.name": "ws-maps-name-cargo-break-room-apc"}}
+- {"uid": 10496, "proto": "APCBasic", "parent": "2", "pos": "32.5,-95.5", "before": {"MetaData.name": "Cargo Bay APC"}, "after": {"LocalizedMapEntity.name": "ws-maps-name-cargo-bay-apc"}}
+- {"uid": 10497, "proto": "APCBasic", "parent": "2", "pos": "48.5,-97.5", "before": {"MetaData.name": "Salvage APC"}, "after": {"LocalizedMapEntity.name": "ws-maps-name-salvage-apc"}}
+- {"uid": 10501, "proto": "APCBasic", "parent": "2", "pos": "35.5,-40.5", "before": {"MetaData.name": "Bar APC"}, "after": {"LocalizedMapEntity.name": "ws-maps-name-bar-apc"}}
+- {"uid": 10502, "proto": "APCBasic", "parent": "2", "pos": "43.5,-39.5", "before": {"MetaData.name": "Kitchen APC"}, "after": {"LocalizedMapEntity.name": "ws-maps-name-kitchen-apc"}}
+- {"uid": 10504, "proto": "APCBasic", "parent": "2", "pos": "13.5,-26.5", "before": {"MetaData.name": "Medical Ward APC"}, "after": {"LocalizedMapEntity.name": "ws-maps-name-medical-ward-apc"}}
+- {"uid": 10505, "proto": "APCBasic", "parent": "2", "pos": "13.5,-18.5", "before": {"MetaData.name": "Medical Backroom APC"}, "after": {"LocalizedMapEntity.name": "ws-maps-name-medical-backroom-apc"}}
+- {"uid": 10506, "proto": "APCBasic", "parent": "2", "pos": "-7.5,-4.5", "before": {"MetaData.name": "Arrivals APC"}, "after": {"LocalizedMapEntity.name": "ws-maps-name-arrivals-apc"}}
+- {"uid": 10507, "proto": "APCBasic", "parent": "2", "pos": "-19.5,-23.5", "before": {"MetaData.name": "Science Xenoarcheology APC"}, "after": {"LocalizedMapEntity.name": "ws-maps-name-science-xenoarcheology-apc"}}
+- {"uid": 10509, "proto": "APCBasic", "parent": "2", "pos": "12.5,-41.5", "before": {"MetaData.name": "Vault APC"}, "after": {"LocalizedMapEntity.name": "ws-maps-name-vault-apc"}}
+- {"uid": 10512, "proto": "APCBasic", "parent": "2", "pos": "72.5,-20.5", "before": {"MetaData.name": "Maints Shop APC"}, "after": {"LocalizedMapEntity.name": "ws-maps-name-maints-shop-apc"}}
+- {"uid": 10518, "proto": "APCBasic", "parent": "2", "pos": "-50.5,-21.5", "before": {"MetaData.name": "Northwest Solars APC"}, "after": {"LocalizedMapEntity.name": "ws-maps-name-northwest-solars-apc"}}
+- {"uid": 10584, "proto": "APCBasic", "parent": "2", "pos": "7.5,-18.5", "before": {"MetaData.name": "EVA Room APC"}, "after": {"LocalizedMapEntity.name": "ws-maps-name-eva-room-apc"}}
+- {"uid": 10614, "proto": "APCBasic", "parent": "2", "pos": "-6.5,-76.5", "before": {"MetaData.name": "Southern Evac Pods APC"}, "after": {"LocalizedMapEntity.name": "ws-maps-name-southern-evac-pods-apc"}}
+- {"uid": 10778, "proto": "SurveillanceCameraGeneral", "parent": "2", "pos": "36.5,-24.5", "before": {"SurveillanceCamera.id": "Medical/Genpop Hallway"}, "after": {"SurveillanceCamera.id": "Medical to Genpop"}}
+- {"uid": 10835, "proto": "SubstationBasic", "parent": "2", "pos": "95.5,-45.5", "before": {"MetaData.name": "AI Core substation"}, "after": {"LocalizedMapEntity.name": "ws-maps-name-ai-core-substation-2"}}
+- {"uid": 10838, "proto": "APCBasic", "parent": "2", "pos": "95.5,-46.5", "before": {"MetaData.name": "AI Core APC"}, "after": {"LocalizedMapEntity.name": "ws-maps-name-ai-core-apc"}}
+- {"uid": 10918, "proto": "APCBasic", "parent": "2", "pos": "-37.5,-44.5", "before": {"MetaData.name": "Gravity Generator APC"}, "after": {"LocalizedMapEntity.name": "ws-maps-name-gravity-generator-apc"}}
+- {"uid": 11011, "proto": "APCBasic", "parent": "2", "pos": "-26.5,-67.5", "before": {"MetaData.name": "PA APC"}, "after": {"LocalizedMapEntity.name": "ws-maps-name-pa-apc"}}
+- {"uid": 11213, "proto": "APCBasic", "parent": "2", "pos": "-35.5,-54.5", "before": {"MetaData.name": "South Bridge Entrance APC"}, "after": {"LocalizedMapEntity.name": "ws-maps-name-south-bridge-entrance-apc"}}
+- {"uid": 11214, "proto": "APCBasic", "parent": "2", "pos": "-31.5,-32.5", "before": {"MetaData.name": "North Bridge Entrance APC"}, "after": {"LocalizedMapEntity.name": "ws-maps-name-north-bridge-entrance-apc"}}
+- {"uid": 11362, "proto": "APCBasic", "parent": "2", "pos": "-12.5,-10.5", "before": {"MetaData.name": "North Science Hallway APC"}, "after": {"LocalizedMapEntity.name": "ws-maps-name-north-science-hallway-apc"}}
+- {"uid": 11637, "proto": "APCBasic", "parent": "2", "pos": "65.5,-30.5", "before": {"MetaData.name": "Genpop Lockers APC"}, "after": {"LocalizedMapEntity.name": "ws-maps-name-genpop-lockers-apc"}}
+- {"uid": 11638, "proto": "APCBasic", "parent": "2", "pos": "67.5,-48.5", "before": {"MetaData.name": "Security Offices APC"}, "after": {"LocalizedMapEntity.name": "ws-maps-name-security-offices-apc"}}
+- {"uid": 11956, "proto": "APCBasic", "parent": "2", "pos": "9.5,-46.5", "before": {"MetaData.name": "Security Outpost APC"}, "after": {"LocalizedMapEntity.name": "ws-maps-name-security-outpost-apc"}}
+- {"uid": 12036, "proto": "APCBasic", "parent": "2", "pos": "30.5,-56.5", "before": {"MetaData.name": "Central Roundabout APC"}, "after": {"LocalizedMapEntity.name": "ws-maps-name-central-roundabout-apc"}}
+- {"uid": 12164, "proto": "APCBasic", "parent": "2", "pos": "10.5,-91.5", "before": {"MetaData.name": "QM's Office APC"}, "after": {"LocalizedMapEntity.name": "ws-maps-name-qm-s-office-apc"}}
+- {"uid": 12485, "proto": "APCBasic", "parent": "2", "pos": "0.5,-51.5", "before": {"MetaData.name": "Botany APC"}, "after": {"LocalizedMapEntity.name": "ws-maps-name-botany-apc"}}
+- {"uid": 12869, "proto": "APCBasic", "parent": "2", "pos": "28.5,-59.5", "before": {"MetaData.name": "Tech Vault APC"}, "after": {"LocalizedMapEntity.name": "ws-maps-name-tech-vault-apc"}}
+- {"uid": 13030, "proto": "APCBasic", "parent": "2", "pos": "1.5,-18.5", "before": {"MetaData.name": "Science / Medical Hallway APC"}, "after": {"LocalizedMapEntity.name": "ws-maps-name-science-medical-hallway-apc"}}
+- {"uid": 13649, "proto": "APCBasic", "parent": "2", "pos": "57.5,-48.5", "before": {"MetaData.name": "Armory APC"}, "after": {"LocalizedMapEntity.name": "ws-maps-name-armory-apc"}}
+- {"uid": 13820, "proto": "DefaultStationBeaconTelecoms", "parent": "2", "pos": "20.5,-61.5", "before": {"NavMapBeacon.defaultText": "Service Telecoms"}, "after": {"NavMapBeacon.defaultText": "ws-maps-beacon-service-telecoms"}}
+- {"uid": 13857, "proto": "APCBasic", "parent": "2", "pos": "49.5,-45.5", "before": {"MetaData.name": "Security Hallway APC"}, "after": {"LocalizedMapEntity.name": "ws-maps-name-security-hallway-apc"}}
+- {"uid": 13911, "proto": "APCBasic", "parent": "2", "pos": "62.5,-19.5", "before": {"MetaData.name": "Genpop APC"}, "after": {"LocalizedMapEntity.name": "ws-maps-name-genpop-apc"}}
+- {"uid": 14253, "proto": "DefaultStationBeaconTelecoms", "parent": "2", "pos": "-45.5,-37.5", "before": {"NavMapBeacon.defaultText": "Command Telecoms"}, "after": {"NavMapBeacon.defaultText": "ws-maps-beacon-command-telecoms"}}
+- {"uid": 14739, "proto": "APCBasic", "parent": "2", "pos": "-17.5,-52.5", "before": {"MetaData.name": "Tool Room APC"}, "after": {"LocalizedMapEntity.name": "ws-maps-name-tool-room-apc"}}
+- {"uid": 15019, "proto": "SubstationBasic", "parent": "2", "pos": "-6.5,-6.5", "before": {"MetaData.name": "Arrivals substation"}, "after": {"LocalizedMapEntity.name": "ws-maps-name-arrivals-substation"}}
+- {"uid": 15031, "proto": "APCBasic", "parent": "2", "pos": "5.5,-25.5", "before": {"MetaData.name": "Medical Power Room APC"}, "after": {"LocalizedMapEntity.name": "ws-maps-name-medical-power-room-apc"}}
+- {"uid": 15107, "proto": "APCBasic", "parent": "2", "pos": "20.5,-62.5", "before": {"MetaData.name": "HoP & Chemistry Substation APC"}, "after": {"LocalizedMapEntity.name": "ws-maps-name-hop-chemistry-substation-apc"}}
+- {"uid": 15245, "proto": "DefaultStationBeaconTelecoms", "parent": "2", "pos": "-33.5,-45.5", "before": {"NavMapBeacon.defaultText": "Common Telecoms"}, "after": {"NavMapBeacon.defaultText": "ws-maps-beacon-common-telecoms"}}
+- {"uid": 15441, "proto": "SubstationBasic", "parent": "2", "pos": "28.5,-69.5", "before": {"MetaData.name": "Atmos substation"}, "after": {"LocalizedMapEntity.name": "ws-maps-name-atmos-substation"}}
+- {"uid": 15449, "proto": "DefaultStationBeaconArmory", "parent": "2", "pos": "68.5,-34.5", "before": {"NavMapBeacon.defaultText": "Mini-Armory"}, "after": {"NavMapBeacon.defaultText": "ws-maps-beacon-mini-armory"}}
+- {"uid": 16111, "proto": "DefaultStationBeaconEscapePod", "parent": "2", "pos": "-46.5,-77.5", "before": {"NavMapBeacon.defaultText": "SW Escape Pod"}, "after": {"NavMapBeacon.defaultText": "ws-maps-beacon-sw-escape-pod"}}
+- {"uid": 16193, "proto": "APCBasic", "parent": "2", "pos": "-13.5,-22.5", "before": {"MetaData.name": "Science R&D APC"}, "after": {"LocalizedMapEntity.name": "ws-maps-name-science-r-d-apc"}}
+- {"uid": 16224, "proto": "DefaultStationBeaconPermaBrig", "parent": "2", "pos": "46.5,-17.5", "before": {"NavMapBeacon.defaultText": "Genpop"}, "after": {"NavMapBeacon.defaultText": "ws-maps-beacon-genpop"}}
+- {"uid": 16236, "proto": "DefaultStationBeaconTheater", "parent": "2", "pos": "-60.5,-62.5", "before": {"NavMapBeacon.defaultText": "Clown & Mime Room"}, "after": {"NavMapBeacon.defaultText": "ws-maps-beacon-clown-mime-room"}}
+- {"uid": 16242, "proto": "APCBasic", "parent": "2", "pos": "-8.5,-19.5", "before": {"MetaData.name": "Science Anomaly & Robotics APC"}, "after": {"LocalizedMapEntity.name": "ws-maps-name-science-anomaly-robotics-apc"}}
+- {"uid": 16255, "proto": "DefaultStationBeaconTheater", "parent": "2", "pos": "-32.5,-23.5", "before": {"NavMapBeacon.defaultText": "Reporter"}, "after": {"NavMapBeacon.defaultText": "ws-maps-beacon-reporter"}}
+- {"uid": 16256, "proto": "DefaultStationBeaconEscapePod", "parent": "2", "pos": "-46.5,-13.5", "before": {"NavMapBeacon.defaultText": "NW Escape Pod"}, "after": {"NavMapBeacon.defaultText": "ws-maps-beacon-nw-escape-pod"}}
+- {"uid": 16282, "proto": "FaxMachineBase", "parent": "2", "pos": "35.5,-73.5", "before": {"FaxMachine.name": "Atmospherics"}, "after": {"FaxMachine.faxNameId": "ws-maps-fax-atmospherics"}}
+- {"uid": 16550, "proto": "DisposalUnit", "parent": "2", "pos": "-21.5,-60.5", "before": {"MetaData.name": "To Atmos"}, "after": {"LocalizedMapEntity.name": "ws-maps-name-to-atmos"}}
+- {"uid": 16678, "proto": "DefaultStationBeaconEscapePod", "parent": "2", "pos": "-5.5,-78.5", "before": {"NavMapBeacon.defaultText": "Southern Escape Pods"}, "after": {"NavMapBeacon.defaultText": "ws-maps-beacon-southern-escape-pods"}}
+- {"uid": 17057, "proto": "APCBasic", "parent": "2", "pos": "50.5,-57.5", "before": {"MetaData.name": "Lawyer's Office APC"}, "after": {"LocalizedMapEntity.name": "ws-maps-name-lawyer-s-office-apc"}}
+- {"uid": 17484, "proto": "APCBasic", "parent": "2", "pos": "20.5,-69.5", "before": {"MetaData.name": "Chemistry APC"}, "after": {"LocalizedMapEntity.name": "ws-maps-name-chemistry-apc"}}
+- {"uid": 17540, "proto": "SubstationBasic", "parent": "2", "pos": "-45.5,-35.5", "before": {"MetaData.name": "Bridge substation"}, "after": {"LocalizedMapEntity.name": "ws-maps-name-bridge-substation-2"}}
+- {"uid": 17627, "proto": "SubstationBasic", "parent": "2", "pos": "-10.5,-43.5", "before": {"MetaData.name": "AME substation"}, "after": {"LocalizedMapEntity.name": "ws-maps-name-ame-substation"}}
+- {"uid": 17691, "proto": "FaxMachineBase", "parent": "2", "pos": "15.5,-61.5", "before": {"FaxMachine.name": "HoP's Office"}, "after": {"FaxMachine.faxNameId": "ws-maps-fax-hop-s-office"}}
+- {"uid": 17692, "proto": "FaxMachineBase", "parent": "2", "pos": "-47.5,-46.5", "before": {"FaxMachine.name": "Bridge"}, "after": {"FaxMachine.faxNameId": "ws-maps-fax-bridge"}}
+- {"uid": 17745, "proto": "APCBasic", "parent": "2", "pos": "14.5,-47.5", "before": {"MetaData.name": "Dressing Room APC"}, "after": {"LocalizedMapEntity.name": "ws-maps-name-dressing-room-apc"}}
+- {"uid": 17834, "proto": "FaxMachineBase", "parent": "2", "pos": "23.5,-89.5", "before": {"FaxMachine.name": "Cargo"}, "after": {"FaxMachine.faxNameId": "ws-maps-fax-cargo"}}
+- {"uid": 17989, "proto": "APCBasic", "parent": "2", "pos": "78.5,-45.5", "before": {"MetaData.name": "AI Upload APC"}, "after": {"LocalizedMapEntity.name": "ws-maps-name-ai-upload-apc"}}
+- {"uid": 18045, "proto": "SubstationBasic", "parent": "2", "pos": "68.5,-19.5", "before": {"MetaData.name": "Genpop substation"}, "after": {"LocalizedMapEntity.name": "ws-maps-name-genpop-substation"}}
+- {"uid": 18114, "proto": "DefaultStationBeaconTelecoms", "parent": "2", "pos": "52.5,-28.5", "before": {"NavMapBeacon.defaultText": "Security Telecoms"}, "after": {"NavMapBeacon.defaultText": "ws-maps-beacon-security-telecoms"}}
+- {"uid": 18694, "proto": "APCBasic", "parent": "2", "pos": "84.5,-68.5", "before": {"MetaData.name": "Eastern Solars APC"}, "after": {"LocalizedMapEntity.name": "ws-maps-name-eastern-solars-apc"}}
+- {"uid": 18769, "proto": "SurveillanceCameraCommand", "parent": "2", "pos": "75.5,-45.5", "before": {"MetaData.name": "AI Upload Entrance"}, "after": {"LocalizedMapEntity.name": "ws-map-name-ai-upload-entrance"}}
+- {"uid": 19268, "proto": "APCBasic", "parent": "2", "pos": "-30.5,-59.5", "before": {"MetaData.name": "CE's Office APC"}, "after": {"LocalizedMapEntity.name": "ws-maps-name-ce-s-office-apc"}}
+- {"uid": 19394, "proto": "APCBasic", "parent": "2", "pos": "-33.5,-17.5", "before": {"MetaData.name": "Evac APC"}, "after": {"LocalizedMapEntity.name": "ws-maps-name-evac-apc"}}
+- {"uid": 19615, "proto": "HolopadSecurityLockerRoom", "parent": "2", "pos": "67.5,-28.5", "before": {"Label.currentLabel": "Security - Genpop Lockers"}, "after": {"Label.localizedLabel": "ws-maps-label-security-genpop-lockers"}}
+- {"uid": 19925, "proto": "APCBasic", "parent": "2", "pos": "24.5,-15.5", "before": {"MetaData.name": "Visitor Docks APC"}, "after": {"LocalizedMapEntity.name": "ws-maps-name-visitor-docks-apc"}}
+- {"uid": 20134, "proto": "FaxMachineBase", "parent": "2", "pos": "4.5,-72.5", "before": {"FaxMachine.name": "Psychologist's"}, "after": {"FaxMachine.faxNameId": "ws-maps-fax-psychologist-s"}}

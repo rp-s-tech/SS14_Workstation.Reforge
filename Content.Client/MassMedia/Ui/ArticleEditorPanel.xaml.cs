@@ -57,22 +57,17 @@ public sealed partial class ArticleEditorPanel : Control
 
     private void OnTextChanged(long length, Control control, long maxLength)
     {
-        if (length > maxLength)
-        {
-            control.ModulateSelfOverride = Color.Red;
-            control.ToolTip = Loc.GetString("news-writer-text-length-exceeded");
+        var tooLong = length > maxLength;
+        control.ModulateSelfOverride = tooLong ? Color.Red : null;
+        control.ToolTip = tooLong
+            ? Loc.GetString("news-writer-text-length-exceeded", ("limit", maxLength))
+            : string.Empty;
 
-            ButtonPublish.Disabled = true;
-            ButtonPreview.Disabled = true;
-        }
-        else
-        {
-            control.ModulateSelfOverride = null;
-            control.ToolTip = string.Empty;
-
-            ButtonPublish.Disabled = false;
-            ButtonPreview.Disabled = false;
-        }
+        // Editing one field must not re-enable publication when the other is still too long.
+        var invalid = TitleField.Text.Length > SharedNewsSystem.MaxTitleLength ||
+                      Rope.CalcTotalLength(ContentField.TextRope) > SharedNewsSystem.MaxContentLength;
+        ButtonPublish.Disabled = invalid;
+        ButtonPreview.Disabled = invalid;
 
         // save draft regardless; they can edit down the length later
         ArticleDraftUpdated?.Invoke(TitleField.Text, Rope.Collapse(ContentField.TextRope));

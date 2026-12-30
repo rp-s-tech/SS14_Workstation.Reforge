@@ -21,8 +21,7 @@ public sealed partial class HandheldGpsSystem : EntitySystem
     /// </summary>
     private void OnExamine(Entity<HandheldGPSComponent> ent, ref ExaminedEvent args)
     {
-        var posText = "Error";
-
+        string posText;
         var pos = _transform.GetMapCoordinates(ent);
 
         if (pos.MapId != MapId.Nullspace)
@@ -30,6 +29,10 @@ public sealed partial class HandheldGpsSystem : EntitySystem
             var x = (int) pos.Position.X;
             var y = (int) pos.Position.Y;
             posText = $"({x}, {y})";
+        }
+        else
+        {
+            posText = Loc.GetString("ws-gps-handheld-gps-error");
         }
 
         args.PushMarkup(Loc.GetString("handheld-gps-coordinates-title", ("coordinates", posText)));

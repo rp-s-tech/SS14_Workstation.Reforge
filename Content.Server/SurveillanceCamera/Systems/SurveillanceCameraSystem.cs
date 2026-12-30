@@ -1,3 +1,4 @@
+using System.Text.RegularExpressions;
 using Content.Server.Administration.Logs;
 using Content.Shared.Database;
 using Content.Shared.DeviceNetwork.Components;
@@ -35,6 +36,21 @@ public sealed partial class SurveillanceCameraSystem : SharedSurveillanceCameraS
         SubscribeLocalEvent<SurveillanceCameraComponent, SurveillanceCameraSetupSetNetwork>(OnSetNetwork);
 
         InitializeCollide();
+    }
+
+    [SubscribeLocalEvent(after: [typeof(DeviceNetworkSystem)])]
+    private void OnCameraInit(Entity<SurveillanceCameraComponent> ent, ref MapInitEvent args)
+    {
+        // Some maps supply an ID without NameSet. Keep that setup flag and the network address unchanged.
+        if (!ent.Comp.UseEntityNameAsCameraId && Loc.DefaultCulture?.TwoLetterISOLanguageName == "ru" &&
+            Regex.IsMatch(ent.Comp.CameraId, "[a-zA-Z]"))
+        {
+            var key = Regex.Replace(ent.Comp.CameraId.ToLowerInvariant().Replace("'", ""), "[^a-z0-9]+", "-").Trim('-');
+            if (Loc.TryGetString($"ws-camera-{key}", out var localized))
+                ent.Comp.CameraId = localized;
+        }
+
+        _cameraMapSystem.UpdateCameraMarker(ent);
     }
 
     [SubscribeLocalEvent]

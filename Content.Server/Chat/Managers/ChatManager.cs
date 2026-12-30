@@ -206,9 +206,12 @@ private ISawmill? _sawmill = default!;
         // We shouldn't be repeating this but I don't want to touch any more chat code than necessary
         var playerName = mind.UserId is { } userId && _player.TryGetSessionById(userId, out var session)
             ? session.Name
-            : "Unknown";
+            : Loc.GetString("ws-server-alert-unknown-player");
 
-        SendAdminAlert($"{playerName}{(antag ? " (ANTAG)" : "")} {message}");
+        if (antag)
+            playerName = Loc.GetString("ws-server-alert-antag", ("player", playerName));
+
+        SendAdminAlert($"{playerName} {message}");
     }
 
     public void SendHookOOC(string sender, string message)

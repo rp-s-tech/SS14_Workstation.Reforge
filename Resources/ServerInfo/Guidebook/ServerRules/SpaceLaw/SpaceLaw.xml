@@ -1,78 +1,78 @@
 ﻿<Document>
-  # Space Law
-  On Space Station 14, stations operate under abbreviated space law. All crew, passengers, and visitors aboard the station are expected to follow these laws.
+  # Космический закон
+  В Space Station 14 действует сокращённая редакция Космического закона. Закон распространяется на всех членов экипажа, пассажиров и посетителей станции.
 
-  Foreign invaders, such as nuclear operatives, ninjas, changelings, and pirates, are not protected under space law. Traitors are not foreign invaders, so they are usually protected by space law.
+  Захватчики извне, в том числе ядерные оперативники, ниндзя, генокрады и пираты, не защищены Космическим законом. Предатели обычно находятся под защитой закона, поскольку к захватчикам извне они не относятся.
 
-  Space Law is not the server rules, but some rules reference Space Law and require it to be followed by certain people or to some degree.
+  Космический закон и правила сервера действуют раздельно. Некоторые правила ссылаются на Космический закон и требуют его соблюдения от определённых лиц или в определённых пределах.
 
-  ## Treatment of Prisoners
-  Prisoners still have certain rights that must be upheld by law enforcement:
-  - Prisoners must be granted adequate medical care.
-  - Prisoners must be allowed access to basic communications equipment (headsets or radios) so long as they are not abused.
-  - Prisoners must be granted clothing, food, water, shelter, and safety. If the brig is no longer safe, confinement must be established in another location.
-  - Prisoners must be given access to legal counsel during an interrogation if requested and available.
-  - Prisoners must be given their shift-mandated PDA after confinement has finished, unless there is solid proof of PDA tampering. In case of tampering, the PDA is to be secured and replaced with a new unit.
-  - Prisoners must be granted freedom of movement, and should not be restrained with handcuffs or other devices after incarceration unless there is an undue risk to life and limb. Similarly, any prisoners held for Permanent Confinement should be kept in the communal brig rather than in a solitary cell, unless they pose a risk to life and limb.
+  ## Обращение с заключёнными
+  Сотрудники службы безопасности (СБ) обязаны соблюдать права заключённых.
+  - Заключённым обязаны оказывать необходимую медицинскую помощь.
+  - Заключённым должны быть доступны основные средства связи (гарнитуры или рации), пока они ими не злоупотребляют.
+  - Заключённым обязаны предоставить одежду, пищу, воду и кров, а также обеспечить их безопасность. Если в бриге стало небезопасно, заключённых необходимо перевести в другое место.
+  - По просьбе заключённого ему обязаны обеспечить помощь адвоката на допросе, если адвокат доступен.
+  - После освобождения заключённому обязаны вернуть выданный на смену КПК, если нет убедительных доказательств вмешательства в работу устройства. При наличии таких доказательств КПК следует изъять и выдать взамен новый.
+  - В месте заключения необходимо обеспечить свободу передвижения. После помещения под стражу следует снять наручники и другие средства фиксации, если это не создаёт серьёзной угрозы жизни или здоровью. Осуждённых до конца смены также следует держать в общей зоне брига. Одиночная камера оправдана только при угрозе жизни или здоровью.
 
-## Contraband
-  Contraband is a broad category of items that are illegal to possess or use without proper authorization. While there are no charges associated with carrying contraband, it is still prohibited. There are three general tiers of contraband, and they are governed by the following regulations:
+## Контрабанда
+  К контрабанде относятся предметы, которыми запрещено владеть или пользоваться без соответствующего разрешения. Само ношение контрабанды запрещено, хотя отдельного обвинения за него не предусмотрено. Контрабанда делится на три категории.
 
-  - Minor Contraband: Any contraband which is restricted to a department other than Command or Security is minor contraband unless otherwise specified. The Captain or Head of Security may authorize individual use of minor contraband, and other department heads may authorize its use restricted to their assigned department.
-  - Major Contraband: Any contraband which is restricted to the Command or Security department is major unless otherwise specified. The Head of Security may authorize the use of contraband that is particularly restricted to Security; the Captain may authorize the use of any major contraband.
-  - Highly Illegal Contraband: Highly illegal contraband includes Syndicate contraband and magical contraband. Without explicit authorization from Central Command, highly illegal contraband may only be used in the event of dire, immediate emergencies, and only to prevent death or gross bodily harm. Once the emergency is dealt with, the contraband should be stored in a secure location.
+  - Мелкая контрабанда. Если не указано иное, сюда относятся предметы, доступные только сотрудникам определённого отдела, кроме командования и службы безопасности. Капитан или глава службы безопасности может выдать личное разрешение на их использование. Остальные главы могут разрешать использование только в пределах своего отдела.
+  - Крупная контрабанда. Если не указано иное, сюда относятся предметы, предназначенные исключительно для командования или службы безопасности. Глава службы безопасности может разрешить использование предметов, предназначенных только для СБ. Капитан вправе разрешить использование любой крупной контрабанды.
+  - Крайне незаконная контрабанда. К этой категории относятся контрабанда Синдиката и магическая контрабанда. Без прямого разрешения Центрального командования пользоваться ими можно только в чрезвычайной ситуации, когда нужно немедленно предотвратить гибель или тяжёлые увечья. Как только опасность минует, контрабанду следует поместить на хранение в надёжное место.
 
-  Security is obligated to seize contraband through routine searches or when processing criminals in the brig, but may prioritize other duties over confiscation if they see fit. With regards to contraband usage, Security is expected to follow the same regulations as everyone else. Confiscated contraband should be transferred to the Security department for secure storage or permanently disposed of. Collaborating with Cargo to sell confiscated contraband is highly encouraged, as it generally fetches a high value.
+  Служба безопасности обязана изымать контрабанду при обычных обысках и при оформлении задержанных в бриге. При необходимости сотрудники могут отдать приоритет другим обязанностям. Сотрудники СБ пользуются контрабандой на общих основаниях. Конфискат следует передать на хранение в охраняемое помещение СБ либо утилизировать. Настоятельно рекомендуется продавать конфискат через отдел снабжения, поскольку за него обычно хорошо платят.
 
-  ## Search and Seizure
-  A personnel search is the inspection and seizure of a crewmember's possessions. If any contraband is found during a search, the officer should confiscate the restricted items. Non-restricted items may be seized by Security if they were used to facilitate a crime. After the search is conducted, all legal items are to be returned to the person. A crewmate may legally decline any search conducted without probable cause or a warrant while the alert level is green. Random searches without probable cause or a warrant are permitted at any other alert level.
+  ## Обыск и изъятие
+  Личный обыск предполагает осмотр и изъятие вещей члена экипажа. Обнаруженную контрабанду сотрудник СБ должен конфисковать. Разрешённые предметы СБ может изъять, если их использовали для совершения преступления. По окончании обыска все законно находящиеся у владельца вещи следует вернуть. При зелёном коде член экипажа вправе отказаться от обыска, если нет ни достаточных оснований, ни ордера. При любом другом коде разрешены выборочные обыски без оснований и ордера.
 
-  A departmental search is the sweep of an entire area or department for contraband. It is recommended that the officers be extremely thorough, checking all lockers, crates, and doors. These can only be done with permission or, ideally, a warrant signed by the department head or the highest-ranking member of the command staff, usually the Captain.
+  Обыск отдела охватывает всю зону или отдел и проводится для поиска контрабанды. Сотрудникам рекомендуется тщательно проверить все шкафчики, ящики и двери. Для такого обыска необходимо разрешение. Предпочтительно получить ордер за подписью главы отдела или старшего по должности представителя командования, обычно капитана.
 
-  ## Implantation
-  Any prisoner in custody can be subjected to implantation or implant extraction procedures, so long as it's within reason. The process of adding or removing an implant should not prolong the detainee's sentence; you cannot hold them longer to perform the procedure unless stated otherwise. A former inmate may be requested to undergo implantation/extraction at a later time; if the circumstances during their confinement warrant it, they must comply. The following have been listed out with special circumstances; anything not in this list can still be applied, given the proper legal context. A prisoner can still receive implantation/extraction procedures without meeting the circumstances if they give their clear consent.
+  ## Установка имплантов
+  Любому заключённому можно в разумных пределах устанавливать и извлекать импланты. Если отдельно не оговорено иное, задерживать заключённого сверх срока для такой процедуры запрещено. Пройти процедуру могут попросить и после освобождения. Бывший заключённый обязан согласиться, если это оправдано обстоятельствами его пребывания под стражей. Ниже приведены особые условия для некоторых имплантов. Другие импланты тоже допустимы при наличии законных оснований. При явном согласии заключённого установку или извлечение можно провести и без соблюдения этих особых условий.
 
-  [color=#a4885c]Tracking Implants:[/color] Trackers can be applied to any suspect that has been convicted of a violent crime (the red crimes with a V suffix).
+  [color=#a4885c]Импланты отслеживания.[/color] Имплант «Трекер» можно установить любому, кого признали виновным в насильственном преступлении. В списке такие статьи выделены красным и помечены буквой V.
 
-  [color=#a4885c]Mind Shields:[/color] Mind Shields can be administered to any suspect charged with a crime if there is reasonable and articulable suspicion to believe they committed the crime while under mind control. If there is undeniable proof of ongoing mind control on the station, such as a successful deconversion, all the following statements apply:
+  [color=#a4885c]Защита разума.[/color] Обвиняемому можно установить имплант «Защита разума», если есть конкретные и обоснованные подозрения, что во время преступления его разум контролировали. Если на станции есть неопровержимые доказательства действующего контроля разума, применяются все перечисленные ниже меры. Пример такого доказательства — успешное освобождение члена экипажа от чужого контроля.
 
-  - Crew can be required to be shielded and may be forcibly implanted if they refuse.
-  - If a suspect refuses to cooperate or the implant fails to function, they can be charged with Refusal of Mental Shielding.
-  - Unlike standard implantation, you may indefinitely extend the duration of a prisoner's sentence until you finish issuing Mind Shields, so long as active attempts are made to procure implants and complete the implantation procedure.
+  - От членов экипажа можно потребовать установки защиты разума. В случае отказа имплант можно установить принудительно.
+  - Если подозреваемый отказывается сотрудничать или имплант не срабатывает, ему можно предъявить обвинение в отказе от защиты разума.
+  - При установке защиты разума разрешено продлевать срок заключения без ограничения по времени, пока процедура не завершена. Это исключение действует лишь при условии, что сотрудники активно пытаются получить импланты и завершить их установку.
 
-  Usage of contraband implanters is a detainable offense, but it's not reasonable to detain someone solely for having an unidentified implant inside them.
+  За применение контрабандных имплантеров можно задержать. Одного лишь наличия неопознанного импланта в теле для задержания недостаточно.
 
-  ## Implant Removal
-  Any prisoner in custody can be subjected to implant extraction for a specific implant if there is reasonable suspicion that they have it implanted. Detainees may not be forced or coerced into performing implant extraction on themselves against their will.
+  ## Извлечение имплантов
+  Если есть обоснованные подозрения, что заключённому установлен конкретный имплант, этот имплант можно извлечь. Запрещено принуждать задержанных к самостоятельному извлечению имплантов против их воли.
 
-  ## Sentencing
-  From a server rules perspective, security officers are only responsible for ensuring that they place sentences over 15 minutes only where space law would allow Permanent Confinement. Informing the Warden is highly recommended, even for timed sentences. As long as those requirements are met, security officers not giving inappropriate sentence lengths is considered an in-character issue rather than a rule issue.
+  ## Назначение наказания
+  Правила сервера требуют от офицеров СБ назначать сроки свыше 15 минут только в тех случаях, когда Космический закон допускает заключение до конца смены. Настоятельно рекомендуется сообщать смотрителю о любом приговоре, даже если срок ограничен. При соблюдении этого требования споры о продолжительности наказания решаются в рамках отыгрыша.
 
-  The Captain, Head of Security, and Warden are responsible, within reason, for ensuring that security officers issue appropriate sentences that comply with Space Law. If they are aware of an inappropriate sentence, including an excessively long one, and there is no urgent threat or danger to prioritize, they must work to correct it. Unreasonable failures, as determined by game admins, of the Captain, HOS, or Warden to ensure space law is followed will be considered a rule issue, not an in-character issue.
+  Капитан, глава службы безопасности и смотритель обязаны в разумных пределах следить за тем, чтобы офицеры назначали соразмерные наказания в соответствии с Космическим законом. Узнав о неверном приговоре, в том числе о чрезмерно долгом сроке, они обязаны принять меры для его исправления, если нет более срочной угрозы. Если администрация сочтёт, что капитан, глава СБ или смотритель без уважительной причины не обеспечили соблюдение закона, это будет считаться нарушением правил сервера и выйдет за рамки отыгрыша.
 
-  Use common sense and humanity when issuing punishments. You should not always seek the most severe punishment you can; you don't always have to give the maximum time or look to demote someone. Prisoners cooperating and on good behavior should have their sentences reduced. Always take severity into account and charge only what is needed for someone to learn their lesson.
+  Руководствуйтесь здравым смыслом и гуманностью. Не спешите назначать самое суровое наказание, давать максимальный срок или добиваться понижения в должности. Заключённым, которые сотрудничают со следствием и хорошо себя ведут, следует сокращать срок. Учитывайте тяжесть проступка и предъявляйте лишь те обвинения, которые необходимы, чтобы нарушитель усвоил урок.
 
-  [color=#a4885c]Maximum Allowable Sentences:[/color] When sentencing a criminal, only the most severe crime should be considered for their maximum allowable sentence. If you charge someone with two or more different crimes, you should pick the highest crime that matches the case and use that to determine the sentence. Note that repeat offenders can still be charged with the tacked-on repeated crime charge.
+  [color=#a4885c]Предельный срок.[/color] Если нарушителю предъявили обвинения по нескольким статьям, определите максимальный срок по самой тяжкой из них. Сроки по разным статьям не складываются. За повторное преступление можно назначить дополнительное время.
 
-  - Example: A suspect has committed a 2-01 (Grand Theft) and a 3-04 (Kidnapping). The maximum allowable sentence time would be 10 minutes because 3-04 is the more severe crime.
-  - Example 2: A suspect commits a 4-00 (Breach of Custody) and a 4-04 (Attempted Murder). Those crimes are equally severe; the maximum allowable sentence is 15 minutes.
-  - Example 3: A suspect committed a 4-04 (Attempted Murder) previously during the shift, and has done so again, committing a 2-03 (Secure Trespass) in the process. The maximum allowable sentence is 18 minutes. 15 base for the 4-04, and 3 additional for being a repeat offender.
+  - Пример. Подозреваемому предъявлены обвинения по статьям 2-01 (кража в крупных размерах) и 3-04 (похищение). Максимальный срок составляет 10 минут, поскольку преступление по статье 3-04 тяжелее.
+  - Пример 2. Подозреваемый совершил преступления 4-00 (побег из-под стражи) и 4-04 (покушение на убийство). Оба преступления одинаково тяжкие. Максимальный срок составляет 15 минут.
+  - Пример 3. За эту смену подозреваемый уже совершал преступление 4-04 (покушение на убийство). Теперь он повторил его и заодно совершил преступление 2-03 (проникновение в зону ограниченного доступа). Максимальный срок составляет 18 минут. К 15 минутам за 4-04 прибавляют 3 минуты за повторное преступление.
 
-  Remember, context matters greatly, and maximum sentences should be reserved for the worst offenders.
+  Всегда учитывайте обстоятельства дела. Назначайте максимальный срок лишь самым злостным нарушителям.
 
-  [color=#a4885c]Repeat Offenders:[/color] A repeated crime occurs when someone is released after committing a crime and then commits the same crime again during the same shift. Repeated crimes can be charged with tacked-on time; first repeat: 3:00, second repeat: 6:00, third repeat: Permanent Confinement. It should be noted that each tacked-on time is directly linked to one charge, and that in the instance of multiple crimes being committed, you should use the longer time for the maximum allowable sentence. For example, if someone does their second repeat of Assault and one count of Kidnapping, their maximum allowable sentence would be 11 minutes. 5 from the Moderate crime of Assault, plus 6 from the second repeat.
+  [color=#a4885c]Рецидив.[/color] Если после освобождения нарушитель в течение той же смены вновь совершил то же преступление, оно считается повторным. За первый повтор к сроку можно прибавить 3:00, за второй — 6:00, за третий — назначить заключение до конца смены. Дополнительное время относится только к соответствующему обвинению. При нескольких преступлениях предельный срок определяют по самому длинному из получившихся сроков. Например, если нарушитель совершил третье нападение за смену (второй повтор) и один раз совершил похищение, ему грозит до 11 минут. Это 5 минут за нападение как преступление средней тяжести плюс 6 минут за второй повтор.
 
-  [color=#a4885c]Accessory, Attempting, and Intention:[/color] If someone intentionally, knowingly, and substantially assists someone in enacting a crime, they can be charged with the relevant crimes, such as an engineer giving someone tools, who says they are going to break into an area. The same applies to a clear and substantial attempt to commit a crime, or a person who shows clear intent to act out a crime, such as a syndicate nuclear operative arming a nuke but getting arrested before it goes off, they can still be charged with station-wide destruction.
-  ## Normal Punishments
-  - [color=#a4885c]Warning:[/color] For minor crimes, fix the issue, then warn the person not to attempt the crime again. If they still proceed to do it at a later date, sentencing may be preferable.
-  - [color=#a4885c]Confinement:[/color] The typical punishment, being confined in a cell for a temporary amount of time according to the crimes.
-  - [color=#a4885c]Demotion:[/color] Entails removing all departmental gear they have on their person and revoking the involved department access from their ID. This requires the Captain's or the involved department head's approval. Demotions should only be issued if the person poses a threat to their own department or is in a position where they have/can abuse their job's gear to commit further crimes.
+  [color=#a4885c]Пособничество, покушение и умысел.[/color] Тому, кто сознательно и намеренно оказал существенную помощь в совершении преступления, можно предъявить обвинение в этом же преступлении. Например, инженер выдал инструменты человеку, который прямо сказал, что собирается проникнуть в помещение со взломом. То же относится к явной и серьёзной попытке совершить преступление или к явно выраженному намерению его совершить. Так, если ядерный оперативник Синдиката активировал ядерную боеголовку, а его арестовали до взрыва, ему всё равно можно предъявить обвинение в уничтожении станции.
+  ## Обычные наказания
+  - [color=#a4885c]Предупреждение.[/color] При малозначительном преступлении устраните последствия и предупредите нарушителя, чтобы он не повторял проступок. Если он совершит его снова, может быть уместно назначить срок.
+  - [color=#a4885c]Заключение.[/color] Обычная мера наказания. Нарушителя помещают в камеру на срок, который зависит от тяжести преступления.
+  - [color=#a4885c]Понижение в должности.[/color] У сотрудника изымают всё имеющееся при нём снаряжение отдела и удаляют с его ID-карты соответствующие доступы. Требуется одобрение капитана или главы этого отдела. Понижение уместно лишь в том случае, если сотрудник представляет угрозу для своего отдела либо уже использовал или может использовать служебное снаряжение для дальнейших преступлений.
 
-  ## Major Punishments
-  - [color=#a4885c]Permanent Confinement:[/color] Being held in the permanent brig for the entire duration of the shift. A person is eligible for Permanent Confinement if their timed sentence would exceed 15 minutes. Any person subject to this punishment is required to be transported in cuffs to CentComm at the end of the shift. A permanent prisoner cannot be deprived of anything covered by the section "Treatment of Prisoners".
-  - [color=#a4885c]Execution:[/color] A humane way of dealing with extremely unruly crewmates. Within reason, a prisoner who has been given the death sentence may pick how they wish to be killed. Common methods are firing line, lethal injection, exile, and high voltage electrocution. Another alternate method of "execution" is the process of placing a staff member's brain into a borg, which is allowed so long as it is lawful. Execution can only be issued with the Captain's or acting Captain's approval; if the HoS is acting Captain or there is no acting captain, all heads of staff are to hold a vote on the matter.
-  - [color=#a4885c]DNR:[/color] A DNR (do not resuscitate) order is an alternative to execution that may be placed on criminals subject to certain conditions. The criminal must be dead before the order is placed, and available Security and/or Medical resources (including personnel) must be in use for other purposes, such as a mass-casualty scenario. The criminal must be eligible for execution, and the DNR must be authorized following the same procedure as an execution.
+  ## Суровые наказания
+  - [color=#a4885c]Постоянное заключение (пермабриг).[/color] Осуждённого помещают в пермабриг до конца смены. Такое наказание допустимо, если обычный срок превысил бы 15 минут. В конце смены заключённого необходимо доставить на станцию Центрального командования в наручниках. Все права из раздела «Обращение с заключёнными» сохраняются.
+  - [color=#a4885c]Казнь.[/color] Гуманная мера в отношении крайне непокорных членов экипажа. Приговорённому к смерти в разумных пределах разрешается выбрать способ казни. Обычно применяют расстрел, смертельную инъекцию, изгнание или поражение током высокого напряжения. Ещё одна допустимая форма «казни» — киборгизация, то есть пересадка мозга сотрудника в борга, если это законно. Для казни требуется одобрение капитана или исполняющего его обязанности. Если обязанности капитана исполняет глава СБ либо исполняющего обязанности капитана нет, все главы отделов должны провести голосование по этому вопросу.
+  - [color=#a4885c]Запрет на реанимацию (DNR).[/color] При определённых условиях вместо казни можно отдать приказ не реанимировать преступника. На момент приказа преступник уже должен быть мёртв, а доступные ресурсы службы безопасности и/или медицинского отдела, включая персонал, должны быть заняты другими задачами, например оказанием помощи при массовых жертвах. Такой приказ допустим, только если преступнику можно было назначить казнь. Утверждают его в том же порядке, что и казнь.
 
-  ## Crime Listing
-  - [textlink="Crime Listing" link="SpaceLawCrimeList"]
+  ## Список преступлений
+  - [textlink="Список преступлений" link="SpaceLawCrimeList"]
 </Document>

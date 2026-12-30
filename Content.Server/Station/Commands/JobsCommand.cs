@@ -95,10 +95,14 @@ public readonly record struct JobSlotRef(string Job, EntityUid Station, ServerSt
     {
         if (!Jobs.TryGetJobSlot(Station, Job, out var slot))
         {
-            return $"{EntityManager.ToPrettyString(Station)} job {Job} : (not a slot)";
+            return Loc.GetString("ws-cmd-job-missing",
+                ("station", EntityManager.ToPrettyString(Station)), ("job", Job));
         }
 
-        return $"{EntityManager.ToPrettyString(Station)} job {Job} : {slot?.ToString() ?? "infinite"}";
+        return Loc.GetString("ws-cmd-job",
+            ("station", EntityManager.ToPrettyString(Station)),
+            ("job", Job),
+            ("slots", slot?.ToString() ?? Loc.GetString("ws-cmd-job-unlimited")));
     }
 
     public bool Infinite()

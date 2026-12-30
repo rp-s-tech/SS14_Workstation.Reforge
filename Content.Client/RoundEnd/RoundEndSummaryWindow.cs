@@ -126,7 +126,7 @@ public sealed partial class RoundEndSummaryWindow : DefaultWindow
 
         var searchLabel = new Label
         {
-            Text = "Filter: ",
+            Text = Loc.GetString("ws-ui-round-end-filter"),
             VerticalAlignment = VAlignment.Center,
             MinSize = new Vector2(40, 1)
         };

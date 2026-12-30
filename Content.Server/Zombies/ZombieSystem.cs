@@ -352,9 +352,9 @@ namespace Content.Server.Zombies
             var ghostRole = EnsureComp<GhostRoleComponent>(ent);
             EnsureComp<GhostTakeoverAvailableComponent>(ent);
 
-            ghostRole.RoleName = Loc.GetString("zombie-generic");
-            ghostRole.RoleDescription = Loc.GetString("zombie-role-desc");
-            ghostRole.RoleRules = Loc.GetString("zombie-role-rules");
+            ghostRole.RoleName = "zombie-generic";
+            ghostRole.RoleDescription = "zombie-role-desc";
+            ghostRole.RoleRules = "zombie-role-rules";
             ghostRole.MindRoles.Add(MindRoleZombie);
         }
     }

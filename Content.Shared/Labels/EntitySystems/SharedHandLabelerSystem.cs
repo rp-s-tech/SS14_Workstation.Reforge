@@ -22,6 +22,7 @@ public abstract partial class SharedHandLabelerSystem : EntitySystem
     {
         base.Initialize();
 
+        SubscribeLocalEvent<HandLabelerComponent, MapInitEvent>(OnMapInit);
         SubscribeLocalEvent<HandLabelerComponent, AfterInteractEvent>(AfterInteractOn);
         SubscribeLocalEvent<HandLabelerComponent, GetVerbsEvent<UtilityVerb>>(OnUtilityVerb);
         SubscribeLocalEvent<HandLabelerComponent, ExaminedEvent>(OnExamined);
@@ -29,6 +30,15 @@ public abstract partial class SharedHandLabelerSystem : EntitySystem
         SubscribeLocalEvent<HandLabelerComponent, HandLabelerLabelChangedMessage>(OnHandLabelerLabelChanged);
         SubscribeLocalEvent<HandLabelerComponent, ComponentGetState>(OnGetState);
         SubscribeLocalEvent<HandLabelerComponent, ComponentHandleState>(OnHandleState);
+    }
+
+    private void OnMapInit(Entity<HandLabelerComponent> ent, ref MapInitEvent args)
+    {
+        if (ent.Comp.AssignedLabelId is not { } id || ent.Comp.AssignedLabel != string.Empty)
+            return;
+
+        ent.Comp.AssignedLabel = Loc.GetString(id);
+        Dirty(ent);
     }
 
     private void OnGetState(Entity<HandLabelerComponent> ent, ref ComponentGetState args)

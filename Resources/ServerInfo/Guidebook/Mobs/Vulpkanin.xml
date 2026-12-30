@@ -1,27 +1,27 @@
 <Document>
-  # Vulpkanin
+  # Вульпканин
 
   <Box>
     <GuideEntityEmbed Entity="MobVulpkanin" Caption=""/>
   </Box>
 
-  ## General Information
+  ## Общая информация
 
-  Vulpkanins' sharp claws make their unarmed attacks deal Slash damage.
+  Благодаря острым когтям атаки вульпканинов без оружия наносят режущий урон.
 
-  Their animal-like digestive system can [color=lightgreen]digest raw meat and blood[/color] without ill effects.
-  They are [color=palevioletred]poisoned[/color] by allicin (found in garlic and onions) and theobromine (found in caffeinated beverages and chocolate).
+  Вульпканины, как и многие животные, могут [color=lightgreen]переваривать сырое мясо и кровь[/color] без вреда для себя.
+  Аллицин из чеснока и лука и теобромин из шоколада и напитков с кофеином [color=palevioletred]ядовиты[/color] для вульпканинов.
 
-  The shape of their muzzle means they tend to spill some liquid when drinking.
+  Из-за формы морды они, как правило, проливают немного жидкости, когда пьют.
 
-  They take [color=lightgreen]15% less Cold damage[/color], but [color=palevioletred]15% more Heat damage[/color].
-  Their dense fur makes them prefer a somewhat cooler temperature range than humans, and also makes them [color=palevioletred]extremely vulnerable to fire[/color].
+  Они получают [color=lightgreen]на 15% меньше урона холодом[/color], но [color=palevioletred]на 15% больше термического урона[/color].
+  Из-за густого меха вульпканины любят более прохладные помещения, чем люди, и [color=palevioletred]крайне уязвимы к огню[/color].
 
-  ## Leaping
+  ## Прыжок
 
-  Vulpkanins' digitigrade legs allow them to [color=lightgreen]leap impressive distances[/color]. This is useful for jumping over ground-based hazards
-  (such as bottomless chasms), or as a quick burst of speed to escape a dangerous situation or chase someone down.
+  Вульпканины ходят на пальцах. Такое строение ног позволяет им [color=lightgreen]прыгать на впечатляющие расстояния[/color]. Прыжком можно преодолеть
+  опасный участок пола или бездонную пропасть, а ещё резко ускориться, чтобы уйти от погони или догнать кого-нибудь.
 
-  Be careful not to crash into anything mid-leap, or you'll [color=palevioletred]fall to the ground[/color] and drop what you're holding!
+  Остерегайтесь столкновений в прыжке, иначе вы [color=palevioletred]упадёте[/color] и выроните всё из рук!
 
 </Document>

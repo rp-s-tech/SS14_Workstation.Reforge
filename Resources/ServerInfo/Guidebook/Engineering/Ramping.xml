@@ -1,20 +1,20 @@
 ﻿<Document>
-  # Ramping
-  Contrary to what one might expect from a video game electrical simulation, power is not instantly provided upon request.
+  # Регулировка мощности
+  Вопреки тому, чего можно ожидать от симуляции электросети в игре, питание не подаётся мгновенно по запросу.
 
-  Generators and batteries take time to ramp up to match the draw imposed on them, which leads to brownouts when there are large changes in current draw all at once; for example, when batteries run out.
+  Генераторам и аккумуляторам требуется время, чтобы подстроиться под потребление тока. Резкие изменения нагрузки, например при разрядке аккумуляторов, приводят к кратковременным просадкам напряжения.
 
-  Observe the following example:
-  - Say you have a generator that outputs 100 kW of power.
-  - If you have a device that draws 50 kW of power, the generator will output 50 kW of power to match the grid's demand to its supply.
-  - If you then turn on a device that draws another 50 kW of power, the generator will take time to ramp up to 100 kW of power. It will not provide this power instantly.
-  - During this time, devices will not receive the power they need, and the grid will experience a temporary brownout.
-  - After some seconds have passed, the generator will have ramped up to 100 kW of power, and the brownout will end. All devices are now satisfied with the power they are receiving.
+  Рассмотрим пример.
+  - Допустим, у вас есть генератор мощностью 100 кВт.
+  - Если единственное устройство в сети потребляет 50 кВт, генератор будет выдавать 50 кВт, ровно столько, сколько требуется сети.
+  - Если затем включить устройство, потребляющее ещё 50 кВт, генератору потребуется время, чтобы нарастить мощность до 100 кВт.
+  - В течение этого времени устройства не получают необходимого питания. В сети возникает просадка напряжения.
+  - Через несколько секунд генератор выйдет на мощность 100 кВт, и просадка закончится. Все устройства снова будут получать достаточно энергии.
 
-  During a shift, this is most commonly observed when a generator runs out of fuel and suddenly stops producing power.
-  Suddenly the grid is hit with a large deficit of power (as supply has fallen below demand), and all devices will experience a brownout until SMESes or other generators can ramp up to match the new demand.
+  Во время смены это чаще всего происходит, когда у генератора заканчивается топливо и он внезапно перестаёт вырабатывать электроэнергию.
+  В сети возникает дефицит мощности. Перебои затрагивают все устройства, пока СМЭС или другие генераторы не увеличат отдачу и не покроют возросшую нагрузку.
 
-  This can also happen when a large power consuming device or department is reconnected to the grid.
-  The sudden increase in power draw will cause a brownout until the generators can ramp up to match the new demand.
+  То же самое может произойти при повторном подключении к электросети мощного устройства или целого отдела.
+  Резкий рост потребления вызовет кратковременную просадку напряжения, пока генераторы не нарастят мощность.
 
 </Document>

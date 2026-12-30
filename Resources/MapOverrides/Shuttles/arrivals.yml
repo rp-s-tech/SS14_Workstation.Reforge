@@ -1,0 +1,1 @@
+- {"uid": 278, "proto": "AirlockCentralCommandGlassLocked", "parent": "292", "pos": "-0.5,6.5", "before": {"MetaData.name": "Cockpit"}, "after": {"LocalizedMapEntity.name": "ws-maps-name-cockpit"}}

@@ -163,8 +163,9 @@ public sealed partial class ServerNavMapSystem : NavMapSystem
         _adminLog.Add(LogType.Action, LogImpact.Medium,
             $"{ToPrettyString(args.Actor):player} configured NavMapBeacon \'{ToPrettyString(ent):entity}\' with text \'{args.Text}\', color {args.Color.ToHexNoAlpha()}, and {(args.Enabled ? "enabled" : "disabled")} it.");
 
-        if (TryComp<WarpPointComponent>(ent, out var warpPoint))
+        if (beacon.Text != args.Text && TryComp<WarpPointComponent>(ent, out var warpPoint))
         {
+            warpPoint.CustomLabel = args.Text != null;
             warpPoint.Location = args.Text;
         }
 
@@ -185,7 +186,12 @@ public sealed partial class ServerNavMapSystem : NavMapSystem
 
         // We set this on mapinit just in case the text was edited via VV or something.
         if (TryComp<WarpPointComponent>(ent, out var warpPoint))
-            warpPoint.Location = navMap.Text;
+        {
+            // MapInit handlers may run before or after DefaultText has been resolved.
+            warpPoint.CustomLabel = navMap.Text != null &&
+                (navMap.DefaultText == null || navMap.Text != Loc.GetString(navMap.DefaultText));
+            warpPoint.Location = warpPoint.CustomLabel ? (LocId?) navMap.Text : navMap.DefaultText ?? warpPoint.Location;
+        }
 
         UpdateBeaconEnabledVisuals((ent, navMap));
     }

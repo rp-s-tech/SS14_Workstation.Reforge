@@ -37,6 +37,12 @@ public sealed partial class PinpointerComponent : Component
     public string? TargetName;
 
     /// <summary>
+    /// Localized preset for fixed targets. A runtime identity takes precedence.
+    /// </summary>
+    [DataField]
+    public LocId? TargetNameId;
+
+    /// <summary>
     ///     Whether or not the target name should be updated when the target is updated.
     /// </summary>
     [DataField]

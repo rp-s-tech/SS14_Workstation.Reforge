@@ -48,7 +48,7 @@ public sealed class HandheldGpsStatusControl : Control
 
     private void UpdateGpsDetails()
     {
-        var posText = "Error";
+        string posText;
         if (_entMan.TryGetComponent(_parent, out TransformComponent? transComp))
         {
             var pos = _transform.GetMapCoordinates(_parent.Owner, xform: transComp);
@@ -56,6 +56,11 @@ public sealed class HandheldGpsStatusControl : Control
             var y = (int)pos.Y;
             posText = $"({x}, {y})";
         }
+        else
+        {
+            posText = Loc.GetString("ws-ui-gps-error");
+        }
+
         _label.SetMarkup(Loc.GetString("handheld-gps-coordinates-title", ("coordinates", posText)));
     }
 }

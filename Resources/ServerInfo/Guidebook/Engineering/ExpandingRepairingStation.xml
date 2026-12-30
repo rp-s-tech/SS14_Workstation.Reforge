@@ -1,25 +1,25 @@
 ﻿<Document>
-  # Expanding and Repairing Stations
-  In Space Station 14, it is common for players to want to expand the station, or repair holes left by meteors or other damage.
+  # Расширение и ремонт станции
+  В Space Station 14 часто приходится расширять станцию или заделывать пробоины после попаданий метеоритов и других повреждений.
 
-  ## Lattice
-  Lattice is bare rodwork placed in empty space. It's used as a foundation for building and anchoring objects onto the station.
+  ## Решётка
+  Решётку сооружают из металлических стержней в пустом пространстве. Она служит основанием для строительства и крепления объектов на станции.
 
   <Box>
     <GuideEntityEmbed Entity="SheetSteel" Caption=""/>
     <GuideEntityEmbed Entity="PartRodMetal" Caption=""/>
   </Box>
 
-  You can create lattice by placing rods on empty space using [color=yellow][bold][keybind="Use"][/bold][/color]. Remember you can craft steel sheets into rods using the construction menu.
+  Возьмите стержни, наведите курсор на пустую клетку и нажмите [color=yellow][bold][keybind="Use"][/bold][/color]. Стержни можно изготовить из стальных листов через меню строительства.
 
-  Lattice cannot hold pressure, and all gasses will leak out into space through it.
+  Решётка не удерживает давление. Через неё весь газ уйдёт в космос.
 
-  You can use wirecutters to remove lattice by using [color=yellow][bold][keybind="Use"][/bold][/color] on them.
+  Чтобы убрать решётку, возьмите кусачки, наведите курсор на решётку и нажмите [color=yellow][bold][keybind="Use"][/bold][/color].
 
-  If the game is preventing you from placing lattice, it's because there is another separated grid too close to the grid you're trying to expand. You can use a wirecutter to remove the offending grid.
+  Если игра не даёт установить решётку, рядом находится другая, отдельная от станции конструкция. Мешающую часть можно убрать кусачками.
 
-  ## Hull Tiles
-  Hull tiles are solid foundation for the station, where all the other parts of the station rest upon.
+  ## Плитки корпуса
+  Плитки корпуса образуют сплошное основание, на которое опираются остальные части станции.
 
   <Box>
     <GuideEntityEmbed Entity="SheetSteel" Caption=""/>
@@ -28,12 +28,12 @@
     <GuideEntityEmbed Entity="FloorTileItemWhite" Caption=""/>
   </Box>
 
-  Lattice can be made into hull tiles by using either steel or almost any type of floor tile on them by pressing [color=yellow][bold][keybind="Use"][/bold][/color].
-  This will convert the lattice into a hull tile, which can hold pressure and gasses.
+  Возьмите лист стали или почти любую напольную плитку, наведите курсор на решётку и нажмите [color=yellow][bold][keybind="Use"][/bold][/color].
+  Решётка превратится в герметичную плитку корпуса, которая удерживает давление и газы.
 
-  It is advised to use floor tiles to replace lattice instead of steel sheets, as you can craft 4 floor tiles from a single steel sheet.
+  Для замены решётки выгоднее использовать напольные плитки. Из одного листа стали можно изготовить 4 стальные плитки.
 
-  You can use an RCD to deconstruct hull tiles into lattice.
+  С помощью РСУ можно разобрать плитки корпуса до решётки.
 
 
 </Document>

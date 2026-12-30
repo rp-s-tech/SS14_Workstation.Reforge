@@ -93,19 +93,19 @@ public sealed partial class InstrumentSystem : SharedInstrumentSystem
     {
         if (!NetEntity.TryParse(args[0], out var firstUidNet) || !TryGetEntity(firstUidNet, out var firstUid))
         {
-            shell.WriteError($"Cannot parse first Uid");
+            shell.WriteError(Loc.GetString("ws-cmd-addtoband-first-uid"));
             return;
         }
 
         if (!NetEntity.TryParse(args[1], out var secondUidNet) || !TryGetEntity(secondUidNet, out var secondUid))
         {
-            shell.WriteError($"Cannot parse second Uid");
+            shell.WriteError(Loc.GetString("ws-cmd-addtoband-second-uid"));
             return;
         }
 
         if (!HasComp<ActiveInstrumentComponent>(secondUid))
         {
-            shell.WriteError($"Puppet instrument is not active!");
+            shell.WriteError(Loc.GetString("ws-cmd-addtoband-inactive"));
             return;
         }
 

@@ -19,8 +19,8 @@ public sealed partial class AtmosphereSystem
     {
         // Fix Grid Atmos command.
         _consoleHost.RegisterCommand("fixgridatmos",
-            "Makes every tile on a grid have a roundstart gas mix.",
-            "fixgridatmos <grid Ids>",
+            Loc.GetString("ws-cmd-fixgridatmos-desc"),
+            Loc.GetString("ws-cmd-fixgridatmos-help"),
             FixGridAtmosCommand,
             FixGridAtmosCommandCompletions);
     }
@@ -35,7 +35,7 @@ public sealed partial class AtmosphereSystem
     {
         if (args.Length == 0)
         {
-            shell.WriteError("Not enough arguments.");
+            shell.WriteError(Loc.GetString("ws-cmd-fixgridatmos-arguments"));
             return;
         }
 
@@ -43,19 +43,19 @@ public sealed partial class AtmosphereSystem
         {
             if (!NetEntity.TryParse(arg, out var netEntity) || !TryGetEntity(netEntity, out var euid))
             {
-                shell.WriteError($"Failed to parse euid '{arg}'.");
+                shell.WriteError(Loc.GetString("ws-cmd-atmos-parse-euid", ("uid", arg)));
                 return;
             }
 
             if (!TryComp(euid, out MapGridComponent? gridComp))
             {
-                shell.WriteError($"Euid '{euid}' does not exist or is not a grid.");
+                shell.WriteError(Loc.GetString("ws-cmd-atmos-not-grid", ("uid", euid.Value.ToString())));
                 return;
             }
 
             if (!TryComp(euid, out GridAtmosphereComponent? gridAtmosphere))
             {
-                shell.WriteError($"Grid \"{euid}\" has no atmosphere component, try addatmos.");
+                shell.WriteError(Loc.GetString("ws-cmd-fixgridatmos-no-component", ("uid", euid.Value.ToString())));
                 continue;
             }
 
@@ -189,7 +189,9 @@ public sealed partial class AtmosphereSystem
             if (!TryComp(uid, out TransformComponent? gridXform))
                 continue;
 
-            options.Add(new CompletionOption(uid.ToString(), $"{MetaData(uid).EntityName} - Map {gridXform.MapID}"));
+            options.Add(new CompletionOption(uid.ToString(), Loc.GetString("ws-cmd-fixgridatmos-map",
+                ("grid", MetaData(uid).EntityName),
+                ("map", gridXform.MapID.ToString()))));
         }
 
         return CompletionResult.FromOptions(options);

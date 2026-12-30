@@ -58,7 +58,7 @@ namespace Content.Client.UserInterface.Controls
 
             var size = Vector2.Zero;
 
-            availableSize.Y -= padSizeTotal;
+            availableSize.Y = MathF.Max(0, availableSize.Y - padSizeTotal);
 
             foreach (var child in Children)
             {
@@ -77,12 +77,12 @@ namespace Content.Client.UserInterface.Controls
 
             if (HasTopEdge)
             {
-                box += (0, padSize + EdgeSize, 0, 0);
+                box += (0, MathF.Min(box.Height, padSize + EdgeSize), 0, 0);
             }
 
             if (HasBottomEdge)
             {
-                box += (0, 0, 0, -(padSize + EdgeSize));
+                box += (0, 0, 0, -MathF.Min(box.Height, padSize + EdgeSize));
             }
 
             foreach (var child in Children)
@@ -96,6 +96,11 @@ namespace Content.Client.UserInterface.Controls
 
         protected override void Draw(DrawingHandleScreen handle)
         {
+            // Pixel rounding can leave an empty header shorter than its two insets.
+            var inset = ((HasMargins ? PadSize : 0) + EdgeSize) * UIScale;
+            if (PixelHeight <= (HasTopEdge ? inset : 0) + (HasBottomEdge ? inset : 0))
+                return;
+
             UIBox2 centerBox = PixelSizeBox;
 
             var padSize = HasMargins ? PadSize : 0;

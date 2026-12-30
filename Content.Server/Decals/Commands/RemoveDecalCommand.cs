@@ -12,13 +12,13 @@ namespace Content.Server.Decals.Commands
         [Dependency] private IEntityManager _entManager = default!;
 
         public string Command => "rmdecal";
-        public string Description => "removes a decal";
-        public string Help => $"{Command} <chunkX> <chunkY> <uid> <gridId>";
+        public string Description => Loc.GetString("ws-cmd-rmdecal-desc");
+        public string Help => Loc.GetString("ws-cmd-rmdecal-help", ("command", Command));
         public void Execute(IConsoleShell shell, string argStr, string[] args)
         {
             if (args.Length != 4)
             {
-                shell.WriteError($"Unexpected number of arguments.\nExpected four: {Help}");
+                shell.WriteError(Loc.GetString("ws-cmd-rmdecal-args", ("help", Help)));
                 return;
             }
 
@@ -26,7 +26,7 @@ namespace Content.Server.Decals.Commands
                 !int.TryParse(args[1], out var chunkY) ||
                 !ushort.TryParse(args[2], out var uid))
             {
-                shell.WriteError($"Failed parsing decal index.");
+                shell.WriteError(Loc.GetString("ws-cmd-decal-invalid-index"));
                 return;
             }
 
@@ -34,7 +34,7 @@ namespace Content.Server.Decals.Commands
                 !_entManager.TryGetEntity(rawGridIdNet, out var rawGridId) ||
                 !_entManager.HasComponent<MapGridComponent>(rawGridId))
             {
-                shell.WriteError("Failed parsing gridId.");
+                shell.WriteError(Loc.GetString("ws-cmd-rmdecal-grid"));
                 return;
             }
 
@@ -42,11 +42,11 @@ namespace Content.Server.Decals.Commands
             var index = new DecalIndex(new Vector2i(chunkX, chunkY), uid);
             if (decalSystem.RemoveDecal(rawGridId.Value, index))
             {
-                shell.WriteLine($"Successfully removed decal {index}.");
+                shell.WriteLine(Loc.GetString("ws-cmd-rmdecal-success", ("index", index.ToString())));
                 return;
             }
 
-            shell.WriteError($"Failed trying to remove decal {index}.");
+            shell.WriteError(Loc.GetString("ws-cmd-rmdecal-failure", ("index", index.ToString())));
         }
     }
 }

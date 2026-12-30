@@ -26,7 +26,7 @@ public sealed partial class SpaceVillainGame
     private bool _running = true;
 
     [ViewVariables]
-    public string Name => $"{_fightVerb} {_villainName}";
+    public string Name => Loc.GetString("ws-space-villain-title", ("verb", _fightVerb), ("enemy", _villainName));
 
     [ViewVariables]
     private readonly string _fightVerb;

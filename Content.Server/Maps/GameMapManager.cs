@@ -21,6 +21,7 @@ public sealed partial class GameMapManager : IGameMapManager
     [Dependency] private IPlayerManager _playerManager = default!;
     [Dependency] private IResourceManager _resMan = default!;
     [Dependency] private IRobustRandom _random = default!;
+    [Dependency] private ILocalizationManager _loc = default!;
 
     [ViewVariables(VVAccess.ReadOnly)]
     private readonly Queue<string> _previousMaps = new();
@@ -132,6 +133,11 @@ public sealed partial class GameMapManager : IGameMapManager
     public GameMapPrototype? GetSelectedMap()
     {
         return _configSelectedMap ?? _selectedMap;
+    }
+
+    public string GetMapDisplayName(GameMapPrototype map)
+    {
+        return _loc.TryGetString($"game-map-name-{map.ID}", out var name) ? name : map.MapName;
     }
 
     public void ClearSelectedMap()

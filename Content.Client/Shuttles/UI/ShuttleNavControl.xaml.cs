@@ -191,6 +191,7 @@ public sealed partial class ShuttleNavControl : BaseShuttleControl
         _maps.FindGridsIntersecting(xform.MapID, new Box2(mapPos.Position - MaxRadarRangeVector, mapPos.Position + MaxRadarRangeVector), ref _grids, approx: true, includeMap: false);
 
         // Draw other grids... differently
+        LabelBounds.Clear();
         foreach (var grid in _grids)
         {
             var gUid = grid.Owner;
@@ -226,7 +227,9 @@ public sealed partial class ShuttleNavControl : BaseShuttleControl
                 var gridDistance = (gridCenterMapPos - mapPos.Position).Length();
                 var labelText = Loc.GetString("shuttle-console-iff-label", ("name", labelName),
                     ("distance", $"{gridDistance:0.0}"));
-                var coordsText = $"({gridCenterMapPos.X:0.0}, {gridCenterMapPos.Y:0.0})";
+                var coordsText = Loc.GetString("shuttle-console-position-value",
+                    ("X", NavScreen.FormatReading(gridCenterMapPos.X)),
+                    ("Y", NavScreen.FormatReading(gridCenterMapPos.Y)));
 
                 // yes 1.0 scale is intended here.
                 var labelDimensions = handle.GetDimensions(Font, labelText, 1f);
@@ -250,12 +253,11 @@ public sealed partial class ShuttleNavControl : BaseShuttleControl
                 }
 
                 var labelUiPosition = gridScaledPosition - new Vector2(labelDimensions.X / 2f, 0);
-                var coordUiPosition = gridScaledPosition - new Vector2(coordsDimensions.X / 2f, -labelDimensions.Y);
-
-                // clamp the IFF label's UI position to within the viewport extents so it hugs the edges of the viewport
-                // coord label intentionally isn't clamped so we don't get ugly clutter at the edges
-                var controlExtents = PixelSize - new Vector2(labelDimensions.X, labelDimensions.Y); //new Vector2(labelDimensions.X * 2f, labelDimensions.Y);
-                labelUiPosition = Vector2.Clamp(labelUiPosition, Vector2.Zero, controlExtents);
+                var size = labelDimensions;
+                if (offsetMax < 1)
+                    size = new Vector2(Math.Max(size.X, coordsDimensions.X), size.Y + coordsDimensions.Y);
+                labelUiPosition = PlaceLabel(labelUiPosition, size, PixelSize);
+                var coordUiPosition = labelUiPosition + new Vector2((size.X - coordsDimensions.X) / 2, labelDimensions.Y);
 
                 // draw IFF label
                 handle.DrawString(Font, labelUiPosition, labelText, labelColor);

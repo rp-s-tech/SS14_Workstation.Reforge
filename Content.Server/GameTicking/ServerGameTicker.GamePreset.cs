@@ -74,7 +74,7 @@ public sealed partial class ServerGameTicker
                     _chatManager.SendAdminAnnouncement(
                         Loc.GetString("game-ticker-start-round-cannot-start-game-mode-fallback",
                             ("failedGameMode", presetTitle),
-                            ("fallbackMode", Loc.GetString(preset))));
+                            ("fallbackMode", CurrentPreset is { } fallback ? Loc.GetString(fallback.ModeTitle) : preset)));
                     RefreshLateJoinAllowed();
                     startFailed = false;
                     break;

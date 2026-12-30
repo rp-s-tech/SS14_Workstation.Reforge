@@ -16,12 +16,6 @@ public sealed partial class SurveillanceCameraMapSystem : EntitySystem
 
     private readonly HashSet<EntityUid> _dirtyGrids = [];
 
-    [SubscribeLocalEvent(after: [typeof(DeviceNetworkSystem)])]
-    private void OnCameraInit(Entity<SurveillanceCameraComponent> ent, ref MapInitEvent args)
-    {
-        UpdateCameraMarker(ent);
-    }
-
     [SubscribeLocalEvent]
     private void OnCameraMoved(Entity<SurveillanceCameraComponent> ent, ref MoveEvent args)
     {

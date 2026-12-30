@@ -1,0 +1,10 @@
+upgradeaction-command-help = Использование: upgradeaction <entityUid> [level]
+upgradeaction-command-need-one-argument = Для upgradeaction требуется UID сущности действия. Вторым аргументом можно указать целевой уровень.
+upgradeaction-command-max-two-arguments = Команда upgradeaction принимает не более двух аргументов. Укажите UID сущности действия и при необходимости целевой уровень.
+upgradeaction-command-second-argument-not-number = Второй аргумент upgradeaction может быть только числом.
+upgradeaction-command-less-than-required-level = Для upgradeaction укажите уровень не ниже 1.
+upgradeaction-command-incorrect-entityuid-format = Укажите UID сущности в виде числа.
+upgradeaction-command-entity-does-not-exist = Сущность не найдена. Укажите UID существующей сущности.
+upgradeaction-command-entity-is-not-action = У сущности нет компонента улучшения действия, поэтому повысить его уровень нельзя.
+upgradeaction-command-cannot-level-up = Невозможно повысить уровень этого действия.
+upgradeaction-command-description = Если действие можно улучшить, повышает его уровень на один или до указанного значения.

@@ -21,13 +21,13 @@ public sealed partial class VariantizeCommand : LocalizedEntityCommands
 
         if (!NetEntity.TryParse(args[0], out var euidNet) || !EntityManager.TryGetEntity(euidNet, out var euid))
         {
-            shell.WriteError($"Failed to parse euid '{args[0]}'.");
+            shell.WriteError(Loc.GetString("ws-cmd-variantize-parse", ("euid", args[0])));
             return;
         }
 
         if (!EntityManager.TryGetComponent(euid, out MapGridComponent? gridComp))
         {
-            shell.WriteError($"Euid '{euid}' does not exist or is not a grid.");
+            shell.WriteError(Loc.GetString("ws-cmd-variantize-not-grid", ("euid", euid.Value.ToString())));
             return;
         }
 

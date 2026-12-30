@@ -1,0 +1,1 @@
+- {"uid": 2030, "proto": "CrateGenericSteel", "parent": "1", "pos": "11.5,11.5", "before": {"MetaData.name": "donut crate", "MetaData.desc": "A large container for donuts."}, "after": {"LocalizedMapEntity.name": "ws-maps-name-donut-crate", "LocalizedMapEntity.desc": "ws-maps-desc-crategenericsteel-a-large-container-for-donuts"}}

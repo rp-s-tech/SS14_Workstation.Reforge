@@ -238,22 +238,26 @@ public sealed partial class AtmosDebugOverlay : Overlay
         var offset  = new Vector2(0, lineHeight);
 
         var moles = data.Moles == null
-            ? "No Air"
+            ? Loc.GetString("ws-client-atmos-no-air")
             : data.Moles.Sum().ToString(CultureInfo.InvariantCulture);
 
-        handle.DrawString(_font, pos, $"Moles: {moles}", 1, Color.White, TextOutline.Default);
+        var yes = Loc.GetString("player-panel-true");
+        var no = Loc.GetString("player-panel-false");
+        var group = data.InExcitedGroup?.ToString() ?? Loc.GetString("ws-client-atmos-no-group");
+
+        handle.DrawString(_font, pos, Loc.GetString("ws-client-atmos-moles", ("moles", moles)), 1, Color.White, TextOutline.Default);
         pos += offset;
-        handle.DrawString(_font, pos, $"Temp: {data.Temperature}", 1, Color.White, TextOutline.Default);
+        handle.DrawString(_font, pos, Loc.GetString("ws-client-atmos-temperature", ("temperature", data.Temperature.ToString())), 1, Color.White, TextOutline.Default);
         pos += offset;
-        handle.DrawString(_font, pos, $"Excited: {data.InExcitedGroup?.ToString() ?? "None"}");
+        handle.DrawString(_font, pos, Loc.GetString("ws-client-atmos-excited", ("group", group)));
         pos += offset;
-        handle.DrawString(_font, pos, $"Space: {data.IsSpace}", 1, Color.White, TextOutline.Default);
+        handle.DrawString(_font, pos, Loc.GetString("ws-client-atmos-space", ("state", data.IsSpace ? yes : no)), 1, Color.White, TextOutline.Default);
         pos += offset;
-        handle.DrawString(_font, pos, $"Map: {data.MapAtmosphere}", 1, Color.White, TextOutline.Default);
+        handle.DrawString(_font, pos, Loc.GetString("ws-client-atmos-map", ("state", data.MapAtmosphere ? yes : no)), 1, Color.White, TextOutline.Default);
         pos += offset;
-        handle.DrawString(_font, pos, $"NoGrid: {data.NoGrid}", 1, Color.White, TextOutline.Default);
+        handle.DrawString(_font, pos, Loc.GetString("ws-client-atmos-no-grid", ("state", data.NoGrid ? yes : no)), 1, Color.White, TextOutline.Default);
         pos += offset;
-        handle.DrawString(_font, pos, $"Immutable: {data.Immutable}", 1, Color.White, TextOutline.Default);
+        handle.DrawString(_font, pos, Loc.GetString("ws-client-atmos-immutable", ("state", data.Immutable ? yes : no)), 1, Color.White, TextOutline.Default);
     }
 
     private void GetGrids(MapId mapId, Box2Rotated box)
