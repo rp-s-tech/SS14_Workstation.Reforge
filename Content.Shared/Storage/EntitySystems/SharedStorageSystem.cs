@@ -35,6 +35,7 @@ using Robust.Shared.Player;
 using Robust.Shared.Prototypes;
 using Robust.Shared.Random;
 using Robust.Shared.Serialization;
+using Robust.Shared.Timing;
 using Robust.Shared.Utility;
 using Content.Shared.Rounding;
 using Content.Shared.Timing.Components;
@@ -47,6 +48,7 @@ namespace Content.Shared.Storage.EntitySystems;
 public abstract partial class SharedStorageSystem : EntitySystem
 {
     [Dependency] private IConfigurationManager _cfg = default!;
+    [Dependency] private IGameTiming _gameTiming = default!;
     [Dependency] protected IRobustRandom Random = default!;
     [Dependency] private ISharedAdminLogManager _adminLog = default!;
 
@@ -883,6 +885,11 @@ public abstract partial class SharedStorageSystem : EntitySystem
 
         if (!entity.Comp.StoredItems.ContainsKey(args.Entity))
         {
+            // Container membership can arrive before the server's item positions.
+            // OnStorageHandleState rebuilds the grid. Repacking now can eject an item mid-insertion.
+            if (_gameTiming.ApplyingState)
+                return;
+
             if (!TryGetAvailableGridSpace((entity.Owner, entity.Comp), (args.Entity, null), out var location))
             {
                 ContainerSystem.Remove(args.Entity, args.Container, force: true);
@@ -904,6 +911,11 @@ public abstract partial class SharedStorageSystem : EntitySystem
             return;
 
         if (args.Container.ID != StorageComponent.ContainerId)
+            return;
+
+        // Leaving PVS detaches the contents without changing the server's storage grid.
+        // On re-entry an unchanged StorageComponent may not be sent again.
+        if (_gameTiming.ApplyingState)
             return;
 
         if (entity.Comp.StoredItems.Remove(args.Entity, out var loc))
