@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "id": "spray-painter",
+  "dependsOn": [],
+  "sprites": [
+    {
+      "path": "Objects/Tools/spray_painter.rsi",
+      "source": "SS14_SS220@56ff814176b0b3a81f7600ad68e3df804f01ebd1:Resources/Textures/Objects/Tools/spray_painter.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from https://github.com/tgstation/tgstation at commit a21274e56ae84b2c96e8b6beeca805df3d5402e8, Inhand sprites by onesch, ammo by Paradoxmi (Discord).",
+      "consumers": [
+        "SprayPainterRecharging",
+        "SprayPainter",
+        "SprayPainterEmpty",
+        "SprayPainterBorg"
+      ],
+      "baseMetaSha256": "0a77cf50390380c29acfffe9823a3cfcda218c55e9e14ef854d11b587e1f5661",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "spray_painter",
+          "baseSha256": "ce81e71a911808645ce91325c53b4aa99accb72cd83f09cc23ce20ec9bf33d11",
+          "sha256": "1b1f4521a1c52efa1573c3aa445127ae8ec93141368153c3654d15dc0e2b95b1",
+          "baseState": {
+            "name": "spray_painter"
+          }
+        }
+      ]
+    }
+  ]
+}

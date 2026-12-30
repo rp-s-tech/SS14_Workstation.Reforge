@@ -1,0 +1,2555 @@
+{
+  "version": 1,
+  "id": "shared-uniforms",
+  "dependsOn": [],
+  "sprites": [
+    {
+      "path": "Clothing/Uniforms/Jumpskirts/Cargo/cargotech.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Clothing/Uniforms/Jumpskirts/Cargo/cargotech.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/c838ba21dae97db345e0113f99596decd1d66039, edited by Flareguy. In hand sprite scaled down by potato1234_x, monkey made by brainfood1183 (github) for ss14, Resprited by MureixloL",
+      "consumers": [
+        "ClothingUniformJumpskirtCargo"
+      ],
+      "baseMetaSha256": "63728e6c76d1817b16bd8057251274de730a4b53308e58c1b97045a87a7b907a",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-INNERCLOTHING",
+          "baseSha256": "60179c452e46870def3e688a6bd20c2b9fc4193b26076c51838ddf8f7c76ce06",
+          "baseState": {
+            "name": "equipped-INNERCLOTHING",
+            "directions": 4
+          },
+          "sha256": "564568bcc2bb0304d70a62bb1c012a764907d45a575f2e8382467d7eff9fe29a"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "73ce6292fba2b740eb221986bc8fac25bf818796753df346838d1ae67c7211bd",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "8470dc04f75a33fdf9eb973b17e080bc44e58ec027578092f98a27482de705e5"
+        },
+        {
+          "name": "inhand-left",
+          "baseSha256": "b9f238ca1ef0885bc85e20f0eb1fd68bbc25c62206a693db59c58df9ec461571",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "sha256": "229a1767d47e15ecf430b8ce604052cbd8ecb1eebbe9d4fb5ed0028db1d33a0c"
+        },
+        {
+          "name": "inhand-right",
+          "baseSha256": "d028010b6306c4573e3565b21446ff0bcd9fdc53ff8bf8acaa5f814f161279cb",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "sha256": "e7dbb676a4db4a346c4884d7989275bb5133bb948301914e314f5016becf8555"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Uniforms/Jumpskirts/Cargo/qm.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Clothing/Uniforms/Jumpskirts/Cargo/qm.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/c838ba21dae97db345e0113f99596decd1d66039, edited by Flareguy. In hand sprite scaled down by potato1234_x, monkey made by brainfood1183 (github) for ss14, resprited by MureixloL",
+      "consumers": [
+        "ClothingUniformJumpskirtQM"
+      ],
+      "baseMetaSha256": "63728e6c76d1817b16bd8057251274de730a4b53308e58c1b97045a87a7b907a",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-INNERCLOTHING",
+          "baseSha256": "e7a2051a9631a06a184ed9d8a99442d382133fbee35cf6d5c3ff110726b83aa6",
+          "baseState": {
+            "name": "equipped-INNERCLOTHING",
+            "directions": 4
+          },
+          "sha256": "9e1cf7cc7155ef4de4d2170ac3f84d9925f70ba5ba2a5cc5c744dd02950c9249"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "6497242e953af8b7cc0f623d63574a9f559f224dc9dff27c521aeca859e485e6",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "272287ebcf4f8d70dad588912ecbf19d9b8d43507d9468a1f8dc50e4b0041a7c"
+        },
+        {
+          "name": "inhand-left",
+          "baseSha256": "b022692f377b39e54a498e868b687a5af0342f72441058d2994c4d3f8564edd2",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "sha256": "5950b1aef6a819cf4be814f201ef4773e8152c297e8709c07c7c42b18ce40e83"
+        },
+        {
+          "name": "inhand-right",
+          "baseSha256": "7f1e2452fc3060e75a7d93647c6b4b07648646db2d5c88cc167350a886d4242b",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "sha256": "1f8132fbe21378274ff5af7d4d3649bf4d202694861fa4b6066c53a725500d20"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Uniforms/Jumpskirts/Cargo/qmturtleskirt.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Clothing/Uniforms/Jumpskirts/Cargo/qmturtleskirt.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Derived from beestation qmturtleneck sprite from beestation at commit https://github.com/BeeStation/BeeStation-Hornet/commit/a11e7468ca552cfc97c9164c69ccdafff09e794c and modified by Emisse for Space Station 14, Resprited by MureixloL, edited by Deenkaide (github)",
+      "consumers": [
+        "ClothingUniformJumpskirtQMTurtleneck"
+      ],
+      "baseMetaSha256": "0ddee2f49a8b799efa2c954954e4ef3ea3272ae8d76530f63645551ef324d7e9",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-INNERCLOTHING",
+          "baseSha256": "562116ac82caff40a9b73253b6e90313d17487d44408ba04c74bc0a5fb49799d",
+          "baseState": {
+            "name": "equipped-INNERCLOTHING",
+            "directions": 4
+          },
+          "sha256": "f362db683bf8f8652b41d2cb9def0f69eee59135676ffbfa28825c0d50e6d5e5"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "7b84bef5ad4c0139bbd81793b5c42160a2b69448ea39f40afc050eec4cc9333f",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "25ab898dea59e8ae22e9538a3c70ef44cda5f9a441d237ea5af0f8e6d209702e"
+        },
+        {
+          "name": "inhand-left",
+          "baseSha256": "79fb9040e55d162869b12cfcc7cfdad3866f8a30da7a0b4683aea8a48cb29bb3",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "sha256": "5cef11fa93f4e03d39f4048f682e8747f73cf3db4245803d629ee8fa52f60cac"
+        },
+        {
+          "name": "inhand-right",
+          "baseSha256": "784a097b046998d5d73455f49fba68c7e866aed4e7a0bd11ccb3d70d1f47eb19",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "sha256": "8203d1cd7ea2ba83dc90110e803a260fd9e8a9268a0b5b2d247f5717d494c85f"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Uniforms/Jumpskirts/Civilian/skirtoflife.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Clothing/Uniforms/Jumpskirts/Civilian/skirtoflife.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Sprited by LinkUyx#6557, monkey derivative made by brainfood1183 (github) for ss14, TG-styled resprite by KingFroozy (github)\nSprited by LinkUyx#6557, monkey derivative made by brainfood1183 (github) for ss14, resprite by KingFroozy (github)",
+      "consumers": [
+        "ClothingUniformJumpskirtOfLife"
+      ],
+      "baseMetaSha256": "735df4fe77338e394ca4732ba887fc453469dca5c0d4f29737bdaaccde18cd43",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-INNERCLOTHING",
+          "baseSha256": "258d64252cce80d39689e5fb71271b7c617f8dedd8a4f7beaa51d21caa58fa23",
+          "baseState": {
+            "name": "equipped-INNERCLOTHING",
+            "directions": 4
+          },
+          "sha256": "4c8c810cd095730b00f20d6ec5cc31f23e82495d6c0d8850e6738beb2f2f70c9"
+        },
+        {
+          "name": "equipped-INNERCLOTHING-monkey",
+          "baseSha256": "c6786dacbc7bcd477a824ab915a8587cba60b3a21467ed30a200673285f2e1e6",
+          "baseState": {
+            "name": "equipped-INNERCLOTHING-monkey",
+            "directions": 4
+          },
+          "sha256": "8ae4361841cd6a58ee3b06969b4615b60ecb4c664e2d2757812b3694084ac14b"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "2b812da9b900e498d82220e774c7c6d997bde1c23b209ecd2621fd1e28871c2c",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "89975279e50ec15744cb659ecb4f65391d2c7ca7f2079318d592a31649d809d0"
+        },
+        {
+          "name": "inhand-left",
+          "baseSha256": "64eb44f1efbeb94bfeed43f6ff0fbe0d28ab4b16acc1c526a565a76beb4396b9",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "sha256": "d49277165fb93a1226120ea7e8ec75c553558ccd3769217e7eccaac856595191"
+        },
+        {
+          "name": "inhand-right",
+          "baseSha256": "6654544a6b954fe0ea0ac4ee4fa211056ab541b343576fcf2c2491c5c5b46de6",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "sha256": "38ba9e718827105aa2702797e6de13f5f3f63fb6ae44773e39950c67ee7cef68"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Uniforms/Jumpskirts/Color/rainbow.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Clothing/Uniforms/Jumpskirts/Color/rainbow.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Modified by paige404 for SS14. Sprite adapted from https://github.com/space-wizards/space-station-14/blob/40044203e6ae7d7d2958c02e0d5e98dacdcd23d8/Resources/Textures/Clothing/Uniforms/Jumpskirts/Color/color.rsi/, with coloration from https://github.com/space-wizards/space-station-14/tree/f46a6a8d813dd20f4a86d5d0bc4a0c70cbd821dd/Resources/Textures/Clothing/Uniforms/Jumpsuits/Color/rainbow.rsi/.\nTaken from tgstation at commit https://github.com/tgstation/tgstation/commit/2fea0a59470c476cf3f927833d3918d89cbe6af8, monkey by Ko4erga (discord)",
+      "consumers": [
+        "ClothingUniformJumpskirtColorRainbow"
+      ],
+      "baseMetaSha256": "bc0b437e4b07848984030a2821680a6262e203ed9ab75e88b37d1fbc94a84daa",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-INNERCLOTHING",
+          "baseSha256": "aa3519e473e7078e448dea450f82935806e75b7ad8c2b5fe4ce14bab7e64a363",
+          "baseState": {
+            "name": "equipped-INNERCLOTHING",
+            "directions": 4
+          },
+          "sha256": "3e484dd6b389017f5295ae5259aea4c4b3209e0fe665d43c5c1d572e993d7f1d"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "191683b38110adb9ff639e519504498cdbe3e773e96f035ba82fd0b124294b88",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "a02208897cc614426c737130edb79cc453309d216332184268d900c665178fe5"
+        },
+        {
+          "name": "inhand-right",
+          "baseSha256": "e01fc1cbb45ff0bde2d0e7756b1632b5938e0d4bd03c6f55e9b0f2758e5aa4ca",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "sha256": "91879048e66587a17d57007c6847fa928cab63535f703e79cad700f11457565a"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Uniforms/Jumpskirts/Command/capformaldress.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Clothing/Uniforms/Jumpskirts/Command/capformaldress.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation https://github.com/tgstation/tgstation/commit/30892aa892a2be846592b068ab71c606e2f0c5b7, monkey derivative made by brainfood1183 (github) for ss14, resprite created by svarshiksatanist on discord & updated by sonicdc\nTaken from tgstation https://github.com/tgstation/tgstation/commit/30892aa892a2be846592b068ab71c606e2f0c5b7, edited by emisse for ss14, monkey derivative made by brainfood1183 (github) for ss14 and edited by Ghagliiarghii (github)",
+      "consumers": [
+        "ClothingUniformJumpskirtCapFormalDress"
+      ],
+      "baseMetaSha256": "e4526e950f87cb12674430e95183ff9e159c4275bae990814d7b0ca6397c5998",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-INNERCLOTHING",
+          "baseSha256": "8e38466758b5f5a1c4f602ca5b3470ad29b6b06b975f84d0578ee6fe72ed3fc5",
+          "baseState": {
+            "name": "equipped-INNERCLOTHING",
+            "directions": 4
+          },
+          "sha256": "c37ea27089d8a49f9606eeb78cedd42889ae0b19b3627d20c6491db57098ca1c"
+        },
+        {
+          "name": "equipped-INNERCLOTHING-monkey",
+          "baseSha256": "e654d16f7529e49e68e824961e80595105342374e144ea00a633f6aa72873353",
+          "baseState": {
+            "name": "equipped-INNERCLOTHING-monkey",
+            "directions": 4
+          },
+          "sha256": "b567ab443a44a23ea6bc1389f224f1505e38cf03edb90c29ce7f8f29e07bb908"
+        },
+        {
+          "name": "equipped-INNERCLOTHING-reptilian",
+          "add": true,
+          "state": {
+            "name": "equipped-INNERCLOTHING-reptilian",
+            "directions": 4
+          },
+          "sha256": "78e70f42e874599d736a0c0996e7e1307e5bed025faa8246034fc2c019e2b1d1"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "96c037838d6e57992324f3cd41566e3fd3304885fc013464b18d72d470c39ad5",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "2748856f97fb34351630b2ebe0c3de4517ec86f1e6bd2117c7d50e24cc254d5f"
+        },
+        {
+          "name": "inhand-left",
+          "baseSha256": "b3e39a72636cd3e94a683c4dd565597180551f74f674827e37e217073782dcbe",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "sha256": "1c559cd5b46387c27d10b9c4c57835c14bdcd4cf28f5bdda9bee3bfe9495bb7b"
+        },
+        {
+          "name": "inhand-right",
+          "baseSha256": "8fe3c912ae82ffc4c4e9bf3635403025f926090b77b0c6b49a189cbc36e0ccf5",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "sha256": "aebed04dfb5de98014c6896b7b795bb86662b0e1cd530f4da82fb21a990c899b"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Uniforms/Jumpskirts/Command/captain.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Clothing/Uniforms/Jumpskirts/Command/captain.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/d8138946b0ed06fced522729ac8eaa0596864329. In hand sprite scaled down by SonicHDC, monkey made by SonicHDC (github) for ss14\nmonkey derivative derived by brainfood1183 (github) for ss14 from tgstation at commit https://github.com/tgstation/tgstation/commit/dd97a0e45d904fffadd9d2caad22aedd0d09f3ab then edited by Skarletto (github) and Ghagliiarghii (github). Other sprites taken from tgstation at https://github.com/tgstation/tgstation/pull/69842/commits/d8138946b0ed06fced522729ac8eaa0596864329 and edited by Skarletto (github), edited by Emisse for ss14",
+      "consumers": [
+        "ClothingUniformJumpskirtCaptain"
+      ],
+      "baseMetaSha256": "6db173a1a1079684bef53e5a8319560eef1afd1e9001d2bc7c5a4e4f562df240",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-INNERCLOTHING",
+          "baseSha256": "3264685002c8569c1cad97d11dbcf06e6f41885ae003604ff22bf15b9d22d9a8",
+          "baseState": {
+            "name": "equipped-INNERCLOTHING",
+            "directions": 4
+          },
+          "sha256": "94d243b8938e19ddecdf75a3cde40c609c6db93adefc5207b40473a649545073"
+        },
+        {
+          "name": "equipped-INNERCLOTHING-monkey",
+          "baseSha256": "71332b6c124d696b9f1fa8b5c4a46193c811a069f36f3672fd50426301b91552",
+          "baseState": {
+            "name": "equipped-INNERCLOTHING-monkey",
+            "directions": 4
+          },
+          "sha256": "239b2964733190057d1345d44447a64ba5a17705f0e942f742eabea336802f6c"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "dd0bdf77dac12537eceaf7f28a8a604d146476b23181f64f58f5141635c95869",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "8ef1e531ff98ac9e507fba4d32deaa8de7ab4ed9dbb0494436ba89c493a78281"
+        },
+        {
+          "name": "inhand-left",
+          "baseSha256": "ea7bba5ce0fb32bc7ae9e049db3e346df3f4938e3184452aeedf84ddced27a17",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "sha256": "1751873d44695e8707a3564c96a9e1c50b6f1e44701100a4928254b4a4c8a17a"
+        },
+        {
+          "name": "inhand-right",
+          "baseSha256": "99a9c33e65ba511d521e996e87ec0ae46a5bd6148a109980f07a45fe0d22df3b",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "sha256": "63b693d21859d2af1c5a7410d0f4d39dfeaf2c62d5e19ab6eb5af3993e29d84d"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Uniforms/Jumpskirts/Command/hop.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Clothing/Uniforms/Jumpskirts/Command/hop.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/c838ba21dae97db345e0113f99596decd1d66039. In hand sprite scaled down by potato1234_x, monkey derivative made by brainfood1183 (github) for ss14",
+      "consumers": [
+        "ClothingUniformJumpskirtHoP"
+      ],
+      "baseMetaSha256": "8937a1b8c345fab50c8327cdb08e2246ba7b5fc8eb35ff842d76c8f69efdb17c",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-INNERCLOTHING",
+          "baseSha256": "c34cc6072e6c26049d101c9ae9cbf254d2665ef8dd4865aefa7b457d041e35cb",
+          "baseState": {
+            "name": "equipped-INNERCLOTHING",
+            "directions": 4
+          },
+          "sha256": "3788a62f6a4917fe2b1016b0a18e5cc4f711a0694ad5d8ef8c9ec819611b3c4e"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "f83853a9cf2bc251efd007541d2d183c6590323d7f92ab66e3ed60c5f6afe8ae",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "0d60941a3dce4ee9e7ccd9758e162352f871c179d804e09ee8f27e510033eb9f"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Uniforms/Jumpskirts/Engineering/atmosf.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Clothing/Uniforms/Jumpskirts/Engineering/atmosf.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "https://github.com/tgstation/tgstation/commit/2fea0a59470c476cf3f927833d3918d89cbe6af8, monkey made by brainfood1183 (github) for ss14",
+      "consumers": [
+        "ClothingUniformJumpskirtAtmos"
+      ],
+      "baseMetaSha256": "9b7caa54f2fdc4cf1c888dbd047046ee6e953a31e3877587237179ed43271a36",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-INNERCLOTHING",
+          "baseSha256": "aa9429443137d496186a0a6ad6e74fd592d9dcb240f13ffef86b6ced2fcedff1",
+          "baseState": {
+            "name": "equipped-INNERCLOTHING",
+            "directions": 4
+          },
+          "sha256": "782454ba58aa56187b4a997afddf5fd1d23564ae6d95a1a7bda06e8fdecec47b"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "7b174b10d9b0f598c5ac6b779ecc43817edefc6b954d33d474c36b8986eaad73",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "93b8dc193b7a17191a61d3b818f8d4442a4fe8637a2c2368220c83b47b5fe2a0"
+        },
+        {
+          "name": "inhand-left",
+          "baseSha256": "eb2c8337c26929e8db47665af701d3730cc47e357a2a63984ee9200a40b63ff5",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "sha256": "a116ab483cc9e8a1091aa5a4e1116d32ab713f790a7ae2c17979ebde6314b8dc"
+        },
+        {
+          "name": "inhand-right",
+          "baseSha256": "da0d9b27ef1a86812260b26b1597179a8fbfb1891a1181057cfd431fe3c18d48",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "sha256": "0480ceada74867c4010a757da1af1ae2fe9ca3f25291bfa42fad878ddfb0ab03"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Uniforms/Jumpskirts/Engineering/ce.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Clothing/Uniforms/Jumpskirts/Engineering/ce.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/c838ba21dae97db345e0113f99596decd1d66039. In hand sprite scaled down by potato1234_x, monkey derivative made by brainfood1183 (github), modified by KingFroozy (github) for ss14",
+      "consumers": [
+        "ClothingUniformJumpskirtChiefEngineer"
+      ],
+      "baseMetaSha256": "1fe47b5ed32ce72ecb8cf7e057107365f94b6dd70e79be3e7b65d3e86018e08d",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-INNERCLOTHING",
+          "baseSha256": "058e9e37fe25bd596f4f39a6865f04b0bda7c87a8d0cb3ed11fe8ab08f7fbde1",
+          "baseState": {
+            "name": "equipped-INNERCLOTHING",
+            "directions": 4
+          },
+          "sha256": "b301f277e2802c41d690245f970e8bfdf085fd172eb293e54fef9fc844706992"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "e915c6e380b13d31263f4e1663cc70861e75d09826c2080a3fe324697e2d4abe",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "c9bc5ee1924a4e6f5d3ca7552ad54b11b9f6dcba565fe538e0722ad5b4941a8f"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Uniforms/Jumpskirts/Engineering/ce_turtle.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Clothing/Uniforms/Jumpskirts/Engineering/ce_turtle.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Modified from https://github.com/space-wizards/space-station-14/tree/master/Resources/Textures/Clothing/Uniforms/Jumpskirts/Cargo/qmturtleskirt.rsi by KingFroozy (github) for space station 14\nBorrowed from QM turtleneck at https://github.com/space-wizards/space-station-14/tree/master/Resources/Textures/Clothing/Uniforms/Jumpskirt/qmturtleskirt.rsi and modified by KingFroozy (github) for space station 14, resprited from https://github.com/space-syndicate/space-station-14/commit/ea49d33ef6875a9cac4a328dc24d39771d61debd by Deenkaide (github)",
+      "consumers": [
+        "ClothingUniformJumpskirtChiefEngineerTurtle"
+      ],
+      "baseMetaSha256": "7e33cc042cfd917e3ef66c61dc5cc1ec002ae1da5c52350ab8a0cd9f1a6722b0",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-INNERCLOTHING",
+          "baseSha256": "f6e7cf2d157812dbd5ea6738d14d92ff14ed8db744ccca59be984b9ad7d76d62",
+          "baseState": {
+            "name": "equipped-INNERCLOTHING",
+            "directions": 4
+          },
+          "sha256": "3973a368c2bf476acf03810f3def5d4219aaec17d0add111df54f4a31b165e1e"
+        },
+        {
+          "name": "equipped-INNERCLOTHING-monkey",
+          "baseSha256": "f2ac9adade9cafd0afd7abc7317c922c55054986d9c5091cfb6242d0248e7047",
+          "baseState": {
+            "name": "equipped-INNERCLOTHING-monkey",
+            "directions": 4
+          },
+          "sha256": "d74ad3d5eed083b0a2d69e4312c71f59d26781fb9bc2ad555c2d96bdece6840b"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "656fc101e0ff3816e7ad873ad42ec9907bb910e356700b17dfb24448fca9ae99",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "aeb6c7fe813d4988d3f970e45d01df8ec2543736d3452cf0113c5d1881ba2d44"
+        },
+        {
+          "name": "inhand-left",
+          "baseSha256": "d6cf6fecb7c3cedf9450f1c610be2f9a15c2eda782c1567cba5f3377c095147b",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "sha256": "37bcb945ac3c6afe9108c8ce9e5ff12fcb4a2c084fa450a6fe703f25927d42af"
+        },
+        {
+          "name": "inhand-right",
+          "baseSha256": "98260349eb166a28a428d97250f41867f937ca65e9c912aaa4d23e85e96d2225",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "sha256": "1c0cb4667505bf30f8b389e748aea6c9d45e053fdc3b17d6de3a21d02dd7f918"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Uniforms/Jumpskirts/Engineering/engineering.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Clothing/Uniforms/Jumpskirts/Engineering/engineering.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/, monkey made by brainfood1183 (github) for ss14",
+      "consumers": [
+        "ClothingUniformJumpskirtEngineering"
+      ],
+      "baseMetaSha256": "90cea5a43c60e4e35b6c443bbf92d7253ff28f17fb09eedf416c310a574bea0e",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-INNERCLOTHING",
+          "baseSha256": "eef47f63caea69b34d5b86c53c0484f1099c4d71be2746b54c60a806655cc275",
+          "baseState": {
+            "name": "equipped-INNERCLOTHING",
+            "directions": 4
+          },
+          "sha256": "384725a5e8504428c482b78dfd0604ec79001704df2cbfedf39b7101a50cb894"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "d90ea750605009ee7d8f384de68ff72a802745d93ca8bee2a711f665cf35510e",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "7c2df009d96e6613f327b45feb2569d09de75e1e91a11e74fa431a3288130ebd"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Uniforms/Jumpskirts/Engineering/senior_engineer.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Clothing/Uniforms/Jumpskirts/Engineering/senior_engineer.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Edit of hazard from tgstation at commit https://github.com/tgstation/tgstation/pull/67000, resprite by muriexlol",
+      "consumers": [
+        "ClothingUniformJumpskirtSeniorEngineer"
+      ],
+      "baseMetaSha256": "4f13e590627aa9d70194f35ba053e60fb1586caf141c5fc83c1de0a175b571c3",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-INNERCLOTHING",
+          "baseSha256": "6533269e01c6928f042ac5ceb2dae49c6b2d1c7cb74456d33f2b700861e53c11",
+          "baseState": {
+            "name": "equipped-INNERCLOTHING",
+            "directions": 4
+          },
+          "sha256": "09a570ea184131917150451de047c62125360d97b7afe090a31099789e0eea01"
+        },
+        {
+          "name": "equipped-INNERCLOTHING-monkey",
+          "baseSha256": "1c759fc5cdcc1f1a3901d9425da8ed98197b3bce3bfe3e4c3c05f39f67c730e0",
+          "baseState": {
+            "name": "equipped-INNERCLOTHING-monkey",
+            "directions": 4
+          },
+          "sha256": "06a7384e4e760ec4373d4f13450ff4e1c161c7104c913d40ff1e70b42a4d2645"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "dcdfe435f64d4c24663663db9736d5443e9a68e8405b4bf29a9db09b325b18b0",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "fa56d26a5f7d6398d88a71801d47d0bcb23e637164e004027da1dfee8faf66c1"
+        },
+        {
+          "name": "inhand-left",
+          "baseSha256": "07c6284cd4261f9c02870c36b37123ac5ff4c6ffd38de910d2155af8a45a196f",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "sha256": "b3aa219951eba17f4b76afb1f2e6af1e9ceb80dbd19a34f669fe3dcff8ae7e92"
+        },
+        {
+          "name": "inhand-right",
+          "baseSha256": "ac1765226d14f399a8f6dc60e750b582b8cfad82d44bcefa0dfd456b6bc5e656",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "sha256": "7dd6ae1774aa310ee23c3d0af6a393aa1c66e27a54639f6afed7f5cf03b88800"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Uniforms/Jumpskirts/Medical/chemistry.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Clothing/Uniforms/Jumpskirts/Medical/chemistry.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/c838ba21dae97db345e0113f99596decd1d66039. In hand sprite scaled down by potato1234_x, monkey derivative made by brainfood1183 (github) for ss14",
+      "consumers": [
+        "ClothingUniformJumpskirtChemistry"
+      ],
+      "baseMetaSha256": "8937a1b8c345fab50c8327cdb08e2246ba7b5fc8eb35ff842d76c8f69efdb17c",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-INNERCLOTHING",
+          "baseSha256": "00e9f889ca24a948cf1ce2693767f098571e21eac651ad78eea9e9d5c1ed892e",
+          "baseState": {
+            "name": "equipped-INNERCLOTHING",
+            "directions": 4
+          },
+          "sha256": "34e0d55338c8d29ccf850df95312b2657ad1a8911cb82471d3e65de3fd2691a1"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "68f3fe0315e60ce049e6738fb62880b184ac81b768ffa0827cd7e83bd3acd38d",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "9e6d7ab493b49cc5fe05a5721203ed7a1074188b806b96195d46399aab77e00f"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Uniforms/Jumpskirts/Medical/cmo.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Clothing/Uniforms/Jumpskirts/Medical/cmo.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/5ea6d8b4422027d0c22cb415d1f05a08bf39aaa0, monkey made by brainfood1183 (github) for ss14",
+      "consumers": [
+        "ClothingUniformJumpskirtCMO"
+      ],
+      "baseMetaSha256": "8937a1b8c345fab50c8327cdb08e2246ba7b5fc8eb35ff842d76c8f69efdb17c",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-INNERCLOTHING",
+          "baseSha256": "6d035b5101b8a90ada07c81aea28cf11dd0b5d1d38670c36ded6f9b3cf2b378f",
+          "baseState": {
+            "name": "equipped-INNERCLOTHING",
+            "directions": 4
+          },
+          "sha256": "555bc306af17a9bf114df89d74931296a03f97c34124e0724efa832987cb9dca"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "53af4564d4f5b776ea7b986b97f9e13e1b01d5f85eba9cfb9b4f48fcc48210b9",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "18ed480f4097063594f6f8f3f7145d23446c66bdb961fa51eedd94458df08508"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Uniforms/Jumpskirts/Medical/cmo_turtle.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Clothing/Uniforms/Jumpskirts/Medical/cmo_turtle.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Borrowed from QM turtleneck at https://github.com/space-wizards/space-station-14/tree/master/Resources/Textures/Clothing/Uniforms/Jumpskirts/Cargo/qmturtleskirt.rsi and modified by Hanzdegloekr (github) for space station 14\nBorrowed from QM turtleneck at https://github.com/space-wizards/space-station-14/tree/master/Resources/Textures/Clothing/Uniforms/Jumpskirt/qmturtleskirt.rsi and modified by Hanzdegloekr (github) for space station 14, resprited from https://github.com/space-syndicate/space-station-14/commit/ea49d33ef6875a9cac4a328dc24d39771d61debd by Deenkaide (github)",
+      "consumers": [
+        "ClothingUniformJumpskirtCMOTurtle"
+      ],
+      "baseMetaSha256": "cad5a0f687a2eb23e0fed0b9d28e658959f9826b0b5c48d7523107c32d18e4e4",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-INNERCLOTHING",
+          "baseSha256": "c0368625e7fcffab08431475bfd06730c6f8b34edaa7e861d04fc7021887f3bb",
+          "baseState": {
+            "name": "equipped-INNERCLOTHING",
+            "directions": 4
+          },
+          "sha256": "50af6909dc6abf15a7b24a32c6c323565758a2c43f20998e0c18e5e577433f85"
+        },
+        {
+          "name": "equipped-INNERCLOTHING-monkey",
+          "baseSha256": "9e89718135f80485642269eaf8b2be126327217cbfcd3ce778d03e15457e32a0",
+          "baseState": {
+            "name": "equipped-INNERCLOTHING-monkey",
+            "directions": 4
+          },
+          "sha256": "dbf0a31fb03ab8111a27b94e2616d5b6e701fe163315541baebca5622552abf9"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "a4974d70172289b28f0be75123983d334dbc41cdbbc52092f8fa79ef5d2dfe99",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "41adf7386ed2a26175d862a19f041f020d746a1961e7080aa7c6b96a70578e88"
+        },
+        {
+          "name": "inhand-left",
+          "baseSha256": "2f3f2d5b13eb64e4d743e80e8510fc0574b60b5df47d7a7bbcd5cf250b774d1e",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "sha256": "2d55820463d392e5f710c94afa743ac2dbd3ec1a24a13b2010b8fd7fd66b42da"
+        },
+        {
+          "name": "inhand-right",
+          "baseSha256": "1f526c7a0dd1331c8ad6b40ce67fd2bf91d4ccf89133637472f142c29c883256",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "sha256": "e6b45d243542685fe34bb9fc8f1f7f2dea74eb614dd4e69cbecab5f9c50ab9ba"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Uniforms/Jumpskirts/Medical/genetics.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Clothing/Uniforms/Jumpskirts/Medical/genetics.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/c838ba21dae97db345e0113f99596decd1d66039. In hand sprite scaled down by potato1234_x, monkey derivative made by brainfood1183 (github) for ss14, Resprited by Mureixlol",
+      "consumers": [
+        "ClothingUniformJumpskirtGenetics"
+      ],
+      "baseMetaSha256": "8937a1b8c345fab50c8327cdb08e2246ba7b5fc8eb35ff842d76c8f69efdb17c",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-INNERCLOTHING",
+          "baseSha256": "5561f27a04249f8c37b3fd42317bc84492bd99165c468b3f11408700f3a764aa",
+          "baseState": {
+            "name": "equipped-INNERCLOTHING",
+            "directions": 4
+          },
+          "sha256": "f41e367f6daa6a2426b436ae7ab38ac0aaf514fdd1389c77d70b7b65da08354f"
+        },
+        {
+          "name": "equipped-INNERCLOTHING-monkey",
+          "baseSha256": "0b6afdc495d5dc7f605189b4f5bd8a4b82acd707a4cfef0435d8e5186b1479b8",
+          "baseState": {
+            "name": "equipped-INNERCLOTHING-monkey",
+            "directions": 4
+          },
+          "sha256": "4cb8f4b98b35090c77ebc4dacf7534bd20b039e489ecaa6c40ffcfdbd344472f"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "808905d4e00e3ea3c4a03a83dc287efa15541bad395efb898b53c3392d744af5",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "848b3cddebb3216eb99047fb98a5d71e7596039366b44c2c17a390f84e33421b"
+        },
+        {
+          "name": "inhand-left",
+          "baseSha256": "c0651df9f583495726fca0c9ed2756934f9b736653eedaaa221c7c5ac03e6d4c",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "sha256": "90a83cbda16e783cdff6cc53707aa3ece147bfad4bbe30026ac868ab6252531e"
+        },
+        {
+          "name": "inhand-right",
+          "baseSha256": "4ce5144c6c14785a20426faa4db5b823dc5240d59223233b1e4e96d85fe1fecb",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "sha256": "1324c703a5bd8b9e36895707682ed39f060ba074755bbf89255ed910a42ec5af"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Uniforms/Jumpskirts/Medical/medical.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Clothing/Uniforms/Jumpskirts/Medical/medical.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/c838ba21dae97db345e0113f99596decd1d66039. In hand sprite scaled down by potato1234_x, monkey derivative made by brainfood1183 (github) for ss14",
+      "consumers": [
+        "ClothingUniformJumpskirtMedicalDoctor"
+      ],
+      "baseMetaSha256": "8937a1b8c345fab50c8327cdb08e2246ba7b5fc8eb35ff842d76c8f69efdb17c",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-INNERCLOTHING",
+          "baseSha256": "35a9fd3ffd18c7d57ad136980fb1a17c3c7aadeedb8ec577895f791327289149",
+          "baseState": {
+            "name": "equipped-INNERCLOTHING",
+            "directions": 4
+          },
+          "sha256": "4bc7b86d55b2d85ff9b94975094ccfab0efca41726135fe5a009b9e149943bbd"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "1b06f57d82e98131b4cdc0f144652e84d0b780f965a3544bcb0a2a6278a3e812",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "8a894b6abdaaf7ae71dde41f4d7818db6626f5ac3d5569f5714c2e82a78ab762"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Uniforms/Jumpskirts/Medical/paramedic.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Clothing/Uniforms/Jumpskirts/Medical/paramedic.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/c838ba21dae97db345e0113f99596decd1d66039. In hand sprite scaled down by potato1234_x, monkey derivative made by brainfood1183 (github) for ss14, modified by KingFroozy (github)",
+      "consumers": [
+        "ClothingUniformJumpskirtParamedic"
+      ],
+      "baseMetaSha256": "1af74e20ecf4b5c1857e229cd81880d627b1e4ce35e0fcdc8c35b103f6a5faad",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-INNERCLOTHING",
+          "baseSha256": "f30eb4dd7da42b4c5ca31bc86e5aee6e6a3209535a9e03c6398305c39a2702e4",
+          "baseState": {
+            "name": "equipped-INNERCLOTHING",
+            "directions": 4
+          },
+          "sha256": "94d0292fce29d3aafa88d9c15355105508991eee6a5c2f21759f070228c1c9b8"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "74fbfe54fab226481476841d3044289dd790bd171907784e15bfb23cc3a1781e",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "d08aadefb8df2bfc93d309ae7ea81542859ce9ab8a4032ed5e70f75b7d1b2a3a"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Uniforms/Jumpskirts/Medical/senior_physician.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Clothing/Uniforms/Jumpskirts/Medical/senior_physician.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Edit by Nairodian (github) of paramedic_skirt from tgstation at pull request https://github.com/tgstation/tgstation/pull/48236, resprite by muriexlol",
+      "consumers": [
+        "ClothingUniformJumpskirtSeniorPhysician"
+      ],
+      "baseMetaSha256": "612c686893e497ef5ec4510f27d823b1ee0b4220d5083464754101b8f55383a2",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-INNERCLOTHING",
+          "baseSha256": "46efc1a6d99795ce940bef933f741c281921c1e0cfd0a289a73d79fe4daf24e2",
+          "baseState": {
+            "name": "equipped-INNERCLOTHING",
+            "directions": 4
+          },
+          "sha256": "e7589ae4582854c9a72c4525747edb8d66f4fc1696bcbed039df539d8914a56e"
+        },
+        {
+          "name": "equipped-INNERCLOTHING-monkey",
+          "baseSha256": "75b548f86223bd2cbcd97e22fa74856838b04644df5963c84c9438bd614afb47",
+          "baseState": {
+            "name": "equipped-INNERCLOTHING-monkey",
+            "directions": 4
+          },
+          "sha256": "e772e3a74eeca808ed5ba4f91d6d5f1be4a8047f896d9ee581c09c88a4ab2486"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "a1e5a6f04fc8443f00c47e7809a8a274f55d78bb24b528c0513ce28e0090be3f",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "ef16f60832d17064ccdbc342b0423bfb3ddba50e5d4a211091e81c3d1c1419e0"
+        },
+        {
+          "name": "inhand-left",
+          "baseSha256": "beca550dee871176ec4d058fc03bd91ff85e94b3905c27f09983a219ca53f948",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "sha256": "97c828bebbedb2c3268b65c79de20b0430f5415a7e2163f31ce668238186d086"
+        },
+        {
+          "name": "inhand-right",
+          "baseSha256": "9eb9960a71eb196583f1e17f7e907480a4e51040559320bbf4340ba3f7f6e025",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "sha256": "9786d681597e4c22ba267cc8f7a9408ec29de5f65cf40528bab45bf109658b45"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Uniforms/Jumpskirts/Medical/virology.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Clothing/Uniforms/Jumpskirts/Medical/virology.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/c838ba21dae97db345e0113f99596decd1d66039. In hand sprite scaled down by potato1234_x, monkey derivative made by brainfood1183 (github) for ss14",
+      "consumers": [
+        "ClothingUniformJumpskirtVirology"
+      ],
+      "baseMetaSha256": "8937a1b8c345fab50c8327cdb08e2246ba7b5fc8eb35ff842d76c8f69efdb17c",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-INNERCLOTHING",
+          "baseSha256": "96d1211d7ec2535f451a4fc291ca93dbe069b8abb4f806b78db489ec325d9bdb",
+          "baseState": {
+            "name": "equipped-INNERCLOTHING",
+            "directions": 4
+          },
+          "sha256": "3b0a3b79442ddb509837b93ecb781d1cafb00f71a8512245aebef89b1be260e5"
+        },
+        {
+          "name": "equipped-INNERCLOTHING-monkey",
+          "baseSha256": "148bb603b97aacdcd41d206b8d37ed22ed074bccf2824b232c1b5c7a845e55f1",
+          "baseState": {
+            "name": "equipped-INNERCLOTHING-monkey",
+            "directions": 4
+          },
+          "sha256": "6e7e1b8e09d02a354225201b6b7f6d51dd75dda6415911dd3470393ead9e1ce6"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "2932e5b02af6ff3e3c2fcff48cbfe25f350c52aa087ad035a95723b3eb11871e",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "d26fd2de7eadb2f1474a8dca1dd3bc7deed76cc7113db9407d94fe67f43409a3"
+        },
+        {
+          "name": "inhand-left",
+          "baseSha256": "8ff6fb8750457cf924558b32350c0fa41d13a04c4c08085cbfa2f30e20c2e795",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "sha256": "3833e2df14bf26527f3e8e6b13a483e821cb7db4cd10de5dbd567e0a33b79c60"
+        },
+        {
+          "name": "inhand-right",
+          "baseSha256": "ff899af8a8014a420aeb76a080501b3e02757bb2c8c635d60b78c9480abf5aa7",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "sha256": "dd38498e4618e5f5520988d843d11ce2d2a5cf1f6dd0e03a372a54837a93ad36"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Uniforms/Jumpskirts/Science/rnd.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Clothing/Uniforms/Jumpskirts/Science/rnd.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/c838ba21dae97db345e0113f99596decd1d66039. In hand sprite scaled down by potato1234_x, monkey derivative made by brainfood1183 (github) for ss14",
+      "consumers": [
+        "ClothingUniformJumpskirtResearchDirector"
+      ],
+      "baseMetaSha256": "8937a1b8c345fab50c8327cdb08e2246ba7b5fc8eb35ff842d76c8f69efdb17c",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-INNERCLOTHING",
+          "baseSha256": "3a42a8cfcac80305ad17de3d9e770d78173072ebb9d5440539d02aedd7561415",
+          "baseState": {
+            "name": "equipped-INNERCLOTHING",
+            "directions": 4
+          },
+          "sha256": "88c48310b16dc9d1ddf363872ef1134e91f046c1ffbb1d19b21166618ca87b5a"
+        },
+        {
+          "name": "equipped-INNERCLOTHING-monkey",
+          "baseSha256": "bac6af24f1a9ddd86e14ac2b34b8917d580fba62e37d63dc51dbd95379c85a03",
+          "baseState": {
+            "name": "equipped-INNERCLOTHING-monkey",
+            "directions": 4
+          },
+          "sha256": "3660479709bfc842408f27e010065ee89daeefd60d17208a9f99afc244930cbe"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "530f1f95de838ebb87500462622817942f9b317575183169f9cd3245ef2e0268",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "1f97189fda0bd61f5bd55d1bb487f776ac6877200be1f3f7e04a4fa3e7909992"
+        },
+        {
+          "name": "inhand-left",
+          "baseSha256": "2cf07278bc53936b32f2e86fc32074e493ded95695a64fb098f7d14a69481ba6",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "sha256": "2f7890617087e8b02e2b6e904d855450b5344a92b99e60977680d2777cf1ddcd"
+        },
+        {
+          "name": "inhand-right",
+          "baseSha256": "4250b326b2bc2669780d4729c045bd2d31dfe5c596a35571b7b2109bbca952a8",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "sha256": "8d7ce7cb8cb166585ba49329829d1d194d2be54db06b9ef77ebc33a245302612"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Uniforms/Jumpskirts/Science/roboticist.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Clothing/Uniforms/Jumpskirts/Science/roboticist.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Sprite by DreamlyJack, monkey derivative made by brainfood1183 (github)",
+      "consumers": [
+        "ClothingUniformJumpskirtRoboticist"
+      ],
+      "baseMetaSha256": "0f51aa0897d5aa0c1a9255de4fe5108e47b451c4aafb034698c037af28c1def9",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-INNERCLOTHING",
+          "baseSha256": "1bc950b8cd7a6c8db250e8c573efa050fbafc1057d281502d0475484285b10b8",
+          "baseState": {
+            "name": "equipped-INNERCLOTHING",
+            "directions": 4
+          },
+          "sha256": "ad127edc9b1a8a54754cd97948e73777d7c4753bb70a57de7e21056ce798acc5"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "e4f66ad51b3429a7b2247ad8aaf8129ce8c8a1e644fe8ae05f6252ac0a482084",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "3167e7884fdd8d9d7d831d28aba695c526e2fcf806a43a5e437cf70a089d1ff8"
+        },
+        {
+          "name": "inhand-left",
+          "baseSha256": "976cdb99d16b4e060467d33694967466766c0a184888e03a6bcb87477032c51f",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "sha256": "46178c369da08b750214f5f24588211480d26d956a6e9280721e293482f7d667"
+        },
+        {
+          "name": "inhand-right",
+          "baseSha256": "6cde43da94cdd76367d7ff5a39f2f416f67e95e4693615808d3d6c448a2f72d5",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "sha256": "91295d74b881553f22e66a229d8ffaec26fd32d81a49ce534e021d0915e03629"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Uniforms/Jumpskirts/Science/scientist.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Clothing/Uniforms/Jumpskirts/Science/scientist.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/c838ba21dae97db345e0113f99596decd1d66039. In hand sprite scaled down by potato1234_x, monkey derivative made by brainfood1183 (github) for ss14",
+      "consumers": [
+        "ClothingUniformJumpskirtScientist"
+      ],
+      "baseMetaSha256": "8937a1b8c345fab50c8327cdb08e2246ba7b5fc8eb35ff842d76c8f69efdb17c",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-INNERCLOTHING",
+          "baseSha256": "17575af4954c0566578c07a943a6f4792974b80d37b6d6939268bb33636b0980",
+          "baseState": {
+            "name": "equipped-INNERCLOTHING",
+            "directions": 4
+          },
+          "sha256": "4f553015f49a8e33bc90d47c12cf3a1915c6d5e5575d3e07d5aa4592ac20d580"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "a907f992bacf8080b286c038e245db6965330ffb871c6cc7c76847a290afc890",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "e0e9b3f0f5a633875b68de939166d0c3d9384e17590a52db2f230f421922705c"
+        },
+        {
+          "name": "inhand-left",
+          "baseSha256": "f6faa7ce1d2289bac1c737797a04cfe7817ccb12bd7285a14c7c3fe72a31c79b",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "sha256": "1a1a57d75e8ed48794c4fc8659b61ba953cb4a69631c1ad08afe2966336371d5"
+        },
+        {
+          "name": "inhand-right",
+          "baseSha256": "be00854e6186438fce7a4218867a463f70f3d0ef28afa408dd2b9db431a9ecd0",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "sha256": "ed5e1a9b4bcccafdf97930ec11ffe981454e333ad7c00a58fe6fdef13a7738d1"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Uniforms/Jumpskirts/Science/senior_researcher.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Clothing/Uniforms/Jumpskirts/Science/senior_researcher.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Edited by Nairodian (github) from the formal scientist jumpsuit by Flareguy for Space Station 14, resprite by muriexlol",
+      "consumers": [
+        "ClothingUniformJumpskirtSeniorResearcher"
+      ],
+      "baseMetaSha256": "3fcefe55658a0fb8402d406645aa108133e8e67dfdeb26f013e630d3d5578829",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-INNERCLOTHING",
+          "baseSha256": "5153c1758b453a5240ac4524d92e0b82717284b7d23a4ab79d51eeb0b7bf97ad",
+          "baseState": {
+            "name": "equipped-INNERCLOTHING",
+            "directions": 4
+          },
+          "sha256": "2aee2178da8be650a5d3075e7d258add6c91e3ce0f38559ad6062ca68aff8063"
+        },
+        {
+          "name": "equipped-INNERCLOTHING-monkey",
+          "baseSha256": "b218caa3f0af3bf5fea7be162b25c4a1f36e17c3a37890ebb97d2acfaab0f980",
+          "baseState": {
+            "name": "equipped-INNERCLOTHING-monkey",
+            "directions": 4
+          },
+          "sha256": "b8826e1de47c8ea8ea4079cf6f4e383327b18e04c97ed87299356f17a70455ae"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "3cd4abe29203eb77db828c7f0c31f807fcb94fb9f6f0b271bec289827ad21596",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "b6da1796532932be1e967933fabe25e31367334c927ae84ccd4298af778263a2"
+        },
+        {
+          "name": "inhand-left",
+          "baseSha256": "0c6442b735da564b2df003569e69cfee3bf7bfedcfc6d2d8cb617950ef0678b7",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "sha256": "1bd49987feca6c8e5c7f2c5854bb55862615fad16abde488e438ce832ca75c8b"
+        },
+        {
+          "name": "inhand-right",
+          "baseSha256": "f7cb57d62b9c51f70b9afd74c0ef4bbcef64afb847357b8f4d885a9ae0bd0748",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "sha256": "dcf2e2f3fc1831a65f58fe35b2ebbaa888cd9e136fb309e67aee6ed801db9976"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Uniforms/Jumpskirts/Security/brigmedic.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Clothing/Uniforms/Jumpskirts/Security/brigmedic.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from Skyrat-tg https://github.com/Skyrat-SS13/Skyrat-tg/blob/735606d73c5262dcce6a5d9b9cfc797eb5a64946/modular_skyrat/master_files/icons/mob/clothing/under/security.dmi, monkey made by brainfood1183 (github) for ss14",
+      "consumers": [
+        "ClothingUniformJumpskirtBrigmedic"
+      ],
+      "baseMetaSha256": "cbc7733e7f78d87bf29bc9fce0a693542c8aadf16582d477ebd5d5a268e648e3",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-INNERCLOTHING",
+          "baseSha256": "3507b6d89ff760d51c47cbcd81ad886828e4b47ff18ce69fb00af977e117008a",
+          "baseState": {
+            "name": "equipped-INNERCLOTHING",
+            "directions": 4
+          },
+          "sha256": "4bac840be2587e7a008cb543c171a205a6709e766d8c5b3949ea8495eb588cb9"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "6b50038b6fc3bddeea789110731f52daa7ed21dc26f8ce0cd183d7de9f4ce481",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "2911c3b49a8188893ca983b57b293c2097ed7a243873991464caa792ab6e09fc"
+        },
+        {
+          "name": "inhand-left",
+          "baseSha256": "97e21ecd3ceeb5caf8a4b863d2e34db15c0710bf31b8518b75ecd660a8420a29",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "sha256": "8dc8100310d3389f1a9085c8914ce4849de37955c497252042e0187339040cf5"
+        },
+        {
+          "name": "inhand-right",
+          "baseSha256": "47fb3614d39e9588e1eafa0f13902462b047e785ad67500b368ccaa4138369e0",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "sha256": "c176cc00dc90a6bce5dcb41f758c038996edbabb380793fab9ebfe4b7b13741b"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Uniforms/Jumpskirts/Security/detective.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Clothing/Uniforms/Jumpskirts/Security/detective.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/2fea0a59470c476cf3f927833d3918d89cbe6af8, monkey made by brainfood1183 (github) for ss14",
+      "consumers": [
+        "ClothingUniformJumpskirtDetective"
+      ],
+      "baseMetaSha256": "90cea5a43c60e4e35b6c443bbf92d7253ff28f17fb09eedf416c310a574bea0e",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-INNERCLOTHING",
+          "baseSha256": "7890b024a1d44bf4cedc2bfe366dc6f2cc1431baa46180225b00de678d06a663",
+          "baseState": {
+            "name": "equipped-INNERCLOTHING",
+            "directions": 4
+          },
+          "sha256": "1af2f78c4e262764ceae743ba085e8243cf218a66beddd4db7a0e3a85f1d2c9e"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "bb64b526521f3032cb9d61820515b2c242ea43ed421213e547d862c5debd413b",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "73c3e0f7a8f93997b2136db2114d9ff7d61bc761336107cd9d39c868a09077c9"
+        },
+        {
+          "name": "inhand-left",
+          "baseSha256": "fe3e7eaad62f4f05ef03ae376c279563ee4317d80e2394dfe7b9c0f09bccc9ea",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "sha256": "ffe1cc1ba393acb8b47802ac73010e093c37eb067da033c4f4a38f905240b667"
+        },
+        {
+          "name": "inhand-right",
+          "baseSha256": "a4f8ad4c34ac3d86060c21459f48eea80b741a5d412d02ce200ae0cf96f6578d",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "sha256": "518a90365647032a7827d965dfa9700dc03f8b71082b10a23a96e7c14c606f7f"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Uniforms/Jumpskirts/Security/detective_grey.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Clothing/Uniforms/Jumpskirts/Security/detective_grey.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/c838ba21dae97db345e0113f99596decd1d66039. In hand sprite scaled down by potato1234_x, monkey derivative made by brainfood1183 (github) for ss14, resprited from https://github.com/space-syndicate/space-station-14/commit/ea49d33ef6875a9cac4a328dc24d39771d61debd by Deenkaide (github)",
+      "consumers": [
+        "ClothingUniformJumpskirtDetectiveGrey"
+      ],
+      "baseMetaSha256": "8937a1b8c345fab50c8327cdb08e2246ba7b5fc8eb35ff842d76c8f69efdb17c",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-INNERCLOTHING",
+          "baseSha256": "3f62a99c52a1753933d62a2fc466352c88657ada098721fbeef514647c417a99",
+          "baseState": {
+            "name": "equipped-INNERCLOTHING",
+            "directions": 4
+          },
+          "sha256": "877603fa9b12517d3fd4e2c50ef4669a6af713a2b728e771fc14388706f7cf03"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "bee0d2d6981a835a4b99f8a2525c8e19549a13b0224a98cd9bd3c86a0c564d83",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "53be2883e0b6397460ee3b1bcf1e14058de1197f27f48dd96148f086ff2a78d1"
+        },
+        {
+          "name": "inhand-left",
+          "baseSha256": "45882f823b81f3252da9633ce680cab9a17c41fd30c6aedf609a0505def68202",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "sha256": "95a782af39eaa082d382b98189d4fedd2aa54263acef4b3db21e796d015d3d63"
+        },
+        {
+          "name": "inhand-right",
+          "baseSha256": "1bc0e2da981bf97bba4bb67a7973460b41b578de46784e2d42ae22b47a94ce71",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "sha256": "904a1bf8fbef33ef69a13d2e5d1b41e8b2fc2b70e6f7eb18fa517d17f0b0e539"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Uniforms/Jumpskirts/Security/hos.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Clothing/Uniforms/Jumpskirts/Security/hos.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Created by Flareguy using sprites from tgstation at commit https://github.com/tgstation/tgstation/commit/c838ba21dae97db345e0113f99596decd1d66039 & the jumpskirt base found in color.rsi.",
+      "consumers": [
+        "ClothingUniformJumpskirtHoS"
+      ],
+      "baseMetaSha256": "56f9196257169f6a7957a277f835befdb42d285d83bb5e213d0e28ce70a7c525",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-INNERCLOTHING",
+          "baseSha256": "51c8c4d125053338c93e1ffbb4afafce3f2a07268074e8a7bb268248016ffe3f",
+          "baseState": {
+            "name": "equipped-INNERCLOTHING",
+            "directions": 4
+          },
+          "sha256": "54f309751376674501e3641dc0c0b077bed0cde7f462f259a8ad3e0c8e634728"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "19948f6cce080af1a39290b39511059d339d03a9697a57a58042938f3c9d592b",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "beffc8b2fd336aa71ed5925cb32b7c850234d988ffec2d7891769c56e154d6be"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Uniforms/Jumpskirts/Security/hos_alt.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Clothing/Uniforms/Jumpskirts/Security/hos_alt.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/5ea6d8b4422027d0c22cb415d1f05a08bf39aaa0, monkey made by brainfood1183 (github) for ss14",
+      "consumers": [
+        "ClothingUniformJumpskirtHoSAlt"
+      ],
+      "baseMetaSha256": "90cea5a43c60e4e35b6c443bbf92d7253ff28f17fb09eedf416c310a574bea0e",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-INNERCLOTHING",
+          "baseSha256": "7c02d85811cecb4062205122fec4e7e404d070ca6107ce9ab7d56579342c187e",
+          "baseState": {
+            "name": "equipped-INNERCLOTHING",
+            "directions": 4
+          },
+          "sha256": "963525e2b79ef5d6b82c88f6ee754ee13abaecdc20fcbca60a012256dceca880"
+        },
+        {
+          "name": "equipped-INNERCLOTHING-monkey",
+          "baseSha256": "f48a3d749c979756dcca7161380c2901fe1525efada442e58983ba1887031359",
+          "baseState": {
+            "name": "equipped-INNERCLOTHING-monkey",
+            "directions": 4
+          },
+          "sha256": "135251ce1ab693013bc4b84c4db340657f8cbf9c0d2a54c04abe9dacfa59615f"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "5b51f85d5723c0f2daa8317d95ca46fac2b0e118d1a133ea4d968c4df374f426",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "5f923e8872ea6a0a511d9ea8eee6c522a5ed9a04f753913d552a9c8dd389daf7"
+        },
+        {
+          "name": "inhand-left",
+          "baseSha256": "ac2215dc5d7f933edea3808d7cd91c0eb2d7da83178ee0178852ed545e846b2a",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "sha256": "b808ed2d5b8f58414a5b81c4a880cd9650a0bf97b0a2ec50e63ff985e18f43d8"
+        },
+        {
+          "name": "inhand-right",
+          "baseSha256": "8ab768e112a60cf569eaf6f15c864448bcd3698054b23a7be1ee1506e715eb3a",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "sha256": "cc8f56dfd24a4c3cec3c0f0a2f258e8f3012c1eb485feea24ba654f4f9666fdb"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Uniforms/Jumpskirts/Security/hos_parade.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Clothing/Uniforms/Jumpskirts/Security/hos_parade.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Sprite by DreamlyJack, monkey derivative made by brainfood1183 (github) for ss14",
+      "consumers": [
+        "ClothingUniformJumpskirtHoSParadeMale"
+      ],
+      "baseMetaSha256": "8937a1b8c345fab50c8327cdb08e2246ba7b5fc8eb35ff842d76c8f69efdb17c",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-INNERCLOTHING",
+          "baseSha256": "040b08f8be968535ad391fb4c12f792b5aa5a3a086fdcc4fb210e6f50659e10f",
+          "baseState": {
+            "name": "equipped-INNERCLOTHING",
+            "directions": 4
+          },
+          "sha256": "64074e1e9e329cbe4767752f1a708e8c5a844109b9030c09a5090f463df4a7b2"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "511fe6f5c21e3ad661d055146fc3ba526f6514f43c08084a0dda3f743c98cd53",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "bbec643fe86f6c63b23706f336dc0f745fdb9d1c327e9811595bc552613e6eaf"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Uniforms/Jumpskirts/Security/security.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Clothing/Uniforms/Jumpskirts/Security/security.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Created by Flareguy using sprites from tgstation at commit https://github.com/tgstation/tgstation/commit/c838ba21dae97db345e0113f99596decd1d66039 & the jumpskirt base found in color.rsi.",
+      "consumers": [
+        "ClothingUniformJumpskirtSec"
+      ],
+      "baseMetaSha256": "56f9196257169f6a7957a277f835befdb42d285d83bb5e213d0e28ce70a7c525",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-INNERCLOTHING",
+          "baseSha256": "4c1bd74fdf0034532da6ef60d57d75001c5b5a464120f1179d0e98c70eeaf404",
+          "baseState": {
+            "name": "equipped-INNERCLOTHING",
+            "directions": 4
+          },
+          "sha256": "c65a1082a84077979745a8325d54be2af9a977698c8f0501c56a0f5467f325bb"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "1792052e22c1bfba4a29045750c6b06a2a2ee0b2516c6d4f92faeee376820f2c",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "16c3f7368277b7bf177351ab918de0ca21afbf67c98d09d54e0d137aee3dd2e1"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Uniforms/Jumpskirts/Security/security_grey.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Clothing/Uniforms/Jumpskirts/Security/security_grey.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "made by @mureixlol, for monkey @hem0mancer",
+      "consumers": [
+        "ClothingUniformJumpskirtSecGrey"
+      ],
+      "baseMetaSha256": "a311b596922156e424462369072faa910bb224fe9827c75f78fbb914244eb4cb",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-INNERCLOTHING",
+          "baseSha256": "9c41c1a3371dbf16425388cf742f3eb1ef799b16524642f7ed805a3e6746e8eb",
+          "baseState": {
+            "name": "equipped-INNERCLOTHING",
+            "directions": 4
+          },
+          "sha256": "5949e2a35057b59e4267f1d8f4f00203368bf5e2c31e91fe7a015102a0a64bad"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "d9d7d7d7f32dde6a7bd54c8fd6f57b5d5cebc42c8e78ac081fe49ef56850cf7c",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "a1dbe7e48f9eb67e50a538639a60e97ef2ad20fdebb118cae85ffd152faad70e"
+        },
+        {
+          "name": "inhand-left",
+          "baseSha256": "58b5be347bfb5933437fe63622feb532f36d96816110f5355af020728c5e0216",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "sha256": "66582cdeb22bd184fca88d245efbe5e5fbbb32f78c3142a70127ecb62a12f7c5"
+        },
+        {
+          "name": "inhand-right",
+          "baseSha256": "f77c32a74cea22456e43eaf1b0f6629361ef651b94fc4e74cf18d7ec559cffb6",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "sha256": "c61b3a04c1d5a8e1bd56de2ad8cfcb82b793edc127d39319f6146bb8929a264e"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Uniforms/Jumpskirts/Security/senior_officer.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Clothing/Uniforms/Jumpskirts/Security/senior_officer.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Edit by Nairodian (github) of secskirt taken from tgstation at commit https://github.com/tgstation/tgstation/commit/7779930358ba4776575975690d2c952f0d05c6cc, resprite by muriexlol",
+      "consumers": [
+        "ClothingUniformJumpskirtSeniorOfficer"
+      ],
+      "baseMetaSha256": "a3c67ba002705a8b69627849ee4a3d16ebcc31d96a74b022a743c871f683935e",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-INNERCLOTHING",
+          "baseSha256": "bfead52f208175a0378254896a42d4a3cc2b23a58cf63ef82f974f9770785338",
+          "baseState": {
+            "name": "equipped-INNERCLOTHING",
+            "directions": 4
+          },
+          "sha256": "7335718ee8e3fe18f8893fd0e78287f5db68aa92672a9f5a5430b333050ba564"
+        },
+        {
+          "name": "equipped-INNERCLOTHING-monkey",
+          "baseSha256": "b1a75a0b7d4615b90fd642dc118bb63507f2c386ae4db03ba2e35848c71ce3ce",
+          "baseState": {
+            "name": "equipped-INNERCLOTHING-monkey",
+            "directions": 4
+          },
+          "sha256": "1cae74abf5e3ce32d2f08d1a94289e149373f1a52f9cc447a4a174b5b8eb49c1"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "843a5edb4c2b2eb299f6d3699c662d88f4d49b9589d93ff4d73f1bf4f17e46b9",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "7bd0df91881e3aa7e5ae466bd91f3024f24442b235989ac767deb4f8ba2fba6e"
+        },
+        {
+          "name": "inhand-left",
+          "baseSha256": "8e60b684608dc3792e549a3b813a1b55601999e2780f19de05cd64ac65b64631",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "sha256": "665320256d07de2a9372958dc0d3ff18abcebf90188397b8244ae2d55037972e"
+        },
+        {
+          "name": "inhand-right",
+          "baseSha256": "71e5a7be3c16ab07de2b15ceb9b0de0124a31bd2e5f55214c3e1dfd9cf2844f2",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "sha256": "fdd2ef5ea734cd6d05c7a42df4c46c9b43c3b135c9691a3decb621d5d56e3e80"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Uniforms/Jumpskirts/Security/warden.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Clothing/Uniforms/Jumpskirts/Security/warden.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/28d0be60aa8bbe1ca87a5d129487bb6f60839ac4. In hand sprite scaled down by potato1234_x, monkey derivative made by brainfood1183 (github) for ss14",
+      "consumers": [
+        "ClothingUniformJumpskirtWarden"
+      ],
+      "baseMetaSha256": "56f9196257169f6a7957a277f835befdb42d285d83bb5e213d0e28ce70a7c525",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-INNERCLOTHING",
+          "baseSha256": "c81d91e33091ae78ade3f7a11f01ae3501b94231b79642e4a6413ab9657a8894",
+          "baseState": {
+            "name": "equipped-INNERCLOTHING",
+            "directions": 4
+          },
+          "sha256": "e0650d7682b4a571252c5b5267f872668375a7b45f36d89acc3be79fa4527e89"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "dac945e23bf6820de09f311edfdc7bc85ae5f991bd33542af83a3d85eb93448d",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "72a69ba58b749b8eec02af1c1952215ad359671c84aef1d781a1005e21043c9f"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Uniforms/Jumpskirts/Service/chaplain.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Clothing/Uniforms/Jumpskirts/Service/chaplain.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/28d0be60aa8bbe1ca87a5d129487bb6f60839ac4, monkey made by brainfood1183 (github) for ss14, edited by Deenkaide (github)",
+      "consumers": [
+        "ClothingUniformJumpskirtChaplain"
+      ],
+      "baseMetaSha256": "90cea5a43c60e4e35b6c443bbf92d7253ff28f17fb09eedf416c310a574bea0e",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-INNERCLOTHING",
+          "baseSha256": "9f24d64b8836ed207acd80e91d9f87e682b00d770ec1b0fc958ff8a5d0e82ee6",
+          "baseState": {
+            "name": "equipped-INNERCLOTHING",
+            "directions": 4
+          },
+          "sha256": "eb8637f246ca8b889a6d538c05cd60cb650f4a39f764b4ecebc9c885e0c95904"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "e6df7336f295e12d4b4d1e2a1caf8062e4f7fde6d07cf16c5cd6852809affe82",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "c92d770c78628fb8e8232dfaceddaca16bd7e906cc722661b25562897dbfbc2e"
+        },
+        {
+          "name": "inhand-left",
+          "baseSha256": "77e35061cc78f0a00bbd4c3a6c8745104c4a9f2dc170e96d78e69f0f8cd34b17",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "sha256": "6f192a56698964a701b4d7c1f2b5f45e5448c22c6607bc95ada90132578a5c4a"
+        },
+        {
+          "name": "inhand-right",
+          "baseSha256": "802659ee9a45f4206dfefe5d6ffcec28290c8e9b4fdc6bb8d3831508d4753af7",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "sha256": "01daa57ae38ecfaaab5e3905b25883649e4e3a085c514b2c5326705a3e64994f"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Uniforms/Jumpskirts/Service/chef.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Clothing/Uniforms/Jumpskirts/Service/chef.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/c838ba21dae97db345e0113f99596decd1d66039, monkey derivative made by brainfood1183 (github) for ss14",
+      "consumers": [
+        "ClothingUniformJumpskirtChef"
+      ],
+      "baseMetaSha256": "90cea5a43c60e4e35b6c443bbf92d7253ff28f17fb09eedf416c310a574bea0e",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-INNERCLOTHING",
+          "baseSha256": "52d2a95714b8fc0fd1dec99be3b1c0cd95960c7b7319d969e40b1ab124548a74",
+          "baseState": {
+            "name": "equipped-INNERCLOTHING",
+            "directions": 4
+          },
+          "sha256": "b45783d11bd1811060d61501f187989e87e0e6f3a4cc1a9ea4506950c2bcca88"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "5fe6663134e5c7b5f38a3fd995d0d32104499f0cc20551a72128f18cb1006040",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "469d88f2549c911a8bf7c03e5a362267b9ce6a809b94992af94a04101e5260d4"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Uniforms/Jumpskirts/Service/hydro.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Clothing/Uniforms/Jumpskirts/Service/hydro.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/c838ba21dae97db345e0113f99596decd1d66039. In hand sprite scaled down by potato1234_x, monkey derivative made by brainfood1183 (github) for ss14, Resprited by Mureixlol",
+      "consumers": [
+        "ClothingUniformJumpskirtHydroponics"
+      ],
+      "baseMetaSha256": "8937a1b8c345fab50c8327cdb08e2246ba7b5fc8eb35ff842d76c8f69efdb17c",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-INNERCLOTHING",
+          "baseSha256": "2952609b5d886d5d5593a33c771601be13c3d638fd77ff4f205c270ef465034c",
+          "baseState": {
+            "name": "equipped-INNERCLOTHING",
+            "directions": 4
+          },
+          "sha256": "e9caeb4fbda9df9b2dffd47555f030bac1df2f572196cc685b48449ec0075805"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "de4940355db1807f5e04ceb5ab727d0fb8ef7749a30cf91c33d1842d16730f65",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "22c463c5574e7c6d02df2d99184b49a300f5f84f7e3e8cd86564db9ff2e97803"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Uniforms/Jumpskirts/Service/lawyerblack.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Clothing/Uniforms/Jumpskirts/Service/lawyerblack.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/8ef1b863b67ed708de551bba5d550b2c6f1d24e1, monkey derivative made by brainfood1183 (github) for ss14",
+      "consumers": [
+        "ClothingUniformJumpskirtLawyerBlack"
+      ],
+      "baseMetaSha256": "d224bfa323b34339151d73e44c50e7aecfc3e1d974fee3be563d902f87181df0",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-INNERCLOTHING",
+          "baseSha256": "cd85ce9688355155f8fb5f786640f43806329ddaa66f1377d93e7af35f598a84",
+          "baseState": {
+            "name": "equipped-INNERCLOTHING",
+            "directions": 4
+          },
+          "sha256": "697398659d54bf718400dac434c137971c67bf09e7be6482494541547136fdd2"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "7774c19c4597a156e501d071eef25b07beb95d504ea9362b3dce4d281fa5474d",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "d26525d31355b185452725d4267fef1e1e4185686cd85ea65ca174954b4cde51"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Uniforms/Jumpskirts/Service/lawyerblue.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Clothing/Uniforms/Jumpskirts/Service/lawyerblue.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/8ef1b863b67ed708de551bba5d550b2c6f1d24e1, monkey derivative made by brainfood1183 (github) for ss14",
+      "consumers": [
+        "ClothingUniformJumpskirtLawyerBlue"
+      ],
+      "baseMetaSha256": "d224bfa323b34339151d73e44c50e7aecfc3e1d974fee3be563d902f87181df0",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-INNERCLOTHING",
+          "baseSha256": "036eaf9302147a70251ee00b349627f1f6d6ddb81dc52c7b6d2cf0fe80d69926",
+          "baseState": {
+            "name": "equipped-INNERCLOTHING",
+            "directions": 4
+          },
+          "sha256": "f456b9c8dce397e79c25b1f4d9fde665c300dd319e21d619a3760c58af647a52"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "9acb47ec844ba6447cb66831d431d30bf1d793e28111e04ecfa3b52ae85d3a42",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "ef3e01c09a7e02f0425c666d863ba81b6dca96516fb748b0132eebdec2dcf4c8"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Uniforms/Jumpskirts/Service/lawyergood.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Clothing/Uniforms/Jumpskirts/Service/lawyergood.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/8ef1b863b67ed708de551bba5d550b2c6f1d24e1, monkey derivative made by brainfood1183 (github) for ss14",
+      "consumers": [
+        "ClothingUniformJumpskirtLawyerGood"
+      ],
+      "baseMetaSha256": "027dd30eb59fdd04fb22f487af6b4e68481da5dcce7ef6302613249c3f0bd2d7",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-INNERCLOTHING",
+          "baseSha256": "eac2a5fcc91638867cc5b2abbe576b13bc8b5f6f138de2741ddc00c6085b0136",
+          "baseState": {
+            "name": "equipped-INNERCLOTHING",
+            "directions": 4
+          },
+          "sha256": "838db97de0997c509954ec626e247d3b2192533acd689b56b8d2802f438aea1c"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "159adfbfc80b208a2c7b338283bac6c036fecdd7542b6ceb62ebdc5eae6b7cda",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "a6d402566ce6ad580a47a211ec9dffec640e647eacaa7ff5792cc5a3d6259327"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Uniforms/Jumpskirts/Service/lawyerpurple.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Clothing/Uniforms/Jumpskirts/Service/lawyerpurple.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/8ef1b863b67ed708de551bba5d550b2c6f1d24e1, inhands by github:Morb0, monkey derivative made by brainfood1183 (github) for ss14",
+      "consumers": [
+        "ClothingUniformJumpskirtLawyerPurple"
+      ],
+      "baseMetaSha256": "bea674c3025f260f63215836a569d93ce80261ca97ecc666e8cf641f11878d6f",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-INNERCLOTHING",
+          "baseSha256": "316e7cff9401973794cdab00f18f8623f4c5d056be1111fd94d3ab2ed7006ca1",
+          "baseState": {
+            "name": "equipped-INNERCLOTHING",
+            "directions": 4
+          },
+          "sha256": "ddec39c5f73182348aa514ff1a1512b9ee83be8f573eacd16235d9a50f7857ff"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "717b4a07e7dea2a951919bd62bd29568ba35cc19dcab91e1ffedfe776a0cb790",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "31933da5b2628af151d2522bb945cd1d7024d29245a7890b0daba58438327362"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Uniforms/Jumpskirts/Service/lawyerred.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Clothing/Uniforms/Jumpskirts/Service/lawyerred.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/8ef1b863b67ed708de551bba5d550b2c6f1d24e1, monkey derivative made by brainfood1183 (github) for ss14",
+      "consumers": [
+        "ClothingUniformJumpskirtLawyerRed"
+      ],
+      "baseMetaSha256": "d224bfa323b34339151d73e44c50e7aecfc3e1d974fee3be563d902f87181df0",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-INNERCLOTHING",
+          "baseSha256": "093b3e83809e4653f366d43b6c41a89d429cf70c8e8e5d7c47dc7a9797fb7d5e",
+          "baseState": {
+            "name": "equipped-INNERCLOTHING",
+            "directions": 4
+          },
+          "sha256": "dde0115721eb744d755117f84fe02290cbc726dfa25c26c527f159069946bf52"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "768512312d3d980074be150e20d6b8f30e7b2ed9b3cc94093fcc00861e93848e",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "fba5efd7af6d9c5a03b8e64592b4721716a6217ff092c9628c0dad513c6a368a"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Uniforms/Jumpskirts/Service/librarian.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Clothing/Uniforms/Jumpskirts/Service/librarian.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/47718914e47c6fbf23d6dc97f073a9daa11b23cb and modified by potato1234x (github) for ss14",
+      "consumers": [
+        "ClothingUniformJumpskirtLibrarian"
+      ],
+      "baseMetaSha256": "112a9b635bb7d34f64719b68e560ec0509c24295287b395b6e09db85ab13abf9",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-INNERCLOTHING",
+          "baseSha256": "b058f5f0338c812899018a024651d301bedba0d901a25d3fd4dad3eb3b800d24",
+          "baseState": {
+            "name": "equipped-INNERCLOTHING",
+            "directions": 4
+          },
+          "sha256": "f15ac86e9ff6d695457efabe5a92bf40307aa23d910a5a682e2084977b3c1253"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "054edd57b937a842128ed937c44e304cc9c7779800b27737a2e9566bcaca71ec",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "f737e4c0c0880d931a39b0a9d4b70cc7f30c63b8af64d154273c8a6133f63b1d"
+        },
+        {
+          "name": "inhand-left",
+          "baseSha256": "e86f3d375d87ebf20bffc5d4eccbb1d8b063f1877c2123d9f6aed1d26658a960",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "sha256": "daaeb08394edb79dfbcf583d52fbf3ddc438cc0c8b3a981d77fe9958d31554de"
+        },
+        {
+          "name": "inhand-right",
+          "baseSha256": "4c2da745f7749f3ef7cd7a6be005e3f4cc5a87eb97852221b74e529b0577cfd8",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "sha256": "bed47b18515226ebd6d849777048b87bb6a20fe80b9a7c135ddddd511be41124"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Uniforms/Jumpskirts/Service/mime.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Clothing/Uniforms/Jumpskirts/Service/mime.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/2fea0a59470c476cf3f927833d3918d89cbe6af8, monkey made by brainfood1183 (github) for ss14, Resprited by github:DreamlyJack(624946166152298517)\nTaken from tgstation at commit https://github.com/tgstation/tgstation/commit/c838ba21dae97db345e0113f99596decd1d66039, monkey derivative made by brainfood1183 (github) for ss14, resprited by KingFroozy (github)",
+      "consumers": [
+        "ClothingUniformJumpskirtMime"
+      ],
+      "baseMetaSha256": "8628244649a3cefb91c530967d1e2f9b764d4f659ac87fa4ebdfe7fcceafac25",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-INNERCLOTHING",
+          "baseSha256": "c534f7a80f14ab22956d4a1366d525cc437faa037d0ad0479c8833462cafccf6",
+          "baseState": {
+            "name": "equipped-INNERCLOTHING",
+            "directions": 4
+          },
+          "sha256": "fe16328e48f49cb7ad30d8b7f240fbd02f00c3b4c21136cde4acd394ac4e2774"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "507129af0bb68c4a347be4e59bdb8d5a76dc02cc804a23d5d134e336efc13201",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "09a4dc80e98fdbbed7009a7e1723b776698b695561a4cdab330f951f5dec1259"
+        },
+        {
+          "name": "inhand-left",
+          "baseSha256": "99baaa87a95e203dd371c4b28c3366180e29fde755ea992316ecabbbfe70f636",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "sha256": "578c50ba2838e88507cd44c7306a651cb080d4943868973cf240c3e66eb04a78"
+        },
+        {
+          "name": "inhand-right",
+          "baseSha256": "f65f3f43cafa2c3ad160829ff0cab9dbaa7827a9493bde23ccc92436c85820d1",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "sha256": "82e72f697090a5e32021896d3456313c111b497503ed9ee86d02bddc57cb6991"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Uniforms/Jumpskirts/Service/musician.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Clothing/Uniforms/Jumpskirts/Service/musician.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Made by: meowstushka; Discord: meowstushka; (UwU)",
+      "consumers": [
+        "ClothingUniformJumpskirtMusician"
+      ],
+      "baseMetaSha256": "a1b4470b2a320403fe5c78c36da1239bd88a5f8dfb3be0ccbd37bd0d149fb406",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-INNERCLOTHING",
+          "baseSha256": "569d5c6f3b194177a2a77d28d3326bf0fcdef3617a3bc1896132af94180768f8",
+          "baseState": {
+            "name": "equipped-INNERCLOTHING",
+            "directions": 4
+          },
+          "sha256": "9e01b14ff72ea192a0f68f9936b3384188dfab667b3faef5e4d6156cf941460e"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "075330bd51b1871c07633544d939d3ac0986c265dada9c51acbd84cda0eef57d",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "d6b8142d992ade1b561fe5472431883e23bfc7422885a87d2dfed344106b5d0f"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Uniforms/Jumpskirts/Service/psychologist.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Clothing/Uniforms/Jumpskirts/Service/psychologist.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "resprited by @mishutka09, monkey by Ko4erga (discord)",
+      "consumers": [
+        "ClothingUniformJumpskirtPsychologist"
+      ],
+      "baseMetaSha256": "3f6609c972d98ee02cc4339b614c1f9e083d061e36675febc44101549cdbc682",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-INNERCLOTHING",
+          "baseSha256": "4d3a78a648e0f13ae34f4204e7fdd1656e1fafe97fe060cdbea05afc102e9643",
+          "baseState": {
+            "name": "equipped-INNERCLOTHING",
+            "directions": 4
+          },
+          "sha256": "61a0d1390d725246492bdc06765b68a9ec99e7099b533d2bf0b1c15f2bf41fff"
+        },
+        {
+          "name": "equipped-INNERCLOTHING-monkey",
+          "baseSha256": "bd9220bbcd11b0e9dea3d4e4f613def8ae4c650468875c665960164a5f5d0c77",
+          "baseState": {
+            "name": "equipped-INNERCLOTHING-monkey",
+            "directions": 4
+          },
+          "sha256": "1a1e60bb7e630aee6ce41ec0588ec2b150304a917c6dde68a769b06fdaa11039"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "e597c391e99cde6b92308df7fed8d6447af20673364c3a7c8f962ff5cb2cc67a",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "14080e0783aa11839bde0eda5f89e7e0c779368f263954ce2f7838273abca065"
+        },
+        {
+          "name": "inhand-left",
+          "baseSha256": "0a00a9bd5fca9833fbb5159f393d26f2be1335269024844937deb66cd6a87046",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "sha256": "e6c7465c7f3f10aeadecab46ab4f7e18e143adc00bc42d009e32b011c986849a"
+        },
+        {
+          "name": "inhand-right",
+          "baseSha256": "3ebc5517d3b82c379e1b20a3a24e83d94dc56b8daef1cf43210651153bf0294f",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "sha256": "89b7f570f3eff2a32277a0c21cf1f40e6fa0ce0e613c0af512ac826e78f22da7"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Uniforms/Jumpskirts/Special/operative_s.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Clothing/Uniforms/Jumpskirts/Special/operative_s.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/2fea0a59470c476cf3f927833d3918d89cbe6af8, monkey made by brainfood1183 (github) for ss14",
+      "consumers": [
+        "ClothingUniformJumpskirtOperative"
+      ],
+      "baseMetaSha256": "d33f1fdec877523de1e24d357501e19d8d4dfdc3a9f71e432130d9222e94e5eb",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-INNERCLOTHING",
+          "baseSha256": "d77fd4b0e4c8f06672853f9f3bd5e96a471aa662febb77d8d3ba7575662fb8f3",
+          "baseState": {
+            "name": "equipped-INNERCLOTHING",
+            "directions": 4
+          },
+          "sha256": "2252a8909603361a586da01337b0875b600e3d4937f1318e9946d9f83356b424"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "8dcde223bafee35c15ab84fb2f4dabd1eb63e0a530a4a8a60bcff3bb9835c90a",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "20e46c6b247f7a29a72f2c4c0e17c9a8ac5eb3bbf5cbd530397088b743369f5d"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Uniforms/Scrubs/blue.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Clothing/Uniforms/Scrubs/blue.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Resprited by @mishutka09, derivative monkey made by brainfood1183 (github) for ss14",
+      "consumers": [
+        "UniformScrubsColorBlue"
+      ],
+      "baseMetaSha256": "81b0f407a829fd686ed73321b01f29efbe9ec27d18aa75cd226797ec0d48046e",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-INNERCLOTHING",
+          "baseSha256": "06b3b3ecc2f010f0278e28f773bd0cc2b4dbd6784f841e14869e60c9caf3c590",
+          "baseState": {
+            "name": "equipped-INNERCLOTHING",
+            "directions": 4
+          },
+          "sha256": "655a161500044e1a620ed3d1c96f2c2b0284915749d87a60eb06ef6407e6ff9f"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "9230a18bac8024fbe68cbafdb39e1e4dcf9351ab3aa8118d9e72599d9fd1e28c",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "fdaabb4b609fb4c1f6b9f6fb85ebb303310462efc5afa00748c7bb479fc2a034"
+        },
+        {
+          "name": "inhand-left",
+          "baseSha256": "9d22a04dcdb35fd2172241c6e0c2b13d8a55f5dcb6cf39a9434fba0a3d7ac1da",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "sha256": "9cc36d102ab605f49f8e487b735c45084bb3ba9dd7775d6519950d6ea46e49a6"
+        },
+        {
+          "name": "inhand-right",
+          "baseSha256": "c3392e71093b9eb98e2602dcc27d7fc5152eb0a02bda2560252297062f2e8227",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "sha256": "fd23025f9f658b5f49fb6f3d102fceb4b171b8ebc1895bdb982ec20591c68d4b"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Uniforms/Scrubs/green.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Clothing/Uniforms/Scrubs/green.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Resprited by @mishutka09, derivative monkey made by brainfood1183 (github) for ss14",
+      "consumers": [
+        "UniformScrubsColorGreen"
+      ],
+      "baseMetaSha256": "81b0f407a829fd686ed73321b01f29efbe9ec27d18aa75cd226797ec0d48046e",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-INNERCLOTHING",
+          "baseSha256": "4b00e1bb4f456e958a474f11302fa5845135c7b42574fbf14daef990da700012",
+          "baseState": {
+            "name": "equipped-INNERCLOTHING",
+            "directions": 4
+          },
+          "sha256": "afdf17b114348a7eb3734845281b73123d77463383f9e1b2dd807d3a0f9ab32c"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "ce3fecbf6a8556fa6b18dbe5d52562d18ca39eb97ff8b64587f3c840cff2838f",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "11da5baf06abaa6fb2735bf690628d7ca6de2313e9816c3cd6a0566bfd133b63"
+        },
+        {
+          "name": "inhand-left",
+          "baseSha256": "e96c0eb5e05350346f82ff15f0a017bdb9f898907d041fe1866b801aa102451e",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "sha256": "34794af33beb209136241a52f2668a51b25a96a10b0a74f2bb807e9768fa0f54"
+        },
+        {
+          "name": "inhand-right",
+          "baseSha256": "60c489bb32833395a6d5ad56702c829b74a14d554ec1b535d40b84e0ef675c6d",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "sha256": "8831825f206f16e35f4f5af84cc912d2382420429cb9d3ef883b9dedbffd292c"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Uniforms/Scrubs/purple.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Clothing/Uniforms/Scrubs/purple.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Resprited by @mishutka09, derivative monkey made by brainfood1183 (github) for ss14",
+      "consumers": [
+        "UniformScrubsColorPurple"
+      ],
+      "baseMetaSha256": "81b0f407a829fd686ed73321b01f29efbe9ec27d18aa75cd226797ec0d48046e",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-INNERCLOTHING",
+          "baseSha256": "390ea76318b3416485efe11f3bbdd10d17a8a61555ea587709ae207e1d02f455",
+          "baseState": {
+            "name": "equipped-INNERCLOTHING",
+            "directions": 4
+          },
+          "sha256": "3a57f5772d53721eb64c094a73ab315749d8ca5b8c5047db4ccff32d37b9c093"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "4acd190d935de0c62e0ef2d1f20ffedd9da66bf73a20d770216d19658bb2602f",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "59cbb9b2d5d1119786c54a44c983c6a6e74e62bc8e250a9b15c679770bc2e67c"
+        },
+        {
+          "name": "inhand-left",
+          "baseSha256": "ff898f152fb769f3c2fda36e45e72d87fb2fe023c8606f26a9635c1e7f6babd7",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "sha256": "40be0e429460200cb2ca4c6e425ad26140c6c5794f836c948ba7ab506f99d622"
+        },
+        {
+          "name": "inhand-right",
+          "baseSha256": "60e2b6d7ee2cf6753fe175972019afbd0da6b70c4e146597b7b486e7804d1b91",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "sha256": "261553d095d63f93572594001ad7b4a231b75e999c5f63a6096233d67ad91ec2"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Uniforms/procedural.rsi",
+      "source": "SS14_CorvaxGoob@ac1a461b21d69e213a1fc11e7c89cef514677333:Resources/Textures/Clothing/Uniforms/procedural.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "The sprite base is taken from  tgstation at commit https://github.com/tgstation/tgstation/commit/c838ba21dae97db345e0113f99596decd1d66039, separated into layers and added new ones by TheShuEd (github)",
+      "consumers": [
+        "ClothingUniformRandom"
+      ],
+      "baseMetaSha256": "03e3d623fe8d277f0080b58c4d35ad669a48473e6f6e5f1da63ed1047a69eb17",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "base_torso_standard",
+          "baseSha256": "ae67cdcfd2d69ae82c0f4b46a3a422c0f83eea2c690e802bcfc2c762f8edb42f",
+          "baseState": {
+            "name": "base_torso_standard",
+            "directions": 4
+          },
+          "sha256": "a329f5fc9a2e5e2a31281e92558dbecb695532e324512d4537f3ad698081037a"
+        }
+      ]
+    }
+  ]
+}

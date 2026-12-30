@@ -186,30 +186,46 @@ def check_server(path, hybrid, client):
     print(f"Verified server: {path.name} (hybrid={hybrid})")
 
 
-def check_groups(groups, resources):
+def check_groups(groups, resources, archive):
     """Pin acceptance to the selected changes, even if the staged tree itself is stale."""
     expected = set()
+    credits = {}
     for path in groups:
         group = json.loads(path.read_bytes())
         for sprite in group["sprites"]:
             name = "Textures/" + sprite["path"]
             folder = resources / name
             if name.endswith(".png"):
+                credits[sprite["path"]] = {key: sprite[key] for key in ("path", "license", "copyright", "source")}
                 require(hashlib.sha256(folder.read_bytes()).hexdigest() == sprite["sha256"],
                         f"Stale staged texture: {name}")
                 expected.add(name)
                 continue
             meta = json.loads((folder / "meta.json").read_bytes())
+            require(meta["license"] == sprite["license"], f"Wrong license: {name}")
+            for field in ("copyright", "source"):
+                require(sprite[field] in meta["copyright"], f"Missing {field}: {name}")
+            definitions = {s["name"]: s for s in meta["states"]}
+            require(len(definitions) == len(meta["states"]), f"Duplicate state: {name}")
             compiled = meta.get("rsic", True)
             expected.add(name + ("c" if compiled else "/meta.json"))
             for state in sprite["states"]:
+                definition = state["state"] if "state" in state else state["baseState"]
+                require(definitions.get(state["name"]) == definition,
+                        f"Unexpected state metadata: {name}/{state['name']}")
                 filename = state["name"] + ".png"
                 if "sha256" in state:
                     digest = hashlib.sha256((folder / filename).read_bytes()).hexdigest()
                     require(digest == state["sha256"].lower(), f"Stale staged texture: {name}/{filename}")
                     if not compiled:
                         expected.add(f"{name}/{filename}")
-    require(expected, "No selected RSI changes")
+    if credits:
+        rows = json.loads(archive.read("Credits/TextureSources.json"))
+        index = {row["path"]: row for row in rows}
+        require(len(index) == len(rows), "Repeated standalone PNG credit")
+        for key, entry in credits.items():
+            require(index.get(key) == entry, f"Missing or incorrect standalone credit: {key}")
+    require(expected, "No selected texture changes")
     return expected
 
 
@@ -228,7 +244,7 @@ def main():
 
     with zipfile.ZipFile(args.client) as archive:
         actual, original, packed = textures(archive, "Client")
-        declared = check_groups(args.group, args.resources) if args.group else set()
+        declared = check_groups(args.group, args.resources, archive) if args.group else set()
         changed = declared
         if args.baseline:
             with zipfile.ZipFile(args.baseline) as baseline:

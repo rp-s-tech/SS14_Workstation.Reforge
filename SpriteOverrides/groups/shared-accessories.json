@@ -1,0 +1,4142 @@
+{
+  "version": 1,
+  "id": "shared-accessories",
+  "dependsOn": [],
+  "sprites": [
+    {
+      "path": "Clothing/Ears/Headsets/base.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Clothing/Ears/Headsets/base.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/f8f4aeda930fcd0805ca4cc76d9bc9412a5b3428, resprite by nasdfx (discord) for space station 14 server Мёртвый космос",
+      "consumers": [
+        "ActionToggleGhostHearing",
+        "ChangelingFleshClothingEars",
+        "ClothingHeadset",
+        "ClothingHeadsetChameleon",
+        "ClothingHeadsetGrey"
+      ],
+      "baseMetaSha256": "f6f4a6185706eae4e062dafeb863688d072fa8cf3a20eac5556b18a2d3c31966",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-EARS",
+          "baseSha256": "29d6a5f3cea65cc1f0fa9c658a29137640f5930f61bfd57987bf96b2d7f026d1",
+          "baseState": {
+            "name": "equipped-EARS",
+            "directions": 4
+          },
+          "sha256": "a79e50920ecd6b00cf9aba0755cf0f36986e5c520fa09954632c6c32ef95fa5c"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "9c788b36480e92a95e47d4d24a14c2c77fa026c38cb61b584a2d7f7648745538",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "f58489bc5ce2109b26eb5fd8d509bf04cd0067b501af9c4cd1bf3455dae55c17"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Ears/Headsets/brigmedic.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Clothing/Ears/Headsets/brigmedic.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Sprited by PuroSlavKing and some resprited by SonicHDC (github) for SS14, resprite by pyfya (discord) for Space Station 14 server Мёртвый Космос",
+      "consumers": [
+        "ClothingHeadsetBrigmedic"
+      ],
+      "baseMetaSha256": "de988db379544178e42ea405d36456b316985a4311ab64b2f07bb4afbd222088",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "icon",
+          "baseSha256": "6772f0acf676d59544726440ff27d294c93768e7526d2ffd7a6e801175984d5b",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "d272d9840a76f81c075b7f11761db76f2ad08124879ebcc51108b471da18e22a"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Ears/Headsets/cargo.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Clothing/Ears/Headsets/cargo.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/f8f4aeda930fcd0805ca4cc76d9bc9412a5b3428, resprite by nasdfx (discord) for space station 14 server Мёртвый космос",
+      "consumers": [
+        "ClothingHeadsetAltCargo",
+        "ClothingHeadsetCargo"
+      ],
+      "baseMetaSha256": "5894dadd5b51158bb1cac8b365d8b12a9d502d0c1ed78cb9b4447d76ef56a0ff",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "alt-equipped-EARS",
+          "baseSha256": "fd6c33e8617e3ca4a68844e34906d8331c07e37049cd70cc5a0e6847374b20c8",
+          "baseState": {
+            "name": "alt-equipped-EARS",
+            "directions": 4
+          },
+          "sha256": "3b9bd0dae1e5850facd0e90b854b688fa9d4c4172909b3e86331cf296c72469d"
+        },
+        {
+          "name": "equipped-EARS",
+          "baseSha256": "e044cea7727c9e85f59f3e6a303298ca44eecb1899101d3304ab6cff12ce88cd",
+          "baseState": {
+            "name": "equipped-EARS",
+            "directions": 4
+          },
+          "sha256": "ac06fa15f027f2d9a1a4fb94731ae6a137c51e6f27710ca73b61c9903e51f623"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "64b344bf0484aabf71b93070cf9178d8ba7bc46eb24f5e2b9d0543b9a096db25",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "66529693b21d0378f5dc93a502a40630cc7899cf38c1bb074d22c05e603dafab"
+        },
+        {
+          "name": "icon_alt",
+          "baseSha256": "d2502159002b8b87abf60b3da17ec209ff4c2c3febda6ccf4d10c757cc7810d9",
+          "baseState": {
+            "name": "icon_alt"
+          },
+          "sha256": "019cf36061ac554b7e9a4b4e2be23761db8e5fe77f4b5d597d508956ba0f320c"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Ears/Headsets/centcom.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Clothing/Ears/Headsets/centcom.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/f8f4aeda930fcd0805ca4cc76d9bc9412a5b3428, resprite by nasdfx (discord) for space station 14 server Мёртвый космос",
+      "consumers": [
+        "ClothingHeadsetAltCentCom",
+        "ClothingHeadsetCentCom"
+      ],
+      "baseMetaSha256": "5894dadd5b51158bb1cac8b365d8b12a9d502d0c1ed78cb9b4447d76ef56a0ff",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "alt-equipped-EARS",
+          "baseSha256": "c15b61cb941a3c7c465f9cd4277e17be2a111c43d43d20fae6b766366bb6c13a",
+          "baseState": {
+            "name": "alt-equipped-EARS",
+            "directions": 4
+          },
+          "sha256": "94e5acbae096cff44c3c02099f0cd53d463d8d41d1e1264f2df4292ea2658b01"
+        },
+        {
+          "name": "equipped-EARS",
+          "baseSha256": "285540cfc1283e9eccff1aa2ffd5331ee70819e0557dcdcf36a602cc80358935",
+          "baseState": {
+            "name": "equipped-EARS",
+            "directions": 4
+          },
+          "sha256": "93a399c479e863e1c89e6e1f3e6bb6972067df05e7815e00d80084858b8bc4a3"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "9c276706301c0bdaebadfee2de1d8236509c5de899fc5e2bc94a96d1288f4092",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "04cdaaaf2e62b02f0de035e4f324ce1bb279e7f312864df9d74eaed8a3cf626b"
+        },
+        {
+          "name": "icon_alt",
+          "baseSha256": "1e57488a18e5bbf9e68b733c72513d89e3517b419c968ae77ed6a445b7659445",
+          "baseState": {
+            "name": "icon_alt"
+          },
+          "sha256": "3a630e9ed29fd0bfb7f4e9e9febda4d4851c64e9d33b8dd9a763a35ff34b40f9"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Ears/Headsets/command.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Clothing/Ears/Headsets/command.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Made by Hqlle and SonicHDC (github)",
+      "consumers": [
+        "ClothingHeadsetAltCommand",
+        "ClothingHeadsetCommand"
+      ],
+      "baseMetaSha256": "5894dadd5b51158bb1cac8b365d8b12a9d502d0c1ed78cb9b4447d76ef56a0ff",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "alt-equipped-EARS",
+          "baseSha256": "434bca36ba61a684b19984669907a09fd6f447b45582fcc028820e6ae11e6a6e",
+          "baseState": {
+            "name": "alt-equipped-EARS",
+            "directions": 4
+          },
+          "sha256": "fb4037d72a5b7d8e7cbaad66ef9cb83e5196d09e19e6e287724f22ee4485ad0b"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "4797074162df99179cb072fef636319fd19c5ff177c5fa1c42c125964d5fa15e",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "76fd06b7d25c8e07419e3240fbc323a1a3f5d2d1d74fb7391f6e787c7f0f751f"
+        },
+        {
+          "name": "icon_alt",
+          "baseSha256": "d73e5582c2d8e36c9fb13813c393cd35708fe62c0b1d80642b714ab09a8d4a71",
+          "baseState": {
+            "name": "icon_alt"
+          },
+          "sha256": "f768beee96bd5052aca84e9b31b9b14f3887796ba8f88d9831ed7099ffbcdef8"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Ears/Headsets/engineering.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Clothing/Ears/Headsets/engineering.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/f8f4aeda930fcd0805ca4cc76d9bc9412a5b3428, resprite by nasdfx (discord) for space station 14 server Мёртвый космос",
+      "consumers": [
+        "ClothingHeadsetAltEngineering",
+        "ClothingHeadsetEngineering"
+      ],
+      "baseMetaSha256": "5894dadd5b51158bb1cac8b365d8b12a9d502d0c1ed78cb9b4447d76ef56a0ff",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "alt-equipped-EARS",
+          "baseSha256": "9216245d22fbc80fe820b7a25fd138dca0c68a41b50fe368b4729e2aaff7529d",
+          "baseState": {
+            "name": "alt-equipped-EARS",
+            "directions": 4
+          },
+          "sha256": "e0ced7a67474ebe4e79ac2372a0380f2dedc72d40b2ddc865b49fe6edd6f30fa"
+        },
+        {
+          "name": "equipped-EARS",
+          "baseSha256": "38571250d4ef2590ec0853ed3108e3e2eda52752f00402ba3a186dcd3b5c190f",
+          "baseState": {
+            "name": "equipped-EARS",
+            "directions": 4
+          },
+          "sha256": "2a47c0c63c9bb269572a9459d3dd703be28ee4a6164dac77717bbfbb9502df57"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "0079e3ea7d1f0c5ba0754b2d8698b95e0267f3b5acda04cbe809c76e259b4047",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "3a7d99203bc4a2ddb88af1b449d8d34c74f0213d238655e99ec52043944bbf4b"
+        },
+        {
+          "name": "icon_alt",
+          "baseSha256": "7169668a543b52975e05c71798980f45885ee6caaaa3f36c3f02bb7510f093e3",
+          "baseState": {
+            "name": "icon_alt"
+          },
+          "sha256": "647a4704fc62aa2badb238a64bee5cd6de88e93e95f255a5988ed2e3eef2c9b6"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Ears/Headsets/freelance.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Clothing/Ears/Headsets/freelance.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Sprite modified by PursuitInAshes (Github) for SS14, original sprite taken from tgstation at commit https://github.com/tgstation/tgstation/commit/f8f4aeda930fcd0805ca4cc76d9bc9412a5b3428, resprite by nasdfx (discord) for space station 14 server Мёртвый космос",
+      "consumers": [
+        "ClothingHeadsetAltFreelancer",
+        "ClothingHeadsetFreelance"
+      ],
+      "baseMetaSha256": "3520dc7155b25e8572ab8ee5a34a487b1335902fd8be2b5a9b6cc09a31bc16d0",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "alt-equipped-EARS",
+          "baseSha256": "8c89534e72958fbad7fefff8a104d1aa54006acd4ae2459c7a2a0d006497e2d2",
+          "baseState": {
+            "name": "alt-equipped-EARS",
+            "directions": 4
+          },
+          "sha256": "6a42ba04ca6fc88902e620859d6bf5146794822b54b64195437c28cea73127ea"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "826e196d3187d2da3a6ac944ded17fdd6260fe2989d7826b633072eeeb37aae7",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "b872a025683ddfb06f991346c9a3330111b9d963e1ba65468429cdc407f7d385"
+        },
+        {
+          "name": "icon_alt",
+          "baseSha256": "53b0584f2ff76b8ec5fdb3c420dba8846831bf5a2370e8167a3839341996c2fb",
+          "baseState": {
+            "name": "icon_alt"
+          },
+          "sha256": "2555fadb2bc64d775162ae52202f5fd1dd14cdcbb287db2a71be224fedfb2920"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Ears/Headsets/medical.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Clothing/Ears/Headsets/medical.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/f8f4aeda930fcd0805ca4cc76d9bc9412a5b3428, resprite by nasdfx (discord) for space station 14 server Мёртвый космос",
+      "consumers": [
+        "ClothingHeadsetAltMedical",
+        "ClothingHeadsetMedical"
+      ],
+      "baseMetaSha256": "5894dadd5b51158bb1cac8b365d8b12a9d502d0c1ed78cb9b4447d76ef56a0ff",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "alt-equipped-EARS",
+          "baseSha256": "e67b12523f5ab123c8b26b1d7f662b19602dd9a860b17fabcf8ef5d8689c58c7",
+          "baseState": {
+            "name": "alt-equipped-EARS",
+            "directions": 4
+          },
+          "sha256": "daac1119612d04908ddd3104681a1dbdb206d8184ac7167986cc14bb1532b7f0"
+        },
+        {
+          "name": "equipped-EARS",
+          "baseSha256": "7f37b912b7f7a8d83706fc0e6b27c5968c3a3fc36606ad934a30b513684cf49d",
+          "baseState": {
+            "name": "equipped-EARS",
+            "directions": 4
+          },
+          "sha256": "3e7213cb9421720ba5d3b8da276a77e3d4a921c344e34bcf8060512ef39e4489"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "f4238c539396cb3ac395cffef3dc4dd92de7a5b8ab4e2768b99cbd3fca2016d5",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "09e0e66a2722cecfd30c4f55e73ec960372fdb95b39e1f9ccc8361ef57c140ee"
+        },
+        {
+          "name": "icon_alt",
+          "baseSha256": "32348389df0fad490230a34c6c415af09eb1abf480cf213921c782b6aaea4cde",
+          "baseState": {
+            "name": "icon_alt"
+          },
+          "sha256": "41898ad9e11e2d52cc64bdc17ccb182ad4be4859c53a26477c47cdc1e03c0390"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Ears/Headsets/medicalscience.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Clothing/Ears/Headsets/medicalscience.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/f8f4aeda930fcd0805ca4cc76d9bc9412a5b3428, resprite by nasdfx (discord) for space station 14 server Мёртвый космос",
+      "consumers": [
+        "ClothingHeadsetMedicalScience"
+      ],
+      "baseMetaSha256": "de9ed842129e2f94884c5ce704eb8ccf360b16f2c79042df0c68c75f65f3edce",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-EARS",
+          "baseSha256": "46ec382b307be3ba27bc1b7909faaa773b9277eb19f438e2d927222317573b3a",
+          "baseState": {
+            "name": "equipped-EARS",
+            "directions": 4
+          },
+          "sha256": "95acca7f8b45c866001c7bc6ae1177426ab518f505bc2d5cb386b72d4b30733f"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "1f4da7164f269535ecb81b44e18c4acc5a151bd8d9b1632b3ec43f3f5cc21cd4",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "51f997f06031bf2c2e76572fc1ca901aaeaf0be854c1686937115a1d18f7ca34"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Ears/Headsets/mining.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Clothing/Ears/Headsets/mining.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/f8f4aeda930fcd0805ca4cc76d9bc9412a5b3428, resprite by nasdfx (discord) for space station 14 server Мёртвый космос",
+      "consumers": [
+        "ClothingHeadsetMining"
+      ],
+      "baseMetaSha256": "f6f4a6185706eae4e062dafeb863688d072fa8cf3a20eac5556b18a2d3c31966",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-EARS",
+          "baseSha256": "e044cea7727c9e85f59f3e6a303298ca44eecb1899101d3304ab6cff12ce88cd",
+          "baseState": {
+            "name": "equipped-EARS",
+            "directions": 4
+          },
+          "sha256": "7c2787fd14b0290f150e7c114f3bcbe592715bf48cd16563891c11896355181d"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "9a3a2f18edf6bb6f4b2e7c653970766e61c7ee9cd5e8d4477b991a892a4388ff",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "40565d8436689dd7c1a3aa4e86f71e66eb664df2eeb6da590c69cefe3abe68e6"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Ears/Headsets/robotics.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Clothing/Ears/Headsets/robotics.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/f8f4aeda930fcd0805ca4cc76d9bc9412a5b3428, resprite by nasdfx (discord) for space station 14 server Мёртвый космос",
+      "consumers": [
+        "ClothingHeadsetRobotics"
+      ],
+      "baseMetaSha256": "f6f4a6185706eae4e062dafeb863688d072fa8cf3a20eac5556b18a2d3c31966",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-EARS",
+          "baseSha256": "32ffbc5697aaf19aba9d9ff1605a265cdbe651b7b3576e1925d1915ea8ab5786",
+          "baseState": {
+            "name": "equipped-EARS",
+            "directions": 4
+          },
+          "sha256": "d983a46748b5560590c2ebe4e46142b4ae22fbe47649403771f0da1b7e92ef74"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "7ef191a3b7a8929a8de0231b6c5eaf45b3029fee91363e8ca005e9c75cf96a36",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "d7da22ea98d54e96ab54bf9d73320c962ff5bbda37808ac1790599c432df456e"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Ears/Headsets/science.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Clothing/Ears/Headsets/science.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/f8f4aeda930fcd0805ca4cc76d9bc9412a5b3428, resprite by nasdfx (discord) for space station 14 server Мёртвый космос",
+      "consumers": [
+        "ClothingHeadsetAltScience",
+        "ClothingHeadsetScience"
+      ],
+      "baseMetaSha256": "5894dadd5b51158bb1cac8b365d8b12a9d502d0c1ed78cb9b4447d76ef56a0ff",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-EARS",
+          "baseSha256": "b2d39768d32b6d876a658770f2f6b3883b914e263c10cdee6ff5eee682f36cad",
+          "baseState": {
+            "name": "equipped-EARS",
+            "directions": 4
+          },
+          "sha256": "4605c4fdf5bf0a925f5e46e46ea7fc05c59a44f08a3330a1010d4c1d78e6e088"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "ed66277c1c0ef289427e37739e36a23828acde553d6f9f539fb9f8dabfd20b97",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "0337111f3a99d8ad79da63d6f24cdf675d306eab9626a986786230a9f1afbbd3"
+        },
+        {
+          "name": "icon_alt",
+          "baseSha256": "2d182c1c0de28554af0f17d2e86847a2954782306704ea932d573b6092552680",
+          "baseState": {
+            "name": "icon_alt"
+          },
+          "sha256": "f7e0760d05bceffbe132db3a6299d9e88e4806aa845d6881da66d25196b1c7ba"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Ears/Headsets/security.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Clothing/Ears/Headsets/security.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Made by Hqlle and SonicHDC (github), resprite by pyfya (discord) for Space Station 14 server Мёртвый Космос",
+      "consumers": [
+        "ClothingHeadsetAltSecurity",
+        "ClothingHeadsetSecurity"
+      ],
+      "baseMetaSha256": "5894dadd5b51158bb1cac8b365d8b12a9d502d0c1ed78cb9b4447d76ef56a0ff",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "alt-equipped-EARS",
+          "baseSha256": "123d38fba397bdd142f419f1659840d8a536ebc9844943c723d7f037cd76edde",
+          "baseState": {
+            "name": "alt-equipped-EARS",
+            "directions": 4
+          },
+          "sha256": "5b82beaa613e0bccf41e0c0f54d9abe6b06328db9390b6cd4821f980d2d6697d"
+        },
+        {
+          "name": "equipped-EARS",
+          "baseSha256": "b223ec3db89408b65d61bad4c5e16fdcd203280cbf674e7f42cd4ba6e4ecf895",
+          "baseState": {
+            "name": "equipped-EARS",
+            "directions": 4
+          },
+          "sha256": "6cd92b02db4ca12f04001d0ec873341a5428f55b6bbd86589408d302101941f5"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "8a05612e79e1bef720c2bc34f2ffa1bb738b594c75f0793929afcbca37201e9b",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "d360d6d8783e2ca74b1c8bced0e5e7029b4385110ae6ef1881fe04dddf1c031a"
+        },
+        {
+          "name": "icon_alt",
+          "baseSha256": "a658f9863ee865461f5b26d9f8c076f9bad15d082ebc0d5f38d4982367905527",
+          "baseState": {
+            "name": "icon_alt"
+          },
+          "sha256": "d1d5fd63f3241aec3b9536e2c200fbc0dcdd44a98418c399e09a49a991a236de"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Ears/Headsets/service.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Clothing/Ears/Headsets/service.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/f8f4aeda930fcd0805ca4cc76d9bc9412a5b3428, resprite by nasdfx (discord) for space station 14 server Мёртвый космос",
+      "consumers": [
+        "ClothingHeadsetService"
+      ],
+      "baseMetaSha256": "f6f4a6185706eae4e062dafeb863688d072fa8cf3a20eac5556b18a2d3c31966",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-EARS",
+          "baseSha256": "ec8da60b17adb600872127a092e7231210f2e046a04ddf12e8864dfded3417be",
+          "baseState": {
+            "name": "equipped-EARS",
+            "directions": 4
+          },
+          "sha256": "2cb731b598d78f67cabbbd215cc249085aef822dd5a8b2517ebcb178c61d97f3"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "e96cb6274972d0d619d7b1af9711c1cbcd9e7ced7619f6c7cc51407193fe2431",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "88918c19621937195673d340e00b5a53a045165933f1ffdd738c77a56085a065"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Ears/Headsets/syndicate.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Clothing/Ears/Headsets/syndicate.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/f8f4aeda930fcd0805ca4cc76d9bc9412a5b3428, resprite by nasdfx (discord) for space station 14 server Мёртвый космос",
+      "consumers": [
+        "ClothingHeadsetAltSyndicate"
+      ],
+      "baseMetaSha256": "52803cc3cfef18ddb3875e08524d99f91dafab9e3d47d82197ac82a5c546a165",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "alt-equipped-EARS",
+          "baseSha256": "bfd63c36ee67ee2ef2c3f202fa989de4319b625cd3d7800e525023e7aebc5846",
+          "baseState": {
+            "name": "alt-equipped-EARS",
+            "directions": 4
+          },
+          "sha256": "4bb17cba990fefdb32fe0148bbaaa11a0d1a8cf8cfe60d414644e3cbcc563bc9"
+        },
+        {
+          "name": "icon_alt",
+          "baseSha256": "16044b703c57c36e226584e4380ddef2cddc9a1b80a7e8e2628c723b2a84bf03",
+          "baseState": {
+            "name": "icon_alt"
+          },
+          "sha256": "cb692c250f4e315b5935a2854a2e6f1fe9bdd0a938bc69c0019c654ccc371d2a"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Ears/Headsets/wizard.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Clothing/Ears/Headsets/wizard.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Sprite recoloured from Freelance Headsets by Entvari (Github). Sprite modified by PursuitInAshes (Github) for SS14, original sprite taken from tgstation at commit https://github.com/tgstation/tgstation/commit/f8f4aeda930fcd0805ca4cc76d9bc9412a5b3428, resprite by nasdfx (discord) for space station 14 server Мёртвый космос",
+      "consumers": [
+        "ClothingHeadsetAltWizard",
+        "ClothingHeadsetWizard"
+      ],
+      "baseMetaSha256": "55977eadc4de6c59693a1397907362e6b34b0bff75190ceb7665681f99ee40b4",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "alt-equipped-EARS",
+          "baseSha256": "290f19a63eee08a74f61868bb107aa1d3fc51f6845ef4482e98c8845a713c4d8",
+          "baseState": {
+            "name": "alt-equipped-EARS",
+            "directions": 4
+          },
+          "sha256": "08a5e5918c2059b47d079918e02a690d18498028f39a12984487be72e1a479c8"
+        },
+        {
+          "name": "equipped-EARS",
+          "baseSha256": "033e4cdb9889c07717c0c9462965d0d4c4672b70757cf982d980cfb07b96539c",
+          "baseState": {
+            "name": "equipped-EARS",
+            "directions": 4
+          },
+          "sha256": "2d80c1afd9115fa7abb941ea59ea8a9c7e7340f3cbc4266a79a728214f9ad58c"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "30f616b5cd617c99ddddc889d6495e97dea760e020a66d3f7b28d5508987a8b3",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "2d77af54a1d06d1a6c15310c69e28d587e3f303e0a866803841ab479a582c6c5"
+        },
+        {
+          "name": "icon_alt",
+          "baseSha256": "9037c8d2ea0394f6e71ec1f7705470b8c472b86c22013de4dac8e9f06a6904a3",
+          "baseState": {
+            "name": "icon_alt"
+          },
+          "sha256": "0c7bb749089ee89f350851c745bcc58cca43d0ed1bb6a17e160452a5818b4242"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Eyes/Glasses/commandglasses.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Clothing/Eyes/Glasses/commandglasses.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/5a73e8f825ff279e82949b9329783a9e3070e2da, edited by Ghagliiarghii, equipped-EYES-arachnid and equipped-EYES-moth modified from equipped-EYES by HTMLSystem.",
+      "consumers": [
+        "ClothingEyesGlassesCommand"
+      ],
+      "baseMetaSha256": "e5aeffe17b6ca2c7fb00f71dde8b90ef0d66b6145b65485565982799b86b0949",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-EYES",
+          "baseSha256": "c88cd93e05d18b9ee3250bd9ecd80326c63ef1ce55fc7079445b9670e7afb004",
+          "baseState": {
+            "name": "equipped-EYES",
+            "directions": 4
+          },
+          "sha256": "72f20407342839cfd47b6b4553efd45b7f8e72aadf2669d98fa9b436e73008b1"
+        },
+        {
+          "name": "equipped-EYES-hamster",
+          "baseSha256": "ec7ad0c27a29a89b457b93a4ab5c67c9f29ce8da4943d945836435e5265e6a1c",
+          "baseState": {
+            "name": "equipped-EYES-hamster",
+            "directions": 4
+          },
+          "sha256": "7acd4625e2c61d6951a644824c4b8e7a7442d20b720b64914ede3432b595761b"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "9938748e46034c97fdd5606d157ac80edf188556ed06be6b4f3a24cb358f990f",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "acec7a9aca2b86f80149f6dc6400183ce035658d8f0950062246b8b7dca9d066"
+        },
+        {
+          "name": "inhand-left",
+          "baseSha256": "e07b95fe386e6eb67f2b806a6211ebdec520cccdefef3f0815571d00118c0134",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "sha256": "245567f2e97bac88602516253b4b02f79722c07f3b6283dd7d4ff690b621c17d"
+        },
+        {
+          "name": "inhand-right",
+          "baseSha256": "fd787db95b1900a0966709e4bb80c40f57dcdb4c25fc41957444155eb4627de8",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "sha256": "e92c07619912718a8f1bf1bc4a2e062342341938f0914b86c90b062eeeb334cf"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Eyes/Glasses/gar.rsi",
+      "source": "SS14_SS220@56ff814176b0b3a81f7600ad68e3df804f01ebd1:Resources/Textures/Clothing/Eyes/Glasses/gar.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/5a73e8f825ff279e82949b9329783a9e3070e2da, alt-equipped-EYES-vox && super-equipped-EYES-vox && equipped-EYES-vox Sprited by Dinazewwr (Discord) for SS220. equipped-EYES-arachnid modified from equipped-EYES by HTMLSystem",
+      "consumers": [
+        "ClothingEyesGlassesGar",
+        "ClothingEyesGlassesGarGiga",
+        "ClothingEyesGlassesGarOrange",
+        "MaintenanceFluffSpawner"
+      ],
+      "baseMetaSha256": "a848bc4d920980fa3a3e3bcc4c9c969ee617bff96a095a14a62e537c3077cfac",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "alt-equipped-EYES-vox",
+          "add": true,
+          "state": {
+            "name": "alt-equipped-EYES-vox",
+            "directions": 4
+          },
+          "sha256": "1a93ca6230a075b626a30e0ab6df145b1ccbfca038bc50b77bdf7abd439a38be"
+        },
+        {
+          "name": "equipped-EYES-vox",
+          "add": true,
+          "state": {
+            "name": "equipped-EYES-vox",
+            "directions": 4
+          },
+          "sha256": "60a2c0c1b91c177c00c0edb2e185180d9ac2324a3c36d128257c1aee460c5cbe"
+        },
+        {
+          "name": "super-equipped-EYES-vox",
+          "add": true,
+          "state": {
+            "name": "super-equipped-EYES-vox",
+            "directions": 4
+          },
+          "sha256": "ccca35b72b2b1c25eb2396703b1c03dcd4710a452f2fa7ded7ee2a8509fb5ff7"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Eyes/Glasses/glasses.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Clothing/Eyes/Glasses/glasses.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Sprited by discord:@mishutka09. Equipped-EYES-arachnid and equipped-EYES-moth modified from equipped-EYES by HTMLSystem",
+      "consumers": [
+        "ChangelingFleshClothingEyes",
+        "ClothingEyesGlasses"
+      ],
+      "baseMetaSha256": "e3d6a28a304f8a6078bc552be3f1a261c4769ea14199b7eaccd4e443859a5a4a",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-EYES",
+          "baseSha256": "2f7df9bc062591672ea5c211982f8fd139d3fdd010158981fbcef89564808098",
+          "baseState": {
+            "name": "equipped-EYES",
+            "directions": 4
+          },
+          "sha256": "2f5f68bbd51b3915306d8f90e680d5c68e42560b6058edacefe58d2da95d2b7a"
+        },
+        {
+          "name": "equipped-EYES-hamster",
+          "baseSha256": "04251ffcffeeec5f08aff315d3983adbf5c3e6ed773443f3c0bc6e5d86a6004f",
+          "baseState": {
+            "name": "equipped-EYES-hamster",
+            "directions": 4
+          },
+          "sha256": "464ec036c4ae070d674ee36046b333c70b126699205154844f1f15e60566cd7e"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "f46bd3c2a91fbd7620a65e7323a69da434eae207640a6257829cd665e810f522",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "d789a9305bce2d2720e3de8cb00ac28159bf028fafe54be13b2d1f4110dcb527"
+        },
+        {
+          "name": "inhand-left",
+          "baseSha256": "80197dbc1360fbe8e3e53ce4efb9031076b796a2713c73ab0dc9a357beef2548",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "sha256": "0bc618da17b6794fb13dec222c4e72c0cf331445a743408fdcbbab2b9e1d3579"
+        },
+        {
+          "name": "inhand-right",
+          "baseSha256": "a0689988c2190378099aed69a06664e303d4802aca9bd76b82f64e727409e4f3",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "sha256": "28fd3da440d5983d3bb7ffc05ccf6f3485d665d419cd29103dc6c5d2fe378a4d"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Eyes/Glasses/jamjar.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Clothing/Eyes/Glasses/jamjar.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Sprited by discord:@mishutka09. Equipped-EYES-arachnid and equipped-EYES-moth modified from equipped-EYES by HTMLSystem",
+      "consumers": [
+        "ClothingEyesGlassesJamjar"
+      ],
+      "baseMetaSha256": "e3d6a28a304f8a6078bc552be3f1a261c4769ea14199b7eaccd4e443859a5a4a",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-EYES",
+          "baseSha256": "8a82c602b835a529d0d09a439077241643c383d0b6dd9cd998dd26b5a697a323",
+          "baseState": {
+            "name": "equipped-EYES",
+            "directions": 4
+          },
+          "sha256": "aa2c3ea1a807bc8090ae0f8e54b1a536e919614eb7388f7e33d9af881188f623"
+        },
+        {
+          "name": "equipped-EYES-hamster",
+          "baseSha256": "f43630f388dc167a320f34e40fd4bceb3b8ff722baadd742cf711ea16fcca396",
+          "baseState": {
+            "name": "equipped-EYES-hamster",
+            "directions": 4
+          },
+          "sha256": "d4d05bfb8db07f043b073fd4d3cc2d70622c88519e52008a46a7c5b082a0a921"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "49d3e511f80d2be0e0437ca0034cfc6b55b1ae7d93afd8d831cd471ae54c28a6",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "1759aa0a57277e5f515096f97341a0a909f9853d8a7a7647121a4bfeeb961666"
+        },
+        {
+          "name": "inhand-left",
+          "baseSha256": "80197dbc1360fbe8e3e53ce4efb9031076b796a2713c73ab0dc9a357beef2548",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "sha256": "07e67adcda21b1d5901d3d5b7f1df195b1e1b807ec9248bbb71e301977c408aa"
+        },
+        {
+          "name": "inhand-right",
+          "baseSha256": "a0689988c2190378099aed69a06664e303d4802aca9bd76b82f64e727409e4f3",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "sha256": "a49e634033566c587c707cfa2ada6a4f3b3386225a38fae8f5af32aa4c16df17"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Eyes/Glasses/jensen.rsi",
+      "source": "SS14_SS220@56ff814176b0b3a81f7600ad68e3df804f01ebd1:Resources/Textures/Clothing/Eyes/Glasses/jensen.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Sprited by MACMAN2003, equipped-EYES-vox Sprited by Dinazewwr (Discord) for SS220. Equipped-EYES-arachnid and equipped-EYES-moth modified from equipped-EYES by HTMLSystem",
+      "consumers": [
+        "ClothingEyesGlassesJensen"
+      ],
+      "baseMetaSha256": "9d15e5438b19c3a0412842c7b92b8c7fb4e69a347d9c2b8eef3aac75dddf3aca",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-EYES-vox",
+          "add": true,
+          "state": {
+            "name": "equipped-EYES-vox",
+            "directions": 4
+          },
+          "sha256": "1dc8cb591007f8f4f04e152fb26b50760853f6e660c23c6891f28114d2bcc37f"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Eyes/Glasses/mercglasses.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Clothing/Eyes/Glasses/mercglasses.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "modified sprite from Jackal298 based on the sprite from tgstation at commit https://github.com/tgstation/tgstation/commit/5a73e8f825ff279e82949b9329783a9e3070e2da, Resprited by MureixloL. Equipped-EYES-arachnid and equipped-EYES-moth modified from equipped-EYES by HTMLSystem",
+      "consumers": [
+        "ClothingEyesGlassesMercenary"
+      ],
+      "baseMetaSha256": "89b75950200c796017ef8443b73c1084fa048493ff44078f46612118db93c83c",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-EYES",
+          "baseSha256": "f387afaf67965e8f93fbe9b4c27cd0ddc3bc8599870de983a172436b43ce02ab",
+          "baseState": {
+            "name": "equipped-EYES",
+            "directions": 4
+          },
+          "sha256": "afb04952b70ed480db3223ca8c85fd250932973e6252bdd1070e21829f9ac8ce"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "ae065234ccaf2c5b936080bf206d872c858111ae42b08f48e84512df0d57fa1a",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "e383f9022619ce7ec8b2256660eee1172b0db85f4b27884a871ff9c74eb04363"
+        },
+        {
+          "name": "inhand-left",
+          "baseSha256": "3b4c4aa2f5d14bc5b47f7a81ede8d4d9a773294b3dad0fb49dd26098069e037d",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "sha256": "b86d0fa3d344773778fafb4ded01a9b75eb5bfa2932bf94d4d7e5344dfd28a0c"
+        },
+        {
+          "name": "inhand-right",
+          "baseSha256": "dee0f080ee133fb49cafa7da0a5c34809274eb7d4aca621f6aff17d0924476ba",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "sha256": "69c8ab4929c482580b62014b6cd87ae7e29b156058e64eb45e2fcc04251b8a23"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Eyes/Glasses/meson.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Clothing/Eyes/Glasses/meson.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/5a73e8f825ff279e82949b9329783a9e3070e2da. Equipped-EYES-arachnid and equipped-EYES-moth modified from equipped-EYES by HTMLSystem.",
+      "consumers": [
+        "ClothingEyesGlassesMeson"
+      ],
+      "baseMetaSha256": "e5d615a6eed5dbfc3492cf3144eb94d89c97cdc1a566fb12652b1d9bc8e48a3b",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-EYES",
+          "baseSha256": "837c3360c42753c2a0b07f5f15aab1a56892404b094f964940c65327022fbc6e",
+          "baseState": {
+            "name": "equipped-EYES",
+            "directions": 4
+          },
+          "sha256": "85cc45f975889cc2fc332398a3267230f5dc52a6c88131e16fa0252e0a3d1d41"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "4a9054afa8d77d7f083fdb1bacbe20c869da30b819ea399a55282b15ef789431",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "8c0941f9f0208c92255772b4217a84e71147ee2532d6ed5cc2cf81ed7d30b688"
+        },
+        {
+          "name": "inhand-left",
+          "baseSha256": "a9188d0ae8e12d14c66e538f904b3f65e0152fc221fb45d5591e1bc3080ca8c0",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "sha256": "b26f4c5368b59a58b8675ef3d70e8ef39cf9f6f198bb452e013f953d7fb6f282"
+        },
+        {
+          "name": "inhand-right",
+          "baseSha256": "d1b78855ddb284347c5332c2ee7859cd04c50bc94fa20d781e0a50731836eb3f",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "sha256": "ed34b86ed113b909ed226318487054bbeefe2de3e9b526e3283d383f3154a423"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Eyes/Glasses/ninjavisor.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Clothing/Eyes/Glasses/ninjavisor.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Sprited by discord:@mishutka09, equipped-EYES-arachnid modified from equipped-EYES by HTMLSystem",
+      "consumers": [
+        "ClothingEyesVisorNinja"
+      ],
+      "baseMetaSha256": "c38c3aff6847f7b203d240d138b67c30a3d9486bf83067134a49d8c4017eecb6",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-EYES",
+          "baseSha256": "9b8174058500e998a71bf9ad94f90f57fac7aaff4f7bae97f44612105615e141",
+          "baseState": {
+            "name": "equipped-EYES",
+            "directions": 4
+          },
+          "sha256": "bfb87e7d57ac65392aa31b3f2e3417d6fa0cbf6ba0874113d34e6de0f6c09343"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "1e1e399f6ca3c7f3bbdb6935843f84d8c79898e8068ea1b20ae6353f6919185e",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "d43e53ef617eed247631f65762ff53a176ccb4556653810684e416af729e1d32"
+        },
+        {
+          "name": "inhand-left",
+          "baseSha256": "a9188d0ae8e12d14c66e538f904b3f65e0152fc221fb45d5591e1bc3080ca8c0",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "sha256": "737f3e3db42eaf9e4e5c4d95d8a16ce26f0350d973ac2b945a2ff7fb7b05486f"
+        },
+        {
+          "name": "inhand-right",
+          "baseSha256": "d1b78855ddb284347c5332c2ee7859cd04c50bc94fa20d781e0a50731836eb3f",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "sha256": "860917f97a53b5900c0843fd611326bcc94bd7283e36412309d501b3e381a822"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Eyes/Glasses/outlawglasses.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Clothing/Eyes/Glasses/outlawglasses.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/5a73e8f825ff279e82949b9329783a9e3070e2da and modified by лазік#7305. Equipped-EYES-arachnid and equipped-EYES-moth modified from equipped-EYES by HTMLSystem",
+      "consumers": [
+        "ClothingEyesGlassesOutlawGlasses"
+      ],
+      "baseMetaSha256": "74a74cfe840b4148e59e27f4eb791c7808522f5b5f2ae6738853a53c0ebc22fb",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-EYES",
+          "baseSha256": "144198a1353c90d57b25008a8d4cdaeff7e910445490fbbd68e1bc7b86adc50c",
+          "baseState": {
+            "name": "equipped-EYES",
+            "directions": 4
+          },
+          "sha256": "1da84947aeb41636377971fc7501f592f8d27faf623146b1d426658c2b62d653"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "1ec7584792c4d08880374fdcdff0ffed8f0c9dcbecb4c646dc60f96c63491dba",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "0bc5cec25bad8ab18c5542af27dcb165575e7b28e084f47bf42e2f5da191c3f3"
+        },
+        {
+          "name": "inhand-left",
+          "baseSha256": "764635e6e068fb81cde37acaab24f3e6e4c7c3d182adb36a93fda733bff0c57e",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "sha256": "63cc5fd6b28f56b916646f231d4d1907c84e1ae875cc6c12fee014ae12b8fec7"
+        },
+        {
+          "name": "inhand-right",
+          "baseSha256": "0456fd5a56ec28fb36620165442a168ba0a0cc143c2ede8748dfb74a74a643b3",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "sha256": "977393f3521c569026caef4c56f495213d6f569ae2628e2509c7bd358c616fa8"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Eyes/Glasses/science.rsi",
+      "source": "SS14_CorvaxGoob@ac1a461b21d69e213a1fc11e7c89cef514677333:Resources/Textures/Clothing/Eyes/Glasses/science.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/5a73e8f825ff279e82949b9329783a9e3070e2da. Equipped-EYES-arachnid and equipped-EYES-moth modified from equipped-EYES by HTMLSystem. equipped-EYES-dog modified from equipped-EYES by Sparlight (GitHub).",
+      "consumers": [
+        "ClothingEyesGlassesChemical"
+      ],
+      "baseMetaSha256": "e5d615a6eed5dbfc3492cf3144eb94d89c97cdc1a566fb12652b1d9bc8e48a3b",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-EYES",
+          "baseSha256": "aa776b12fbfb5626a9bca2f65dd7224fd5fc0381df02ea297a4818cf86b2216d",
+          "baseState": {
+            "name": "equipped-EYES",
+            "directions": 4
+          },
+          "sha256": "37bd4db4a3d70427ea22d1a76680bf03f1a17c6ebbedc1d8481d5b6bb79d9cbc"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "80320a6f8a4a8d41832d34640cc511fa685cc4f7e110c17869733e671bc1259e",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "19a5df6ea6226babfde442cc5a7a2da6d2ec561234d6ee1a239e194b1a0ace38"
+        },
+        {
+          "name": "inhand-left",
+          "baseSha256": "2b8520fb3d3e34524d53dbc0265755b7a789317fc6e0eda0dd714dffd51f9f15",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "sha256": "f355ab811d8383f2d9316ed2decd41bfd2f7a1f6c6fe8d8ad820117d85ea503b"
+        },
+        {
+          "name": "inhand-right",
+          "baseSha256": "0e47bfe82ba03b80a1bfcba56a6014cad54b7b22861333ab38d47b9d09100eb7",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "sha256": "958b667f183a380cc48ddb6f44b29c4cc4109f4256e8bdb7613ddab68b4d3637"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Eyes/Glasses/secglasses.rsi",
+      "source": "SS14_CorvaxGoob@ac1a461b21d69e213a1fc11e7c89cef514677333:Resources/Textures/Clothing/Eyes/Glasses/secglasses.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/5a73e8f825ff279e82949b9329783a9e3070e2da. equipped-EYES-secdog modified from equipped-EYES-hamster by TJohnson. Equipped-EYES-arachnid and equipped-EYES-moth modified from equipped-EYES by HTMLSystem. equipped-EYES-dog modified from equipped-EYES-secdog by Sparlight (GitHub).",
+      "consumers": [
+        "ClothingEyesGlassesSecurity"
+      ],
+      "baseMetaSha256": "c71681ceec925418e983634fde161353402cacc18a1dd1d0e4843d13a836ead1",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-EYES",
+          "baseSha256": "2973f6fcd1ef9e52815b104338b1c6ca13f36f2044e385bda8b5153b9bd3e418",
+          "baseState": {
+            "name": "equipped-EYES",
+            "directions": 4
+          },
+          "sha256": "5d0507137ed55ae6cdfe338ccd8ba4696e7cc4e73829b00608a5e01baf6a4b28"
+        },
+        {
+          "name": "equipped-EYES-hamster",
+          "baseSha256": "c1da99ec28a65da316678cbc29410507eefa423251cfe0edda04e068a2e98994",
+          "baseState": {
+            "name": "equipped-EYES-hamster",
+            "directions": 4
+          },
+          "sha256": "2b21c9004f9eb0d78ec71c0c58713e63edeb0e2a1993107fad5dbe5c3defffdf"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "28c1e5e781441d5f7a62f6be81e54b2e2c5be4cee3dae8dce364c538e1f7a8d2",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "903a45b8c23489dfb21400edb92e0d849168967165d8bcba730b4beb229f593b"
+        },
+        {
+          "name": "inhand-left",
+          "baseSha256": "bed055a6edf566647db796901359cba2a60296ea66ed4ca3a6b071f7dde39f78",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "sha256": "eeb9b1b8f2da3b9c4f63dcdaf262b1bf767ab51756cc45e8526b7df32acf540f"
+        },
+        {
+          "name": "inhand-right",
+          "baseSha256": "7f8bc33f54dd9edbe218ebff0df0e943405d1d3cf5e3bcb7a3fe693a01d3d5a7",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "sha256": "5271e8aa89e402824a2eb8e7eea3eb39bf09b8009b378ffa7b4b3a4b3308c7f3"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Eyes/Glasses/sunglasses.rsi",
+      "source": "SS14_CorvaxGoob@ac1a461b21d69e213a1fc11e7c89cef514677333:Resources/Textures/Clothing/Eyes/Glasses/sunglasses.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/5a73e8f825ff279e82949b9329783a9e3070e2da. equipped-EYES-secdog modified from equipped-EYES by TJohnson. Equipped-EYES-arachnid and equipped-EYES-moth modified from equipped-EYES by HTMLSystem. equipped-EYES-dog modified from equipped-EYES by Sparlight (GitHub).",
+      "consumers": [
+        "ClothingEyesChameleon",
+        "ClothingEyesGlassesCheapSunglasses",
+        "ClothingEyesGlassesNoir",
+        "GlassesSecHUD"
+      ],
+      "baseMetaSha256": "22c7d1a5b8d26d0cebc2b6718b961ada109742987a06cbe8803d23f12acb4189",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-EYES",
+          "baseSha256": "9fc2c5deb4cb76b1c38c26087b13bb0b402e916ba89e2bccf956e91a4959b524",
+          "baseState": {
+            "name": "equipped-EYES",
+            "directions": 4
+          },
+          "sha256": "7c559bdb6e04e4dbac04b0c46b6e10bfcf803df9a92a8f7086589456df5fc329"
+        },
+        {
+          "name": "equipped-EYES-hamster",
+          "baseSha256": "38076e55e8576d4be35e19a6613c9f4b2562daf350309a74f6340e025960f173",
+          "baseState": {
+            "name": "equipped-EYES-hamster",
+            "directions": 4
+          },
+          "sha256": "18ff075a00213cd81da36393eb63019c81c0b27eca6ae2f595336448630036e4"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "0b3979535bab7685b03b086e3b4ffe6bfc58e0f244540bbf78b4a454a63b1d37",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "767373b952051b74b08d5d8af33fd7b651549f7f797768854f1c20c1b032143e"
+        },
+        {
+          "name": "inhand-left",
+          "baseSha256": "f2729eeb325cd0df6017ed01acc88bbe7a2aa51f3d643575811a07c2b4032006",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "sha256": "b9068f8678a82857d1f44b054bf0f9a89077d292e0eb42e85656fe201cb7443b"
+        },
+        {
+          "name": "inhand-right",
+          "baseSha256": "3c14f3c3773e7cfb1a7e62b163734ae790cbba9cff85450fbad1721c79d11f43",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "sha256": "3a31d25d1647735669ab649248c6abe81d0c1c445d65724356fa37831d2d9a3f"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Eyes/Glasses/thermal.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Clothing/Eyes/Glasses/thermal.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/5a73e8f825ff279e82949b9329783a9e3070e2da. Equipped-EYES-arachnid and equipped-EYES-moth modified from equipped-EYES by HTMLSystem",
+      "consumers": [
+        "ClothingEyesGlassesThermal"
+      ],
+      "baseMetaSha256": "241ff206a714a3faff533279504508d88dff70c157a63545e3788001abcd0f80",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-EYES",
+          "baseSha256": "139d505fb5a94e8cbbfd7af4b51d58d7164089cd34e1b24766270e566df0ec60",
+          "baseState": {
+            "name": "equipped-EYES",
+            "directions": 4
+          },
+          "sha256": "005a1b088bca44ce047795a857d0046c00a43b2d69e1ecc6113b7dd96e1eb0ce"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "0b7fa996a9a7ee32521200b40208cb405572adf408d3bca294d566143a468a95",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "9d061e50471d8473a838eaaf72672e3c32f79da177fef1c4eb19671e085b6429"
+        },
+        {
+          "name": "inhand-left",
+          "baseSha256": "075f180e9c765db91f0d2b67c9a51dee0b66c95f2a7c757a7a76ba3ce44571de",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "sha256": "d69bbc5f10aa9076e96738ff1ef51e791036c595b59fc0bbf15d4f0594e053e8"
+        },
+        {
+          "name": "inhand-right",
+          "baseSha256": "9aac2b436743afa2c9f7b779224ff22a810b361c003278d7fc239ff29a6eacd4",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "sha256": "85c13661664a5cd6cfd2f797d7e4805a80ae8d9e9f1ab3789824447783d48195"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Eyes/Hud/beergoggles.rsi",
+      "source": "SS14_SS220@56ff814176b0b3a81f7600ad68e3df804f01ebd1:Resources/Textures/Clothing/Eyes/Hud/beergoggles.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/5a73e8f825ff279e82949b9329783a9e3070e2da. Equipped-EYES-arachnid and equipped-EYES-moth motified from equipped-EYES, inhand-left and inhand-right modified from inhand-left and inhand-right from the glasses folder by HTMLSystem.",
+      "consumers": [
+        "ClothingEyesHudBeer"
+      ],
+      "baseMetaSha256": "157d4e20d3af811c514af4744d9ef6528834805a23c58002d0b56470eee40124",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-EYES",
+          "baseSha256": "85d4a018690fdaa39fdcc95f2718bd123aee3c39cb50a081799f8a986a3c0839",
+          "baseState": {
+            "name": "equipped-EYES",
+            "directions": 4
+          },
+          "sha256": "07a1b26148cd038fa81317bd22fe7f7482df8c085afd664c53fe96b47b231de4"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "9886898446dd47695e03fa135c8501ef1646484d70197197196baef072487ce8",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "4a5e91afb2ec4da12e96bd563efed0459ed285a6732418eb22f976f4eb2bd5e7"
+        },
+        {
+          "name": "inhand-left",
+          "baseSha256": "754f3809d7cc10ad1f9664b8c5be4afb68cdd9161ba416820712d241bdaabebe",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "sha256": "f69e6552530f5f34824359e5a54712f086eb047180eeb1f1be9ec632c18b7cf6"
+        },
+        {
+          "name": "inhand-right",
+          "baseSha256": "fa635c8451c3f13d0ec99182fc35ffccf2e0a2753d7f11faf3884dbaccfc3908",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "sha256": "98bad910e3c3f33a4b7eb282e3472e833627d5a0d781d46519452f462c52160e"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Eyes/Hud/beerpatch.rsi",
+      "source": "SS14_SS220@56ff814176b0b3a81f7600ad68e3df804f01ebd1:Resources/Textures/Clothing/Eyes/Hud/beerpatch.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/5a73e8f825ff279e82949b9329783a9e3070e2da , edited by Alekshhh, modified & sprited by dinazewwr (Discord) for SS220. Equipped-EYES-moth modified from equipped-EYES by HTMLSystem",
+      "consumers": [
+        "ClothingEyesEyepatchHudBeer"
+      ],
+      "baseMetaSha256": "bb5fbb963e47770f872bf5ed921ff65ffbb78349e588efe3fe4ee5ec618c6a84",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-EYES",
+          "baseSha256": "ae54d6e34b6d6f204a16a0ab2c31377557f24fc1b97cf800ba1ea5e6f5110434",
+          "baseState": {
+            "name": "equipped-EYES",
+            "directions": 4
+          },
+          "sha256": "39425542a54c07aba185264ff012f89db04892cdd0ff63ce1d73ce6f79799c72"
+        },
+        {
+          "name": "equipped-EYES-vox",
+          "add": true,
+          "state": {
+            "name": "equipped-EYES-vox",
+            "directions": 4
+          },
+          "sha256": "35b988403a6c4e6b0c2699622269776746393b119c6b9d80c02707f6ecb38205"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Eyes/Hud/diagpatch.rsi",
+      "source": "SS14_SS220@56ff814176b0b3a81f7600ad68e3df804f01ebd1:Resources/Textures/Clothing/Eyes/Hud/diagpatch.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/5a73e8f825ff279e82949b9329783a9e3070e2da , edited by Alekshhh, modified & sprited by dinazewwr (Discord) for SS220. Equipped-EYES-moth modified from equipped-EYES by HTMLSystem",
+      "consumers": [
+        "ClothingEyesEyepatchHudDiag"
+      ],
+      "baseMetaSha256": "fd7bf3ab082367fa07e1671cd03fa1b19e084c2d85a3b5521694dbb75bae1355",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-EYES",
+          "baseSha256": "4ca9d18e69119f15498f998b36a2f4570e1ff447fed39d2be1d9fe19d399ba93",
+          "baseState": {
+            "name": "equipped-EYES",
+            "directions": 4
+          },
+          "sha256": "5cb3ad431a8e3bde7b5369b8c30a45f7867a1417e1b9f8f303b947f0a00ac527"
+        },
+        {
+          "name": "equipped-EYES-vox",
+          "add": true,
+          "state": {
+            "name": "equipped-EYES-vox",
+            "directions": 4
+          },
+          "sha256": "6f334fa16aa0c0986fe58840d99cd3709a1c8bf888dc13001593cc78356cfb06"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Eyes/Hud/med.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Clothing/Eyes/Hud/med.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/5a73e8f825ff279e82949b9329783a9e3070e2da. Equipped-EYES-arachnid and equipped-EYES-moth modified from equipped-EYES by HTMLSystem. equipped-EYES-dog modified from equipped-EYES by Sparlight (GitHub), resprite by pyfya (discord) for Space Station 14 server РњС‘СЂС‚РІС‹Р№ РљРѕСЃРјРѕСЃ.",
+      "consumers": [
+        "ClothingEyesHudMedical",
+        "HudMedSec"
+      ],
+      "baseMetaSha256": "e5d615a6eed5dbfc3492cf3144eb94d89c97cdc1a566fb12652b1d9bc8e48a3b",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-EYES-dog",
+          "add": true,
+          "state": {
+            "name": "equipped-EYES-dog",
+            "directions": 4
+          },
+          "sha256": "c462a623f564dd25a9c3d57f96a84cf98c267e0021f52443d0bf5a9f615417c6"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "1a0dcaab8e5cb1ad366b9d22bf5f81c3f9f4f9a06aaaa07bc422d13a89b382ae",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "5ff05e4e0d743eaa013c30fa51be86647c4ca0eac2c6a48909d05be6cde19cd0"
+        },
+        {
+          "name": "inhand-left",
+          "baseSha256": "6f68ce3b4a7c480bacc3724361ad10bf9d0928ddb585de9ed4f185380e7eecf4",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "sha256": "5c99d55e5623eba9a5f82525f60d37eb816df59e4537fd19a1db32f678f65c2d"
+        },
+        {
+          "name": "inhand-right",
+          "baseSha256": "bc6b81f9a937896db2e99c5d3a72fef96e9e34ab5b3d6ecb6dd682df19aec6dc",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "sha256": "dc622aa6f5e7addcac20a8cf1e7da2b026e85926ee1fe900f600a9eb7d30c9b7"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Eyes/Hud/medpatch.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Clothing/Eyes/Hud/medpatch.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/5a73e8f825ff279e82949b9329783a9e3070e2da , edited by Alekshhh. Equipped-EYES-moth modified from equipped-EYES by HTMLSystem. equipped-EYES-dog modified from equipped-EYES by Sparlight (GitHub), resprite by pyfya (discord) for Space Station 14 server РњС‘СЂС‚РІС‹Р№ РљРѕСЃРјРѕСЃ.",
+      "consumers": [
+        "ClothingEyesEyepatchHudMedical"
+      ],
+      "baseMetaSha256": "832f758a5d84a75101d9d6dfafff1ab1fb1eb996ab8340296343591765dd9f67",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-EYES",
+          "baseSha256": "2cad1ffc26361e167a8dc10add101fd637a10f9c12b68f31b4da015a880463d4",
+          "baseState": {
+            "name": "equipped-EYES",
+            "directions": 4
+          },
+          "sha256": "869d482f226b5d9f45edaeac2775da8219ef2544f81629a7433e7c38fd5f6866"
+        },
+        {
+          "name": "equipped-EYES-dog",
+          "add": true,
+          "state": {
+            "name": "equipped-EYES-dog",
+            "directions": 4
+          },
+          "sha256": "386404cfd6aa44283a9e8c06942816f16617308f2319880862c2de8375fb0e39"
+        },
+        {
+          "name": "equipped-EYES-moth",
+          "baseSha256": "7b9f107b33997d87440102ac24609f1309181596201baa3e979edbca3cf282c5",
+          "baseState": {
+            "name": "equipped-EYES-moth",
+            "directions": 4
+          },
+          "sha256": "6542247f4fe6567fc98017e6baa9c62f47166739ab9539f8b4afb3730e4e88ab"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "3d57cf4b76673127e02237d007af2d5e9f838b53fcc82d3a76ddd4f703561ed0",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "c1e213e2440b67aee2914975847a4a44ff759b36bc1ac7ffd0d9803908a33a73"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Eyes/Hud/medsec.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Clothing/Eyes/Hud/medsec.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Made by Derby, resprite by pyfya (discord) for Space Station 14 server Мёртвый Космос",
+      "consumers": [
+        "ClothingEyesHudMedSec"
+      ],
+      "baseMetaSha256": "b026fa13d836c88ccf2731486f0662b7c5a0e7b9c93dbc3002b74ff65773464b",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-EYES",
+          "baseSha256": "0b543dc036faf53336025b34e853eb292eecb121d1029521439c4684b80cbd1c",
+          "baseState": {
+            "name": "equipped-EYES",
+            "directions": 4
+          },
+          "sha256": "88e60f9d3cd3b5c6d741ccb2344b5a336fe91aec77184ff4dbe83e1feb05211b"
+        },
+        {
+          "name": "equipped-EYES-arachnid",
+          "baseSha256": "4a8040ccade341e36825b13aed83236aebaf87a630bf63253930202655054dd5",
+          "baseState": {
+            "name": "equipped-EYES-arachnid",
+            "directions": 4
+          },
+          "sha256": "b6df09f59fe7885968012769e6f270e6d9343105926ac3092323d445bc69bfed"
+        },
+        {
+          "name": "equipped-EYES-moth",
+          "baseSha256": "aebc131ea2a62b73d41fc9bf470b13bc43577ef6d3a666fb7cdb4d2930a6f595",
+          "baseState": {
+            "name": "equipped-EYES-moth",
+            "directions": 4
+          },
+          "sha256": "d4aabbde461b3614709ddabf8b40d5affcdfc2eaeab00c4cefaeec9f98b54530"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "1c3f685997c7625498f653a8a5c33471eeddb8609f3be595414256059ee4e8f9",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "fd932e1dc4836bdcce72e7293dded7e1f178de95cbb27fbb42a1da61cc77a452"
+        },
+        {
+          "name": "inhand-left",
+          "baseSha256": "e515720d7db29288ce545aff064a45e08c878ae4844e7d43fc7abb8009ddcdd2",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "sha256": "1f0cfe7126e698276fbab935e2a3dd6a701561e8a165f7c5ff5dc9f57f471865"
+        },
+        {
+          "name": "inhand-right",
+          "baseSha256": "3b3af0080f73d8d95d755cd5bdbb2580f1a00dad08507e9c5b2c4e95166e9d5f",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "sha256": "44545a4d1914a678527f76951b5b71ec7389aec561572784b25146e217342c7e"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Eyes/Hud/sec.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Clothing/Eyes/Hud/sec.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/5a73e8f825ff279e82949b9329783a9e3070e2da, resprite by pyfya (discord) for Space Station 14 server РњС‘СЂС‚РІС‹Р№ РљРѕСЃРјРѕСЃ. Equipped-EYES-arachnid and equipped-EYES-moth modified from equipped-EYES by HTMLSystem. equipped-EYES-dog modified from equipped-EYES by Sparlight (GitHub). Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/5a73e8f825ff279e82949b9329783a9e3070e2da. Equipped-EYES-arachnid and equipped-EYES-moth modified from equipped-EYES by HTMLSystem.",
+      "consumers": [
+        "ClothingEyesHudSecurity",
+        "ClothingEyesHuds",
+        "GlassesSecHUD",
+        "HudMedSec"
+      ],
+      "baseMetaSha256": "e5d615a6eed5dbfc3492cf3144eb94d89c97cdc1a566fb12652b1d9bc8e48a3b",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-EYES",
+          "baseSha256": "311b455168daf89c18c3b2c9e62c072ccf742e6ea54b8c90a93ee1ee767618c9",
+          "baseState": {
+            "name": "equipped-EYES",
+            "directions": 4
+          },
+          "sha256": "3e072ce9279b273a1ffc68134cd401b7f32ab2f6db8471e7e41e78ea936d0257"
+        },
+        {
+          "name": "equipped-EYES-arachnid",
+          "baseSha256": "56cb551e7e7cc95e2847bc9a4371d219531be69f527f47ea2c2d1d6e6d7ffe52",
+          "baseState": {
+            "name": "equipped-EYES-arachnid",
+            "directions": 4
+          },
+          "sha256": "37aa3bf785b8b0d0f3dcfe047a3989241c7c9deeb1cc3e99d172a4cc887bc863"
+        },
+        {
+          "name": "equipped-EYES-dog",
+          "add": true,
+          "state": {
+            "name": "equipped-EYES-dog",
+            "directions": 4
+          },
+          "sha256": "26be009bd4b63655e4206495d091d24bcab1deaa2a7534e20d4bca43d1df2940"
+        },
+        {
+          "name": "equipped-EYES-moth",
+          "baseSha256": "e2eafc21afb7704ec37c8afb1f3781a50c69d354dd437201d7efdd3506ff2f28",
+          "baseState": {
+            "name": "equipped-EYES-moth",
+            "directions": 4
+          },
+          "sha256": "0ca2364c41f30d8b0990493fc9a04e6ae4543dde9584048513fb4c0907bf767e"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "5aa4759735e0b8f62b0028143bfdb5205162d34d80e6ddf4e8f77bbbac12f372",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "bb62354dc9b767d04adf43e7926774184512a7c7fc689186f55441de1d51c3e8"
+        },
+        {
+          "name": "inhand-left",
+          "baseSha256": "ef98516f63094e05e143d954ae3115e95b567f2f75ef23f4b07e7e104a98fc01",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "sha256": "1f0cfe7126e698276fbab935e2a3dd6a701561e8a165f7c5ff5dc9f57f471865"
+        },
+        {
+          "name": "inhand-right",
+          "baseSha256": "99d5ee819afb5bf2edaade7f56ff19f3e337016d11a9eaa5835e1f612b2941ff",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "sha256": "44545a4d1914a678527f76951b5b71ec7389aec561572784b25146e217342c7e"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Eyes/Hud/secpatch.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Clothing/Eyes/Hud/secpatch.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/5a73e8f825ff279e82949b9329783a9e3070e2da, resprite by pyfya (discord) for Space Station 14 server РњС‘СЂС‚РІС‹Р№ РљРѕСЃРјРѕСЃ. Equipped-EYES-moth modified from equipped-EYES by HTMLSystem. equipped-EYES-dog modified from equipped-EYES by Sparlight (GitHub). Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/5a73e8f825ff279e82949b9329783a9e3070e2da , edited by Alekshhh. Equipped-EYES-moth modified from equipped-EYES by HTMLSystem.",
+      "consumers": [
+        "ClothingEyesEyepatchHudSecurity"
+      ],
+      "baseMetaSha256": "832f758a5d84a75101d9d6dfafff1ab1fb1eb996ab8340296343591765dd9f67",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-EYES",
+          "baseSha256": "91b6d6700e5da8992a48457887c07dbdf86320f762ee4996feae93af33703c33",
+          "baseState": {
+            "name": "equipped-EYES",
+            "directions": 4
+          },
+          "sha256": "e9b016f282758ed54f3de112c17925353fc42f7e3a9101b5a7c9c817051d251d"
+        },
+        {
+          "name": "equipped-EYES-dog",
+          "add": true,
+          "state": {
+            "name": "equipped-EYES-dog",
+            "directions": 4
+          },
+          "sha256": "24e5b2f8cd7c5adb6d32ea20e69996c24ff4eecc64b9e3405f101b444107d989"
+        },
+        {
+          "name": "equipped-EYES-moth",
+          "baseSha256": "555208ce379797b2385d89fc3b4e4e58aa14f28d769cc01e7cf6836450b15fa7",
+          "baseState": {
+            "name": "equipped-EYES-moth",
+            "directions": 4
+          },
+          "sha256": "2cdca56d3590882571d197bcd01fb100588dc6f2aee0c71e9d62ed4de9786fa7"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "8eebf83fcfe08f5a9f189cdab638f84cfadf5fbb5254abe290092e52d8b29b4b",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "9a7df7c3d0ac793d5bf7e02fd7f006f2fbb6a208812719d8bbe698c700004a2b"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Eyes/Hud/synd.rsi",
+      "source": "SS14_CorvaxGoob@ac1a461b21d69e213a1fc11e7c89cef514677333:Resources/Textures/Clothing/Eyes/Hud/synd.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Made by IntegerTempest. Equipped-EYES-arachnid modified from equipped-EYES by HTMLSystem. equipped-EYES-dog modified from equipped-EYES by Sparlight (GitHub).",
+      "consumers": [
+        "ClothingEyesHudSyndicate"
+      ],
+      "baseMetaSha256": "3becdce6f9aaa7aaa1ae3b87eba94e43e923d0945246287798ca941649a323e1",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-EYES",
+          "baseSha256": "70b35c1597911d48253c1a3b9a26c214b0e7d8ed785fe943a06cbdd1c57b5cad",
+          "baseState": {
+            "name": "equipped-EYES",
+            "directions": 4
+          },
+          "sha256": "e4ebb1b7822911e2cfdf46e16afbfca68a4b10108eefc57035355d18896625df"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "8fc9dc23a80b278b19c67a76a55f19288817b003c7eac0ccb9162772783485f4",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "1ed6d2cadff54f3e78ad6d06b2ecd027099226a6b9299284278a6df51e1bb2ed"
+        },
+        {
+          "name": "inhand-left",
+          "baseSha256": "a9188d0ae8e12d14c66e538f904b3f65e0152fc221fb45d5591e1bc3080ca8c0",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "sha256": "041fdfbed2c335959c31ffe06c9570ce6d11ebcc87089a5610f651f2da7dc700"
+        },
+        {
+          "name": "inhand-right",
+          "baseSha256": "d1b78855ddb284347c5332c2ee7859cd04c50bc94fa20d781e0a50731836eb3f",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "sha256": "69b7a0e11263fd913e07d02bcb99d5d072f5b469158ede1ee4316085d0916db9"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Eyes/Hud/syndagent.rsi",
+      "source": "SS14_CorvaxGoob@ac1a461b21d69e213a1fc11e7c89cef514677333:Resources/Textures/Clothing/Eyes/Hud/syndagent.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Made by IntegerTempest, edited by Golinth. Equipped-EYES-arachnid modified from equipped-EYES by HTMLSystem. equipped-EYES-dog modified from equipped-EYES by Sparlight (GitHub).",
+      "consumers": [
+        "ClothingEyesHudSyndicateAgent"
+      ],
+      "baseMetaSha256": "80ae8414985ba273befc4b3d9300289ea3ffa8b1bce3f4ebb6d6d5a0b7902979",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-EYES",
+          "baseSha256": "1bb7c7b76861424c06bef7ff9d6142a3892faa98462d40d8ddc3f1dcdcb1dede",
+          "baseState": {
+            "name": "equipped-EYES",
+            "directions": 4
+          },
+          "sha256": "e86b0a5a945d2549074954f4108659908ca9a326533fc30310fb2cd3c8c9a8db"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "41add530c8db2eb546708152a0bed575e5393a2e7fa741a1eb7137daabffb537",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "f0f3a04ce2a4b07b86012aebc0b1ff05c153268f09ace0f3d4ee3790d3b7119e"
+        },
+        {
+          "name": "inhand-left",
+          "baseSha256": "ea3502bddddd463a0d23ba5584cddeeaefd6bbb661c1a2d994ab1464ff151571",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "sha256": "9f9252a5e664f69009a1f6635c0c401bcc080ccc39f234ead38e4d40d9e06d1e"
+        },
+        {
+          "name": "inhand-right",
+          "baseSha256": "a3aa3b74c8245c5dadc0aa63b4d7154b4e1669eb44efc0b4157ff51b227b330d",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "sha256": "2ac8fd81b142010cdbe5a451bdc092e3fd09e88761c29e8bff76eacffb087e73"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Eyes/Misc/blindfold.rsi",
+      "source": "SS14_SS220@56ff814176b0b3a81f7600ad68e3df804f01ebd1:Resources/Textures/Clothing/Eyes/Misc/blindfold.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at https://github.com/tgstation/tgstation/commit/40d89d11ea4a5cb81d61dc1018b46f4e7d32c62a, equipped-EYES-vox Sprited by Dinazewwr (Discord) for SS220. Equipped-EYES-arachnid and equipped-EYES-moth modified from equipped-EYES by HTMLSystem",
+      "consumers": [
+        "ClothingEyesBlindfold"
+      ],
+      "baseMetaSha256": "73c8f7654de8e3acfeea28724a82091a80246af3eaeec3cbc7934d9769392b9f",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-EYES-vox",
+          "add": true,
+          "state": {
+            "name": "equipped-EYES-vox",
+            "directions": 4
+          },
+          "sha256": "b1dd7ff0ae6364d008ef16ef314c5d97a8bf419f303874d999d0103133d904cd"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Eyes/Misc/eyepatch.rsi",
+      "source": "SS14_SS220@56ff814176b0b3a81f7600ad68e3df804f01ebd1:Resources/Textures/Clothing/Eyes/Misc/eyepatch.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/5a73e8f825ff279e82949b9329783a9e3070e2da, equipped-EYES-vox Sprited by Dinazewwr (Discord) for SS220. Equipped-EYES-moth modified from equipped-EYES by HTMLSystem",
+      "consumers": [
+        "ClothingEyesEyepatch"
+      ],
+      "baseMetaSha256": "8321f69a7ab40dad4fdabe7130046e11f95473a3a68a68e559be5a200bbd3345",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-EYES-vox",
+          "add": true,
+          "state": {
+            "name": "equipped-EYES-vox",
+            "directions": 4
+          },
+          "sha256": "792ce81e35d7cd74080fbda82edd0242571fff27b36ed53e2be40f1afff1fd24"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Hands/Gloves/Boxing/boxingred.rsi",
+      "source": "SS14_CorvaxGoob@ac1a461b21d69e213a1fc11e7c89cef514677333:Resources/Textures/Clothing/Hands/Gloves/Boxing/boxingred.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/4f6190e2895e09116663ef282d3ce1d8b35c032e",
+      "consumers": [
+        "ClothingHandsGlovesBoxingRed",
+        "FunBoxing"
+      ],
+      "baseMetaSha256": "f17eaa0b5ccf1aa2d4710a60a1e49f6392f7f010330d57831a2424814c34b2fa",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-HAND",
+          "baseSha256": "0ad4e4b7898e318577f5855e88f34fadb12970ccba72ef96950bda8f58dd6ed1",
+          "baseState": {
+            "name": "equipped-HAND",
+            "directions": 4
+          },
+          "sha256": "51c3dc0d01ca5c1db287823fa96d10cb7078d47e63d756b70ce7bcb06dec704f"
+        },
+        {
+          "name": "equipped-HAND-kangaroo",
+          "baseSha256": "1740a3f731f1700ed3cdb64d8cbcddb2a9e0a80e87335ab24e271ac475560b44",
+          "baseState": {
+            "name": "equipped-HAND-kangaroo",
+            "directions": 4
+          },
+          "sha256": "ab3fc7ead6ea2a83370b79b4e125b9d583d3966e147a73f0270e3f57b732d70d"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Hands/Gloves/Color/black.rsi",
+      "source": "SS14_SS220@56ff814176b0b3a81f7600ad68e3df804f01ebd1:Resources/Textures/Clothing/Hands/Gloves/Color/black.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/4f6190e2895e09116663ef282d3ce1d8b35c032e. Inhand sprites made by SeamLesss, Inhand & equipped-HAND sprites modified by Prole0 (Github)",
+      "consumers": [
+        "ClothingHandsChameleon",
+        "ClothingHandsGlovesColorBlack",
+        "Content.Server/Administration/Systems/AdminVerbSystem.Antags.cs#L161",
+        "SpawnMobSyndicateFootSoldier"
+      ],
+      "baseMetaSha256": "f5dd41b77e78158b67dcc7422f8e5c5b153a2a4b4f04b7a8e3298dadf9264e55",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-HAND",
+          "baseSha256": "476be43ee487f3ac4e757115c93c4c644c139d9d6fb4f3e14051bd512ed63fba",
+          "baseState": {
+            "name": "equipped-HAND",
+            "directions": 4
+          },
+          "sha256": "2d504bf955ef44c807e9ca4bcba1b538725a0a0bd02c096a1c05f9862d505545"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "c428fcce5810e9f2db67ec8ed8c6ab69c520aa179fa382f63d3eeaf70bda6ee3",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "abadbd7093fe8b7a3bd6863cb1a79de658907da4e5625a669ce5178dcfdfc3d5"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Hands/Gloves/Color/yellow.rsi",
+      "source": "SS14_SS220@56ff814176b0b3a81f7600ad68e3df804f01ebd1:Resources/Textures/Clothing/Hands/Gloves/Color/yellow.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/4f6190e2895e09116663ef282d3ce1d8b35c032e. Inhand sprites by SeamLesss (Github)",
+      "consumers": [
+        "AdminSmiteElectrocute",
+        "ClothingHandsGlovesColorYellow",
+        "MaintenanceInsulsSpawner"
+      ],
+      "baseMetaSha256": "57857eb2adca369fb28770f80c688523e0cb621cc1d4722a697d4bcdd73f596d",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-HAND",
+          "baseSha256": "df403d68b715ac8362f28cad2831d3e2fa0b5999e214ae5139f3cebeae5862f5",
+          "baseState": {
+            "name": "equipped-HAND",
+            "directions": 4
+          },
+          "sha256": "590b1063d5961ea24472188b03ef1b3d859a1f7ce81221354ce5172b44dd6593"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "17568bbd284c8f392ebf4e044af29e2f0ec1f814e801440a0ab301e849ae27c0",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "28377f1bcb422c09f6dc01a4dd119fcb1880e3fbfa99086c6ea963c1575acc57"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Hands/Gloves/captain.rsi",
+      "source": "SS14_CorvaxGoob@ac1a461b21d69e213a1fc11e7c89cef514677333:Resources/Textures/Clothing/Hands/Gloves/captain.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/2fea0a59470c476cf3f927833d3918d89cbe6af8inhand-left, sprites inhand created by svarshiksatanist on discord",
+      "consumers": [
+        "ClothingHandsGlovesCaptain"
+      ],
+      "baseMetaSha256": "dfec11dcc49cb5f47827b8d11d3e69527bb5a3510d98e0f46855e1c80085b550",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-HAND",
+          "baseSha256": "748af2d8258d7659f1751c141dcd32178faa11cab969502b7a1405cc6387b53d",
+          "baseState": {
+            "name": "equipped-HAND",
+            "directions": 4
+          },
+          "sha256": "b50942b0c36c2f6a649a73074298252a608e22563f7925b5e73f07241b86d52d"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "c7f4581cf220a137fd36664ab581fca107daf8ca942ee5dc2befc55817e0f2e2",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "ba5d3a7cbe2a23020018508cee670de0c7c9a3447c5eccf7b1ef73dc363256d0"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Hands/Gloves/combat.rsi",
+      "source": "SS14_CorvaxGoob@ac1a461b21d69e213a1fc11e7c89cef514677333:Resources/Textures/Clothing/Hands/Gloves/combat.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from Skyrat-tg at commit https://github.com/Skyrat-SS13/Skyrat-tg/commit/b9c06b16579dc828ac4d6f603995e083075725b2",
+      "consumers": [
+        "ClothingHandsGlovesCombat"
+      ],
+      "baseMetaSha256": "35f0f946db1d86a7f53079243a0f5b9e91b1c08281dc12c1223a0efa73a489e0",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-HAND",
+          "baseSha256": "9f72e016f4f109209f23e182dea753473dd2b25f099684fd9d4c24ade789f02f",
+          "baseState": {
+            "name": "equipped-HAND",
+            "directions": 4
+          },
+          "sha256": "cf7b60cf89fe3c2cccc9d05860ff3398046cb13411023249d3de5a0ad3db457c"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "d57fce01416d79c43d8b6d9f20ed4aa95baa96ab316909a9f74c926adb91e274",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "3cc788c20ea490fca7401562d62df48ebf9c9870397ad0a06adb4b108e0abef0"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Hands/Gloves/fingerless.rsi",
+      "source": "SS14_SS220@56ff814176b0b3a81f7600ad68e3df804f01ebd1:Resources/Textures/Clothing/Hands/Gloves/fingerless.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/54ecdcc05bcaf335489938b1253a2a733ba12271. Inhand sprites by SeamLesss (Github)",
+      "consumers": [
+        "ClothingHandsGlovesFingerless"
+      ],
+      "baseMetaSha256": "b7b4384e6c4ff013fc75ed0b72e004e9174bc7e66d83c4d409e65cb994ddf117",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-HAND",
+          "baseSha256": "32b7f935369a88b6167eec1002a01501487eba719437b972e044d382ec02cd97",
+          "baseState": {
+            "name": "equipped-HAND",
+            "directions": 4
+          },
+          "sha256": "f071e7647a745378b5d7d121db524854b92e36fcc8c727b8bdd3bfd13a6b4a67"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "dc75b5ce75f50f757df6eb342a05316b1b5395b1d42bf8f603d757efa9feb85c",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "5d31847f587a107263e5704558cded4d50c922647e81ef524a9e7d04caab0b18"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Hands/Gloves/fingerlessinsuls.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Clothing/Hands/Gloves/fingerlessinsuls.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/4f6190e2895e09116663ef282d3ce1d8b35c032e. Inhand sprites by SeamLesss (Github)",
+      "consumers": [
+        "ClothingHandsGlovesFingerlessInsulated"
+      ],
+      "baseMetaSha256": "3842de1b6fea2e3aba5d363f9412de7673adb61c5d25f009e4ebbe69b66ed575",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-HAND",
+          "baseSha256": "837b85686486873c086812a050305cb376bb91b1c97f6ee10ef4708502684be1",
+          "baseState": {
+            "name": "equipped-HAND",
+            "directions": 4
+          },
+          "sha256": "afbc0128aaa25240a81c3f5f3e2e8211637456c12106ca25316d702543c7a2ef"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "83ce3543b7e0c1ef6dc739c30008b2513b74a84be6490cf11dad5f3e461c97f7",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "f3f2d124bbdeaf2036f94e74b6f41dc8e4b1b5d7d3d4f47a2682a4c2a472cb99"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Hands/Gloves/forensic.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Clothing/Hands/Gloves/forensic.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from paradise station at https://github.com/ss220-space/Paradise/blob/e13af16eec39b663112e014901960c89fb09ef8b/icons/obj/clothing/gloves.dmi, resprite by pyfya (discord) for Space Station 14 server Мёртвый Космос",
+      "consumers": [
+        "ClothingHandsGlovesForensic"
+      ],
+      "baseMetaSha256": "15d3d6544614de1d0115393032cdad146ed3d1425c53774c79da5bfb7fd4a295",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-HAND",
+          "baseSha256": "0ad09df703dd073be63dc61f05e866f0c9db73821c23ea76f0cdefad96d816ac",
+          "baseState": {
+            "name": "equipped-HAND",
+            "directions": 4
+          },
+          "sha256": "43a1b6c025e1a02a14c829ed620c5de0aae5d454230787c91b2cd6169aae9e42"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "37127a561bfb0c9e7e3e85eb019d0accec48257a17a8ab3b4a72f6448fad9bcb",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "b7b96fa8da947834adc0dadba0fc83710fb8b7e862c4e0528e993af0f0c41bac"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Hands/Gloves/janitor.rsi",
+      "source": "SS14_SS220@56ff814176b0b3a81f7600ad68e3df804f01ebd1:Resources/Textures/Clothing/Hands/Gloves/janitor.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Drawn by Ubaser, resprited by mishutka09 (1152277579206774854 on discord). Inhand sprites by SeamLesss (Github)",
+      "consumers": [
+        "ClothingHandsGlovesJanitor"
+      ],
+      "baseMetaSha256": "ff6c23cf4d94d2736d8d310b8b1070167c7fb1bff7e50dcdde6aac760440f1b0",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-HAND",
+          "baseSha256": "2b3c8ed4b1fe5378eeb15ea28b6fdd74c64080c0f206a010cee9176eb643c4f7",
+          "baseState": {
+            "name": "equipped-HAND",
+            "directions": 4
+          },
+          "sha256": "0a5f40e62c0dda93ff155f10fbabbed5d8a5decd60d01a74a204f9ce7c0e8cb8"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "6f9f4fb69a5b8198f47ef50c251e2e367204bc003efef79937a7cc878d0c8563",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "026d2b9d2ee647321ef4184fa88b9bd586de3a30f58776742e85fcefdfde379f"
+        },
+        {
+          "name": "inhand-left",
+          "baseSha256": "3a90b18a9a5c4036ad92b04f8878703e1a21fe6be31273204168d3cf8f04a0f7",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "sha256": "7b18b27cb627e410b52d59c66d426e5cae57fe0805193b7bebdb133f8dd0889d"
+        },
+        {
+          "name": "inhand-right",
+          "baseSha256": "70cd365638a2da4451b146bbde7ed543013cbb5224e3c00d7cdbf58f2c537f6d",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "sha256": "6c3c534eda5e74075c68c8a8b4d54a1ed5d9b04d990e430726a4c89cf8f9b65e"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Hands/Gloves/latex.rsi",
+      "source": "SS14_CorvaxGoob@ac1a461b21d69e213a1fc11e7c89cef514677333:Resources/Textures/Clothing/Hands/Gloves/latex.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/4f6190e2895e09116663ef282d3ce1d8b35c032e. Inhand sprites by SeamLesss (Github)",
+      "consumers": [
+        "ClothingHandsGlovesLatex",
+        "Content.Client/UserInterface/Systems/Emotes/EmotesUIController.cs#L33"
+      ],
+      "baseMetaSha256": "57857eb2adca369fb28770f80c688523e0cb621cc1d4722a697d4bcdd73f596d",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-HAND",
+          "baseSha256": "248e6ab553696b60670aed1ea031d44ef4306195b780971c17a0e9294747e321",
+          "baseState": {
+            "name": "equipped-HAND",
+            "directions": 4
+          },
+          "sha256": "60eaa13efc1297a017610242840952817c9adeb8d77a58c8b16da7c44b4e7cf8"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "6cb09392979851198679c4edee3493771f07f7b013172b0a11f83142cb0e04c0",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "709b9e6ccd7707d6fbc0f03fd902b442d9b7271d2b8998845771cdac6e36fcb8"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Hands/Gloves/leather.rsi",
+      "source": "SS14_SS220@56ff814176b0b3a81f7600ad68e3df804f01ebd1:Resources/Textures/Clothing/Hands/Gloves/leather.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/4f6190e2895e09116663ef282d3ce1d8b35c032e. Modified by potato1234x (github) for SS14, resprited by dinazewwr (Discord) for SS220, inhand sprites by SeamLesss (Github)",
+      "consumers": [
+        "ClothingHandsGlovesLeather"
+      ],
+      "baseMetaSha256": "8d1603e0cb7bc8de4a39d823b9db2c2b0c9354263a9ff30938d333f6068656a4",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-HAND",
+          "baseSha256": "c9b314c08ee6d8e43a8029bc69f37ac27b8ba6fcfb28bf08fa615f2ef1a86386",
+          "baseState": {
+            "name": "equipped-HAND",
+            "directions": 4
+          },
+          "sha256": "b9debf8806f4c4f385db5bb8c2af3ab5b53317cec589677e849cde72e049512b"
+        },
+        {
+          "name": "equipped-HAND-vox",
+          "add": true,
+          "state": {
+            "name": "equipped-HAND-vox",
+            "directions": 4
+          },
+          "sha256": "213e21367f1bc86fdb07bb22229bd99dc83f94408480fe7caba29cd0954072dd"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "bcd1ea0c7b0b63caf93e3bc32f6e5f82cbf4c423f435ebf8d5ca12ec4ef8f5df",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "1dacaf08396bf22571d0d4926ad2473870e452602f09027df7cccca69a42c1bb"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Hands/Gloves/nitrile.rsi",
+      "source": "SS14_SS220@56ff814176b0b3a81f7600ad68e3df804f01ebd1:Resources/Textures/Clothing/Hands/Gloves/nitrile.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/4f6190e2895e09116663ef282d3ce1d8b35c032e. Inhand sprites by SeamLesss (Github)",
+      "consumers": [
+        "ClothingHandsGlovesNitrile"
+      ],
+      "baseMetaSha256": "57857eb2adca369fb28770f80c688523e0cb621cc1d4722a697d4bcdd73f596d",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-HAND",
+          "baseSha256": "f2749b5f91e4d85dfd47e75157af74ceb578c60ed7314b7b5e1ab0b43a250967",
+          "baseState": {
+            "name": "equipped-HAND",
+            "directions": 4
+          },
+          "sha256": "ac8392062066103c759957e60adac4d32fb128d4ab4286764e0e8f18bc555854"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "b0eb73869fa32392f3dadc77ce8cd16eaf8baf608b262f9fcbb3d48b5cfd7d0f",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "bd3eb1621dfada105fbfc235b592abc1e9e880d72771c4f8846c0ce1b5e5db0e"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Hands/Gloves/robohands.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Clothing/Hands/Gloves/robohands.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/4f6190e2895e09116663ef282d3ce1d8b35c032e. Inhand sprites by SeamLesss (Github). Resprite by KingFroozy (github) for Space station 14 server Мёртвый космос",
+      "consumers": [
+        "ClothingHandsGlovesRobohands"
+      ],
+      "baseMetaSha256": "57857eb2adca369fb28770f80c688523e0cb621cc1d4722a697d4bcdd73f596d",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-HAND",
+          "baseSha256": "ccca4c699a8d5fa7320f3f23ca6ba3750f13b893a64e3ad8d54f03743c9b63aa",
+          "baseState": {
+            "name": "equipped-HAND",
+            "directions": 4
+          },
+          "sha256": "260131f84f4bbd66592a771dec5bf7b0698535687f022d6b58f6fa2df2af65eb"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "135aefcab1bbd10d142594bd7f30b400d4b7d5568340e4ee080f0119df8ec722",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "7b7e3fb2a904c53d46019de9dfbdb264471b42e51166112c238446f9fa382b20"
+        },
+        {
+          "name": "inhand-left",
+          "baseSha256": "a5d4bc1adad1f9d6311b47377d1393f80c8f5fcb220e031ba95bc719c6e01e49",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "sha256": "71a9ec84cfe307eb91291cce8486bb36db456cda94d7b583eec0a089094d3a6c"
+        },
+        {
+          "name": "inhand-right",
+          "baseSha256": "d23ba0627883093787e009fc9b42ca13a0ab93306e7188c2d019f24f71488855",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "sha256": "c86cf688a85abb879c61628e7eff87e76015eeb9bfb524d1985b4d50d4f57133"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Hands/Gloves/spaceninja.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Clothing/Hands/Gloves/spaceninja.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation ss13, resprite by yri_nouri (discord) for Space Station 14 server Мёртвый Космос",
+      "consumers": [
+        "ClothingHandsGlovesSpaceNinja"
+      ],
+      "baseMetaSha256": "589a796af26f428c240464aa42616380a70ec47b6f8ee0e7a8d57d90ed5e13d4",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-HAND",
+          "baseSha256": "0ee7dd1fdc9a97f0c037696d526fa4657455fed5f241d7d3ef4fcc58c80b0056",
+          "baseState": {
+            "name": "equipped-HAND",
+            "directions": 4
+          },
+          "sha256": "a9acfca55676039afc0a0eb5f52c1bb3eaef53a48dbb178ac14124eef5b22945"
+        },
+        {
+          "name": "green-equipped-HAND",
+          "baseSha256": "9b0d187b8e0f42e70698324b42f8eddcd9a25cfcded6d892f906448c57ba2af9",
+          "baseState": {
+            "name": "green-equipped-HAND",
+            "directions": 4
+          },
+          "sha256": "2a7dd1a697c4af6024df60d532cc1e46632ed02c29a24bda699eba5eb45ba0ff"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "f5dc9c51570c4b1f2610ce9e23c5251cfe50b1723b321c4951cdc74d5d8b2adf",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "0d8e2d4c60f686398f50cf4b09c491061c63c038d37d22b938eda5a4a5775352"
+        },
+        {
+          "name": "icon-green",
+          "baseSha256": "3918ff7bee9f161a56d81e2a7a1f7f63142afbc0e5c0d3c05d39efa6c634c11c",
+          "baseState": {
+            "name": "icon-green"
+          },
+          "sha256": "f1fb393c123f2aa71d195e40c4a029874b3e579e374d88f64cc0ec813c14fe2a"
+        },
+        {
+          "name": "red-equipped-HAND",
+          "baseSha256": "de390195e351160834325641a7fb58a59024aa0a813f25ffedb3492f1a41bc16",
+          "baseState": {
+            "name": "red-equipped-HAND",
+            "directions": 4
+          },
+          "sha256": "24d556b258e1c16436ff0ae4e9dd4925d7be1b4ea64aef7594a0572e215c88ac"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Shoes/Boots/combatboots.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Clothing/Shoes/Boots/combatboots.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Made by @ninruB#7795, based off tgstation's jackboots at commit https://github.com/tgstation/tgstation/commit/7e4e9d432d88981fb9bb463970c5b98ce85c0abe. Vox state modified from jackboots.rsi by Flareguy",
+      "consumers": [
+        "ClothingShoesBootsCombat",
+        "SpawnMobSyndicateFootSoldier"
+      ],
+      "baseMetaSha256": "dfab3a7f076e2a11bb74cdbb3ab86be19e53841a4e1b8013efdebf5744b1c77d",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "icon",
+          "baseSha256": "0ae5a55f8a5f2381fd92ecbb427a7e68589bcf45e8df32242422916252cc0a36",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "18bf9faff92140b935f4d72b3af61f278c5b030f213f1f5250dacd5e7dc748f8"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Shoes/Boots/cowboybootsblack.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Clothing/Shoes/Boots/cowboybootsblack.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at https://github.com/tgstation/tgstation/commit/8703eac50de6379c26f7eadb47b4f016854d1dcd, resprite by pyfya (discord) for Space Station 14 server Мёртвый Космос. inhand-left, inhand-right by K-Dynamic (github).",
+      "consumers": [
+        "ClothingShoesBootsCowboyBlack"
+      ],
+      "baseMetaSha256": "ac678f4346b45d723c59994089b591d628a4fb236e5ef4b9dc639f2a93bbe6ec",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-FEET",
+          "baseSha256": "df5fe92ac4b4f007615327086e8de4e885b33e6fecf66611e95ee36735f515c8",
+          "baseState": {
+            "name": "equipped-FEET",
+            "directions": 4
+          },
+          "sha256": "3c025d7266c8da06d6e175482d8b54c2d88993b3732cdb18079d71d9777eed1c"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "9dabcddcf72592e0a17325ab76b1efc2b99f56ad7eb92bd74a110f0f909125b1",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "3fc7c0116199bd27745e5f12433de1e7be890270234d11a74ec92eddb8bb92ae"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Shoes/Boots/jackboots.rsi",
+      "source": "SS14_SS220@56ff814176b0b3a81f7600ad68e3df804f01ebd1:Resources/Textures/Clothing/Shoes/Boots/jackboots.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/2fea0a59470c476cf3f927833d3918d89cbe6af8. equipped-FEET-vox state taken from vgstation13 at https://github.com/vgstation-coders/vgstation13/blob/31d6576ba8102135d058ef49c3cb6ecbe8db8a79/icons/mob/species/vox/shoes.dmi",
+      "consumers": [
+        "ClothingShoesBootsJack"
+      ],
+      "baseMetaSha256": "fbab1989301235eb4cca297bc0662513faa73db0084d454056552026ef6ced79",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-FEET",
+          "baseSha256": "b76811e8153b1e71b6cbd439a382a81b39548246d174c8bd8713e181f39fb229",
+          "baseState": {
+            "name": "equipped-FEET",
+            "directions": 4
+          },
+          "sha256": "389bc6494377133c277ec6db7ef74ecca8aeb6f8c192e5f4ad4d3077799b3162"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "bf61ccff04e2f32df59f21214d33f3a7504aa7333aae575983cff7534e3c1e6a",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "425781f8da0e6c00f7b5c470f084994be5b210d48f31481a16e74ddccec0ca87"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Shoes/Boots/magboots-advanced.rsi",
+      "source": "SS14_SS220@56ff814176b0b3a81f7600ad68e3df804f01ebd1:Resources/Textures/Clothing/Shoes/Boots/magboots-advanced.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/2fea0a59470c476cf3f927833d3918d89cbe6af8. equipped-FEET-vox & on-equipped-FEET-vox state taken from vgstation13 at https://github.com/vgstation-coders/vgstation13/blob/31d6576ba8102135d058ef49c3cb6ecbe8db8a79/icons/mob/species/vox/shoes.dmi, and equipped-FEET-vox state modified to fix inconsistencies, vox state resprited by Estkemran (Github) for SS220",
+      "consumers": [
+        "ClothingShoesBootsMagAdv"
+      ],
+      "baseMetaSha256": "275c1931d617ea8a887e68b57e8abfebc53f79fe12333e39d8e7e50a4874214d",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-FEET",
+          "baseSha256": "39947aad8c8044595d1509e10660a0697e66db77d422c512a6174e8683f593bc",
+          "baseState": {
+            "name": "equipped-FEET",
+            "directions": 4
+          },
+          "sha256": "5568876289a1055ae5d035d56fdd1ac6854b98dcda9983dd1cc9995b76e93b3e"
+        },
+        {
+          "name": "equipped-FEET-vox",
+          "baseSha256": "bd20de0f563de9e653dd8bda3747e914cfd3d203b107c773f41886c626aa0a64",
+          "baseState": {
+            "name": "equipped-FEET-vox",
+            "directions": 4
+          },
+          "sha256": "3d415903e9720599218390b9d60db03d7403625129be66ace52e0b5e2525d3c2"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "55bb31606f9da1782fbfed283349115701e2a50363bb617cc2ff342a6cc202e7",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "dc79c37ddb64cb3fcbe034f7b175b48753f842f4dfd44848fc3c66e4253cd8b4"
+        },
+        {
+          "name": "icon-on",
+          "baseSha256": "f038a9773cf7b68991058fa2f5f37f062ec62b15d7c9222ccaef89a3e1fe8041",
+          "baseState": {
+            "name": "icon-on"
+          },
+          "sha256": "f3d324e0b9fe50f79772d3fbf5ea5f060005e431c432789f3140949feb18c5bf"
+        },
+        {
+          "name": "on-equipped-FEET",
+          "baseSha256": "52e9848e55115c4902b8d67e2de89855b478c7a929c90527d8a80f2c33dd84e9",
+          "baseState": {
+            "name": "on-equipped-FEET",
+            "directions": 4
+          },
+          "sha256": "fd98b5af1ea4b24802719930548f7ea704025436bc67718d48e6bc904147d4e4"
+        },
+        {
+          "name": "on-equipped-FEET-vox",
+          "baseSha256": "b7e446cae730477bdd7feeb52af19b004b43d84ba14deb22676f367b672baf48",
+          "baseState": {
+            "name": "on-equipped-FEET-vox",
+            "directions": 4
+          },
+          "sha256": "cca5231872537b41be06063710cde9981f4a0483a151a83b5e045fcda5caf79e"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Shoes/Boots/magboots-ert.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Clothing/Shoes/Boots/magboots-ert.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/debf90acfcafa4fb8d6723a37e0b8ac556c0702b. equipped-FEET-vox & on-equipped-FEET-vox state taken from vgstation13 at https://github.com/vgstation-coders/vgstation13/blob/31d6576ba8102135d058ef49c3cb6ecbe8db8a79/icons/mob/species/vox/shoes.dmi, and equipped-FEET-vox state modified to fix inconsistencies. ERT recolor by davyei for SS14, resprited by @mishutka09(discord:1152277579206774854)",
+      "consumers": [
+        "ClothingShoesBootsMagERT"
+      ],
+      "baseMetaSha256": "2b371513c83a232654bf8c1dc579e3c6cd720d9f6beef59c0f55bd25b5974c89",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-FEET",
+          "baseSha256": "c2ae94d4df310df29cbfa1eb4b6cfa550bb20f960bb1c87fe29e1f368dfcd74f",
+          "baseState": {
+            "name": "equipped-FEET",
+            "directions": 4
+          },
+          "sha256": "82ec65d8a6e26a20462e3d3ec495522a8644abaf384a21a838fd9c8509871234"
+        },
+        {
+          "name": "equipped-FEET-vox",
+          "baseSha256": "845ad013f9bf8b4326a9be11aae939634ffcc38728ca7e4fab294d23c5af1eb7",
+          "baseState": {
+            "name": "equipped-FEET-vox",
+            "directions": 4
+          },
+          "sha256": "9a59f3d3ed099bf353af4a706e35211cf7e264c16dba94da8f042f3721ca463d"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "79e97ec46418c7b26858b2eb9f32ed66c455722aa8ffc191c26fcc1f3e7d57d9",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "6260e217899c79d0aaaef51ff8ea4694b30f2f8f9064e201ab14ff7ed2b7da03"
+        },
+        {
+          "name": "icon-on",
+          "baseSha256": "c86a495c71c8b4043d806d3fbef9240ab9d3c4ff626e01ab64a0bdd4f80e6703",
+          "baseState": {
+            "name": "icon-on"
+          },
+          "sha256": "2504b6554758a25e364d58085c7380bcf735bebcc6f64da90ad32c342b20326d"
+        },
+        {
+          "name": "inhand-left",
+          "baseSha256": "5baeb0055753ca61ed49c4d5ab6d8d7fd65b17052008704e000d7711a5d96abe",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "sha256": "17b2e7e1f2920cb1d8841dadeb4a09d76afdff1b935c5a1083c99a110eb75228"
+        },
+        {
+          "name": "inhand-right",
+          "baseSha256": "22080819eae9d99fd8c716258b4fb06c92d0b5e75f733792e6b935b21bbe572b",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "sha256": "c724cb32650e503fe01bfac16040341f95755abe0a4aa224b3774300f1cd608f"
+        },
+        {
+          "name": "on-equipped-FEET",
+          "baseSha256": "788fa4fa1dcd121ede178bd5fbedd7d5d05a47d72d841a7d7b958078ba7345dd",
+          "baseState": {
+            "name": "on-equipped-FEET",
+            "directions": 4
+          },
+          "sha256": "4de763d04c448ab68f5cc19ef2a3c7dbf82f50ca9fcfec7c4bcd6fd0caf2cfae"
+        },
+        {
+          "name": "on-equipped-FEET-vox",
+          "baseSha256": "21ba139c6d81f0c28be8e74bd57c49f7fd6287a00cf5ac73207f2a469e2374b2",
+          "baseState": {
+            "name": "on-equipped-FEET-vox",
+            "directions": 4
+          },
+          "sha256": "a8532ec13873d8a866eaadea2ef6d8a318fdad4a44a55c9f40b4389970104612"
+        },
+        {
+          "name": "on-inhand-left",
+          "baseSha256": "ef7617e0a5af854ab7480170ffbc9ecf91b5cb4ca88a0c0cbc6d95a439139818",
+          "baseState": {
+            "name": "on-inhand-left",
+            "directions": 4
+          },
+          "sha256": "e67a0c5b2760310116c7041af7796321a42dcbb9b314ea885aaa93116fdc09d8"
+        },
+        {
+          "name": "on-inhand-right",
+          "baseSha256": "fd5f6f6957e13495fe77e5d49760324cbc6bbbec543202b966cc248208372e2b",
+          "baseState": {
+            "name": "on-inhand-right",
+            "directions": 4
+          },
+          "sha256": "55966e57f3ffaf856f8ce6323e090bde2176b7c21bbbd3ca026941c348e948b9"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Shoes/Boots/magboots-science.rsi",
+      "source": "SS14_CorvaxGoob@ac1a461b21d69e213a1fc11e7c89cef514677333:Resources/Textures/Clothing/Shoes/Boots/magboots-science.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Drawn by Ubaser. Vox states made by Flareguy, modified from magboots.rsi, resprited by fazan_saverg (842350861123452948) on discord.",
+      "consumers": [
+        "ClothingShoesBootsMagSci",
+        "MagnetsTech"
+      ],
+      "baseMetaSha256": "48ce8fdaa00a4d0b346647137fcaad0a76faef10c0492b333013b76ef8b222c7",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-FEET",
+          "baseSha256": "23600fa0307378c9e1a85316a3e4f818d96d8179fed86eb9ddf08adf5c4e153c",
+          "baseState": {
+            "name": "equipped-FEET",
+            "directions": 4
+          },
+          "sha256": "4e1e84fa2b9d52000851cb77cb7a3ff0c779fba5d16fcac098e5090426d18800"
+        },
+        {
+          "name": "equipped-FEET-vox",
+          "baseSha256": "35c233878311152cf33044279a8aefe7dd779b86ebd42098e64342806a8baf4f",
+          "baseState": {
+            "name": "equipped-FEET-vox",
+            "directions": 4
+          },
+          "sha256": "2dcfb7486d936eec89104f7bb09bfc414a8bec34a6dcfdda77265af11dbb8ec2"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "c57c4df8eb45faf37839c3e28ad8bc602dc751fc82017a25e240ab37d6bbba87",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "672923a9e5c00e05e2250ed04d90d8e956ac9b004cc3a8a47af37dcd3ac57414"
+        },
+        {
+          "name": "icon-on",
+          "baseSha256": "e5d326a3b0d7459b4fc3e683c9a9baa68a05686700ad642b05561a69120670d5",
+          "baseState": {
+            "name": "icon-on"
+          },
+          "sha256": "badc6326a2f2e9dcda6a62c8ad22804fc7268ad82517c7416de9a98ff2629c3f"
+        },
+        {
+          "name": "inhand-left",
+          "baseSha256": "e904fd2584d98256c160cc553a44b795cc9c5b6f18a6ce50a688d8537390f048",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "sha256": "809523345daf6f7bfc7afd8d79f3de24a386d05eda961bd5eed88826d6e3d5f0"
+        },
+        {
+          "name": "inhand-right",
+          "baseSha256": "b3ac2a6e402bf21123a6b58320eddebf4f3fbff4ce049a1334b6d692f4a00204",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "sha256": "2be44c5eab81e358ee49d292cff465674451f6f8a4129b168167e15cc347848d"
+        },
+        {
+          "name": "on-equipped-FEET",
+          "baseSha256": "bf755fbdb6b50a8f9046e1ae53540d2b03a116f9e7c918aa9c7b0dd1b24d00c4",
+          "baseState": {
+            "name": "on-equipped-FEET",
+            "directions": 4
+          },
+          "sha256": "ffed9918b694296a6c11c855fcdeff3c931f6089c20fa687c157d62e977d2a42"
+        },
+        {
+          "name": "on-equipped-FEET-vox",
+          "baseSha256": "8f62bf1815fb75dada55164af99c0b77bdd0ff69156938ea7ad92d82c10371cd",
+          "baseState": {
+            "name": "on-equipped-FEET-vox",
+            "directions": 4
+          },
+          "sha256": "c06abd121b45db3caf0237b18d49afceed03adede5e155cc11114348686af61b"
+        },
+        {
+          "name": "on-inhand-left",
+          "baseSha256": "5e572a8aadb544cf6e65d0e21483aaafa5673fec4027bb6f2f8abe5fde5f391c",
+          "baseState": {
+            "name": "on-inhand-left",
+            "directions": 4
+          },
+          "sha256": "7d45c9734a116fd9483854e5787c1646879a1289e3d0920f1cb816341e53bae9"
+        },
+        {
+          "name": "on-inhand-right",
+          "baseSha256": "95ad922a9af13d602365caf2c593ca0cf498c86bfcd6b644c39361b06fa11a4d",
+          "baseState": {
+            "name": "on-inhand-right",
+            "directions": 4
+          },
+          "sha256": "12838aa332ab012525124fef439e821bde297a955f7097e807c338e18aeee613"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Shoes/Boots/magboots-syndicate.rsi",
+      "source": "SS14_SS220@56ff814176b0b3a81f7600ad68e3df804f01ebd1:Resources/Textures/Clothing/Shoes/Boots/magboots-syndicate.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/2fea0a59470c476cf3f927833d3918d89cbe6af8. equipped-FEET-vox & on-equipped-FEET-vox state taken from vgstation13 at https://github.com/vgstation-coders/vgstation13/blob/31d6576ba8102135d058ef49c3cb6ecbe8db8a79/icons/mob/species/vox/shoes.dmi, and equipped-FEET-vox state modified to fix inconsistencies, vox state resprited by Estkemran (Github) for SS220",
+      "consumers": [
+        "ClothingShoesBootsMagSyndie"
+      ],
+      "baseMetaSha256": "83bbe98cc9f3ca0ae062bb7f0e9bae1a6de7522aafcb0569d75a64bc7c6adf5e",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-FEET",
+          "baseSha256": "72cb67ad300b6011e04b4606c0945c977f9213e60d7b128fc69d82717dd5723b",
+          "baseState": {
+            "name": "equipped-FEET",
+            "directions": 4
+          },
+          "sha256": "8274af433c815e7e612acae73cbc19b1fd7687b3297cafed37b4f5cc42c8e3f0"
+        },
+        {
+          "name": "equipped-FEET-vox",
+          "baseSha256": "1f8cba0ec5544c8182a1a80817f7159c3bd96d96c11e84afa9aa8be0b8148485",
+          "baseState": {
+            "name": "equipped-FEET-vox",
+            "directions": 4
+          },
+          "sha256": "1007e8da129f4b1b821fbb2eea9ad89ee357074d5bd6172e16a75aacf9364f25"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "94e50a66ff8fff6149f575c32509fbf5cdb4e07bd871235edbb59d4c6b28fc30",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "76737c43bee80c1743a69124bdfde648c601e100030c46dac44b8da1dc02e955"
+        },
+        {
+          "name": "icon-on",
+          "baseSha256": "32393515dc2ad5e96224ff1fe2ebd4a43b018c59833d11384c630750b7a7301a",
+          "baseState": {
+            "name": "icon-on"
+          },
+          "sha256": "24abf959ff462f2635788e5c2ff6642cae4d1cbce35afe384c9a9b40a68a174a"
+        },
+        {
+          "name": "on-equipped-FEET",
+          "baseSha256": "8f95a03a0370eb925d0b0687683d0fdceca89d8a8cae03052ee1e4055bad5ac9",
+          "baseState": {
+            "name": "on-equipped-FEET",
+            "directions": 4
+          },
+          "sha256": "ee815582ff2174ab87233384c3ffb838991b955374ab08de6c4a8b0d4192eb69"
+        },
+        {
+          "name": "on-equipped-FEET-vox",
+          "baseSha256": "fe137a46e95d8c330faa6a2852d068b76860b024187b1fc14d25dcf721e4e218",
+          "baseState": {
+            "name": "on-equipped-FEET-vox",
+            "directions": 4
+          },
+          "sha256": "b304912dad39001f95d226152f22d77607eae36439016b3c0e11be29d8eb5e96"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Shoes/Boots/magboots.rsi",
+      "source": "SS14_SS220@56ff814176b0b3a81f7600ad68e3df804f01ebd1:Resources/Textures/Clothing/Shoes/Boots/magboots.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/2fea0a59470c476cf3f927833d3918d89cbe6af8. equipped-FEET-vox & on-equipped-FEET-vox state taken from vgstation13 at https://github.com/vgstation-coders/vgstation13/blob/31d6576ba8102135d058ef49c3cb6ecbe8db8a79/icons/mob/species/vox/shoes.dmi, and equipped-FEET-vox state modified to fix inconsistencies, vox state resprited by Estkemran (Github) for SS220",
+      "consumers": [
+        "ClothingShoesBootsMagBase",
+        "Magboots"
+      ],
+      "baseMetaSha256": "ddbf32276e422a53ccd17fefd7cac8e6127c2c902c99f8e98a586942c4bc7911",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-FEET",
+          "baseSha256": "e88449caaae3b1cdbc180b7554ec66c49b466b727c5ed020354410b96530af0d",
+          "baseState": {
+            "name": "equipped-FEET",
+            "directions": 4
+          },
+          "sha256": "7a120775f09c64ce9a5d24b109b5a25aa04d6f7d51ff978204a127e453272b73"
+        },
+        {
+          "name": "equipped-FEET-vox",
+          "baseSha256": "e7594cc9df440f6f3b39320ff363afca2d08962ff3090353b955f21851f2e79d",
+          "baseState": {
+            "name": "equipped-FEET-vox",
+            "directions": 4
+          },
+          "sha256": "88b9c804b410e56f8cc6df3e5eba949feae1e5a026541424288add2431211189"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "ac01beb62ad68279120db535e773695292068ee017e2ee04342e093b87a063b3",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "8a1ffe89ade8070efe46f71dad0d3935041c1e99de0cd726678a2de75044cac7"
+        },
+        {
+          "name": "icon-on",
+          "baseSha256": "ed05f3d2effd906c73eeea1d6bcf0b4a7c4c79b3426fe1bf37e0c82f0669b9b7",
+          "baseState": {
+            "name": "icon-on"
+          },
+          "sha256": "4788eba340db9b4d790ce3275ac847d1a0a0c7dc04c4516f649a16653de0dc77"
+        },
+        {
+          "name": "on-equipped-FEET",
+          "baseSha256": "fa28ec00d381fab87ae9b88e42db9a1d5c33091ca74635819b79ec41e515d0fd",
+          "baseState": {
+            "name": "on-equipped-FEET",
+            "directions": 4
+          },
+          "sha256": "579e7b5676b0635f66fe736825d19077afe1f5453055970905955c1a687d4e8c"
+        },
+        {
+          "name": "on-equipped-FEET-vox",
+          "baseSha256": "0563255e9030e0bdee9063bca60a755771f2a6046fc7350fb3813c5afb40cac1",
+          "baseState": {
+            "name": "on-equipped-FEET-vox",
+            "directions": 4
+          },
+          "sha256": "d15b097a3d3ec19addf54c2d13a237fc55c395dbb92a2f0e36ee55c5c9820f3a"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Shoes/Boots/winterboots.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Clothing/Shoes/Boots/winterboots.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Sprited by @mishutka09, fix digi sprites by DreamlyJack",
+      "consumers": [
+        "ClothingShoesBootsWinter"
+      ],
+      "baseMetaSha256": "5ad1eb38bbe22f0701024c4cb9b75c9cf9393bdd0f3ae2c6ceb76094a8613624",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-FEET",
+          "baseSha256": "4448ace3bb2a68c9f281ddc3605107fdfb89fdf44a853b7fe4c7afda166ca0b9",
+          "baseState": {
+            "name": "equipped-FEET",
+            "directions": 4
+          },
+          "sha256": "068dbe72489f9790a5c15bae0e54e62df4b08e9e4593952ac9ca0c2a8db90aee"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "b7fa3ae8c217ccd5d932eebf98b3a0084ab622aeaccaaac63e066b61497cdc47",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "3104a57dc76a192a31b128682757b1ed1a8e7545d0d199d63a44f71684708612"
+        },
+        {
+          "name": "inhand-left",
+          "baseSha256": "7e7dce1e39fba5b8d4ae77039265f4191c26583fdc89964bf2b117faa8138b66",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "sha256": "6daf566a228b3486161ccecdd388d3c85dc9ed109e7b65867180fa6f9319525a"
+        },
+        {
+          "name": "inhand-right",
+          "baseSha256": "7a202209065f60140be12ca2f79d53f6d25e67d5aeb689364ee78d0c212685c8",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "sha256": "c42efe75a21a625fc974e9096b4f1e54970a2c5e6e9f0e50f0703afd4cde4241"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Shoes/Boots/winterbootscargo.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Clothing/Shoes/Boots/winterbootscargo.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Sprited by @mishutka09, fix digi sprites by DreamlyJack",
+      "consumers": [
+        "ClothingShoesBootsWinterCargo"
+      ],
+      "baseMetaSha256": "db8f676a330c4f663e9ac2c497bf992fc50d9d52879dd0812a26c568f72a00ec",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-FEET",
+          "baseSha256": "9ff7d5d4f336ee2eb12f500d6976e1e95a691eae2f8c45490b9a7a8dc0f726c7",
+          "baseState": {
+            "name": "equipped-FEET",
+            "directions": 4
+          },
+          "sha256": "4af92ff2f72ef7c71013aae6e8d58344e1270ec0aaaf525e1ff16fcda2c3f8de"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "db69bc093a66ba93575ed8c1700dedc2f77d46d5d3751522624f8070ca3af543",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "538004d0507a7abddbb0adc2ea6c76d1b173fe818a783b79963b0b871429eb67"
+        },
+        {
+          "name": "inhand-left",
+          "baseSha256": "35849e0f8b52b423233d10d403a9611b348578318e52242c7e8ba79bc02d55c7",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "sha256": "8d904f802d8f1d998d19dfa973cb63f5cc9eac9b0534899989608eaf12e8032d"
+        },
+        {
+          "name": "inhand-right",
+          "baseSha256": "d25e65b09584367bd296a39c915154a522938e9bc0f1daab23a1f3fc27bf50b6",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "sha256": "f5c84a72cd574646e9c7343ddb777c7a60a2888ac72b32ccad0b0362375c0fec"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Shoes/Boots/winterbootsengi.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Clothing/Shoes/Boots/winterbootsengi.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Sprited by @mishutka09, fis digi sprites by DreamlyJack",
+      "consumers": [
+        "ClothingShoesBootsWinterEngi"
+      ],
+      "baseMetaSha256": "db8f676a330c4f663e9ac2c497bf992fc50d9d52879dd0812a26c568f72a00ec",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-FEET",
+          "baseSha256": "fcd91f6888e0abaa314d81fcdeb87cc0fb742ca06341c144cd076d63cd3b1133",
+          "baseState": {
+            "name": "equipped-FEET",
+            "directions": 4
+          },
+          "sha256": "7b17ff3991c26cc65ba2a12a4cd8278a86b4fc9bb9f5e2cf75c3b4978f33c58b"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "2d47f03a18b37b4bf26938831a4e01d728589b912948aa25935e2ec388e254d5",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "dc89bac52d233dc56f1cd57c047f6d28229b2a4cb8329da94f74e752194e106a"
+        },
+        {
+          "name": "inhand-left",
+          "baseSha256": "1c4069a5f22a8ba708dd338c2b9377f0db7206c312985ecd15a58dd930f55871",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "sha256": "4f8bf8f0cf96516c7db44187bc171d75ddc151f9ce1388c3a9473c8af08d2b77"
+        },
+        {
+          "name": "inhand-right",
+          "baseSha256": "c4914f2fa61944347af43e158a31f2deabb7387de7988a2e73a363908efef31f",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "sha256": "77173dcee338954d4bd13b857194550457e3319af353b35c89109a9fa029eee1"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Shoes/Boots/winterbootsmed.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Clothing/Shoes/Boots/winterbootsmed.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Sprited by @mishutka09, fix digi sprites by DreamlyJack",
+      "consumers": [
+        "ClothingShoesBootsWinterMed"
+      ],
+      "baseMetaSha256": "db8f676a330c4f663e9ac2c497bf992fc50d9d52879dd0812a26c568f72a00ec",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-FEET",
+          "baseSha256": "feb8c09a7fb254ce7b2ffdf4a7a1369c31b8ee93e7d9e73f482659456a55a589",
+          "baseState": {
+            "name": "equipped-FEET",
+            "directions": 4
+          },
+          "sha256": "30fd08e2ba357fc359431c9d9d80e77f382711a283039b423312a09b8a6a5f3e"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "f5d0b1c4362e5afcabf10fe81953d41d5f35ec5f6859fef103541e3f303103ad",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "9678ce0b327a1dfac677d838edf9c5119ee3b626829df65da5e7aaa43ad43915"
+        },
+        {
+          "name": "inhand-left",
+          "baseSha256": "b354b728266b6d4435e54d9e69099f2caab608b44f3819b7a1de29225ead0d1f",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "sha256": "335f4414cf0e4f4385e909f259be512fe205bfe58e5ca0c57315366013e67862"
+        },
+        {
+          "name": "inhand-right",
+          "baseSha256": "2fb09143b136fe241dfa882cb81422199df6e4833922e74256b1de1f27601628",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "sha256": "3e02f3cbbdc18ecf27c2cebaad73029e106763feca564a4c6079232fd8c72f06"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Shoes/Boots/winterbootssci.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Clothing/Shoes/Boots/winterbootssci.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Sprited by @mishutka09, fix digi sprites by DreamlyJack",
+      "consumers": [
+        "ClothingShoesBootsWinterSci"
+      ],
+      "baseMetaSha256": "db8f676a330c4f663e9ac2c497bf992fc50d9d52879dd0812a26c568f72a00ec",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-FEET",
+          "baseSha256": "abea4d1cb0d7fae9645e65ef31729ef95214aaef99fee64b5c7a565bfdea8646",
+          "baseState": {
+            "name": "equipped-FEET",
+            "directions": 4
+          },
+          "sha256": "e9519607ece88f27c78a1c77c9c3fe68bb2b5c38b8b66b38571050e3d95564e3"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "04b58ebb78104fc471095c293a28648fbe1c1a7ec61962bbb3b7066793a81b7b",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "d45cc615148d675ae712db7d64aabb5fcb45c04cd39ea6c366a65dc4b55308bb"
+        },
+        {
+          "name": "inhand-left",
+          "baseSha256": "ad93cb6b826ecffcd06af921f9f199f0203fc30c0562308d774be8bc8fc4bc2b",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "sha256": "5316517451811c41091f46ff07d33c10a4b08d36fc7dc299d595efc72a6c5509"
+        },
+        {
+          "name": "inhand-right",
+          "baseSha256": "d96c4332fd4407278677fba60985e7ab2d51f38c96b470c4eae017c857774a5b",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "sha256": "a5b85f216d31691fa30d896acaa55d3728436237aa8f3bf0c1c68dafb871bea8"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Shoes/Boots/winterbootssec.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Clothing/Shoes/Boots/winterbootssec.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Sprited by @mishutka09, fix sprites by DreamlyJack",
+      "consumers": [
+        "ClothingShoesBootsWinterSec"
+      ],
+      "baseMetaSha256": "db8f676a330c4f663e9ac2c497bf992fc50d9d52879dd0812a26c568f72a00ec",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-FEET",
+          "baseSha256": "bda14c809ade262bb3602e468cc1797a8a5229b8b7f60cb3f3ca2a1b410bee6d",
+          "baseState": {
+            "name": "equipped-FEET",
+            "directions": 4
+          },
+          "sha256": "fb102afcb57f2c2d0f45f02303c3c93c6f37daaff99925d3d8369aeab4660da5"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "7bd0554fd94fc788cdd578d72e41cf7949a9cf78c655866e48c07695610277b9",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "1ac297e60a8bf4f5e02f813bedfc346202dbb1e15ad1f6bf4f538057626e254c"
+        },
+        {
+          "name": "inhand-left",
+          "baseSha256": "522440ae1c4947bd3bcf6c7b9fa105d0692927e396411f96ece8b0762948e379",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "sha256": "a17b9ffed60250cddc229b5607c5dc7bc5db84e0f2aa922c1844e0f84b80128d"
+        },
+        {
+          "name": "inhand-right",
+          "baseSha256": "6e3d5c05bbb19bb95a1100f1a3f60af28e03b77aeb26d19a791204c09e971a7f",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "sha256": "c18d01eb4be83dff67a3132ff55b7e3ea57e0a025dafdd6f164a93114a98d3b8"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Shoes/Boots/winterbootssyndicate.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Clothing/Shoes/Boots/winterbootssyndicate.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Sprited by @mishutka09, fix digi sprites by DreamlyJack",
+      "consumers": [
+        "ClothingShoesBootsWinterSyndicate"
+      ],
+      "baseMetaSha256": "14e4a57bd5116acee15e6e02463af7760439b69ab9988a186b2f5de16abe9283",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-FEET",
+          "baseSha256": "670e31413d4f61184412a610de8e647c70135844ff9eb1f2438a2cbaacee6a51",
+          "baseState": {
+            "name": "equipped-FEET",
+            "directions": 4
+          },
+          "sha256": "50f64e2aed6d328e61c39abd9eab17cbd01ada1c86051ed3ac33d57048ed7c87"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "66eb5607a0604f2a995811a6f06c2fee3b00aed2e650533f2190323bf835c3c8",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "d92f32d506d7e91f6f7a1c871e19ab15bd78c8b17ad8f12cc8aa8d3a436fb030"
+        },
+        {
+          "name": "inhand-left",
+          "baseSha256": "7015621d8eb0df707eedb05cdecddf05e47bcd7e669b4f74acff0f74db4ac693",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "sha256": "b3638f258df08826ae161597b9f0c68650a6384f5a29ed5d55ab5f5a4a4f9b8c"
+        },
+        {
+          "name": "inhand-right",
+          "baseSha256": "a1cf74c6ac00a876e67364bdcc65a1e4694c4bf05bb4ed4a2adc929b6697cd11",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "sha256": "1becf5d7ed6dbfb9f06dcb15d80767d52a985e8bb5199ce08fb483851b70a98b"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Shoes/Boots/winterbootsweb.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Clothing/Shoes/Boots/winterbootsweb.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Sprited by @mishutka09, fix digi sprites by DreamlyJack",
+      "consumers": [
+        "ClothingShoesBootsWinterWeb"
+      ],
+      "baseMetaSha256": "db8f676a330c4f663e9ac2c497bf992fc50d9d52879dd0812a26c568f72a00ec",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-FEET",
+          "baseSha256": "0240a188e92038b6ac9fc032d4fdafef881c72519538d398b39ac8c53b1e788a",
+          "baseState": {
+            "name": "equipped-FEET",
+            "directions": 4
+          },
+          "sha256": "403425e74e679e4803ee5b9892285d83783cc3e82e5095a144a1d3bdb53cc4a3"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "9544813c4787c013e188a22910d9c5324aa565157a0dfa6ed4cf03ef120df2f4",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "9d380e9795b947ef9fce3441390149e80804543e415be720c15ca68738fda2f5"
+        },
+        {
+          "name": "inhand-left",
+          "baseSha256": "72a861df94ab7dffe6743674f96657671caca11cb0688865fddcb9a386805954",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "sha256": "2a2e0f723c7c9e9e2daefaaa15cc1e4398c9993ea230b9e942869ccddcd09cab"
+        },
+        {
+          "name": "inhand-right",
+          "baseSha256": "3aed3202fa173f96ab1f11300cccfb7a5a430d2abb064f38ae9d1e2b0393e94f",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "sha256": "e267c2aab3e8902aef3392352d57c718dd7a0b63f9760869a74386b4ab61c5a7"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Shoes/Boots/workboots.rsi",
+      "source": "SS14_SS220@56ff814176b0b3a81f7600ad68e3df804f01ebd1:Resources/Textures/Clothing/Shoes/Boots/workboots.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/2fea0a59470c476cf3f927833d3918d89cbe6af8",
+      "consumers": [
+        "ClothingShoesBootsWork",
+        "Content.IntegrationTests/Tests/Mousetrap/MousetrapTest.cs#L101"
+      ],
+      "baseMetaSha256": "a6eeda2d1e1ff47f90b93de88a4fa91f8906cd0b9ac3923170feb4fb5d66184b",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-FEET",
+          "baseSha256": "6404b0236c265eb943eff26bbb46ca0359ae672de6c00e3e145afed94faf4520",
+          "baseState": {
+            "name": "equipped-FEET",
+            "directions": 4
+          },
+          "sha256": "2b2e25466a3d4fcb0e084329da7f40a781b54febcbab1dd2df925b0d9fd57947"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "0a0143b5568a18cc0ea1c59485a9d938bfff2f66caca9014c4f5024353e0b174",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "ec0a55e26a1769058297fe3fc5d81097b9fd5f360e1eda9aff89d2cc14167176"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Shoes/Misc/duck-slippers.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Clothing/Shoes/Misc/duck-slippers.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from ParadiseSS13 at commit https://github.com/ParadiseSS13/Paradise/commit/de795c4e312980d6f239375a9fa589cd57151599, reptilian made by kuro(388673708753027083)",
+      "consumers": [
+        "ClothingShoeSlippersDuck"
+      ],
+      "baseMetaSha256": "400e09c87a4112def90b34c53342ac1eb641361d2f537342fc93621c9640a19c",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-FEET-reptilian",
+          "add": true,
+          "state": {
+            "name": "equipped-FEET-reptilian",
+            "directions": 4
+          },
+          "sha256": "2cc8929d6a1143661f62fa6931b5502c8381955124e7e7a884e6d95138080b94"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Shoes/Misc/flippers.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Clothing/Shoes/Misc/flippers.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/7e4e9d432d88981fb9bb463970c5b98ce85c0abe, reptilian made by kuro(388673708753027083)",
+      "consumers": [
+        "ClothingShoesFlippers"
+      ],
+      "baseMetaSha256": "a6eeda2d1e1ff47f90b93de88a4fa91f8906cd0b9ac3923170feb4fb5d66184b",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-FEET-reptilian",
+          "add": true,
+          "state": {
+            "name": "equipped-FEET-reptilian",
+            "directions": 4
+          },
+          "sha256": "ba7611b42c8c5876b8947eaa04543fa6fcf3d53c4878a033386c40b137555799"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Shoes/Misc/slippers.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Clothing/Shoes/Misc/slippers.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/7e4e9d432d88981fb9bb463970c5b98ce85c0abe, reptilian made by kuro(388673708753027083). equipped-FEET-vox state taken from vgstation13 at https://github.com/vgstation-coders/vgstation13/blob/31d6576ba8102135d058ef49c3cb6ecbe8db8a79/icons/mob/species/vox/shoes.dmi",
+      "consumers": [
+        "ClothingShoesSlippers"
+      ],
+      "baseMetaSha256": "fbab1989301235eb4cca297bc0662513faa73db0084d454056552026ef6ced79",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-FEET-reptilian",
+          "add": true,
+          "state": {
+            "name": "equipped-FEET-reptilian",
+            "directions": 4
+          },
+          "sha256": "0fbc2c1d80af4ad7072c6a475f9dd2f6edc694d5db8dc7cecfee3d76df6a51bb"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Shoes/Specific/bling.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Clothing/Shoes/Specific/bling.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/7e4e9d432d88981fb9bb463970c5b98ce85c0abe, reptilian made by kuro(388673708753027083)",
+      "consumers": [
+        "ClothingShoesBling"
+      ],
+      "baseMetaSha256": "a9d222fd8ac8d7b9251dda7bf1a02b6afc8d25c0eec8a0aeb147f26991f9d03e",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-FEET-reptilian",
+          "add": true,
+          "state": {
+            "name": "equipped-FEET-reptilian",
+            "directions": 4
+          },
+          "sha256": "2703768917ae8963c49f763b939fa3283dab1908166a460d9a0e83fc57f04c03"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Shoes/Specific/clown.rsi",
+      "source": "SS14_SS220@56ff814176b0b3a81f7600ad68e3df804f01ebd1:Resources/Textures/Clothing/Shoes/Specific/clown.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/7e4e9d432d88981fb9bb463970c5b98ce85c0abe. equipped-FEET-vox state taken from vgstation13 at https://github.com/vgstation-coders/vgstation13/blob/31d6576ba8102135d058ef49c3cb6ecbe8db8a79/icons/mob/species/vox/shoes.dmi, resprite by dinazewwr (Discord) for SS220",
+      "consumers": [
+        "BananaClownShoes",
+        "ClothingShoesClown",
+        "Honker"
+      ],
+      "baseMetaSha256": "fbab1989301235eb4cca297bc0662513faa73db0084d454056552026ef6ced79",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-FEET",
+          "baseSha256": "f2a2c36a84e3054521c3f7ddca5f797d1765b06ec2ec751c07a2e232a0cbcc57",
+          "baseState": {
+            "name": "equipped-FEET",
+            "directions": 4
+          },
+          "sha256": "a17f62be61e1f65ff8df77433ce18b2b6b15d3fcc7ba7a9841567212eb8db2b1"
+        },
+        {
+          "name": "equipped-FEET-vox",
+          "baseSha256": "4a4025a75ee7bd4b6a2bbe0322dad4518ce9411cee40c300ee90a8051de22835",
+          "baseState": {
+            "name": "equipped-FEET-vox",
+            "directions": 4
+          },
+          "sha256": "2a6acf91fc7d2d7e23b081f63e016c5c9d6ff22b5f547ec10677c62915a23d37"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "c920212c06f23bdbfdcf2e20ac043242fffd5e60467feee3263735f64dae56d1",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "e6e83ad117b08fae33553d4cac7b34b9b7125f683751f3c66ea9e9a8d93bb527"
+        },
+        {
+          "name": "inhand-left",
+          "baseSha256": "5937cf37f2819eb9186906d1087ffb20fce5004cc05dcd5737e6986f5f6217de",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "sha256": "38dccc836db738b735da2094e9b566b3b8c08c6b3281e4ad7b5e2b011209f8f4"
+        },
+        {
+          "name": "inhand-right",
+          "baseSha256": "736de62867526f80fb77454005482f108c0e7393ad4de5b3538ad14e489119dc",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "sha256": "ef74af84f53e23c292951413a43b6723458f3f5e433bc5416fd76aa5aa734cd9"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Shoes/Specific/clown_banana.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Clothing/Shoes/Specific/clown_banana.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Made by KREKS (ss14 discord) for ss14, fix digi sprites by DreamlyJack",
+      "consumers": [
+        "ClothingShoesClownBanana"
+      ],
+      "baseMetaSha256": "cad286f99448e05e6c6eb7c78860e733a54bd9a9a1f96b39011d9de02a02ffd5",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-FEET-reptilian",
+          "add": true,
+          "state": {
+            "name": "equipped-FEET-reptilian",
+            "directions": 4
+          },
+          "sha256": "f90fa60308b8f2a3d82ddeb483084b6e9be00a571d488fa86041df6cbbb83a43"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Shoes/Specific/cluwne.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Clothing/Shoes/Specific/cluwne.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Made by brainfood1183 (github) for ss14, reptilian made by kuro(388673708753027083)",
+      "consumers": [
+        "ClothingShoesCluwne"
+      ],
+      "baseMetaSha256": "870f1fe8b4ec76dd7f7eeaa5da862cccff64f7047cb04a9c5f583f36e1e42c63",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-FEET-reptilian",
+          "add": true,
+          "state": {
+            "name": "equipped-FEET-reptilian",
+            "directions": 4
+          },
+          "sha256": "d706d1733de5aef81ab84cfdc3eeb87b763cafeefffaae5610b719ea86af50dc"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Shoes/Specific/galoshes.rsi",
+      "source": "SS14_SS220@56ff814176b0b3a81f7600ad68e3df804f01ebd1:Resources/Textures/Clothing/Shoes/Specific/galoshes.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/d0474ed3b3cc00d0e37fb4c6ec8c10009c178f2c",
+      "consumers": [
+        "ClothingShoesGaloshes"
+      ],
+      "baseMetaSha256": "a6eeda2d1e1ff47f90b93de88a4fa91f8906cd0b9ac3923170feb4fb5d66184b",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-FEET",
+          "baseSha256": "34e48ffb64ed744109e7c1c4f233a762222772a7363c23516041d966c6e30ca6",
+          "baseState": {
+            "name": "equipped-FEET",
+            "directions": 4
+          },
+          "sha256": "9bf625465619becceab6cb045532bf5683c473f97a5a499dda9bd98688bf4acd"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "05d4d5ad6c1ee0e42f0ad8914fb385875b61a72053bb1a0860558c47473143b1",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "80d947570fe3091c13753ba086d9e5eaf163603f8c3ed5f64893ac48b42ff490"
+        },
+        {
+          "name": "inhand-left",
+          "baseSha256": "905011d7a9fdaec9c453b6bdfa580337796558b5ba2a9f92b11cd27b7f9a606e",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "sha256": "d90dfb145dd59cd18451477acca7c2331a858840edfd7102c37211850fa22f74"
+        },
+        {
+          "name": "inhand-right",
+          "baseSha256": "d5314d5a55cc83a2db8f25ab14579bb626c3f26e7349fd4bd53e9a97b320479d",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "sha256": "7d50bd4289f78ff985a72b833be45e849a14058f31b2d1d1b4f09d055a82a426"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Shoes/Specific/jester.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Clothing/Shoes/Specific/jester.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/3a72dd925f7d6aeec620fe83bc4f88a3d7e5f693, reptilian made by kuro(388673708753027083)",
+      "consumers": [
+        "ClothingShoesJester"
+      ],
+      "baseMetaSha256": "ea837ce310a633292dfa5da5e319598eae1c81400b14f1ae513a693140990c12",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-FEET-reptilian",
+          "add": true,
+          "state": {
+            "name": "equipped-FEET-reptilian",
+            "directions": 4
+          },
+          "sha256": "301dab3b5a0578fc3e2eaa23636517ed37ccf786ab15ff477fa66543382a622d"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Shoes/Specific/large_clown.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Clothing/Shoes/Specific/large_clown.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Made by brainfood1183 (github), reptilian made by kuro(388673708753027083)",
+      "consumers": [
+        "ClothingShoesClownLarge"
+      ],
+      "baseMetaSha256": "253e47489fb0db5d8e9ec355450f770e969d9127a6af886e43d645a9ff641f91",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-FEET-reptilian",
+          "add": true,
+          "state": {
+            "name": "equipped-FEET-reptilian",
+            "directions": 4
+          },
+          "sha256": "638a183eb020509ba9b65a62d8bfc5ce1d6f0d915988246d0fc59cdeff0a5e39"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Shoes/Specific/skates.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Clothing/Shoes/Specific/skates.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Made by brainfood1183 (github), fix digi spritesa by DreamlyJack",
+      "consumers": [
+        "ClothingShoesSkates"
+      ],
+      "baseMetaSha256": "253e47489fb0db5d8e9ec355450f770e969d9127a6af886e43d645a9ff641f91",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-FEET-reptilian",
+          "add": true,
+          "state": {
+            "name": "equipped-FEET-reptilian",
+            "directions": 4
+          },
+          "sha256": "4b772f095828bd230bfe8fd5dbb6b8adc12cea3bc0ab1f8abc65e6946c4c5feb"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Shoes/Specific/spaceninja.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Clothing/Shoes/Specific/spaceninja.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation ss13, resprite by yri_nouri (discord) for Space Station 14 server Мёртвый Космос",
+      "consumers": [
+        "ClothingShoesSpaceNinja"
+      ],
+      "baseMetaSha256": "a6eeda2d1e1ff47f90b93de88a4fa91f8906cd0b9ac3923170feb4fb5d66184b",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-FEET",
+          "baseSha256": "f2dc698314059e7648fdd105b0f71f91999440564f27a3bdc75e566b0f7c38b4",
+          "baseState": {
+            "name": "equipped-FEET",
+            "directions": 4
+          },
+          "sha256": "a2529086171b87e6c1d7e2b5653a1e8ea003ce958c4a3d575d6539742fa996e4"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "7f5544a332959329eade74247c7cc77b99df4658f63596aaa8495275cb888d8a",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "70768f99ad39b7b2b03010c0b44bdb487edfcab21ae860f0156465f27ee9adb5"
+        },
+        {
+          "name": "inhand-left",
+          "baseSha256": "050578e50ea3b253e33028448969be69f34bbbdf2ffe038d7c8ed7b0de0ffd4e",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "sha256": "e2fa934ffa617b03ba63767449d6212d180406fac6b5be6b4dc12f3fb0694a0d"
+        },
+        {
+          "name": "inhand-right",
+          "baseSha256": "f7e7fe6960ef6d3c0aeb4ca6811f5ae66999fe31281816119fe7ad08574068c2",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "sha256": "10cab400f7f82a798ad6e1f6af8e70ddc95db5dc54f5a9da24339f3c2a5b2c57"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Shoes/Specific/swat.rsi",
+      "source": "SS14_SS220@56ff814176b0b3a81f7600ad68e3df804f01ebd1:Resources/Textures/Clothing/Shoes/Specific/swat.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from Skyrat-tg at commit https://github.com/Skyrat-SS13/Skyrat-tg/commit/b9c06b16579dc828ac4d6f603995e083075725b2. equipped-FEET-vox state taken from vgstation13 at https://github.com/vgstation-coders/vgstation13/blob/31d6576ba8102135d058ef49c3cb6ecbe8db8a79/icons/mob/species/vox/shoes.dmi",
+      "consumers": [
+        "ClothingShoesSwat"
+      ],
+      "baseMetaSha256": "fbab1989301235eb4cca297bc0662513faa73db0084d454056552026ef6ced79",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-FEET",
+          "baseSha256": "97933b085f7dea1fdb71e9f0a24ddb8c2a5f11b340eaca963c3fc067b032fedd",
+          "baseState": {
+            "name": "equipped-FEET",
+            "directions": 4
+          },
+          "sha256": "7d572cfd2aa5b74ab24f008f6a89f6881134f5caa131d8e03425c306a43ca9d1"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "5bee909a9611b9004c9e097c3d277ad8999bcf6331c326f35e9b6e9e8bd0a3d0",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "e246630fcbff964f63689b1f4505cf06af1bb511f3cea9acd766398309b9ca02"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Under/Socks/bee.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Clothing/Under/Socks/bee.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/c838ba21dae97db345e0113f99596decd1d66039, Inhands by Prole0 (GitHub)\nTaken from tgstation at commit https://github.com/tgstation/tgstation/commit/c838ba21dae97db345e0113f99596decd1d66039, fix digi sprites by DreamlyJack",
+      "consumers": [
+        "ClothingUnderSocksBee"
+      ],
+      "baseMetaSha256": "8ca4ce90f91f4ce00d3f40cd67f42a56dba7e3a3d4247b9521c60529e5b8210c",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-FEET-reptilian",
+          "add": true,
+          "state": {
+            "name": "equipped-FEET-reptilian",
+            "directions": 4
+          },
+          "sha256": "6f6de37b55f0755cf5c5b38a1c8015871793a77862540bb3d4f186392b31d9e3"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Under/Socks/coder.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Clothing/Under/Socks/coder.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/c838ba21dae97db345e0113f99596decd1d66039, equipped-FEET modified by Psychpsyo, Inhands by Prole0 (GitHub)\nTaken from tgstation at commit https://github.com/tgstation/tgstation/commit/c838ba21dae97db345e0113f99596decd1d66039, equipped-FEET modified by Psychpsyo, fix digi sprites by DreamlyJack",
+      "consumers": [
+        "ClothingUnderSocksCoder"
+      ],
+      "baseMetaSha256": "e5f23e6841373309bbda6a3f40e5c522f7e79b09a6ab3154abd4c767bc8d3c5b",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-FEET-reptilian",
+          "add": true,
+          "state": {
+            "name": "equipped-FEET-reptilian",
+            "directions": 4
+          },
+          "sha256": "d6828bd946f675428572509aa6e48f9f8a9cbcd466b2dee6de3b4e0c3bb41f50"
+        }
+      ]
+    }
+  ]
+}

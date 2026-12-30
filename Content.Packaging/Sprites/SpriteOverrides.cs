@@ -11,6 +11,7 @@ internal sealed class SpriteOverrides
     private readonly Dictionary<string, byte[]> _files = new(StringComparer.Ordinal);
     private readonly HashSet<string> _owners = new(StringComparer.OrdinalIgnoreCase);
     private readonly List<object> _report = [];
+    private readonly List<object> _pngCredits = [];
     private readonly string _original;
     private readonly string _overrides;
     private static readonly JsonSerializerOptions Output = new() { WriteIndented = true };
@@ -136,6 +137,7 @@ internal sealed class SpriteOverrides
             if (SpriteValidation.Dimensions(png) != SpriteValidation.Dimensions(replacement))
                 throw new InvalidDataException("Standalone PNG size changed");
             _files.Add(path, replacement);
+            _pngCredits.Add(new { path, source, license, copyright = credit });
             _report.Add(new { group, path, source, license, credit, consumers });
             return;
         }
@@ -223,6 +225,10 @@ internal sealed class SpriteOverrides
 
     public void Inject(Robust.Packaging.AssetProcessing.AssetPass pass, CancellationToken cancel)
     {
+        // Compiled RSIs carry their metadata. Standalone PNGs need a separate credit record.
+        if (_pngCredits.Count != 0)
+            pass.InjectFileFromMemory("Credits/TextureSources.json", JsonSerializer.SerializeToUtf8Bytes(_pngCredits));
+
         var seen = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
         foreach (var file in Directory.EnumerateFiles(_original, "*", SearchOption.AllDirectories))
         {

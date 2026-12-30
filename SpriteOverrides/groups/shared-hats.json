@@ -1,0 +1,4086 @@
+{
+  "version": 1,
+  "id": "shared-hats",
+  "dependsOn": [],
+  "sprites": [
+    {
+      "path": "Clothing/Head/Hats/beret_brigmedic.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Clothing/Head/Hats/beret_brigmedic.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Sprited by Hülle#2562 (Discord), resprite by muriexlol",
+      "consumers": [
+        "ClothingHeadHatBeretBrigmedic"
+      ],
+      "baseMetaSha256": "3e7c03d731f921abc94e30d7e2ad2628196b2fb0c2ae1930570d69dd25d81bd0",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-HELMET",
+          "baseSha256": "3ff0c2268144891a77924add4bdf44cc0d12f32b63b2f6872c231f67aa56c43d",
+          "baseState": {
+            "name": "equipped-HELMET",
+            "directions": 4
+          },
+          "sha256": "51ba029a52399d9f53df572d6b5d3f119a832242f600191cea6065b56cf948b5"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "7e8c225e9f3f96e7b2584c1fa32d7c75725f151ef7268d22568a333b383ef31e",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "f03e9b96e403ca27e546f5b6cd59c8f1bb589d9675417b6ee485116756eda5bb"
+        },
+        {
+          "name": "inhand-left",
+          "baseSha256": "32bd9f6625e76135a37a3b03ef6596fd463f28df67d253b01be1885212da47e6",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "sha256": "42d6440a7405a352125f9ac9a6893d5d38cb32a796d9dbf7f1764cff9170b017"
+        },
+        {
+          "name": "inhand-right",
+          "baseSha256": "423dc89f9cfc9f3fbfb484bdaa63fcb358a3f038184e45649bcc1b1d357c1394",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "sha256": "8d47c47ce28de5b900276de2432a2efcb8b082410c3e824a6999bc1bd1fdfc12"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Head/Hats/beret_cmo.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Clothing/Head/Hats/beret_cmo.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Made by 𝘽𝙚𝙡𝙖𝙮#7441, resprite by pyfya (discord) for Space Station 14 server Мёртвый Космос",
+      "consumers": [
+        "ClothingHeadHatBeretCmo"
+      ],
+      "baseMetaSha256": "d3f492c67443013d8b23134d9a3e0beb8bdb3044d7f4d931abe55eec3421b07d",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-HELMET",
+          "baseSha256": "c4391674c1623677966f336707b2c42bd320faa44d30272f045676ba1271f135",
+          "baseState": {
+            "name": "equipped-HELMET",
+            "directions": 4
+          },
+          "sha256": "2ecef048685147c2a0c12253352abebb8dfcefb56e563d5009e149d21bd0b3e7"
+        },
+        {
+          "name": "equipped-HELMET-hamster",
+          "baseSha256": "6123885e0671db43264056e09a9daf98fc5327736063038a5250a840491412b5",
+          "baseState": {
+            "name": "equipped-HELMET-hamster",
+            "directions": 4
+          },
+          "sha256": "ab0f4f3ec958f97079d49c73b1406a16c91c6e3200e4674404b2eaca853b32c1"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "fc283f3ec816b812c1667d2b2f6195e2daadbef0f2da575f3b2c69cd331d3fbc",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "761b1d4ebde5e3bf7bae18edfc48231d817d3fd205ff4808c7a06ef56592a0b5"
+        },
+        {
+          "name": "inhand-left",
+          "baseSha256": "8549ba57d83c6e66c6ca202ba90d181266e854e562770f1dc6119f6a308cf1f0",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "sha256": "1826fb00eba7989cd1aa56af305241f2c5c0e7c0fcc9a51281dae41ad44d1eb3"
+        },
+        {
+          "name": "inhand-right",
+          "baseSha256": "c955d0a5ba2b141589feab0b7649c3c9de959bafc74d4b632041ace98423ed67",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "sha256": "02ef30dd752dc58f6750283dc07f41fc07b02c580a3e7dcc4be80b48642e1b54"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Head/Hats/beret_engineering.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Clothing/Head/Hats/beret_engineering.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/4f6190e2895e09116663ef282d3ce1d8b35c032e, resprite by muriexlol",
+      "consumers": [
+        "ClothingHeadHatBeretEngineering"
+      ],
+      "baseMetaSha256": "b0d97134e771d10e83c8d3acec851fb065c40673d96ea748895a0c2c07746a99",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-HELMET",
+          "baseSha256": "3b4725c37cefd1c0e7d209e45128c2788966c25798893b3c087e09cb672a5a35",
+          "baseState": {
+            "name": "equipped-HELMET",
+            "directions": 4
+          },
+          "sha256": "8bc45fd087d4f20683bd26f58d63ddd61ea59b0aec0ce945f33b8e2362980f59"
+        },
+        {
+          "name": "equipped-HELMET-hamster",
+          "baseSha256": "ba5f25a5a3c7253391a05f98ef2f74f58134b6cea3bcbadc6b0a885e951b3c16",
+          "baseState": {
+            "name": "equipped-HELMET-hamster",
+            "directions": 4
+          },
+          "sha256": "c2290b17fb2ce581fa7bb06f699a0e4ea13dc39f6bd67596f18f4dc4e8b7e86f"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "55fe86c1eafa53e2dcf0cd7c209eaa755cc041cbe4b26ebf62e1f5072e85762d",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "181d36ab4ee6a57188b2a84c7c17e119df025aacb65e39cea064004b78d517fe"
+        },
+        {
+          "name": "inhand-left",
+          "baseSha256": "4b7b678b5e4bbe587a9f767be6d6dc8bc37ba953dd58fa42a99c690f8819401e",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "sha256": "0685618eb0f41d28cf85161398b58193b2f4c56498cf7314c2a8afed63df4a68"
+        },
+        {
+          "name": "inhand-right",
+          "baseSha256": "058bcf93de4de572815e8f4a80a063e520b9b4567258393bf3b0c584aa4cf3cc",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "sha256": "a7db36293fdfdedc9a3cfa50174e3d98c0ad160e269caea5d7a1ef6b7708ecfa"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Head/Hats/beret_hos.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Clothing/Head/Hats/beret_hos.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/4f6190e2895e09116663ef282d3ce1d8b35c032e, Resprited by MureixloL",
+      "consumers": [
+        "ClothingHeadHatBeretHoS"
+      ],
+      "baseMetaSha256": "b0d97134e771d10e83c8d3acec851fb065c40673d96ea748895a0c2c07746a99",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-HELMET",
+          "baseSha256": "304df0be97c2c8ec7fecee5c7ad9c6b5b97b10e9438efe310d727d3b6923c6c4",
+          "baseState": {
+            "name": "equipped-HELMET",
+            "directions": 4
+          },
+          "sha256": "57c7af41fc8dd47d7489c7d8b14567acc4c400e247a5794ba9101b10137fe0f9"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "02d8160c1e38ad267e734874af25338e7bb69a174135c863233a00823c509522",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "19fea56c65de427766b1d7729167fbd96c984173445343538bb9c6a5017b5a11"
+        },
+        {
+          "name": "inhand-left",
+          "baseSha256": "89fdf085ee2fd85ff3195cf386e2759523f0bc8c21a42964652c58ffb9bf21d4",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "sha256": "02a06885f4dea2ae4d09fe76047a0295e9358510b9d08f2faf266aa23481d4d4"
+        },
+        {
+          "name": "inhand-right",
+          "baseSha256": "9ef2468bf63ab241f081ab3717a1c173bf762b4813032ee8724f6b453fc50aa3",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "sha256": "496bff4d98bad34d0852545290602d7e722763282c63ffd6bcf9562e2dd5e322"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Head/Hats/beret_medic.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Clothing/Head/Hats/beret_medic.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Sprited by Hülle#2562 (Discord), resprite by icekot8, resprite by pyfya (discord) for Space Station 14 server Мёртвый Космос",
+      "consumers": [
+        "ClothingHeadHatBeretMedic"
+      ],
+      "baseMetaSha256": "a968b57a252565d710f182d0694e2a1b77d9449ba51c0d5563ba461aa9d3eb5a",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-HELMET",
+          "baseSha256": "0a091fec35b51b3c064a289676a2014b423ef5183ab9f7c6c9a37c17e3348f8d",
+          "baseState": {
+            "name": "equipped-HELMET",
+            "directions": 4
+          },
+          "sha256": "80dc099301e37fd32211824aaf1d076d3b58b1ad2d6945f9e94fed6c43729ccb"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "440683d853e5166d97db10f53f5de4643156964c3fdf9b979246367bf274244e",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "64eb32d25c60d4e72d5de0630d8d57a65b0074520708622949f89e705c25a8c5"
+        },
+        {
+          "name": "inhand-left",
+          "baseSha256": "0ced506a29a9cf2ce991ffb5b0d3857561b7799ad91f564c3aef560d08e60738",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "sha256": "bdfea10610bdf5df04c7a54f069fab787a6fc8cafcd3c77e7a7c718db846ec12"
+        },
+        {
+          "name": "inhand-right",
+          "baseSha256": "9676b704136fdf24848e85e2a326bcb943e58dc6c9a5bfcc99372cb9de02c570",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "sha256": "348db8f96cf9da599080577f9aafe7eb7158871e63fafc5ffdf3babc2727bef8"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Head/Hats/beret_merc.rsi",
+      "source": "SS14_SS220@56ff814176b0b3a81f7600ad68e3df804f01ebd1:Resources/Textures/Clothing/Head/Hats/beret_merc.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "modified sprite from Jackal298 based on the sprite from tgstation at commit https://github.com/tgstation/tgstation/commit/4f6190e2895e09116663ef282d3ce1d8b35c032e, resprited by dinazewwr (Discord) for SS220",
+      "consumers": [
+        "ClothingHeadHatBeretMerc"
+      ],
+      "baseMetaSha256": "b2ec8fb9ebdb9e728ad56fca567887d62433ba398a49ca058be1a1c599d4f64f",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-HELMET",
+          "baseSha256": "03d463b3a7d2579f9834e99240e72f06ed42b1a96db2ff234e6662567041692b",
+          "baseState": {
+            "name": "equipped-HELMET",
+            "directions": 4
+          },
+          "sha256": "ee60e97ab1cac4533a0c166891084ef7885114c495f27baed5cf2a1947e21e19"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "d59ec7529c3b1db6e8dc15c719fcfa05a0df34d341b6f4293a384e19677a6f15",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "6d72379f0914b469ae904a1cb7af487567674d0adf50a686e1f8a412e4e1ac11"
+        },
+        {
+          "name": "inhand-left",
+          "baseSha256": "d11dfe54a4d57ee24996a5dd9335a83137efd47017edaefab4e36e5450639f54",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "sha256": "21b01b3a5c2ed9915d86aa5984e203004f18e7e9ec36cfdc5c6994b59fb4a13d"
+        },
+        {
+          "name": "inhand-right",
+          "baseSha256": "7930ee045be379df4d48d83ac43e6719294d95efaaa61548686ba3aac20ef854",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "sha256": "1a984c7b01c938a26d120dbfa13ec60183e061c37759b97bd23da3cf0ac59436"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Head/Hats/beret_physician.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Clothing/Head/Hats/beret_physician.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Sprited by Hülle#2562 (Discord), redrawn by Ubaser, resprite by pyfya (discord) for Space Station 14 server Мёртвый Космос",
+      "consumers": [
+        "ClothingHeadHatBeretSeniorPhysician"
+      ],
+      "baseMetaSha256": "6a936c0f3ab3f5bb7473ffe7804395731ffbb26ceae271a967f7d5406d73a4de",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-HELMET",
+          "baseSha256": "db63b57ae8803187254f8eeff6f5703dbcc556849e778cbb5251eaa4139564a8",
+          "baseState": {
+            "name": "equipped-HELMET",
+            "directions": 4
+          },
+          "sha256": "0c84c428cdd5fe55c4fe29b9e1217a348b92bdeb6fc971d26f239cbd0938ad01"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "02b8defd702a0d6bf4acf3931709db359a86cce533b001a90a12f8d26fe34882",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "6bf366445b538406543ae97475930a1f0c6070bce86f09ef3f26ecd3aa42f7f0"
+        },
+        {
+          "name": "inhand-left",
+          "baseSha256": "9f400455b40fe780e2bf487ddcfac86e78c4cff09a90989eba2324f7bd02956c",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "sha256": "97facc7169e8dc3841e43f36ecc19c01e3bed65989715bd45f90fa547f3c4219"
+        },
+        {
+          "name": "inhand-right",
+          "baseSha256": "b49916ae68bc5aa50e9688c395c5c892d49a786e482c1e0acd7212cd1214820d",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "sha256": "d30b7b417551a592fa64328fa88b51eee82568433c3df5f742e26c2ad71079a7"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Head/Hats/beret_qm.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Clothing/Head/Hats/beret_qm.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/4f6190e2895e09116663ef282d3ce1d8b35c032e, resprite by @mureixlol, recoloured by Hanzdegloker",
+      "consumers": [
+        "ClothingHeadHatBeretQM"
+      ],
+      "baseMetaSha256": "42a2ff23de75b96b7101076f1f540663a185104e83cb1f7cf6ebf344cd16ce64",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-HELMET",
+          "baseSha256": "f53e197de83368996d7856a2a5e0b2144c99bb3f973c46412fb8825ba881069e",
+          "baseState": {
+            "name": "equipped-HELMET",
+            "directions": 4
+          },
+          "sha256": "774dc55750c7d8c99fa1c1e23b82a15dd0c9f32d94a21cf085679bf398830a16"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "1c27497bb90971bec246f1eae2cb2712322d7fb521f04c266fd74f515b726014",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "dd4cce0c9857795b927d119c3d137a892eb142fa6f4f91e6b34f64d492832da3"
+        },
+        {
+          "name": "inhand-left",
+          "baseSha256": "04362e8ec828dfca8aa1df1390c41f35964b8081169129306f3ef37864189507",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "sha256": "78ff196961d01069df11b8749804210e3d5f7862f2c12d3836619d94dcbfbc43"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Head/Hats/beret_rnd.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Clothing/Head/Hats/beret_rnd.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/4f6190e2895e09116663ef282d3ce1d8b35c032e and changed by lazik, resprite by muriexlol",
+      "consumers": [
+        "ClothingHeadHatBeretRND"
+      ],
+      "baseMetaSha256": "cf3d623b5016bf5c3baa20a87064daeaab62013cfdbab49eb71d30ee9d8aea5b",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-HELMET",
+          "baseSha256": "e1ff55b0cc594b803bd280b0637e699e35bda77710ea2a4eb9599086cbc8071f",
+          "baseState": {
+            "name": "equipped-HELMET",
+            "directions": 4
+          },
+          "sha256": "1c0bd43db9605c0300782d175c548b8fceb4be05ff2532cb73f62d9baca19cfc"
+        },
+        {
+          "name": "equipped-HELMET-hamster",
+          "baseSha256": "8a7567fa89f6661c1ae4c80777072db231c8a681313bcff0d8fdd7c9e0bced73",
+          "baseState": {
+            "name": "equipped-HELMET-hamster",
+            "directions": 4
+          },
+          "sha256": "e433560a6aaf3b4026cd8d8300c7f851d065e2cf00a440e344c482493e72e276"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "d214984cb36e68b79c442f28c3302180f7c6abd33e4be761b7b04d10bce8f464",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "3267b9f6c0698708c0dd96bcf89d2ea2c1adb0fa608403313232fb90bfa3cb56"
+        },
+        {
+          "name": "inhand-left",
+          "baseSha256": "a39c1a6defebf35d988971b9c880088c14464a3e19eee31f8f9c8f8f69e02bbe",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "sha256": "9e14dd480d62c6afcce1ccfe5ffd92a966925f8dd9a4987690373c639b74bedf"
+        },
+        {
+          "name": "inhand-right",
+          "baseSha256": "e5549104d7606aa3b0f914cf6182887f4944a0ad0d02252c3ec0323707e98484",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "sha256": "6bda70dffb6aa2f758290c15d0d74e28044884aea881d9ca16a602d3ab1f4e31"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Head/Hats/beret_security.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Clothing/Head/Hats/beret_security.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/4f6190e2895e09116663ef282d3ce1d8b35c032e and modified by Flareguy, resprite by muriexlol",
+      "consumers": [
+        "ClothingHeadHatBeretSecurity"
+      ],
+      "baseMetaSha256": "ce6dcbe526073c067fc45a54d43deefd027365cf567ea2aaa111a80305024234",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-HELMET",
+          "baseSha256": "cfd89ed9b54cfd37cd90bb2b4674a8ab1292cd0e2bdeab24c54e7dca9b0a612e",
+          "baseState": {
+            "name": "equipped-HELMET",
+            "directions": 4
+          },
+          "sha256": "6a624315a933ef71a724ac7b9fba88b58450573763d45fb9e750482de2677682"
+        },
+        {
+          "name": "equipped-HELMET-hamster",
+          "baseSha256": "081edb10c33fd93c4b765ad99ef2cd7365bebe40233c32fa67c6024fdc09a17d",
+          "baseState": {
+            "name": "equipped-HELMET-hamster",
+            "directions": 4
+          },
+          "sha256": "d277665cbd0baa83af96456554286d330f38961cec37ebcc0d0dd4385dc08829"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "5e81a5bd1e789036cb66e17ceccfa70dbfbdce0c100a1bc36f24efa7510d6a36",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "4e53d71568a8184d0ea33452dd5fb197d4d18a087e91a6c9b8db5a3f61cfa161"
+        },
+        {
+          "name": "inhand-left",
+          "baseSha256": "9693be7776e337db07a1ffef4703d9a9f0568917c0e7f9600725e00fb740b6c7",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "sha256": "d5ec372e06d63e8cf3927ff4d2c5fd5d30ae3aef2a80e9719ed77c9d686faafb"
+        },
+        {
+          "name": "inhand-right",
+          "baseSha256": "0b0a1f64c20bc8490e4577ce2b7a2e578fbea2177795e0afaeeda5b5caf0c6c3",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "sha256": "85351f830c9168220154fbbf1f19106ade0fa4086cf68ff0abd31e68b7dbd9ef"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Head/Hats/beret_warden.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Clothing/Head/Hats/beret_warden.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/4f6190e2895e09116663ef282d3ce1d8b35c032e, changed by GribGear (discord) for DS14, resprite by pyfya and inspector_jeleshka (discord) for Space Station 14 server Мёртвый Космос",
+      "consumers": [
+        "ClothingHeadHatBeretWarden"
+      ],
+      "baseMetaSha256": "35c6cf80dcfad9e4937ba2c9616923544dec4fdda0955d49ce7e8643869e4923",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-HELMET",
+          "baseSha256": "6416eec80f4e039c09e539bdf4b2899db86992ecff5f7bf7f2ee276633167bdf",
+          "baseState": {
+            "name": "equipped-HELMET",
+            "directions": 4
+          },
+          "sha256": "90ea058af0c884f882b50b5f217ce1ea42db390818fc81c0b8a50c1e5899a6f1"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "4cdbc8e97e0a9c4380d762d53c99de85c65d11906f10a3a2e699c13e725b56c6",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "9f21359675bc16c963b3539d4110f86f941a9ef55c706d27b3effec86ef47c6a"
+        },
+        {
+          "name": "inhand-left",
+          "baseSha256": "c3230d48ac8a054a47cc8ba4988fcc6f5d51ffc3050bdeea3d882f22a4916a24",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "sha256": "b8986e17cc99f52649791d3cda80c0a1bf2d7473ac154311a159c2055928f777"
+        },
+        {
+          "name": "inhand-right",
+          "baseSha256": "72f0ed404526323bbaae32da9154c271e6b08ebf54ae7bf67143b8411ef6a8be",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "sha256": "a65c6fde0593cfb4c6532692288fa3ff7ba6b7e7a41fd669c2fb6c87d263ee5a"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Head/Hats/brownfedora.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Clothing/Head/Hats/brownfedora.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/5ea6d8b4422027d0c22cb415d1f05a08bf39aaa0",
+      "consumers": [
+        "ClothingHeadHatFedoraBrown"
+      ],
+      "baseMetaSha256": "7d9c1efb79600b8d809732d1790e7a84c9e15a31ec08c77de44a49b02fa4c13d",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-HELMET",
+          "baseSha256": "2a12dfa41d6d6d886c6d40befd7f84bfffc52e1f032426ecc27534ce61099ce8",
+          "baseState": {
+            "name": "equipped-HELMET",
+            "directions": 4
+          },
+          "sha256": "f7c7e0f3b7880dcb9fab713a9393bf5e00996b481f560ae7b9d035ab5e3d7826"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "0d9e4b1b50ccf4cff4f5bf79e294b14e2505491d4dfc28e0d493f53d4c1d298e",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "299861a0b3af3dea65395e4b933f95852f567c45d7af28c75e686082e86ccab6"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Head/Hats/brownflatcap.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Clothing/Head/Hats/brownflatcap.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Spritework done by Hanzdegloker; resprited by germanreutt (discord) for Space Station 14 server Мёртвый Космос",
+      "consumers": [
+        "BladedFlatcapBrown",
+        "ClothingHeadHatBrownFlatcap"
+      ],
+      "baseMetaSha256": "05cb369e4cc8413ff769fa1f92ba2b6cbf248e4e45ad33914c064ab291886203",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "icon",
+          "baseSha256": "f94e3b7a13ed3384f83f58c415c227e70595c27276e5846c20a6617d04373553",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "e9fc3c976fbbd2b7935372d0c993082614a0b53e9eee07cd8906ef182939b0cc"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Head/Hats/capcap.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Clothing/Head/Hats/capcap.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from TG station at: https://github.com/tgstation/tgstation/commit/c7dde066687a52e2aad598d19ee01cc0fbaa7d43#diff-4bf8ea7edf380bc679abdb6816b5742859caa8e87532315850772b843c083a26, sprites inhand & hamster created by svarshiksatanist on discord",
+      "consumers": [
+        "ClothingHeadHatCapcap"
+      ],
+      "baseMetaSha256": "9f617f1df9b0383f102bc5d3f2bb2c45d853562895296065df3e2097352188e6",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-HELMET",
+          "baseSha256": "2dd6d579710a11a2974c556eb02f9775894ad96da2734c62267bb4062bf87e3a",
+          "baseState": {
+            "name": "equipped-HELMET",
+            "directions": 4
+          },
+          "sha256": "ea2ceb9f6f65b6fa26da8d6d456d648d89a1ed63157fb8ef49b0658e4dcd12fd"
+        },
+        {
+          "name": "equipped-HELMET-hamster",
+          "baseSha256": "562b981240aacb0a6f890eae9939dd448f7f9ad276bc7ec28526813411457638",
+          "baseState": {
+            "name": "equipped-HELMET-hamster",
+            "directions": 4
+          },
+          "sha256": "ee43b7cc3d08022af49ee23c34205638a921eff94e6f3c8d28765b1e90075a3a"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "79d25f80b8b3c1f0fadff87dab02ff31ece4dab64c1f051ec236a08ec8ef282e",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "ffa2171a1283dd94c7a39e186db57a95eb6c7aeb34d4f42eaa1e96c13b32d249"
+        },
+        {
+          "name": "inhand-left",
+          "baseSha256": "1e1be81c83cdeccc6c0893cac1936d813cd46eaf4b770d77741e0688a69113da",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "sha256": "2e4fc5b542a4b78cabb532777d29cdc2c5a2f6126c422b4263ddffabc35ce69a"
+        },
+        {
+          "name": "inhand-right",
+          "baseSha256": "c80b1546e0ab150c5a24dbbb72ff2c41251ac31518c2c90cfcd4b620210b2f2b",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "sha256": "fc6429429e598c8b44ed62930ae39de4940ff570ddacf8377483f529f0d454ff"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Head/Hats/captain.rsi",
+      "source": "SS14_SS220@56ff814176b0b3a81f7600ad68e3df804f01ebd1:Resources/Textures/Clothing/Head/Hats/captain.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at https://github.com/tgstation/tgstation/pull/69842/commits/d8138946b0ed06fced522729ac8eaa0596864329 edited by Skarletto (github), edited by Emisse for ss14, hamster version edited by Ghagliiarghii (github)",
+      "consumers": [
+        "ClothingHeadHatCaptain"
+      ],
+      "baseMetaSha256": "680bc09cab1dd25fe1be806c95a96e5895e7e03f2901fc568a19ae351ccbe4c0",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-HELMET",
+          "baseSha256": "19b095c75262fb0d6972369f0e86675742d9179156a903b842b98abf7c18d455",
+          "baseState": {
+            "name": "equipped-HELMET",
+            "directions": 4
+          },
+          "sha256": "7d4d70ebf8ba5e18d8d18b4942d742cca1f7660654f8150f70f848569e48e277"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "62513bd7f4b71ae2fb140acdfaeeb7d88c3b188c275c68779fcdb222672f40c2",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "66b8c6300b622d1080921abce10ee8d5c8d882ca6c2e6a4670b99cfc8a033f55"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Head/Hats/centcom.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Clothing/Head/Hats/centcom.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/2fea0a59470c476cf3f927833d3918d89cbe6af8",
+      "consumers": [
+        "ClothingHeadHatCentcom"
+      ],
+      "baseMetaSha256": "3a9a06589648ec1bd80deb596f829d502309f3e536652dae668e82aab54a76d4",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-HELMET",
+          "baseSha256": "9bfaa1ccc822390e8c219cdfc4af226224d63972440bbe46cd87c8be89785e5f",
+          "baseState": {
+            "name": "equipped-HELMET",
+            "directions": 4
+          },
+          "sha256": "0f15e8bb81d754ed25557ca238633c374b0adbf12c6c2ac3adc82835dbce5303"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "006791595a8d58ec9d4eef6aab9f2d37715cb2f9db4049449ffb7db2ce1bef95",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "cc89e9ff80f8908ac3117457335a67e670741d04b1b8523382b3ed3a76e81055"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Head/Hats/comcap.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Clothing/Head/Hats/comcap.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at https://github.com/tgstation/tgstation/commit/0671297bb1c1b31d5885f2768aecbe9dc51d39e7 , edited by Skarletto (github), Greenified by MACMAN2003, inhand sprites by SeamLesss (GitHub)",
+      "consumers": [
+        "ClothingHeadHatCentcomcap"
+      ],
+      "baseMetaSha256": "be0aae779d9aa6a3adb3cf609bfe7f86692a1116ae8516e99515f38515e9a128",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "icon",
+          "baseSha256": "3388175925a0ab1c657a4135effb6344c2d717f87a2065b46344352701748413",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "f5b0f174ab30b51dfd42c0d83a4bb3dc64f9b828b0ee08e60c5c90efb1c3bc04"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Head/Hats/cowboyhatblack.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Clothing/Head/Hats/cowboyhatblack.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "taken from tgstation at https://github.com/tgstation/tgstation/commit/8703eac50de6379c26f7eadb47b4f016854d1dcd, resprite by pyfya (discord) for Space Station 14 server Мёртвый Космос",
+      "consumers": [
+        "ClothingHeadHatCowboyBlack"
+      ],
+      "baseMetaSha256": "fd9c0691884f40e5b2d8817610c79afb5f6d0c1d5ef6480f864a27fa4fcc48e1",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-HELMET",
+          "baseSha256": "8147cc8b8b7a51d36544e4242e6bdd024348407b5599257c359fceef60c5f7c1",
+          "baseState": {
+            "name": "equipped-HELMET",
+            "directions": 4
+          },
+          "sha256": "574974c12f71b9818725b313eb2ac56e1067b61be8076b71e6273d29a910c44f"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "277df9a08032bdaa527921dc19732174ef8a7c3e20e96424e99e810f3e2c9d0b",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "eae6dd736e88b38ee16f40725d8ef8b3d58ccaf0823b26c6b5fb1946f7613750"
+        },
+        {
+          "name": "inhand-left",
+          "baseSha256": "8cc449f9eaeabe5b111f899d27aeaff4036baa28b4fd0982b89a19542d4738db",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "sha256": "4cf5aa787f733300bb759e62314ae302ea2d8221db07be62ec0ebecff51d9780"
+        },
+        {
+          "name": "inhand-right",
+          "baseSha256": "5856239bb3fcedbe599fb780526757a808a1a5d6e28e04e0948d3a55ad8b5925",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "sha256": "4372e080f8dd6b91259d7ede6ba9db32fd7182d35e69a8ffddeaa3ec7124e747"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Head/Hats/fez.rsi",
+      "source": "SS14_SS220@56ff814176b0b3a81f7600ad68e3df804f01ebd1:Resources/Textures/Clothing/Head/Hats/fez.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from cev-eris at commit https://github.com/discordia-space/CEV-Eris/commit/a75dee2e6d236612dbd403dd5f8687ca930c01f1, resprited for 220 by NightmareStalker (github)",
+      "consumers": [
+        "ClothingHeadHatFez"
+      ],
+      "baseMetaSha256": "3a26627f505f81d302f9d6d3dd8585fa2968d7eb1aaf34762ea7d54f2e3834af",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-HELMET",
+          "baseSha256": "8d310f8ba7579074085268279351d5bea206044849a9bfb689f7eafdd8c4e499",
+          "baseState": {
+            "name": "equipped-HELMET",
+            "directions": 4
+          },
+          "sha256": "601145168001213e6714deb5c742943d3378afe37e42b8d8fb3daf9b49275b34"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "2040922ccdf0fdaf72c699581adfb0390851ed17b50157602bd59e7c24c24b64",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "a43c6cbc44caee808c1b86754437ceb4e0011c6234e6630d09ddaf902f7ea3aa"
+        },
+        {
+          "name": "inhand-left",
+          "baseSha256": "4a0699d5a468a35763bc2f8af00ec52cebcfe5fc95843fa1ac50dad238d30418",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "sha256": "39c5d3c3ab26970e1ec5ac5844ad973599948908b175a7c2553078cb424acd71"
+        },
+        {
+          "name": "inhand-right",
+          "baseSha256": "8716eba8868c5174f7fdac28ed72c9f2bfa469089a4bb22f829ba2e5ee1dc39f",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "sha256": "a62161dd1c1e31b7d26eb1e3448073ddd3dc2624866bfdb5f2a3f694dba0ba94"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Head/Hats/greyfedora.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Clothing/Head/Hats/greyfedora.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/5ea6d8b4422027d0c22cb415d1f05a08bf39aaa0",
+      "consumers": [
+        "ClothingHeadHatFedoraGrey"
+      ],
+      "baseMetaSha256": "612f1d4e95c421cead237a2c90eb5dd9ca6d14200d56cc8a219874468d6472e9",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-HELMET",
+          "baseSha256": "7c41fa26ddfce8b9082462d44d97675f7a01adb95866a3205b9c528ebf3a6640",
+          "baseState": {
+            "name": "equipped-HELMET",
+            "directions": 4
+          },
+          "sha256": "b55a8a04c7e5815eed2a44f13daa86510c59d190ae290c67da7d191c39fc0849"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "27ab6416d8323cda81baff40bdd719e20923ba262057b0f9a20e2f2ea6e72577",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "2f65ba028d16ad2421360d885e3637e85f3265f09945a1c66f32b03218650c9d"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Head/Hats/greyflatcap.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Clothing/Head/Hats/greyflatcap.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Spritework done by Hanzdegloker; resprited by germanreutt (discord) for Space Station 14 server Мёртвый Космос",
+      "consumers": [
+        "BladedFlatcapGrey",
+        "ClothingHeadHatGreyFlatcap"
+      ],
+      "baseMetaSha256": "05cb369e4cc8413ff769fa1f92ba2b6cbf248e4e45ad33914c064ab291886203",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "icon",
+          "baseSha256": "d71d616309ed6f862c45013d53d8103903c0d5043941e895579add78ff029162",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "afd9b9cf6aab54a01a52be9c72c8b526febc2896babbd974e33925b80ef84095"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Head/Hats/hopcap.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Clothing/Head/Hats/hopcap.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/2fea0a59470c476cf3f927833d3918d89cbe6af8",
+      "consumers": [
+        "ClothingHeadHatHopcap"
+      ],
+      "baseMetaSha256": "b0d97134e771d10e83c8d3acec851fb065c40673d96ea748895a0c2c07746a99",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-HELMET",
+          "baseSha256": "eb935cef83fe0d31b3b4aec48884c86f4d1b3db1daf4bb2d1965c08d8407dbac",
+          "baseState": {
+            "name": "equipped-HELMET",
+            "directions": 4
+          },
+          "sha256": "a30a0734759ed0a34449db47d2d27ef0eeed0e755e17c712bc6a8dcf9376f0fd"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "5b4bcafcb47919c412016ca9c618fe60526a5187bc10baef3f6609fc0e519753",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "4857828ca78edba71eac862a89730792cf03507c9d40572eb8991be32c66c727"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Head/Hats/hoshat.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Clothing/Head/Hats/hoshat.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from cev-eris at commit https://github.com/discordia-space/CEV-Eris/commit/a75dee2e6d236612dbd403dd5f8687ca930c01f1, resprite by @mureixlol",
+      "consumers": [
+        "ClothingHeadHatHoshat"
+      ],
+      "baseMetaSha256": "c15ae2e7f9669f81c3ae10e752cc9cd5010c10b68d12ce4a974ae68fa6fb0b4d",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-HELMET",
+          "baseSha256": "35d68019f593068d45021c334c71686a105971829fccda59f4eac2e8a260def7",
+          "baseState": {
+            "name": "equipped-HELMET",
+            "directions": 4
+          },
+          "sha256": "37d1ace455847d746f770e30cea222cca4dfa908b1a9f250c7010fce3287603f"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "0e5371a1e3b55263fe216fb229bbb89470e7b92454993b796b4bf2133ef3d05e",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "ba918437625c49624128ec01fbadda67128fc5047b3c41db6e462a1a19973020"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Head/Hats/plaguedoctor.rsi",
+      "source": "SS14_SS220@56ff814176b0b3a81f7600ad68e3df804f01ebd1:Resources/Textures/Clothing/Head/Hats/plaguedoctor.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/4f6190e2895e09116663ef282d3ce1d8b35c032e, edited by Alekshhh, vox state sprited by Estkemran (Github) for SS220",
+      "consumers": [
+        "ClothingHeadHatPlaguedoctor"
+      ],
+      "baseMetaSha256": "35975dc3b73875142fb9a8cbe7f5213a4a3bccf46551a437533953bce0113b47",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-HELMET-vox",
+          "add": true,
+          "state": {
+            "name": "equipped-HELMET-vox",
+            "directions": 4
+          },
+          "sha256": "2dc012fb8933637339169b0aa343d9b6c50a9c51827a199d17e44f2d8234a43e"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Head/Hats/propellerhat.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Clothing/Head/Hats/propellerhat.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at https://github.com/tgstation/tgstation/commit/9bfce7e50375ac0b347c0236aa282de77c001767, resprite by sastr. (discord) for Space Station 14 server Мёртвый Космос",
+      "consumers": [
+        "ClothingHeadPropellerHat"
+      ],
+      "baseMetaSha256": "9fce32591f44c75f3276f2a674bcb5d49db133bb60e29a29f96aee8089d9f1de",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "icon",
+          "baseSha256": "494c3cb7ac741c5063ca21518c153b9c23e911c0f19e3bc3a0bce920a8174282",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "17f33e5694ad28a2d52eec870c9afeaa44e3bfb9ef378646754531a076f81765"
+        },
+        {
+          "name": "icon-on",
+          "baseSha256": "494c3cb7ac741c5063ca21518c153b9c23e911c0f19e3bc3a0bce920a8174282",
+          "baseState": {
+            "name": "icon-on"
+          },
+          "sha256": "17f33e5694ad28a2d52eec870c9afeaa44e3bfb9ef378646754531a076f81765"
+        },
+        {
+          "name": "off-equipped-HELMET",
+          "baseSha256": "4a70e8eaf05f61cfbf0d1b606ac137ae17da84aa8569673d9d9240483ed61f73",
+          "baseState": {
+            "name": "off-equipped-HELMET",
+            "directions": 4
+          },
+          "sha256": "878612024253cd3f487beca0b9a80bed31137ec978e34748ed03db9357150c71"
+        },
+        {
+          "name": "on-equipped-HELMET",
+          "baseSha256": "cee36afae10a5619372f5de1ab843912f73d61aa8940c112ed1d437ff7b8fd5c",
+          "baseState": {
+            "name": "on-equipped-HELMET",
+            "directions": 4,
+            "delays": [
+              [
+                0.1,
+                0.1,
+                0.1,
+                0.1
+              ],
+              [
+                0.1,
+                0.1,
+                0.1,
+                0.1
+              ],
+              [
+                0.1,
+                0.1,
+                0.1,
+                0.1
+              ],
+              [
+                0.1,
+                0.1,
+                0.1,
+                0.1
+              ]
+            ]
+          },
+          "sha256": "37c159daa9b4af3caec3997a1c5e75a13e087956dc784472a6b9878c56194593"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Head/Hats/security_trooper_hat.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Clothing/Head/Hats/security_trooper_hat.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Sprites made by @prazat911",
+      "consumers": [
+        "ClothingHeadHatSecurityTrooper"
+      ],
+      "baseMetaSha256": "6e4ab037d8d65630ad090d8c7c18b0d3da1eca1a0fc210b84953e341d293d533",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-HELMET",
+          "baseSha256": "fa7b05620810a5dc810daa94b8edbf8fce3415a3aa546da860ea51ac068cb5d6",
+          "baseState": {
+            "name": "equipped-HELMET",
+            "directions": 4
+          },
+          "sha256": "da67461d0937e4129d3bca9b88bbe2771549e578e6d27254d9c8c865b2c1f2ba"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "ff2f986fe994d38a652e224bf59ff450c50a053b014444eb5e630b9017860aff",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "bb77dd94feb89d84ff0b61ccab0b95fdef244be7ec116034648d33c2f57020d2"
+        },
+        {
+          "name": "inhand-left",
+          "baseSha256": "c16b07a92e5af4142bf063ec33679532ec62bf5c30c6f1e61a4b7d0c0716be59",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "sha256": "66bddcd97c2866712c261eb8840081e2b20d45e5533faa6fef04bde399be645c"
+        },
+        {
+          "name": "inhand-right",
+          "baseSha256": "d4e97f866429bf8563d8557dd15c2022851ae42e2c57d83a5cf6ebe9a4c5fa46",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "sha256": "f24170230bf3c20674e6b273bd49d49662c8882e84c388e4554e32be82d14f82"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Head/Hats/syndiecap_maa.rsi",
+      "source": "SS14_SS220@56ff814176b0b3a81f7600ad68e3df804f01ebd1:Resources/Textures/Clothing/Head/Hats/syndiecap_maa.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Sprited by belay5 (Discord), vox states sprited by Estkemran (Github) for SS220",
+      "consumers": [
+        "ClothingHeadHatSyndieMAA"
+      ],
+      "baseMetaSha256": "986d78fe0dfb42e70799b063f6fa8f10cc28e90ec82ee2e1858c54d16f280955",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-HELMET-vox",
+          "add": true,
+          "state": {
+            "name": "equipped-HELMET-vox",
+            "directions": 4
+          },
+          "sha256": "af4136442e16c6f335df93bb8dd608031dc7a1a5adbbe224583d28c5ecbe5427"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Head/Hats/tacticalmaidheadband.rsi",
+      "source": "SS14_SS220@56ff814176b0b3a81f7600ad68e3df804f01ebd1:Resources/Textures/Clothing/Head/Hats/tacticalmaidheadband.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Sprited by belay5 (Discord), vox states sprited by Estkemran (Github) for SS220",
+      "consumers": [
+        "ClothingHeadHatTacticalMaidHeadband"
+      ],
+      "baseMetaSha256": "986d78fe0dfb42e70799b063f6fa8f10cc28e90ec82ee2e1858c54d16f280955",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-HELMET-vox",
+          "add": true,
+          "state": {
+            "name": "equipped-HELMET-vox",
+            "directions": 4
+          },
+          "sha256": "489d37257eed59f504d7ee86c02a220e6ebb81e91f3fffa7f56fb4bfc1d30c7b"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Head/Hats/tophat.rsi",
+      "source": "SS14_SS220@56ff814176b0b3a81f7600ad68e3df804f01ebd1:Resources/Textures/Clothing/Head/Hats/tophat.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/4f6190e2895e09116663ef282d3ce1d8b35c032e, resprited by vimenant2 (discord)",
+      "consumers": [
+        "ClothingHeadHatTophat"
+      ],
+      "baseMetaSha256": "b0d97134e771d10e83c8d3acec851fb065c40673d96ea748895a0c2c07746a99",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-HELMET",
+          "baseSha256": "8195b55b70486fa800a87d2a2c64b954f1c096f2bc95d383d23184cb65423e9d",
+          "baseState": {
+            "name": "equipped-HELMET",
+            "directions": 4
+          },
+          "sha256": "819047da69659e956b57a02131663768bdfb9505f3d30a93751150d8fe9e867e"
+        },
+        {
+          "name": "equipped-HELMET-hamster",
+          "baseSha256": "88a29c14535b2e895858097680d00095046c800128534e73eb3f0b892cf91b76",
+          "baseState": {
+            "name": "equipped-HELMET-hamster",
+            "directions": 4
+          },
+          "sha256": "75a3b1a44276f7b08383505ef61c6063584d9f39e55e0f842ef8543aaf337f42"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "4df3ba86364fa2b4747c0be0fb9d837da5579dc073820f9715fdee8263079276",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "4c251883a0164a2619320ee9738fcdea2249acb97a061d6f53c36946d4711b7b"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Head/Hats/truckershat.rsi",
+      "source": "SS14_SS220@56ff814176b0b3a81f7600ad68e3df804f01ebd1:Resources/Textures/Clothing/Head/Hats/truckershat.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from baystation12 and modified by Swept at commit https://github.com/Baystation12/Baystation12/commit/80b2ded014aa871e6bceb6913b2961a23109aa23, resprited and sprited equipped-HELMET-hamster, equipped-HELMET-vox, all flipped variants by dinazewwr (Discord) for SS220",
+      "consumers": [
+        "ClothingHeadHatTrucker"
+      ],
+      "baseMetaSha256": "f2fe3dfa8c668ab39cd4b545a69f92a3d03e1a40d64d9300229d3799a0c6ea62",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-HELMET",
+          "baseSha256": "aca155eb1d2340e7826c07b4c2b2a603155bda51d7f615d499b78a5b976e1e84",
+          "baseState": {
+            "name": "equipped-HELMET",
+            "directions": 4
+          },
+          "sha256": "235e68a6a992c1954f1fe05e39dfc94e72089bc44400af814ab891eadc87e415"
+        },
+        {
+          "name": "equipped-HELMET-vox",
+          "add": true,
+          "state": {
+            "name": "equipped-HELMET-vox",
+            "directions": 4
+          },
+          "sha256": "c3fd234e0db3e579afdb16ba74709d2b40a7f3ae4f03f25a51173b28a45e4ed3"
+        },
+        {
+          "name": "flipped-equipped-HELMET-vox",
+          "add": true,
+          "state": {
+            "name": "flipped-equipped-HELMET-vox",
+            "directions": 4
+          },
+          "sha256": "4e7b54c67e6852e78797d77ff7882f928d2bd9abacade1122db772fd92b65143"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "7eb82ea87e833278068f59d0b36f80dc71ed56909ce6ae3f3ff58ffae513a19a",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "1092d1572b02cf9b573f14992244f4b5d29f759d961e98a58adebaf30d9b7586"
+        },
+        {
+          "name": "inhand-left",
+          "baseSha256": "14a3748ace6a5952e8b191330173e047432f3270fa08f942fed6d98de1a661eb",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "sha256": "92451949b2f03be63bca39dc14afaa04d18b45f5c212bdf3cf0e25a6b14ecd78"
+        },
+        {
+          "name": "inhand-right",
+          "baseSha256": "77ae2519a021ef6576fe476db83a2d52b3a28dd877bd2c075321e663a120d9ee",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "sha256": "c068001d928e2df44123ffb4787cf328b6ab669ede56b439aa8a839f94b1404d"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Head/Hats/ushanka.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Clothing/Head/Hats/ushanka.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/2fea0a59470c476cf3f927833d3918d89cbe6af8",
+      "consumers": [
+        "ClothingHeadHatUshanka"
+      ],
+      "baseMetaSha256": "b02e428cb5ddc1bfa6547f2b16aea74fe35245f749185ea3dbc2bed180910ca4",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-HELMET",
+          "baseSha256": "b2e4203b81d7cff09974fd1fa54e82164ad56bbe342a625716016c07bc64bb4a",
+          "baseState": {
+            "name": "equipped-HELMET",
+            "directions": 4
+          },
+          "sha256": "e3b776f4dbf00d20ca1f17bc32ebd434ac26a4b35ae0c858a06abc935586be24"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "c80014e383ee57623dbab5b1c88dc57f0098d81b0d3fcf8009ddcddc99f35eea",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "27ea3aa960b149558af72a7e30364885ef9cb451fa264f307f9b787c3b064dca"
+        },
+        {
+          "name": "icon-up",
+          "baseSha256": "dd06573ed2cfbac2a5a23cc962b77f06b33282e2f3f45b4f9339d184d570b2b3",
+          "baseState": {
+            "name": "icon-up"
+          },
+          "sha256": "80d62aafe2a3aabbf86573abf027b58aeec54005c3813b6314abe85ed8feadf5"
+        },
+        {
+          "name": "up-equipped-HELMET",
+          "baseSha256": "e559b9bd61375c8cebfc49f88e96028979f6b9baed26026bef1fcb0d93d86e44",
+          "baseState": {
+            "name": "up-equipped-HELMET",
+            "directions": 4
+          },
+          "sha256": "929a9d709e53142441c963c80ba2b09042f7b4b15fee9031bfe5845cc3c0f928"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Head/Hats/warden.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Clothing/Head/Hats/warden.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/2fea0a59470c476cf3f927833d3918d89cbe6af8",
+      "consumers": [
+        "ClothingHeadHatWarden"
+      ],
+      "baseMetaSha256": "b6ddeb1a44fee81bf868b414da6ebea9dddec7eb4f5c30a6bca97b60156abc33",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-HELMET",
+          "baseSha256": "e60dda0fde57258ce3b9b437c7b058f1403c695649cceaa0dff587d99d037da5",
+          "baseState": {
+            "name": "equipped-HELMET",
+            "directions": 4
+          },
+          "sha256": "33be3cedd3e9bb9becb002b1b3eae1774a2f78f8c154362df88e1acc4d42e3ce"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "a27968148479f6bd0001af0d03f47f6492b93c91003b96de113404cde55ada0c",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "3726f92f99c09904b33e075b9b03448f277e53fa1831931f0d108a5ac7fe9bd1"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Head/Hats/warden.rsi",
+      "source": "SS14_SS220@56ff814176b0b3a81f7600ad68e3df804f01ebd1:Resources/Textures/Clothing/Head/Hats/warden.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/2fea0a59470c476cf3f927833d3918d89cbe6af8, vox states sprited by Estkemran (Github) for SS220",
+      "consumers": [
+        "ClothingHeadHatWarden"
+      ],
+      "baseMetaSha256": "b6ddeb1a44fee81bf868b414da6ebea9dddec7eb4f5c30a6bca97b60156abc33",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-HELMET-vox",
+          "add": true,
+          "state": {
+            "name": "equipped-HELMET-vox",
+            "directions": 4
+          },
+          "sha256": "d8bb65b88561b29f9cb2c3fa35e4d714999fe3147a7b5d6e41a277e859750b14"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Head/Hats/witchhat.rsi",
+      "source": "SS14_SS220@56ff814176b0b3a81f7600ad68e3df804f01ebd1:Resources/Textures/Clothing/Head/Hats/witchhat.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/4f6190e2895e09116663ef282d3ce1d8b35c032e, resprited for 220 by NightmareStalker (github)",
+      "consumers": [
+        "ClothingHeadHatWitch1"
+      ],
+      "baseMetaSha256": "3a9a06589648ec1bd80deb596f829d502309f3e536652dae668e82aab54a76d4",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-HELMET",
+          "baseSha256": "94686869848c3f0bb4ac75e48890f5cab38f7cdb3090b42c0d4e66d59e4c0efa",
+          "baseState": {
+            "name": "equipped-HELMET",
+            "directions": 4
+          },
+          "sha256": "46b4f4013d55cd91ec4cb3e1eef05dc5b680fe9c802b76344af40cb3dfd3b726"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "b1f8e763726d11b0fc7120c449767e0a323cc6856ef7c78b086c2d422db6fadb",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "6e903135c0248a86f987cbd329e15a6c3c5c74a37e6aa54cf0b2f74bb3dfe5ea"
+        },
+        {
+          "name": "inhand-left",
+          "baseSha256": "b24d0f495aaff18e48cff27acfbb4091d5a6f9bbd2d1dea8785c58a74b4efed6",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "sha256": "e60277971dfd47c53b65c6689a5b9ab23f67fc795e830af23de62ea3950f67d0"
+        },
+        {
+          "name": "inhand-right",
+          "baseSha256": "c10247fc9297fe9c4d32dd0a34f20250b785ab4ff4648fdae5366e15a01e511d",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "sha256": "6314b375a5c0c68cb77cbd2d555b7251e65ac2e7c16849f28b7a999e8c424d4c"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Head/Hoods/Bio/bio.rsi",
+      "source": "SS14_SS220@56ff814176b0b3a81f7600ad68e3df804f01ebd1:Resources/Textures/Clothing/Head/Hoods/Bio/bio.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/2fea0a59470c476cf3f927833d3918d89cbe6af8. equipped-HELMET-vox state sprited by Estkemran (Github) for SS220",
+      "consumers": [
+        "MedicalBiosuit"
+      ],
+      "baseMetaSha256": "037dd7d7ce379c0ee1d57a7c3df4b67ba698f383395d2fe9f5db480e34b41935",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-HELMET",
+          "baseSha256": "8541bc91fea20efad11b9ee06f4b8ac864baee56527be126df8ea1f62fa0a7d2",
+          "baseState": {
+            "name": "equipped-HELMET",
+            "directions": 4
+          },
+          "sha256": "2b6f2845af22e43012b5867fed885c09077974f2a1480f6eed61f70a5679ff3e"
+        },
+        {
+          "name": "equipped-HELMET-vox",
+          "baseSha256": "2d8127a5e1646ef4ecc60861dc6ca0d583362e1ebd0dba2e7f3ecd97714a5365",
+          "baseState": {
+            "name": "equipped-HELMET-vox",
+            "directions": 4
+          },
+          "sha256": "6437a70e5ab35bfaf652f0f6dcf201e21beb2f24867e07577fc505858740700c"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "5b6ac1f0a041c0b226e64ba0e2240fe0cbf21b91b804ac30091cc0928ec2b74f",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "c2d740a88fcf5144b5290c4a92ec538e4775ad13c5a96c7f5a8896ded710683e"
+        },
+        {
+          "name": "inhand-left",
+          "baseSha256": "9894b9c20fbfdf90edc669d01ef050d10343a21214322d12f312cb37240d5003",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "sha256": "a6c89ced51833ce5e217c509a570876421de5ead74051ce81db4b17f94af5446"
+        },
+        {
+          "name": "inhand-right",
+          "baseSha256": "bb660a3a9cd39ba0ec07ece71024a4601baeb771d7769d7ff5a7eda51657405f",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "sha256": "ce4afe758c3431652c4d52bc22304e6195dc9c8c24dd5bd19cb08ad2875a1fe3"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Head/Hoods/Bio/cmo.rsi",
+      "source": "SS14_SS220@56ff814176b0b3a81f7600ad68e3df804f01ebd1:Resources/Textures/Clothing/Head/Hoods/Bio/cmo.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/2fea0a59470c476cf3f927833d3918d89cbe6af8. equipped-HELMET-vox state sprited by Estkemran (Github) for SS220",
+      "consumers": [
+        "ClothingHeadHatHoodBioCmo"
+      ],
+      "baseMetaSha256": "037dd7d7ce379c0ee1d57a7c3df4b67ba698f383395d2fe9f5db480e34b41935",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-HELMET",
+          "baseSha256": "f61a0fa09bd100a21dbeb8b0a3fce601117c19be89b2204796131c3aea2c14f8",
+          "baseState": {
+            "name": "equipped-HELMET",
+            "directions": 4
+          },
+          "sha256": "c9cc9a6c2271a0b9c734b43c5b09e2d33045540f51ffbda1f2ae4fc999f2b15d"
+        },
+        {
+          "name": "equipped-HELMET-vox",
+          "baseSha256": "ea62f1d68738a8f302953a2d96c5f7a3de1da9ab9e2a646629386d4cdad3c925",
+          "baseState": {
+            "name": "equipped-HELMET-vox",
+            "directions": 4
+          },
+          "sha256": "08e47943028dc466c17b4fa31eeef3b5a20d6758f56337e1f44eaa99d35e5858"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "26fbf8ee1515e153a7f727fd55840148e89f1a2cbc3807a295cb35aa82bd471a",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "8b5e075cca3e199f0c6796b29d276fcadbac49eb17475aa5abf81460cacd6d64"
+        },
+        {
+          "name": "inhand-left",
+          "baseSha256": "01f478b7aab21511e760adeeb46b181be96b0b52791d89f1f094d3edddf3b0c4",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "sha256": "3ed37a87691d7a197d39cc3910c856ce792f6a25607328860e86f2cc693152f8"
+        },
+        {
+          "name": "inhand-right",
+          "baseSha256": "30d2ae48eb4d024f678588e171e48aeda574c45c2496288a1720131951b12cca",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "sha256": "9dfd6c99a2a990edb74c796ed11c8142a362dab1bebfe2d55d2ef9a356f9dbb3"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Head/Hoods/Bio/general.rsi",
+      "source": "SS14_SS220@56ff814176b0b3a81f7600ad68e3df804f01ebd1:Resources/Textures/Clothing/Head/Hoods/Bio/general.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/2fea0a59470c476cf3f927833d3918d89cbe6af8. equipped-HELMET-vox state sprited by Estkemran (Github) for SS220",
+      "consumers": [
+        "ClothingHeadHatHoodBioGeneral",
+        "EmergencyBiosuit"
+      ],
+      "baseMetaSha256": "037dd7d7ce379c0ee1d57a7c3df4b67ba698f383395d2fe9f5db480e34b41935",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-HELMET",
+          "baseSha256": "a4565a40e097eb1eb4c639dc87834cec9fa23ebaba4b686097b9e47e2868ae41",
+          "baseState": {
+            "name": "equipped-HELMET",
+            "directions": 4
+          },
+          "sha256": "2b6f2845af22e43012b5867fed885c09077974f2a1480f6eed61f70a5679ff3e"
+        },
+        {
+          "name": "equipped-HELMET-vox",
+          "baseSha256": "2d8127a5e1646ef4ecc60861dc6ca0d583362e1ebd0dba2e7f3ecd97714a5365",
+          "baseState": {
+            "name": "equipped-HELMET-vox",
+            "directions": 4
+          },
+          "sha256": "6437a70e5ab35bfaf652f0f6dcf201e21beb2f24867e07577fc505858740700c"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "2fc124d09b090c2023db2cad84a63033b58b0c074cf42a206671cf9c165fc11f",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "c2d740a88fcf5144b5290c4a92ec538e4775ad13c5a96c7f5a8896ded710683e"
+        },
+        {
+          "name": "inhand-left",
+          "baseSha256": "1f34fc4830ad1e1e5be5f43abf1861977fb752d8e72b24b6e37db5b6a2981ef8",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "sha256": "a6c89ced51833ce5e217c509a570876421de5ead74051ce81db4b17f94af5446"
+        },
+        {
+          "name": "inhand-right",
+          "baseSha256": "b50f7edeabd538e2c44108bcf13106301d5ef01432123d0f96c75bf1bef69712",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "sha256": "ce4afe758c3431652c4d52bc22304e6195dc9c8c24dd5bd19cb08ad2875a1fe3"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Head/Hoods/Bio/janitor.rsi",
+      "source": "SS14_SS220@56ff814176b0b3a81f7600ad68e3df804f01ebd1:Resources/Textures/Clothing/Head/Hoods/Bio/janitor.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/2fea0a59470c476cf3f927833d3918d89cbe6af8. equipped-HELMET-vox state sprited by Estkemran (Github) for SS220",
+      "consumers": [
+        "ClothingHeadHatHoodBioJanitor",
+        "JanitorialBiosuit"
+      ],
+      "baseMetaSha256": "037dd7d7ce379c0ee1d57a7c3df4b67ba698f383395d2fe9f5db480e34b41935",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-HELMET",
+          "baseSha256": "53bfda9a640c407723d2c570af596cd4545805b4461ba0fb1de4464dbfc9d90a",
+          "baseState": {
+            "name": "equipped-HELMET",
+            "directions": 4
+          },
+          "sha256": "4612bb69394a936db555b65ce1daec3def9ceed088131b948e2417867a1d8a83"
+        },
+        {
+          "name": "equipped-HELMET-vox",
+          "baseSha256": "9fe370fcdd20f6dfd3fd63796b27a1fea93332c50cd52e7b3f72fdc11605bfb5",
+          "baseState": {
+            "name": "equipped-HELMET-vox",
+            "directions": 4
+          },
+          "sha256": "33120505fcebf789813821e62322deda3fffed34c159289a554d1665078cfb9a"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "cec9d3b747396610ab89b1a285bed160ca111a04be0c61b755620989e6dc51ee",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "8603e08997575299fd94b8a010fd2dc9a3c6b988ef25368ae127cf66e4118952"
+        },
+        {
+          "name": "inhand-left",
+          "baseSha256": "76c93845304017762c3e4d283e865ce0c3ebf50bc11ece737a9f07358bb36e12",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "sha256": "cc0c5e6dd8b59fe869b80f52d12c076daf70530cb194e7d12dd8f6b5c64ca660"
+        },
+        {
+          "name": "inhand-right",
+          "baseSha256": "4409ab62ad5a73241f5d1d0479969aa4d6a0e8f6c3e99967337991656d1d1a5b",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "sha256": "815e5c95c42e3a32c529ab874e1e484ac935a7895f09fbab88bbd133588b167c"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Head/Hoods/Bio/janitor.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Clothing/Head/Hoods/Bio/janitor.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/2fea0a59470c476cf3f927833d3918d89cbe6af8. equipped-HELMET-vox state taken from /vg/station at commit https://github.com/vgstation-coders/vgstation13/commit/31d6576ba8102135d058ef49c3cb6ecbe8db8a79, equipped-HELMET-reptilian made by yri_nouri",
+      "consumers": [
+        "ClothingHeadHatHoodBioJanitor",
+        "JanitorialBiosuit"
+      ],
+      "baseMetaSha256": "037dd7d7ce379c0ee1d57a7c3df4b67ba698f383395d2fe9f5db480e34b41935",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-HELMET-reptilian",
+          "add": true,
+          "state": {
+            "name": "equipped-HELMET-reptilian",
+            "directions": 4
+          },
+          "sha256": "666f9f74d97613b73c2e77b59f35346120e9dc0f682683af9e3cdcacf006d5ee"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Head/Hoods/Bio/scientist.rsi",
+      "source": "SS14_SS220@56ff814176b0b3a81f7600ad68e3df804f01ebd1:Resources/Textures/Clothing/Head/Hoods/Bio/scientist.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/2fea0a59470c476cf3f927833d3918d89cbe6af8. equipped-HELMET-vox state sprited by Estkemran (Github) for SS220",
+      "consumers": [
+        "ClothingHeadHatHoodBioScientist",
+        "ScienceBiosuit"
+      ],
+      "baseMetaSha256": "04d7580dd63d7684d1e8f1020a1ff1e410b84c158439a1e69c8ac8e23d5e2945",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-HELMET",
+          "baseSha256": "23a7cf370ee84b36dc545f2a236c72ce65b4e56a8be7af0a787961740fd9f35b",
+          "baseState": {
+            "name": "equipped-HELMET",
+            "directions": 4
+          },
+          "sha256": "b73ad63c54b0640c72fc8024eddb6ac832f706195487a8c86640d93e7440c621"
+        },
+        {
+          "name": "equipped-HELMET-vox",
+          "baseSha256": "8c01d3ce0f70dcc732d6b76b4dccad60829726fab64b87b1b6ddab34c96af0a9",
+          "baseState": {
+            "name": "equipped-HELMET-vox",
+            "directions": 4
+          },
+          "sha256": "5defd57ded799217306ebd9639554bd2931f376be61e58c14102da8eb4e8d763"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "ba4251e0479fb65416109673cfebffcde9e73ebc2a52c139529a43d3898e7872",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "764d97e76de7e9435cf40ea37dfc828f6366fdf0831aad10f9a785d6ad644c71"
+        },
+        {
+          "name": "inhand-left",
+          "baseSha256": "425ea16c0c03546b0b93aa8bc932e63391de4e8f1d2ef176d1cabdf2f70d2c15",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "sha256": "6a63098775d75167f46f0ea2d5fc3d9d50428e3aecbf173c71e933eadfc16a3c"
+        },
+        {
+          "name": "inhand-right",
+          "baseSha256": "ce27ca2874db11939104887501b3dd4d0b61b05efcf8dae6b4ce7f03a0b8242d",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "sha256": "f97a7c7d5cb800697b79f2f6ade33a084a10ec01f950097b767b9401fd95448a"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Head/Hoods/Bio/scientist.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Clothing/Head/Hoods/Bio/scientist.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/2fea0a59470c476cf3f927833d3918d89cbe6af8 and modified by KingFroozy (github) for space station 14 server Мёртвый космос, equipped-HELMET-reptilian made by yri_nouri",
+      "consumers": [
+        "ClothingHeadHatHoodBioScientist",
+        "ScienceBiosuit"
+      ],
+      "baseMetaSha256": "04d7580dd63d7684d1e8f1020a1ff1e410b84c158439a1e69c8ac8e23d5e2945",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-HELMET-reptilian",
+          "add": true,
+          "state": {
+            "name": "equipped-HELMET-reptilian",
+            "directions": 4
+          },
+          "sha256": "1023907bb7f2d503147b2b3a23a0c2a7821f950f048691ae2d784db634d253fb"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Head/Hoods/Bio/security.rsi",
+      "source": "SS14_SS220@56ff814176b0b3a81f7600ad68e3df804f01ebd1:Resources/Textures/Clothing/Head/Hoods/Bio/security.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/2fea0a59470c476cf3f927833d3918d89cbe6af8. equipped-HELMET-vox state sprited by Estkemran (Github) for SS220",
+      "consumers": [
+        "ClothingHeadHatHoodBioSecurity",
+        "SecurityBiosuit"
+      ],
+      "baseMetaSha256": "037dd7d7ce379c0ee1d57a7c3df4b67ba698f383395d2fe9f5db480e34b41935",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-HELMET",
+          "baseSha256": "75d105bf03fca0157fe4f1682a276f430f29061ed55d66d88b888d921b5a8ee8",
+          "baseState": {
+            "name": "equipped-HELMET",
+            "directions": 4
+          },
+          "sha256": "37f1c754f29a8eb0ff5ba5b4c89296b36448060d46b7842158b11cfeefdbcf68"
+        },
+        {
+          "name": "equipped-HELMET-vox",
+          "baseSha256": "b1209c6a35b211d32274bd704e6cdc4c34bdcf5cd8415c79ef01662bf1bf207a",
+          "baseState": {
+            "name": "equipped-HELMET-vox",
+            "directions": 4
+          },
+          "sha256": "57d044372685915bb815754df6b0400bc01ec05f3faea6cec6f777b7de0d076c"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "285a0cff2ad1b9064dfe3e1194e4e55bfbab9dad057dfff652ec7f6f02000fa2",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "7d2dd1c2e930c91878fccd144a6b4d50ef84c0a0f5354a68589697849ef93981"
+        },
+        {
+          "name": "inhand-left",
+          "baseSha256": "98bc1b44cd26194bee9fd24e5a0a8ffca46a9875f04b07bda25919a2f7eecd24",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "sha256": "2b370eb08e4bb474c0f1376fce112b8f5a0c867ee1ac7bb01c193cae5c716b7d"
+        },
+        {
+          "name": "inhand-right",
+          "baseSha256": "3f62ee907e289de94621dd537c81fb59742a8a0fa750a8629f818ce7ea8786db",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "sha256": "5fc37d131e1f4819714f26b180d0b24af12994087db5f49d3f96ea396cd4ade2"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Head/Hoods/Bio/virology.rsi",
+      "source": "SS14_SS220@56ff814176b0b3a81f7600ad68e3df804f01ebd1:Resources/Textures/Clothing/Head/Hoods/Bio/virology.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/2fea0a59470c476cf3f927833d3918d89cbe6af8. equipped-HELMET-vox state sprited by Estkemran (Github) for SS220",
+      "consumers": [
+        "ClothingHeadHatHoodBioVirology"
+      ],
+      "baseMetaSha256": "037dd7d7ce379c0ee1d57a7c3df4b67ba698f383395d2fe9f5db480e34b41935",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-HELMET",
+          "baseSha256": "8ee8815f26d6aa0d5a191d85a6bd8031d6c3665ade30aeaa63754dbb38ecc52d",
+          "baseState": {
+            "name": "equipped-HELMET",
+            "directions": 4
+          },
+          "sha256": "f51553e5b63b13e5b404fff774a7fdd5498e2d3bdfe9bd549fd5fd4e6ad7c721"
+        },
+        {
+          "name": "equipped-HELMET-vox",
+          "baseSha256": "9b3c1de45ca4e4bbf8968f07440e7caf2695f29c330a86f31e230ad8ce3e213b",
+          "baseState": {
+            "name": "equipped-HELMET-vox",
+            "directions": 4
+          },
+          "sha256": "7b5cec8f87d07421f6c52f63c92026ca6e3faba977004fa7da921985bb7af374"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "0edc0cc3714c298b48e0497aee9f4a17b9a20e2e1a6c2867631c1725ed2879d2",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "bdfc07a7d09eac7f5f5ff140076589f83df5ef450f36db89715eb32bcf87137e"
+        },
+        {
+          "name": "inhand-left",
+          "baseSha256": "dcf9f8f5aec09dd11d959b161230f9bdbf84f3182b1439ec04ad58579e4c91c5",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "sha256": "6456259aba1f60db197a74ffcc865a2f9e1c5b517c93c22b1a9420dcdd283384"
+        },
+        {
+          "name": "inhand-right",
+          "baseSha256": "ea9cd87f74ef67a96939cf42013e027e08485f2360c996abf905e6c90d530436",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "sha256": "237704011d13050eb7767e35c1c42197a4cf6d64ff2fee4803215ae1e8081b0a"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Head/Hoods/Coat/hoodbartender.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Clothing/Head/Hoods/Coat/hoodbartender.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Resprited by @mishutka09 (discord:1152277579206774854)",
+      "consumers": [
+        "ClothingHeadHatHoodWinterBartender"
+      ],
+      "baseMetaSha256": "06fee69d6cb9f68709782b7c681758abee5c2d0681607c73860f0e1be640cf23",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-HELMET",
+          "baseSha256": "bd668ce24f2894d4ccf1a9ad7bb2f707768928ea6978aba582c5d9be508b1fc3",
+          "baseState": {
+            "name": "equipped-HELMET",
+            "directions": 4
+          },
+          "sha256": "735b362a0b1ae055cc11599a559bc4315e35fe3fa4a66c6b8128bcbfa12fd781"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "5f8f33a492397ed509fd1ff923a2753e423dc47510673df1f715487de54a5023",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "fce97c3e6c7604ea50f9f372c6b1c0bf1394e8fd9db7b2221e08a9de1333c58b"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Head/Hoods/Coat/hoodcaptain.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Clothing/Head/Hoods/Coat/hoodcaptain.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from https://github.com/tgstation/tgstation/commit/46a92082e4dd599e233ebf280050fb5be0107da9",
+      "consumers": [
+        "ClothingHeadHatHoodWinterCaptain"
+      ],
+      "baseMetaSha256": "06fee69d6cb9f68709782b7c681758abee5c2d0681607c73860f0e1be640cf23",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-HELMET",
+          "baseSha256": "691d5f60efdd79b86e1d629467d378164b3bfb154bf0e229234026629ff1203a",
+          "baseState": {
+            "name": "equipped-HELMET",
+            "directions": 4
+          },
+          "sha256": "8c3fc9af833b7fa45356b9502097e11f0e2efe64065970f8f2b950e6a6f52812"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "d2a1109c7a42dda07e6f973559c6513aef021a41e5eda2fc05b1b09f49bd8c1d",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "c513cef2292bfa6032a45cbd3abb783e720c3c24a18a402a09df60a9770664d9"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Head/Hoods/Coat/hoodcargo.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Clothing/Head/Hoods/Coat/hoodcargo.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from https://github.com/tgstation/tgstation/commit/46a92082e4dd599e233ebf280050fb5be0107da9",
+      "consumers": [
+        "ClothingHeadHatHoodWinterCargo"
+      ],
+      "baseMetaSha256": "06fee69d6cb9f68709782b7c681758abee5c2d0681607c73860f0e1be640cf23",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-HELMET",
+          "baseSha256": "df88a63170c3e5047d83fbb025fe658cad80ec1f92dd742a9481be65d145ccbc",
+          "baseState": {
+            "name": "equipped-HELMET",
+            "directions": 4
+          },
+          "sha256": "f11da7d4977ed747e39c3535eb1c98c51548b55aa2e8e288675136a2b6af2718"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "f3f4ca657519eaf1fb8b5935b9d69f6ec6cf1af6200a0f2f345810e3fea86440",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "ef5565958875bc3711ce77361f8c94a61729b9d1847ca676435201ae240de550"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Head/Hoods/Coat/hoodce.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Clothing/Head/Hoods/Coat/hoodce.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from https://github.com/tgstation/tgstation/commit/46a92082e4dd599e233ebf280050fb5be0107da9",
+      "consumers": [
+        "ClothingHeadHatHoodWinterCE"
+      ],
+      "baseMetaSha256": "06fee69d6cb9f68709782b7c681758abee5c2d0681607c73860f0e1be640cf23",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-HELMET",
+          "baseSha256": "03702944b793645f2e7f46756c59108ed82a0176525781ed7d29d0bb11af28dd",
+          "baseState": {
+            "name": "equipped-HELMET",
+            "directions": 4
+          },
+          "sha256": "763603a2607be678a91e1798ead42c6a12d971eefc0b160dd587371ebe7a6cbd"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "35c986fc982cb369bdc28607effb90d4ed25c7754169210102c2031bced4ef32",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "0d3d91da2e3f044b8d7a1fd85b969019c0e31108d5be6421c64bea6b4f44695e"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Head/Hoods/Coat/hoodcentcom.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Clothing/Head/Hoods/Coat/hoodcentcom.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from https://github.com/tgstation/tgstation/commit/46a92082e4dd599e233ebf280050fb5be0107da9",
+      "consumers": [
+        "ClothingHeadHatHoodWinterCentcom"
+      ],
+      "baseMetaSha256": "06fee69d6cb9f68709782b7c681758abee5c2d0681607c73860f0e1be640cf23",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-HELMET",
+          "baseSha256": "2fbae4bdaaa84c86dbb589e8d84ef4dd817770aea75e6d839cff04ec7ec52518",
+          "baseState": {
+            "name": "equipped-HELMET",
+            "directions": 4
+          },
+          "sha256": "897f6c215f124030f5fa783822adf161758a251fc432be41b4a3ac88f10fa886"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "0013527a6f3eadd9fbe93aed37263fbdeebc11b64c25a6f4ad635bb2a2f6ffd4",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "d75002732a8520d9b12393a5b86b0c44d17c0e41dcea2ec23e12be9c77df0328"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Head/Hoods/Coat/hoodchemist.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Clothing/Head/Hoods/Coat/hoodchemist.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from https://github.com/tgstation/tgstation/commit/46a92082e4dd599e233ebf280050fb5be0107da9",
+      "consumers": [
+        "ClothingHeadHatHoodWinterChem"
+      ],
+      "baseMetaSha256": "06fee69d6cb9f68709782b7c681758abee5c2d0681607c73860f0e1be640cf23",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-HELMET",
+          "baseSha256": "4ac6b5688a0e46d4a531354aaee8c87cf9d1f5ca3d66b42b5525f438572105f3",
+          "baseState": {
+            "name": "equipped-HELMET",
+            "directions": 4
+          },
+          "sha256": "805c41f678b80078411cce86ec79a971c995b7b8915aa3e5561aa35b3ceffc18"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "d7622b8f80b4f39026fd4ca421b6c9114bd73d271fde8103ffe18e20f0564457",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "6ec3b893f78ba0e88306736565a5254500c694e45fe813bb8023f1252a4b8ac9"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Head/Hoods/Coat/hoodcmo.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Clothing/Head/Hoods/Coat/hoodcmo.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from https://github.com/tgstation/tgstation/commit/46a92082e4dd599e233ebf280050fb5be0107da9",
+      "consumers": [
+        "ClothingHeadHatHoodWinterCMO"
+      ],
+      "baseMetaSha256": "06fee69d6cb9f68709782b7c681758abee5c2d0681607c73860f0e1be640cf23",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-HELMET",
+          "baseSha256": "29f79c7cea1ac17a62190a07a15685923da0b99dd86ba133f354ab24448aee74",
+          "baseState": {
+            "name": "equipped-HELMET",
+            "directions": 4
+          },
+          "sha256": "c6a69c3653786e581e71060861f49fd75219aaa8f97f7131d64714de65bde502"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "88cd67d955f1d3e9aea4eabce86d39cd24e8f2b5a82e28f86971ac339eb1ec72",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "0b377c2ead16d3df920396f9753e0368d6e59b230b16007eb1fab378bd5f5ae3"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Head/Hoods/Coat/hooddefault.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Clothing/Head/Hoods/Coat/hooddefault.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from https://github.com/tgstation/tgstation/commit/46a92082e4dd599e233ebf280050fb5be0107da9",
+      "consumers": [
+        "ClothingHeadHatHoodWinterColorBlack",
+        "ClothingHeadHatHoodWinterColorBlue",
+        "ClothingHeadHatHoodWinterColorBrown",
+        "ClothingHeadHatHoodWinterColorGray",
+        "ClothingHeadHatHoodWinterColorGreen",
+        "ClothingHeadHatHoodWinterColorLightBrown",
+        "ClothingHeadHatHoodWinterColorOrange",
+        "ClothingHeadHatHoodWinterColorPurple",
+        "ClothingHeadHatHoodWinterColorRed",
+        "ClothingHeadHatHoodWinterColorWhite",
+        "ClothingHeadHatHoodWinterColorYellow",
+        "ClothingHeadHatHoodWinterDefault"
+      ],
+      "baseMetaSha256": "831cfeea52b0d10ffe9ffa3d129c49a8836d170ea9b41cb9ee7837bff06d4edb",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "coatybits-equipped-HELMET",
+          "baseSha256": "aa7405bb95177005625c32d3686e31863e4233298317d2de63fbff9e2a63a299",
+          "baseState": {
+            "name": "coatybits-equipped-HELMET",
+            "directions": 4
+          },
+          "sha256": "cc73cab37d0615dc1aab525eb69f322081ddd7a3273b82865cd2838362db789e"
+        },
+        {
+          "name": "coatybits-icon",
+          "baseSha256": "c99bd602295ce9cddcb32b3a626020e569308ac2232cf1f04f3c24f6bc0d1fb8",
+          "baseState": {
+            "name": "coatybits-icon"
+          },
+          "sha256": "e8600c5f000ec2f17e4d8e3bd7ebdecb62ec67be5fc903403146ef4a689ee1cf"
+        },
+        {
+          "name": "equipped-HELMET",
+          "baseSha256": "414f3726ddc5caeeb7ac8b95489046e57ec3ef04f4311fa468a48c25aa635b9c",
+          "baseState": {
+            "name": "equipped-HELMET",
+            "directions": 4
+          },
+          "sha256": "237bae43a1f5f14966a7df4918221957126db53e8cbaa28fe66b04b12657e2ff"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "8bd3375b11984780876e9e47535f95cbf45cd0d3746ea0406819cf4519a70892",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "e8260f6287fe8e7dabd432582fa67edf289778568fb350d8ca5d5a8711c847a4"
+        },
+        {
+          "name": "winterbits-equipped-HELMET",
+          "baseSha256": "786a6744c913fb34a0d9774c23094f91dd24990db8fe1774b791b00970d8b624",
+          "baseState": {
+            "name": "winterbits-equipped-HELMET",
+            "directions": 4
+          },
+          "sha256": "0758fd44641a6b4d2e78a10536ea678151aeda9c36d88c32c532b45e4125b9b1"
+        },
+        {
+          "name": "winterbits-icon",
+          "baseSha256": "7d3613d96eb52fb1068473792612b9733d4df48bc949f7cdd7a0d0c0ca327a84",
+          "baseState": {
+            "name": "winterbits-icon"
+          },
+          "sha256": "1566b7911aba44e971b0c1fc66b1fdad9113e1b5d5128e0ce6678c06aa83fe37"
+        },
+        {
+          "name": "winterbits-tan-equipped-HELMET",
+          "baseSha256": "36f052d78c6a7fc4f4799a221b0fe9b8ea35b529bb20d8a8de16dae39f91b390",
+          "baseState": {
+            "name": "winterbits-tan-equipped-HELMET",
+            "directions": 4
+          },
+          "sha256": "03f6f886f5ad86f66c6e83bdd01760653fdef2c6c899825a5d52737c3743b393"
+        },
+        {
+          "name": "winterbits-tan-icon",
+          "baseSha256": "878bd7d29370ab0f773a0a2d904b1b8c370f8658ac469020be8723efbe2e5ede",
+          "baseState": {
+            "name": "winterbits-tan-icon"
+          },
+          "sha256": "fdeeed7265afc5739ea093c32da4fd246af957becce054afb3cdca3c1ed67208"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Head/Hoods/Coat/hoodengi.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Clothing/Head/Hoods/Coat/hoodengi.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from https://github.com/tgstation/tgstation/commit/46a92082e4dd599e233ebf280050fb5be0107da9",
+      "consumers": [
+        "ClothingHeadHatHoodWinterEngineer"
+      ],
+      "baseMetaSha256": "06fee69d6cb9f68709782b7c681758abee5c2d0681607c73860f0e1be640cf23",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-HELMET",
+          "baseSha256": "086dae9a7d41654e6ca99637986a0784c42a2f433aa47123df491fce19849681",
+          "baseState": {
+            "name": "equipped-HELMET",
+            "directions": 4
+          },
+          "sha256": "09fe8c155d72a25dcec71d6ea51fde2ff116968a6b877eb9b4d299a6f68169c6"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "201de62e4868c9252fdca674e1b4e77e838af63b996e1a68eaa0efa76cb21901",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "ce87535966a859b00cabfe7d28b89ce802c298c52b75b31a5d08fa870f6fdc32"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Head/Hoods/Coat/hoodhop.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Clothing/Head/Hoods/Coat/hoodhop.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from https://github.com/tgstation/tgstation/commit/46a92082e4dd599e233ebf280050fb5be0107da9",
+      "consumers": [
+        "ClothingHeadHatHoodWinterHOP"
+      ],
+      "baseMetaSha256": "06fee69d6cb9f68709782b7c681758abee5c2d0681607c73860f0e1be640cf23",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-HELMET",
+          "baseSha256": "52811820a761e174ac6c1c9c6bd202bf7ade5d5b2453d62f09fed8c828e0c721",
+          "baseState": {
+            "name": "equipped-HELMET",
+            "directions": 4
+          },
+          "sha256": "4cd844a58708bf0ccb981734c6e0625c2c1560c42f4663e5c03907b1b4bd2d64"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "e751e655ae146a030c4f1ad142a921e244ed46eec62e441dcdfafc0f782fdddb",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "69ba24f060faea2cf58fb9bdce763ddd6da3f84758339705a8e1db6d28b114c1"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Head/Hoods/Coat/hoodhos.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Clothing/Head/Hoods/Coat/hoodhos.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from https://github.com/tgstation/tgstation/commit/46a92082e4dd599e233ebf280050fb5be0107da9",
+      "consumers": [
+        "ClothingHeadHatHoodWinterHOS"
+      ],
+      "baseMetaSha256": "06fee69d6cb9f68709782b7c681758abee5c2d0681607c73860f0e1be640cf23",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-HELMET",
+          "baseSha256": "9e3f9e31aed648c3a4ec421128eeb24b893aea97bc3cd2e4df5280f56c8928b5",
+          "baseState": {
+            "name": "equipped-HELMET",
+            "directions": 4
+          },
+          "sha256": "4d5a10da161783f2a0f6ca2e8b012bec4a1014774d7576949d3e73701277d072"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "bd96453f30ab6afc2d9515e7fdcbb024545c26771732904d0557dd3fe2e59de8",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "b53c41cdd8c88b62cd07d1e412c7f058dbf9609ba31be484121b77a6df594fea"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Head/Hoods/Coat/hoodhydro.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Clothing/Head/Hoods/Coat/hoodhydro.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from https://github.com/tgstation/tgstation/commit/46a92082e4dd599e233ebf280050fb5be0107da9",
+      "consumers": [
+        "ClothingHeadHatHoodWinterHydro"
+      ],
+      "baseMetaSha256": "06fee69d6cb9f68709782b7c681758abee5c2d0681607c73860f0e1be640cf23",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-HELMET",
+          "baseSha256": "c290491323975781576b776a9ddef47f6dab9020113def4ea565cac113861cd6",
+          "baseState": {
+            "name": "equipped-HELMET",
+            "directions": 4
+          },
+          "sha256": "336cfb792625dd2b9ac7a986e86fbd36b336013940f98fd14f2b75248ecb4393"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "0e54f5898049e62e328793cdec654002b6c82eb3bad9b051aca90fbd3ceb160e",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "196a1a33999dc5cdf853a6a4377d45519fe6abe455fc45d09ca2fb7d617ab7ea"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Head/Hoods/Coat/hoodjani.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Clothing/Head/Hoods/Coat/hoodjani.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from https://github.com/tgstation/tgstation/commit/46a92082e4dd599e233ebf280050fb5be0107da9",
+      "consumers": [
+        "ClothingHeadHatHoodWinterJani"
+      ],
+      "baseMetaSha256": "06fee69d6cb9f68709782b7c681758abee5c2d0681607c73860f0e1be640cf23",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-HELMET",
+          "baseSha256": "adbe6d0745c5e1efa21fb522b628a542c453295c62520e2b623f5038cd6a4054",
+          "baseState": {
+            "name": "equipped-HELMET",
+            "directions": 4
+          },
+          "sha256": "b04a8a703a8293ad82dbf15c42db062fbbdba1362d72be2f74b32bcad933d8c3"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "89e2acb239fddf3d330ee99b70c85c4548e0b423625e7f53f21343ccc7485009",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "ed01ed73cfd23cd6184d982d9365397d0814bf33bfa46bf5e0c004ffdef50690"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Head/Hoods/Coat/hoodmed.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Clothing/Head/Hoods/Coat/hoodmed.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from https://github.com/tgstation/tgstation/commit/46a92082e4dd599e233ebf280050fb5be0107da9",
+      "consumers": [
+        "ClothingHeadHatHoodWinterMed"
+      ],
+      "baseMetaSha256": "06fee69d6cb9f68709782b7c681758abee5c2d0681607c73860f0e1be640cf23",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-HELMET",
+          "baseSha256": "b69b95560737770fdb5a3f2fe89776b6757cd9dedec634e62857479bd403a9c1",
+          "baseState": {
+            "name": "equipped-HELMET",
+            "directions": 4
+          },
+          "sha256": "805c41f678b80078411cce86ec79a971c995b7b8915aa3e5561aa35b3ceffc18"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "c42e57f6c5f4dce6aac9e0ba3282acde56c31c7c70ab2541180d9a85e5e029ec",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "6ec3b893f78ba0e88306736565a5254500c694e45fe813bb8023f1252a4b8ac9"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Head/Hoods/Coat/hoodmime.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Clothing/Head/Hoods/Coat/hoodmime.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Resprited by @mishutka09 (discord:1152277579206774854)",
+      "consumers": [
+        "ClothingHeadHatHoodWinterMime"
+      ],
+      "baseMetaSha256": "06fee69d6cb9f68709782b7c681758abee5c2d0681607c73860f0e1be640cf23",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-HELMET",
+          "baseSha256": "7496cf44e4faaae5f06d8997e96ded9df2771036794d0ecc8b68f7fac3bc5e09",
+          "baseState": {
+            "name": "equipped-HELMET",
+            "directions": 4
+          },
+          "sha256": "d68bad3c40870a06b9869135d21cceaca497914684122b52f8d5a043b3abca46"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "3ca7f5978b7f0de98e2d5ac39fed9fc96f9cb782316d4b6500ad498ed678467d",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "1522029cc758de07de949b94cd56b9d1ade8a9fa6389cda07ca72ca5f2d605a6"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Head/Hoods/Coat/hoodminer.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Clothing/Head/Hoods/Coat/hoodminer.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from https://github.com/tgstation/tgstation/commit/46a92082e4dd599e233ebf280050fb5be0107da9",
+      "consumers": [
+        "ClothingHeadHatHoodWinterMiner"
+      ],
+      "baseMetaSha256": "06fee69d6cb9f68709782b7c681758abee5c2d0681607c73860f0e1be640cf23",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-HELMET",
+          "baseSha256": "22ae9f3b133a93063f98ad224929808ac5d4ac01fb7f15b07d155f67f5df8bb6",
+          "baseState": {
+            "name": "equipped-HELMET",
+            "directions": 4
+          },
+          "sha256": "02e097e79a0bb361e8241e2efe3d310ffcd435c9d4fad4064b61da839af1fb60"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "c3c045dc836ef6d8fce4f74f825decf02521aa7fe3c9e1ece5307e539d142e09",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "308aa946a1db1edbab0098b65bec4e15f1863b6247d4c5feaedd2ddc8bb1bb29"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Head/Hoods/Coat/hoodpara.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Clothing/Head/Hoods/Coat/hoodpara.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from https://github.com/tgstation/tgstation/commit/46a92082e4dd599e233ebf280050fb5be0107da9",
+      "consumers": [
+        "ClothingHeadHatHoodWinterPara"
+      ],
+      "baseMetaSha256": "06fee69d6cb9f68709782b7c681758abee5c2d0681607c73860f0e1be640cf23",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-HELMET",
+          "baseSha256": "c8b36a26ec2ad1a1dcfaf74ca00c2b7ff143fa660ef293603eeb961ca5d50398",
+          "baseState": {
+            "name": "equipped-HELMET",
+            "directions": 4
+          },
+          "sha256": "c7b8f897e6a60d266c24363b8b1f332c7a45735891ef5bc3c38a7310c26766a6"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "4bcb6ba1b9e3c14f96d477a821117fb2200e1664b94d77fa51f14cded9f53a4d",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "dd90656f5de5f771fba9ca84c0bcf2a04615a835fb95fcfea59f367b10bb531a"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Head/Hoods/Coat/hoodqm.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Clothing/Head/Hoods/Coat/hoodqm.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from https://github.com/tgstation/tgstation/commit/46a92082e4dd599e233ebf280050fb5be0107da9",
+      "consumers": [
+        "ClothingHeadHatHoodWinterQM"
+      ],
+      "baseMetaSha256": "06fee69d6cb9f68709782b7c681758abee5c2d0681607c73860f0e1be640cf23",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-HELMET",
+          "baseSha256": "511bcf6f3e75e274a10b0e680f427e253282f5bc80cf72ab12245856beb302d8",
+          "baseState": {
+            "name": "equipped-HELMET",
+            "directions": 4
+          },
+          "sha256": "4d5a10da161783f2a0f6ca2e8b012bec4a1014774d7576949d3e73701277d072"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "3f3c5e6aed7204cf4c1a73fefcdaf480c85ec26967c39f372d36ba08799c7198",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "b53c41cdd8c88b62cd07d1e412c7f058dbf9609ba31be484121b77a6df594fea"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Head/Hoods/Coat/hoodrd.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Clothing/Head/Hoods/Coat/hoodrd.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from https://github.com/tgstation/tgstation/commit/46a92082e4dd599e233ebf280050fb5be0107da9",
+      "consumers": [
+        "ClothingHeadHatHoodWinterRD"
+      ],
+      "baseMetaSha256": "06fee69d6cb9f68709782b7c681758abee5c2d0681607c73860f0e1be640cf23",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-HELMET",
+          "baseSha256": "5a98b7d244b4f0314530712b0b15627a35c1ae2517d87bae6c625c7dc90365bb",
+          "baseState": {
+            "name": "equipped-HELMET",
+            "directions": 4
+          },
+          "sha256": "957989e0aad2fd3b832a16ff2b63a3ccbbedcfddd3fa97baedb6c6111f615d4e"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "6485efd1c46d3d605dd479edbb2c04eedcac9d0a6760046e38c06f0420f74d46",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "a7dac96ffc4f2d67d14c55e3e75302d3ef26984c8abe30bed6512e2c5ef4e735"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Head/Hoods/Coat/hoodrobo.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Clothing/Head/Hoods/Coat/hoodrobo.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from https://github.com/tgstation/tgstation/commit/46a92082e4dd599e233ebf280050fb5be0107da9",
+      "consumers": [
+        "ClothingHeadHatHoodWinterRobo"
+      ],
+      "baseMetaSha256": "06fee69d6cb9f68709782b7c681758abee5c2d0681607c73860f0e1be640cf23",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-HELMET",
+          "baseSha256": "491b4606a17c71f012e18e1d4908f0951f93e66f6aec649877bf7d76a8484342",
+          "baseState": {
+            "name": "equipped-HELMET",
+            "directions": 4
+          },
+          "sha256": "93954c8c2f1354a123540610dee7340b482f19d23420fb49c4ea07fb6eda2217"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "89ccba2ae2180a7bb48f67671f89919424110d70fbb73ed18d4353da1daa7d66",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "dc4622b136a7d32069f5b20d6f5a20f539d00d801be46863320ce1b8bad9c715"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Head/Hoods/Coat/hoodsci.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Clothing/Head/Hoods/Coat/hoodsci.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from https://github.com/tgstation/tgstation/commit/46a92082e4dd599e233ebf280050fb5be0107da9",
+      "consumers": [
+        "ClothingHeadHatHoodWinterSci"
+      ],
+      "baseMetaSha256": "06fee69d6cb9f68709782b7c681758abee5c2d0681607c73860f0e1be640cf23",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-HELMET",
+          "baseSha256": "d23c293c35855d059ced350926853905ca4fe8e770a4cf16530c724ca0c525ca",
+          "baseState": {
+            "name": "equipped-HELMET",
+            "directions": 4
+          },
+          "sha256": "954bebb43dc4bab9fb8972f372ae9f9875a865f2133e0a1ffad5dcf813842ce1"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "fd923931d5fde8cfcc82690680d8bb7b507303813584dd9c4333f83f76a15689",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "c264431e941201c7d6c0776de7897b08785a0382321ef6dcc11185f7263d05fe"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Head/Hoods/Coat/hoodsec.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Clothing/Head/Hoods/Coat/hoodsec.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from https://github.com/tgstation/tgstation/commit/46a92082e4dd599e233ebf280050fb5be0107da9",
+      "consumers": [
+        "ClothingHeadHatHoodWinterSec",
+        "ClothingHeadHatHoodWinterWarden"
+      ],
+      "baseMetaSha256": "06fee69d6cb9f68709782b7c681758abee5c2d0681607c73860f0e1be640cf23",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-HELMET",
+          "baseSha256": "68d01ef9f22e288f75d2b19f5883f8771f7e23e31a7f9b707b5742875affcd6e",
+          "baseState": {
+            "name": "equipped-HELMET",
+            "directions": 4
+          },
+          "sha256": "4ca2b2e4bf9c6332144faa136def7efa07db2f38cc99af7a0d1b0f12c21a5c6f"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "bd7990b9ae3e880d2c6cd5889661863c1a10a6da5a395a99b411a251dd13f160",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "69e74001964afad5cb5ebc2c3582e59ce95be81b573575cde2447111473dc1e2"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Head/Hoods/Coat/hoodsyndicate.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Clothing/Head/Hoods/Coat/hoodsyndicate.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Resprited by @mishutka09 (discord:1152277579206774854)",
+      "consumers": [
+        "ClothingHeadHatHoodWinterSyndie"
+      ],
+      "baseMetaSha256": "06fee69d6cb9f68709782b7c681758abee5c2d0681607c73860f0e1be640cf23",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-HELMET",
+          "baseSha256": "40b8fe47d22d31545ed1f12f5182dee3aede5db8dcd0441c40b283aed266fa38",
+          "baseState": {
+            "name": "equipped-HELMET",
+            "directions": 4
+          },
+          "sha256": "176d9208d812b2a4c406cff5e3b4ae9300ced979b9610590e0520c9a5d05952a"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "54e1003b9cf333cade24323257c944ad110da0217ec3b4bc28333eb646c20da1",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "cf55d7825e8d750f5402559732e3bcde76473a6ac01475808f08d01cbfd516b9"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Head/Hoods/Coat/hoodweb.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Clothing/Head/Hoods/Coat/hoodweb.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Resprited by @mishutka09 (discord:1152277579206774854)",
+      "consumers": [
+        "ClothingHeadHatHoodWinterWeb"
+      ],
+      "baseMetaSha256": "c07cfb59c08f10f444d0055ea10c21f6d7198256ad450154d36882353869af34",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-HELMET",
+          "baseSha256": "603611ae6cfdbf3498d169bcad1db8ac6b671df6c34f4e66efb71e7056d2aec3",
+          "baseState": {
+            "name": "equipped-HELMET",
+            "directions": 4
+          },
+          "sha256": "ba646531ed61e1d7b12458d9c9dd3e1cfef216b7e45b96d39d49c60119ffbb44"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "f4d284bbe3002a97370926ad5cdb02b0e129b6369d35f2042c78c064711bd6f4",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "72c09007fabca48c30b535f851768140a779a4a2720c47b33a8729653af96111"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Head/Hoods/carpsuit.rsi",
+      "source": "SS14_CorvaxGoob@ac1a461b21d69e213a1fc11e7c89cef514677333:Resources/Textures/Clothing/Head/Hoods/carpsuit.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/4f6190e2895e09116663ef282d3ce1d8b35c032e. Modified by deltanedas (github)., vulp version by YERO",
+      "consumers": [
+        "ClothingHeadHatHoodCarp"
+      ],
+      "baseMetaSha256": "dc9ff4d6506efdabc3fc8b52cabe9a45590c704a42fa6cf7099f2946d5484aa0",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-HELMET-vulpkanin",
+          "add": true,
+          "state": {
+            "name": "equipped-HELMET-vulpkanin",
+            "directions": 4
+          },
+          "sha256": "8db5fb7beb5c1cb3ec35bff63b04a145428e7d6ff495b51f0e0ed34e1ef8cbf3"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Head/Hoods/chaplain.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Clothing/Head/Hoods/chaplain.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Sprites made by @mishutka09",
+      "consumers": [
+        "ClothingHeadHatHoodChaplainHood"
+      ],
+      "baseMetaSha256": "b0d97134e771d10e83c8d3acec851fb065c40673d96ea748895a0c2c07746a99",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-HELMET",
+          "baseSha256": "1c1f2896ceb33e6b54d51017acb7cf975d3161f5fa1a68f4d5f5538e72d0e493",
+          "baseState": {
+            "name": "equipped-HELMET",
+            "directions": 4
+          },
+          "sha256": "9e447304cf5a43b197ac194ffe9766130cd6cfdbd1b40157cb933b3af364d115"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "216dad29a836b454745c2995720ac928416dbd15b37eb447d1364f301d1c52b4",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "d95972dc04ef56cdcae8b5185415a18b0722e1fa8cbe3edad455e96aa4d61673"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Head/Hoods/cult.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Clothing/Head/Hoods/cult.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/4f6190e2895e09116663ef282d3ce1d8b35c032e, resprited by @mishutka09",
+      "consumers": [
+        "ClothingHeadHatHoodCulthood"
+      ],
+      "baseMetaSha256": "3a9a06589648ec1bd80deb596f829d502309f3e536652dae668e82aab54a76d4",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-HELMET",
+          "baseSha256": "03ab3a6ec8363bdcc4cd03603722685e1a2332394c1e326be57c73e74720ecd9",
+          "baseState": {
+            "name": "equipped-HELMET",
+            "directions": 4
+          },
+          "sha256": "0771c491d7a8d7a9e83c7b8a095d28c5bb5266d714dfab3d6b1b839206641728"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "149c749277d126219ceacb1b51ec7897906a11728578566514ef1743e362be58",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "5d9b9fd1b0f5b16448751e58c15f744e6a56df3b30d311afa88708aba7bed3f4"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Head/Hoods/goliathcloak.rsi",
+      "source": "SS14_SS220@56ff814176b0b3a81f7600ad68e3df804f01ebd1:Resources/Textures/Clothing/Head/Hoods/goliathcloak.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from TGstation from this PR https://github.com/tgstation/tgstation/pull/27537, original sprite by TechnoAlchemisto (https://github.com/TechnoAlchemisto) and modified sprite by FantasticFwoosh (https://github.com/FantasticFwoosh), SS220-add-vox-coat-hood-sprite (equipped-HELMET-vox) resprited for SS220 by dinazewwr (Discord)",
+      "consumers": [
+        "ClothingHeadHatHoodGoliathCloak"
+      ],
+      "baseMetaSha256": "a2af6e31b3e02cdaa8fd29880a6d11752ac020776b7c7a6808fcb4523e1b649d",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-HELMET-vox",
+          "add": true,
+          "state": {
+            "name": "equipped-HELMET-vox",
+            "directions": 4
+          },
+          "sha256": "373895f0bdfe3293d8ad7d143cbfec4bb7bc49eb2ba035de09c0f9c17ca051d4"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Head/Hoods/goliathcloak.rsi",
+      "source": "SS14_CorvaxGoob@ac1a461b21d69e213a1fc11e7c89cef514677333:Resources/Textures/Clothing/Head/Hoods/goliathcloak.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from TGstation from this PR https://github.com/tgstation/tgstation/pull/27537, original sprite by TechnoAlchemisto (https://github.com/TechnoAlchemisto) and modified sprite by FantasticFwoosh (https://github.com/FantasticFwoosh)",
+      "consumers": [
+        "ClothingHeadHatHoodGoliathCloak"
+      ],
+      "baseMetaSha256": "a2af6e31b3e02cdaa8fd29880a6d11752ac020776b7c7a6808fcb4523e1b649d",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-HELMET-vulpkanin",
+          "add": true,
+          "state": {
+            "name": "equipped-HELMET-vulpkanin",
+            "directions": 4
+          },
+          "sha256": "7beac6af936a19419f51b7c006b70570410cc2655e2136f657a66765ca81669e"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Head/Hoods/nun.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Clothing/Head/Hoods/nun.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/4f6190e2895e09116663ef282d3ce1d8b35c032e, resprited by @mishutka09",
+      "consumers": [
+        "ClothingHeadHatHoodNunHood"
+      ],
+      "baseMetaSha256": "b0d97134e771d10e83c8d3acec851fb065c40673d96ea748895a0c2c07746a99",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-HELMET",
+          "baseSha256": "89ace9a5596742c106fb4cbc2d71e683ab195bf4a67edb027d7ced0021191bac",
+          "baseState": {
+            "name": "equipped-HELMET",
+            "directions": 4
+          },
+          "sha256": "09684789647dc7e560cdc6194be027a7dd562bacdd29a66a682ea7e58e2c15a4"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "9247d9f40d079c0e0ea6cd0f82ea6d199b034cd0e7e10b1c8c5b909601253799",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "fb2ccf020928ce3561ae0e29d1df78c52a05c13162f48d1c6a8307448de7efe0"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Head/Hoods/rad.rsi",
+      "source": "SS14_SS220@56ff814176b0b3a81f7600ad68e3df804f01ebd1:Resources/Textures/Clothing/Head/Hoods/rad.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/2fea0a59470c476cf3f927833d3918d89cbe6af8. vox states by Flaregu | vulpkanin version taken from Paradise station at https://github.com/ParadiseSS13/Paradise/commit/f0fa4e1fd809482fbc104a310aa34cebf7df157dm, resprited for SS14 by MilonPL",
+      "consumers": [
+        "ClothingHeadHatHoodRad"
+      ],
+      "baseMetaSha256": "ce880f71485e0da4801b8c65cee762df992901f9cddc569829d1c2c05fab75b4",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-HELMET",
+          "baseSha256": "9d57beed058c3b1386569e2839c5aab908f809e7ef1725989e6ab4422daa848f",
+          "baseState": {
+            "name": "equipped-HELMET",
+            "directions": 4
+          },
+          "sha256": "0df26f226d467389ddbbdae7f5aade13dee6e824007057a3a5530a648cd052e5"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "9712dbe093c89132be10320f23ed52c1c87ddad897bc6984a6ca147f1201c115",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "4102382caaa1e5abc5bc3a07e58a9728ac973df882aa5f424ea05812c88efd6d"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Head/Hoods/rad.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Clothing/Head/Hoods/rad.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/2fea0a59470c476cf3f927833d3918d89cbe6af8, vox state by Flareguy, equipped-HELMET-reptilian made by yri_nouri",
+      "consumers": [
+        "ClothingHeadHatHoodRad"
+      ],
+      "baseMetaSha256": "ce880f71485e0da4801b8c65cee762df992901f9cddc569829d1c2c05fab75b4",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-HELMET-reptilian",
+          "add": true,
+          "state": {
+            "name": "equipped-HELMET-reptilian",
+            "directions": 4
+          },
+          "sha256": "da57b63df798f48456032629d933b37a0a922cdf4007956c52e556d4e9849348"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Head/Hoods/voidcloak.rsi",
+      "source": "SS14_SS220@56ff814176b0b3a81f7600ad68e3df804f01ebd1:Resources/Textures/Clothing/Head/Hoods/voidcloak.rsi",
+      "license": "CC-BY-SA-4.0",
+      "copyright": "Made by Dezzzix; Discord: dezzzix, SS220-add-vox-coat-hood-sprite (equipped-HELMET-vox) resprited for SS220 by dinazewwr (Discord)",
+      "consumers": [
+        "ClothingHeadHatHoodVoidCloak"
+      ],
+      "baseMetaSha256": "212f9b3efe0037d58a52b268123dcd9b6d36e38082072a6c689a881dbe9fefc3",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-HELMET-vox",
+          "add": true,
+          "state": {
+            "name": "equipped-HELMET-vox",
+            "directions": 4
+          },
+          "sha256": "2a05f9e6bff10bf8ab9465fb1b0375771e13ab5a54725eee5ce8db8850b9d2ea"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Head/Hoods/voidcloak.rsi",
+      "source": "SS14_CorvaxGoob@ac1a461b21d69e213a1fc11e7c89cef514677333:Resources/Textures/Clothing/Head/Hoods/voidcloak.rsi",
+      "license": "CC-BY-SA-4.0",
+      "copyright": "Made by Dezzzix; Discord: dezzzix, vulp version by YERO;Discord: AweonaoYero",
+      "consumers": [
+        "ClothingHeadHatHoodVoidCloak"
+      ],
+      "baseMetaSha256": "212f9b3efe0037d58a52b268123dcd9b6d36e38082072a6c689a881dbe9fefc3",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-HELMET-vulpkanin",
+          "add": true,
+          "state": {
+            "name": "equipped-HELMET-vulpkanin",
+            "directions": 4
+          },
+          "sha256": "2d7434656a7592f4ddbe61fe86e97a9bec81517686450a6ece63606816dc5d14"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Head/Misc/head_mirror.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Clothing/Head/Misc/head_mirror.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Created by Hanzdegloker. Vox edit by Flareguy, resprite by pyfya (discord) for Space Station 14 server Мёртвый Космос",
+      "consumers": [
+        "ClothingHeadMirror"
+      ],
+      "baseMetaSha256": "01ae3a123c4c94ac65472c6c0fb1afc9598e37732f6d16f78d2f4bb383363bf6",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-HELMET",
+          "baseSha256": "8d5d3d372312efe54c5380ca202d295ad79e4ebfde51c1978461069e8ef621b6",
+          "baseState": {
+            "name": "equipped-HELMET",
+            "directions": 4
+          },
+          "sha256": "b69b9d1740df3cc9fc8639d09e9483c9c3eccc20d9f567a881fec05e7605c275"
+        },
+        {
+          "name": "equipped-HELMET-vox",
+          "baseSha256": "eefc56d4cbc5ca46a335c73e864bcaf2d533cfdee605595fe06c2818f560e3d3",
+          "baseState": {
+            "name": "equipped-HELMET-vox",
+            "directions": 4
+          },
+          "sha256": "254ee7aadc6ec93a7defec027946ca9c7d25e2089347e43017cdab3762e6d734"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "fc8bf513e2c7f1882d866f0d14fb9fdae13c08522b76806a3a4683b723f23399",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "f4779f562cbe08ccc203e94352ba60e9b4db8156313e97246a42507a67332eab"
+        },
+        {
+          "name": "inhand-left",
+          "baseSha256": "5e5c97ad81a5943af90dafaa7bf942e74789d811e3b7280b74fdbf594d42434d",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "sha256": "8bf696e7476639cbf7330d499e3bfb25cbb7572de6592a0486066f96b739478e"
+        },
+        {
+          "name": "inhand-right",
+          "baseSha256": "d6db250f8f144a26877380ab06e5c4cd13425bec257942f36fd83b6b35a413f7",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "sha256": "1f4d91bd406143647cb0a52ea598b6a59e591f1e88a470884336a2dab9326afd"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Head/Misc/pumpkin.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Clothing/Head/Misc/pumpkin.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/4f6190e2895e09116663ef282d3ce1d8b35c032e. vox states by Flareguy; DS14 preserved base sprite attribution: Resprited by https://github.com/GamaYouNow. Vox states by Flareguy",
+      "consumers": [
+        "ClothingHeadHatPumpkin"
+      ],
+      "baseMetaSha256": "a8a4168188fb234b0ca000e4821c464d04f2df01a4fba0c8327fa5db36d29331",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-helmet",
+          "baseSha256": "13f598e8d74ba3ff33b868bd5e87a0a4316e2e333e769b332b58f79c86fc12e9",
+          "baseState": {
+            "name": "equipped-helmet",
+            "directions": 4
+          },
+          "sha256": "86b0b1dd3926ce739e4cfddb0bd055654b58e1b61424d0492d5d732e26e93b98"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "576dd533e899360baf48c3afa6b5809960e16dcedbe337cd2485c5a1ec8c02fe",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "963aa7ecba21695b8dd3d6bd19d8b05d34190226b60cef41a6edadffcdffb259"
+        },
+        {
+          "name": "icon-flash",
+          "baseSha256": "c79419c17bf2afd9f99581f6f6f821b87089cd534dbbd076375102e8c38f7bdc",
+          "baseState": {
+            "name": "icon-flash"
+          },
+          "sha256": "9d059db8ab76dcdcc37b393727a19f77d543966d45dd1579767a3cab7fc9807f"
+        },
+        {
+          "name": "icon-on",
+          "baseSha256": "62f855f91427e4905ad73dab9b5927378baedbb68eec2b421aaa7bd99115bdf7",
+          "baseState": {
+            "name": "icon-on"
+          },
+          "sha256": "209d1081692e8ef5ddbadeb3437c7f74c9c97ef4dc72c9f24412ee4b56c76e9a"
+        },
+        {
+          "name": "inhand-left",
+          "baseSha256": "50c918cf09427f8d4fdd155ea6c448b6a0c83b84f81b6e73977c855382e77d0d",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "sha256": "940a6c82dc6fa53c645e250c6bf631e3de0d9aa9d48299aba92f4b23cc61f65e"
+        },
+        {
+          "name": "inhand-right",
+          "baseSha256": "d08f318c2cbc74e2d1cc89b649ea9ee2dc94bd7e74958e6e9534ef90d8f7b4a8",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "sha256": "2e76b3157e2fad690a31227cb2ea86d83bff1252aeae03a88e1b036a46e146b5"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Head/Misc/pwig.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Clothing/Head/Misc/pwig.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/4f6190e2895e09116663ef282d3ce1d8b35c032e",
+      "consumers": [
+        "ClothingHeadHatPwig"
+      ],
+      "baseMetaSha256": "1921080769c3fa6ea053a4d13b58760b7535a0ab1ef3cd0d95c625fca6344d23",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "icon",
+          "baseSha256": "b826d9a9d779a3080e4cad87fd32681a24567589c88cb3f6af62c262da5dcac2",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "cb5b9d006525a86d6aa43ba247aa03b6368e0735c708b76f45d8418711ccbb09"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Head/Misc/shrine-maidens-wig.rsi",
+      "source": "SS14_SS220@56ff814176b0b3a81f7600ad68e3df804f01ebd1:Resources/Textures/Clothing/Head/Misc/shrine-maidens-wig.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/3d1a0a5b367a080c42fba0e85ce0382b2cbcb284 . Inhands were made for SS14 and available under the same license. Resprited by discord DaGo7393 for SS220",
+      "consumers": [
+        "ClothingHeadHatShrineMaidenWig"
+      ],
+      "baseMetaSha256": "b2db7f151a76d83be170b1c0db51ed80fe9a54824b40fb94494c7ee1e6e292dc",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-HELMET",
+          "baseSha256": "160cab96aa146edce0fefce084f26cebd6ab074dee5ed09be788bb86daff0966",
+          "baseState": {
+            "name": "equipped-HELMET",
+            "directions": 4
+          },
+          "sha256": "e2cf2f5633929c96cab11f4d8e157ed6f9ab1baeefaa09729dd4b2b6906fb381"
+        },
+        {
+          "name": "equipped-HELMET-hamster",
+          "baseSha256": "b2301ce4dab0210686be81f5a22bec235aa853dc2c25ac70c751bbc2b56e6706",
+          "baseState": {
+            "name": "equipped-HELMET-hamster",
+            "directions": 4
+          },
+          "sha256": "6c9d60635721824a1e97702aee2223457abb1377abaf38280bb831240559cff8"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "1fe579ac2976d50543a936d9ef4ab00386b473f200151b8c40f141c2c4975bb4",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "2da3bb31ffc6b0bebd47f719122e0297bf01478ea6ab5c2446e838ed50c4884d"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Head/Soft/cargosoft.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Clothing/Head/Soft/cargosoft.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/4f6190e2895e09116663ef282d3ce1d8b35c032e, repaletted for Space Station 14, Resprited by MureixloL, resprited by semkagamez (discord) for Space Station 14 server Мёртвый Космос",
+      "consumers": [
+        "ClothingHeadHatCargosoft",
+        "Content.Server/Administration/Systems/AdminVerbSystem.Tools.cs#L529"
+      ],
+      "baseMetaSha256": "8e3eb9c55ab209a51c357784194c0487d55a2be245f7bcbe769c69243508eea1",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-HELMET",
+          "baseSha256": "973e575c7e08688077eff41057383d9adc7be8cec02de5d0c2cf17df61ebfaeb",
+          "baseState": {
+            "name": "equipped-HELMET",
+            "directions": 4
+          },
+          "sha256": "d5df09bbc5e7849439d14dd7712be977b15e06bd0dcce7d933f39e73793d82c6"
+        },
+        {
+          "name": "equipped-HELMET-hamster",
+          "baseSha256": "3ad1ccbd2b33b21e9bfc0bb0dd89e6c19a20027b93632f3c620c4c7b8ddccf4b",
+          "baseState": {
+            "name": "equipped-HELMET-hamster",
+            "directions": 4
+          },
+          "sha256": "038f5680b82b3dd599bff64e07c12085ee6da01bbce6f0c04837988a11e84cc0"
+        },
+        {
+          "name": "equipped-HELMET-vox",
+          "add": true,
+          "state": {
+            "name": "equipped-HELMET-vox",
+            "directions": 4
+          },
+          "sha256": "5795c6754b00a87d9397dc5555476b8300687175a30f33d9690de38fab5e5506"
+        },
+        {
+          "name": "flipped-equipped-HELMET",
+          "baseSha256": "6d2431a74ab914a57cc03d6e0c996a1145ced86c9c5618e72d17374614c7c966",
+          "baseState": {
+            "name": "flipped-equipped-HELMET",
+            "directions": 4
+          },
+          "sha256": "13a1b293fde82eeb9d955d9cf9c8f41a2d5da4e8c5bcee9e6cb599122d1bf814"
+        },
+        {
+          "name": "flipped-equipped-HELMET-hamster",
+          "baseSha256": "c5aa3bb40590a60e824aae1a9c0656c44d6238f070fdfdb388d61d036e213177",
+          "baseState": {
+            "name": "flipped-equipped-HELMET-hamster",
+            "directions": 4
+          },
+          "sha256": "e689f50ef99997a993f3e39bcba3fdee17eb607369aba9debc2d0d74c7a945e3"
+        },
+        {
+          "name": "flipped-equipped-HELMET-vox",
+          "add": true,
+          "state": {
+            "name": "flipped-equipped-HELMET-vox",
+            "directions": 4
+          },
+          "sha256": "b290b70fd66cc5ef9ebdf259ea43fc623c8bbd832fc7500e25c909f4c7238edb"
+        },
+        {
+          "name": "flipped-inhand-left",
+          "baseSha256": "fffd1ef8753daf336d3bb3c880d9454b577f14f4392964a7d66b897865627698",
+          "baseState": {
+            "name": "flipped-inhand-left",
+            "directions": 4
+          },
+          "sha256": "1d65679b9921dc2b679b5f5dbbe5ef22c52004ca7788770218612961ffa92d78"
+        },
+        {
+          "name": "flipped-inhand-right",
+          "baseSha256": "7bcc6909afb81e24ca0bf24bdf715d61471ae63114f042a67f5e13b1d8178d3a",
+          "baseState": {
+            "name": "flipped-inhand-right",
+            "directions": 4
+          },
+          "sha256": "dcd8740b25099436869ca3e702399d70e41297070b2382f96217662258e3fe4a"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "867f78de5511bf810e2970389614e1cf3d8762b252554c7002a1b143acea3049",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "14471cf79015bd8b21fdb0ac21f2052207be9d4917814ea5f1eaf0a7c44c9dc7"
+        },
+        {
+          "name": "icon_flipped",
+          "baseSha256": "33571456a9e2d762f2d56c853566056a4f3b499caa1c803930cee6c27916af95",
+          "baseState": {
+            "name": "icon_flipped"
+          },
+          "sha256": "ef3befb6f83c55464c3f3a6c823774eb8add1b1a237d256486a3d6d8c68191dc"
+        },
+        {
+          "name": "inhand-left",
+          "baseSha256": "4ca7cc9c7bbc5963b987d057a37bf79b14b0b89bf1b7c7deb2ac74e1d9a7fc02",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "sha256": "69b19bf72738ba96cb4c47d6aa963962e222e8b1d9911a7dd1235bfe1141f0f1"
+        },
+        {
+          "name": "inhand-right",
+          "baseSha256": "d07b40fd105b70b67a569d32afcbf7c1ee8e3aa3f04289f0cc6bbf503fc1f34a",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "sha256": "b816a1faec564ee4bde150b1449dce53b1a0d01d7189a8b3d144dfe33ec99d0e"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Head/Soft/corpsoft.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Clothing/Head/Soft/corpsoft.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/4f6190e2895e09116663ef282d3ce1d8b35c032e and resprited by KingFroozy (github) for Space Station 14 server Мёртвый Космос",
+      "consumers": [
+        "ClothingHeadHatCorpsoft"
+      ],
+      "baseMetaSha256": "c9bdd5421950823e02fa8354356ebeb073cf67b1acf4049bdd80becf61659ed3",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-HELMET",
+          "baseSha256": "7e8d6530466501b38e61321e26ec64710b52dd2967abacfb29ab829b3e10785d",
+          "baseState": {
+            "name": "equipped-HELMET",
+            "directions": 4
+          },
+          "sha256": "05fa7d7b0c4b2f611b7656f0ec887b86c2e2de305dd06e80f5eb83456115417c"
+        },
+        {
+          "name": "equipped-HELMET-vox",
+          "add": true,
+          "state": {
+            "name": "equipped-HELMET-vox",
+            "directions": 4
+          },
+          "sha256": "b5079d8f5d9374f4c31ec18cec4e3acb1cf1ccaf190499daef28b3ee9a9cfe13"
+        },
+        {
+          "name": "flipped-equipped-HELMET",
+          "baseSha256": "99bcc53bb207172796d93dec443e96e7b6c7bb043b4e81dfe1d9c4e44a7a618b",
+          "baseState": {
+            "name": "flipped-equipped-HELMET",
+            "directions": 4
+          },
+          "sha256": "86ad56efcf354fabbf1da9d2f63e5179ce27c84d43683f27a2d9d3a876c093ed"
+        },
+        {
+          "name": "flipped-equipped-HELMET-vox",
+          "add": true,
+          "state": {
+            "name": "flipped-equipped-HELMET-vox",
+            "directions": 4
+          },
+          "sha256": "0bcca9938000770c297b2f46654888c8c409a9d6494690b4b1c4068bcb7b172f"
+        },
+        {
+          "name": "flipped-inhand-left",
+          "baseSha256": "f9615e57cfbf1fbed43f6aa986b00d4c6a5353f7c9200fa9b8fd14734f4d8d51",
+          "baseState": {
+            "name": "flipped-inhand-left",
+            "directions": 4
+          },
+          "sha256": "bfca170d9514eb0854366af9fbbac4466cd848012f67d6c25ee8f04bf6a99d0b"
+        },
+        {
+          "name": "flipped-inhand-right",
+          "baseSha256": "5ed2058a339f2eda88589d83092a8e81e07697c409385eb45908f40b22262d70",
+          "baseState": {
+            "name": "flipped-inhand-right",
+            "directions": 4
+          },
+          "sha256": "8e2fa70ce0cf960917037d6762bc8856cba5749a5aa30bf4472481915faf0622"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "ee46699376da9965e496bb1c7feb1ef4ea38d58caa2f80e4218884375309805a",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "954ecd68d79540f32ff035242d1f72a9f959dc3b0b103f684eef3a63698e9e16"
+        },
+        {
+          "name": "icon_flipped",
+          "baseSha256": "cc3f5051530c56809b0928824de9773884947b8dad443e2256abc51ead15fc68",
+          "baseState": {
+            "name": "icon_flipped"
+          },
+          "sha256": "1a8e8e0c8d63902e75aaf549ad73a7b153421ef24d960833be77cf949bf7ce0d"
+        },
+        {
+          "name": "inhand-left",
+          "baseSha256": "9dd86afda24eebcac21d32c3834fb2f917af1189aa7c24f63c39e3255cb63e6a",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "sha256": "bfca170d9514eb0854366af9fbbac4466cd848012f67d6c25ee8f04bf6a99d0b"
+        },
+        {
+          "name": "inhand-right",
+          "baseSha256": "1d03b7a73e1c202cf3dbaa459ea8d7a001df33f743dc3a5ef7aa4943d6c13b51",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "sha256": "8e2fa70ce0cf960917037d6762bc8856cba5749a5aa30bf4472481915faf0622"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Head/Soft/paramedicsoft.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Clothing/Head/Soft/paramedicsoft.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Made by MagnusCrowe (Github) for SS14. Resprite by CyberBoich, resprite by pyfya (discord) for Space Station 14 server Мёртвый Космос",
+      "consumers": [
+        "ClothingHeadHatParamedicsoft"
+      ],
+      "baseMetaSha256": "21e58da52231940fa7a4d4149eb33d61949df8616e8c07dd069c2bfea0898e8b",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-HELMET",
+          "baseSha256": "86d3166074ec774424baddc99a73d5b1a838de0067b83b31d6ba765b04710e16",
+          "baseState": {
+            "name": "equipped-HELMET",
+            "directions": 4
+          },
+          "sha256": "1d3f4788a62e767c56b9303204da1bd52ef29f6daa45d8b266cbbb1a273b44bb"
+        },
+        {
+          "name": "equipped-HELMET-hamster",
+          "baseSha256": "3604b3b5fe7966cd933e3824c257b9acc67124068eec1c5a0ee96a13e15c11c6",
+          "baseState": {
+            "name": "equipped-HELMET-hamster",
+            "directions": 4
+          },
+          "sha256": "7017614d89beefea49e8364c6ad0a0e3172da96544d9b821376f7d9d5084ccf7"
+        },
+        {
+          "name": "flipped-equipped-HELMET",
+          "baseSha256": "179b2b9cf6e08eb3015d5f2a155d9772f3bc07fc4d4e2169c7e5e808699dcd58",
+          "baseState": {
+            "name": "flipped-equipped-HELMET",
+            "directions": 4
+          },
+          "sha256": "ac6e54b324c29644cd0f12ad59d5dc732d637ada68a41033e9071e09b0e5ee3b"
+        },
+        {
+          "name": "flipped-equipped-HELMET-hamster",
+          "baseSha256": "9c6fc1cb6c105a1b6e54ba315a7ef065fac997ba2ca2b642786f43d491412c69",
+          "baseState": {
+            "name": "flipped-equipped-HELMET-hamster",
+            "directions": 4
+          },
+          "sha256": "f0793dd10657b8edb08ddb9aa117baabb769b4ab06d40e283f99b82c90465d0d"
+        },
+        {
+          "name": "flipped-inhand-left",
+          "baseSha256": "219ab0426f8bf3795b40f30e414a6a5f2433126a12a1220eac37017f1769afc2",
+          "baseState": {
+            "name": "flipped-inhand-left",
+            "directions": 4
+          },
+          "sha256": "b12ad25b8f3efff2fa5a17963a85816e66eaf5215b587e6d926584bc83b37a56"
+        },
+        {
+          "name": "flipped-inhand-right",
+          "baseSha256": "1469a6d1fc4cc285113896ba482be9b69e4ea15bcc5add2c368b684d4778d1d8",
+          "baseState": {
+            "name": "flipped-inhand-right",
+            "directions": 4
+          },
+          "sha256": "21d8531f06094b7bad8b0824b44eceb88d9b77c7870128db60a7775e772f43de"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "df73731592e578f443a1d0b798a802733ee76a4ebf864fe3d5edf80e894d6189",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "f498be2c94e0462ca94385668a4ac44ce9c0964a215a8082c29088c012f87932"
+        },
+        {
+          "name": "icon_flipped",
+          "baseSha256": "9ba7e30e4dba1f4420b5f64932e373bdec1fe3d6991353d51cac7bec208c689e",
+          "baseState": {
+            "name": "icon_flipped"
+          },
+          "sha256": "114d41014fceed9b232ad17d54ed7e0dd2045fea727f696539a74c1b562b7b8f"
+        },
+        {
+          "name": "inhand-left",
+          "baseSha256": "d7c1deb7ee70182da3a6cd725351fbcfa604b97b9dd7ae6423781b50ce05db15",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "sha256": "646e341e9136b5faf523296e663f0bcf5ef1243a6ac9f40f9ff81612823c0ed3"
+        },
+        {
+          "name": "inhand-right",
+          "baseSha256": "30e0fdf875008e07f740b13469478756e5814eb0be5a6617ed9077dad8731001",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "sha256": "0ac31382b0a3dec70ec62f811cc4fd41c4526bc527897f1845d41bbfbcadb063"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Head/Soft/qmsoft.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Clothing/Head/Soft/qmsoft.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/4f6190e2895e09116663ef282d3ce1d8b35c032e, repaletted for Space Station 14, Resprited by MureixloL, resprited by semkagamez (discord) for Space Station 14 server Мёртвый Космос",
+      "consumers": [
+        "ClothingHeadHatQMsoft"
+      ],
+      "baseMetaSha256": "c9bdd5421950823e02fa8354356ebeb073cf67b1acf4049bdd80becf61659ed3",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-HELMET",
+          "baseSha256": "080de179226fe9914b6b3b9a3645e99548c68f762642ede3d233d736a68860cb",
+          "baseState": {
+            "name": "equipped-HELMET",
+            "directions": 4
+          },
+          "sha256": "9377f17ca829a0131057f2a210c55cb4d9e61bcb71bbc5c0b9b6599dd4875bfc"
+        },
+        {
+          "name": "equipped-HELMET-vox",
+          "add": true,
+          "state": {
+            "name": "equipped-HELMET-vox",
+            "directions": 4
+          },
+          "sha256": "a0487927f6f2f151fdbd371b79bd06e82b4fb49ba0e97c9378cea748e7eba7a1"
+        },
+        {
+          "name": "flipped-equipped-HELMET",
+          "baseSha256": "e2f1cead35141a76ae0c927834afb099c80580a2d4e9359f0d2da8f0955e471e",
+          "baseState": {
+            "name": "flipped-equipped-HELMET",
+            "directions": 4
+          },
+          "sha256": "8383c6d3dc0a6ed4147e9095de25b08eacb5c99fadcdfa826cd282edac908fad"
+        },
+        {
+          "name": "flipped-equipped-HELMET-vox",
+          "add": true,
+          "state": {
+            "name": "flipped-equipped-HELMET-vox",
+            "directions": 4
+          },
+          "sha256": "f03807a615e24a05dcc812ae0920c21b51a9c70c3beff22be41e7b064ab23b88"
+        },
+        {
+          "name": "flipped-inhand-left",
+          "baseSha256": "698c568f98a0e0c6f586ad9d1a53e67ba64bb8a8806ff256a6987de1b39c9e86",
+          "baseState": {
+            "name": "flipped-inhand-left",
+            "directions": 4
+          },
+          "sha256": "a6f8f04e8a5f963ab6cb6a98bc44bdc5d8360f980169ce4a4772929072d9d902"
+        },
+        {
+          "name": "flipped-inhand-right",
+          "baseSha256": "24824b6b07efcb641e9d05f23e572700cc5394c57e433015f9a317652e532f4f",
+          "baseState": {
+            "name": "flipped-inhand-right",
+            "directions": 4
+          },
+          "sha256": "d7862eb5529b3c7cc02bed82072fa583d72f7c93c14c1245f472edb50f85e335"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "f0a2fa91bc89129041b567edba8e2c57d4034e2b08b22481e52a9984e12c692f",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "dc7025a93f95627b7dbee5820b801883d38ad75a9d107e81f44026e689ea9a9e"
+        },
+        {
+          "name": "icon_flipped",
+          "baseSha256": "4f866170edd1a51fc4249ce0bdd3b96982a3dc0fa0633c9e088dac1767ae1b8a",
+          "baseState": {
+            "name": "icon_flipped"
+          },
+          "sha256": "e56db5b16faae74840cfe8b0c120ef8c64bc1b8a18a09f9bb4ac586ce8996a54"
+        },
+        {
+          "name": "inhand-left",
+          "baseSha256": "0c3cdc43be9e231dc95b7d4712e0203e4fc8a261832b1139691fb06f40f795e9",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "sha256": "ec88ac62c5ba75a3abda0f59e6d534bd4789605c7893c9463df0c662527a3037"
+        },
+        {
+          "name": "inhand-right",
+          "baseSha256": "8cc47c4c546b1ba7f5209429302c1b3164848ea7223ea3fd46fb959194ecb48b",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "sha256": "981c39b73e6a6cfa03ccb6dfc0cf6aa49c3c1ea4535d3524582b0fbb925cd83c"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Head/Soft/secsoft.rsi",
+      "source": "SS14_SS220@56ff814176b0b3a81f7600ad68e3df804f01ebd1:Resources/Textures/Clothing/Head/Soft/secsoft.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/4f6190e2895e09116663ef282d3ce1d8b35c032e, resprite by @mureixlol",
+      "consumers": [
+        "ClothingHeadHatSecsoft"
+      ],
+      "baseMetaSha256": "c9bdd5421950823e02fa8354356ebeb073cf67b1acf4049bdd80becf61659ed3",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-HELMET",
+          "baseSha256": "5c875c36fcc86a5a1f98fecff15f0668a84ae62eb937c6e0ae2e6254b7cf1754",
+          "baseState": {
+            "name": "equipped-HELMET",
+            "directions": 4
+          },
+          "sha256": "251c026f93a34cd9988c3461eee5e8b4d7a372dfaf25887985aa86c4cf852699"
+        },
+        {
+          "name": "flipped-equipped-HELMET",
+          "baseSha256": "84582fc610816f7cd6142efb1966e18ef151329b48e86957f55760e1b148c0b3",
+          "baseState": {
+            "name": "flipped-equipped-HELMET",
+            "directions": 4
+          },
+          "sha256": "c5b1f1f105369764c09f7b012747dbc92570e7efb227e9fd3a00a4a684219e67"
+        },
+        {
+          "name": "flipped-inhand-left",
+          "baseSha256": "cbb68ac5c0ebabc0f7947a16ba9e335cdff94518de288c5c4cbe82f5b6d8bc6d",
+          "baseState": {
+            "name": "flipped-inhand-left",
+            "directions": 4
+          },
+          "sha256": "a398c1482e965e0fc2706a97a220a0f5441009317c8205a48d7239e4e3ccf317"
+        },
+        {
+          "name": "flipped-inhand-right",
+          "baseSha256": "cf35d76b2346b3026b9f372f88bbdff363a58201ce74cb9b40cf80095d6e4bd5",
+          "baseState": {
+            "name": "flipped-inhand-right",
+            "directions": 4
+          },
+          "sha256": "65fea272d8bae19a7cd3a39bde4921ea150f69210d120e9f7318420711a0cfa4"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "56f6c3824eb70ebdbbc669e8754762125fe01b7343ffcb1dd771eec96ad1fd36",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "265b8cd428821a75ab324cca9e39da4344d504c5a329c9e4411f98c8e84e78eb"
+        },
+        {
+          "name": "icon_flipped",
+          "baseSha256": "578744326e531056342976cfdb6868ada82f3959eab9bc4a1d8a67b6556faf30",
+          "baseState": {
+            "name": "icon_flipped"
+          },
+          "sha256": "f2325f1eab5dbdba73ae10679287db964b0be32b0c90b6911d1261405273a044"
+        },
+        {
+          "name": "inhand-left",
+          "baseSha256": "fb6da5d1410258fadee26fae4928914823a5763f13696ddf1fd62093ab7e52c0",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "sha256": "fa4ffaa08c041dd41baa762dab2ca2acdd8c7c04c40f78cdd0d9b31944803050"
+        },
+        {
+          "name": "inhand-right",
+          "baseSha256": "de7c2dbf04126975eaa3c5e58cbfd45f0bd7deefab4405e71d4d22190cf77c8c",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "sha256": "a17d5ef2ac3cbe5d1cae26ddf49ffe3d5515ddf1a41a5bb8a54dbc033c066f5c"
+        }
+      ]
+    }
+  ]
+}

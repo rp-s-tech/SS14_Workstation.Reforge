@@ -1,0 +1,3680 @@
+{
+  "version": 1,
+  "id": "shared-misc",
+  "dependsOn": [],
+  "sprites": [
+    {
+      "path": "Objects/Misc/6pack.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Objects/Misc/6pack.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at https://github.com/tgstation/tgstation/commit/e1142f20f5e4661cb6845cfcf2dd69f864d67432 and modified by Swept. Inhands by Tiniest Shark (Github)\nTaken from tgstation at https://github.com/tgstation/tgstation/blob/e10fd978b89bbc951d3f3546426aa7e4191c6967/icons/obj/drinks/soda.dmi and modified by @mishutka09",
+      "consumers": [
+        "DrinkCanPack"
+      ],
+      "baseMetaSha256": "39408852b569764efe22b53f5fc6f43f2a7ca68022ace8c88400e063de0b2e2f",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "6pack1",
+          "baseSha256": "216230a15cc3ae7db705490020cd2718ec6fa404f04656ea69c9dc69f1fed7f0",
+          "baseState": {
+            "name": "6pack1"
+          },
+          "sha256": "6224e7600188769ac6ef492c467812bfbd384b5c5198b1330963314ca3a61942"
+        },
+        {
+          "name": "6pack2",
+          "baseSha256": "b6d177bbde4f1aa9abc8a9f8495f12b7127d10cf8b55cce2e4a6f6e65be292eb",
+          "baseState": {
+            "name": "6pack2"
+          },
+          "sha256": "08ae197fa1a3f3ab18c9c2b9773f384deb4edd699416b34c7a122a7f1726fbd6"
+        },
+        {
+          "name": "6pack3",
+          "baseSha256": "f39ec66128c9e9ee73bc60ca21fd57821c53481a987ecf54488d83ea3e80a341",
+          "baseState": {
+            "name": "6pack3"
+          },
+          "sha256": "f628926c717bc2232f062c7def95a0d1943319f289933dcc395c36ab11cb33a2"
+        },
+        {
+          "name": "6pack4",
+          "baseSha256": "553600c4490e0c3199c72c51e612e94fa26f33405716fc2ed6d4ec583d331bf9",
+          "baseState": {
+            "name": "6pack4"
+          },
+          "sha256": "47a122ee293cfb80b69f8f1100a9631371c3cb849d80fe0e4e9dab207310968c"
+        },
+        {
+          "name": "6pack5",
+          "baseSha256": "8fd313bd93656c8aae194347b0646c4cfd2f5b9ee708548884fa664a4f2b7c10",
+          "baseState": {
+            "name": "6pack5"
+          },
+          "sha256": "9189add21f16753416d4a45d059674e903dde23aa27ad07989b95cbb2550b00a"
+        },
+        {
+          "name": "6pack6",
+          "baseSha256": "0cb4934e45e39e37cdcda716c399bfcf6b3e00094989d6c2c943bba182746db7",
+          "baseState": {
+            "name": "6pack6"
+          },
+          "sha256": "eca9fa1dd23b2c89a7a34aded7a9dc96b1b760ecc8299e42e82c33c77e0fbb26"
+        },
+        {
+          "name": "plastic-thingy",
+          "baseSha256": "b73826661930e71290e2358a19777605cf97799074051eda706a702e86280e72",
+          "baseState": {
+            "name": "plastic-thingy"
+          },
+          "sha256": "e55ac18aa1e6b570fd27881b3631ad0cd8cc794c704b590911d7ebe8c778ae3d"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Misc/Handy_Flags/NT_handy_flag.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Objects/Misc/Handy_Flags/NT_handy_flag.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Drawn by Saveliy360, modified by mtf0036 (discord)",
+      "consumers": [
+        "NTHandyFlag"
+      ],
+      "baseMetaSha256": "1a78494d8d6cac19f2ac6e55908f0c9f83ac637396b1bc1688dc46b387d2b26d",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "icon",
+          "baseSha256": "68c28616134f2c91faaeeaa4835d9c0705b38decd36dbd50e410662f59bd49ea",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "3ff4a33f28ebc1c45a6fa661da2220a1e7a05754652941b4c4691779bbd92c6d"
+        },
+        {
+          "name": "inhand-left",
+          "baseSha256": "14ae55ffc8c7efb661e268b9f97e12cdaf866feed4dc8e683520f85bf969e956",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "sha256": "4e515f6bb948a2522796c725584cc47f1aa03a52fe879f4bc06c634c502e09cd"
+        },
+        {
+          "name": "inhand-right",
+          "baseSha256": "6fb438156c2fa93498f8ed40ec043289a712dfbfd9145fbe18f24de2c603fe60",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "sha256": "4dcb0271809f1d963585a9c914b186b06648cf20711933f7d7dae913568c9a64"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Misc/Lights/lamp.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Objects/Misc/Lights/lamp.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at https://github.com/tgstation/tgstation/commit/fb020482a6737372d5b8f2b603d58737b22b0270, directional and christmas sprites by SonicHDC",
+      "consumers": [
+        "Lamp",
+        "LampGold"
+      ],
+      "baseMetaSha256": "f2f2735a38931b51cb6b82d82e97d2ac8de7ebe05d911cf19b42ba9f4913d7ae",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "christmaslamp",
+          "baseSha256": "ef4d5456c240211fe23b6b0e321e8a0b28bf4a6f2d937022ecb9bf231d351994",
+          "baseState": {
+            "name": "christmaslamp"
+          },
+          "state": {
+            "name": "christmaslamp",
+            "directions": 4
+          },
+          "sha256": "134ec15c2895599cf93b3d9ddd07dd291407ecdf9c046a510bf8572834fc404a"
+        },
+        {
+          "name": "christmaslamp-on",
+          "baseSha256": "8f71cb864f639cd34d5dd69e47646b2b86d1c80a68cf16cfc36db87c907c2a90",
+          "baseState": {
+            "name": "christmaslamp-on"
+          },
+          "state": {
+            "name": "christmaslamp-on",
+            "directions": 4
+          },
+          "sha256": "032035a2a8b6d6e7e7509dcc14669a46f0f10951c7d709698fb1e61323286c60"
+        },
+        {
+          "name": "lamp",
+          "baseSha256": "594a6e7be88c380c8ea68aeba58379dc9471da5cbac07a192dee75d60b90ae1c",
+          "baseState": {
+            "name": "lamp",
+            "directions": 4
+          },
+          "sha256": "9d931594fb683132ab8e004964d92e9133244f0ebe220c082dc75beb20183ee2"
+        },
+        {
+          "name": "lamp-on",
+          "baseSha256": "e4c4ca019c70adb44531c4f1db128cac7f7e8075e160637bfbe10d133ce87bc6",
+          "baseState": {
+            "name": "lamp-on",
+            "directions": 4
+          },
+          "sha256": "71c26ab00cf5e20ac71f46bca10f6b2aef715118d89b887ff1a0928edfb33318"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Misc/Lights/lampgreen.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Objects/Misc/Lights/lampgreen.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at https://github.com/tgstation/tgstation/commit/fb020482a6737372d5b8f2b603d58737b22b0270, inhand sprites by TiniestShark (github), directional and christmas sprites by SonicHDC",
+      "consumers": [
+        "LampGold"
+      ],
+      "baseMetaSha256": "4ab22d4397d8522d07fef3a7b7186cd7bcdd0bb87b3fcdc3ce2143fe3f7d32c0",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "lampgreen",
+          "baseSha256": "07cc372c1f2665f3df0b42da67a77fc7d1cbed496cb1c475ad851105f1361edf",
+          "baseState": {
+            "name": "lampgreen",
+            "directions": 4
+          },
+          "sha256": "aa4b9d0072e9aabe682f97ffa81acf25ed7bd10b325caed7ea8e7671bed786c3"
+        },
+        {
+          "name": "lampgreen-on",
+          "baseSha256": "c45c399d56f296e87a12bf44ddb3111ac85f079e4217e94c6607886083571777",
+          "baseState": {
+            "name": "lampgreen-on",
+            "directions": 4
+          },
+          "sha256": "34ddb40d1e332881e73fa0de945680a5460b37e0471099169020a196471d1bea"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Misc/Lights/lampint.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Objects/Misc/Lights/lampint.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Created by SonicHDC from lamp tgstation at https://github.com/tgstation/tgstation/commit/fb020482a6737372d5b8f2b603d58737b22b0270",
+      "consumers": [
+        "LampInterrogator"
+      ],
+      "baseMetaSha256": "1e932b63e1e9f1cb70743302e59f4b239220d3f8f7d08341d93c2ed036784f61",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "burnt",
+          "baseSha256": "a28c56b7e9036e75a44c304b532bb85f24380e7d087f821eaf837b8ecdaa0532",
+          "baseState": {
+            "name": "burnt"
+          },
+          "state": {
+            "name": "burnt",
+            "directions": 4
+          },
+          "sha256": "56ddf5d61d1be12d476ca6c8a4362525a837b6e87d2bf390499acd0590f6efd8"
+        },
+        {
+          "name": "flashing",
+          "baseSha256": "b345b26c7e52c577b86e8bd0e11bac9c8610ef7c6fa4786448b32553214bf900",
+          "baseState": {
+            "name": "flashing",
+            "delays": [
+              [
+                0.1,
+                0.1,
+                0.3
+              ]
+            ]
+          },
+          "state": {
+            "name": "flashing",
+            "directions": 4,
+            "delays": [
+              [
+                0.1,
+                0.2,
+                0.2
+              ],
+              [
+                0.1,
+                0.2,
+                0.2
+              ],
+              [
+                0.1,
+                0.2,
+                0.2
+              ],
+              [
+                0.1,
+                0.2,
+                0.2
+              ]
+            ]
+          },
+          "sha256": "04214e6ce4ac07873a5606c9d0e34545b28d6e76c0e5f3e8838792e9da141a06"
+        },
+        {
+          "name": "lamp-int",
+          "baseSha256": "19e629d855a6812470494b9dc94402cecb92217924b8950edcd43c9230edffe9",
+          "baseState": {
+            "name": "lamp-int"
+          },
+          "state": {
+            "name": "lamp-int",
+            "directions": 4
+          },
+          "sha256": "dd4e844b2bc6b949cf16e181a6427c3f1f8aeba4ce075df63bee1023e8ce4a01"
+        },
+        {
+          "name": "lamp-int-on",
+          "baseSha256": "432de1172759b4a847b64017f13fe7645f33421bee2db5434c48eefbb64de856",
+          "baseState": {
+            "name": "lamp-int-on"
+          },
+          "state": {
+            "name": "lamp-int-on",
+            "directions": 4
+          },
+          "sha256": "3481f38d7d4ce6d74f309c11e72309483cc327c806a4c74ab3295c2dd5b34330"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Misc/Lights/lights.rsi",
+      "source": "SS14_CorvaxGoob@ac1a461b21d69e213a1fc11e7c89cef514677333:Resources/Textures/Objects/Misc/Lights/lights.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at https://github.com/tgstation/tgstation/commit/e1142f20f5e4661cb6845cfcf2dd69f864d67432, directional sprites by SonicDC#9046, Floodlight by Ko4erga (discord)",
+      "consumers": [
+        "BaseLamp",
+        "Floodlight",
+        "FloodlightBroken"
+      ],
+      "baseMetaSha256": "c3cf2ff591c13b5cd4565b45a688b320b4fb6522dd69b421257029c7dd5bd1a6",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "bananalamp",
+          "baseSha256": "76a6b17ac9fe77f574a80e075bc5f12d5132881868d4d9530f16de6c3f334f98",
+          "baseState": {
+            "name": "bananalamp",
+            "directions": 4
+          },
+          "sha256": "29bce176aef102e93dc7b2efb1f875c7ae3f68520a360baa5f4360bbd936f7ff"
+        },
+        {
+          "name": "bananalamp_on",
+          "baseSha256": "a8b19329fe442a2d63c360eef42cb3a472627219aef532f1588ef79a5fd7172a",
+          "baseState": {
+            "name": "bananalamp_on",
+            "directions": 4
+          },
+          "sha256": "c75664587bd770d014c67af57857357c3929d90d2ab7cb91936fa9259cf6d80f"
+        },
+        {
+          "name": "floodlight",
+          "baseSha256": "1dac03fec77031bcc760ac8904c86645b07e2f2b9ed18e833e211c7c592058b4",
+          "baseState": {
+            "name": "floodlight"
+          },
+          "sha256": "0a514841e2171058ad81a4249e550d1327aca55d70dd47f4acc4c3111b7b6699"
+        },
+        {
+          "name": "floodlight-broken",
+          "baseSha256": "82bdb5d397fe657076295d4d7865a119c171962d98c90ff6261212a3effaab9f",
+          "baseState": {
+            "name": "floodlight-broken"
+          },
+          "sha256": "c5a0cf3be8278ba0a35a59b0c5f4a59e44a5129e8adf6613538f80c8f7032a16"
+        },
+        {
+          "name": "floodlight-broken-inhand-left",
+          "baseSha256": "6c649c0b6258531dbeab19ce483b1ebdd3e8a347e628fb9c1240c6ab47bd6bc0",
+          "baseState": {
+            "name": "floodlight-broken-inhand-left",
+            "directions": 4
+          },
+          "sha256": "90cc13126baa0af41da385fe12b49dc7864f6339b4873202d0ace1f004230638"
+        },
+        {
+          "name": "floodlight-broken-inhand-right",
+          "baseSha256": "34ea70780624e4155c0b57a28c117ec2d3d61d913c16746deb6f25b38624beff",
+          "baseState": {
+            "name": "floodlight-broken-inhand-right",
+            "directions": 4
+          },
+          "sha256": "8eb4514268c95f4b9074d3aee19072252db5a6ba8a9645e764965a53a75af855"
+        },
+        {
+          "name": "floodlight-on",
+          "baseSha256": "60c98ba22d3f51972c338e4518a9c51ae7e3a8d33c61a98eb73f51fc7b6ac03b",
+          "baseState": {
+            "name": "floodlight-on"
+          },
+          "sha256": "0e527f8c3823107a8b549c5456ed69127a98d5abda0543debe2996e13d670b07"
+        },
+        {
+          "name": "floodlight_burned",
+          "baseSha256": "b2a3e3cf72f65c0b716ed910e09aa0678b2f6bbd2c8b3fe113e5e3bbadb3519d",
+          "baseState": {
+            "name": "floodlight_burned"
+          },
+          "sha256": "e897cc9a2dd66143d88fccc48848f5fb32cf2b2fcd3e26e6860c416413075f33"
+        },
+        {
+          "name": "off-inhand-left",
+          "baseSha256": "cf581d72ca31806b348fd18fa7831a91b49c4cd24afd41c0f78a1350a7af4930",
+          "baseState": {
+            "name": "off-inhand-left",
+            "directions": 4
+          },
+          "sha256": "d6a1d5709da26eb471936d15d6a0934c85764219cc3d0488aaca2c435ae29328"
+        },
+        {
+          "name": "off-inhand-right",
+          "baseSha256": "5fd4912eac8bb76d1e0da7128d86e5461d16f13a31830f15d98701a3e934cd82",
+          "baseState": {
+            "name": "off-inhand-right",
+            "directions": 4
+          },
+          "sha256": "b2d5af0a6a48dcb9531f6d7bd71ffe225775755200d39d1673e6ac3f2f8e4784"
+        },
+        {
+          "name": "on-inhand-left",
+          "baseSha256": "b6729123c9dc367e080cf789be241298b3921fe45a09165ba532909228a03d97",
+          "baseState": {
+            "name": "on-inhand-left",
+            "directions": 4
+          },
+          "sha256": "31526978909196b1801857b4375f271828fb2f82f3341a1ca57b75e2c7099f6b"
+        },
+        {
+          "name": "on-inhand-right",
+          "baseSha256": "3951d55e1bca0163d8c1ac2af885387f1d4472f96ee38d73ca55cc88932f1668",
+          "baseState": {
+            "name": "on-inhand-right",
+            "directions": 4
+          },
+          "sha256": "da11c7bc0e2fb1033198e80a436f21e72b1dbaed801a29a90008149333f576fe"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Misc/bedsheets.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Objects/Misc/bedsheets.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at https://github.com/tgstation/tgstation/commit/0ec86b44b11f5e2f45137d9f6c851b8942a26aa3, sheetbrigmedic sprited by RudeyCoolLeet#3875, sheetce sheethop sheethos sheetrd are adaptations of the original sprites and were created by Alpaccalypse, sheetbrigmedic and sheethos resprite by pyfya (discord) for Space Station 14 server Мёртвый Космос",
+      "consumers": [
+        "BedsheetBase",
+        "BedsheetSpawner",
+        "HeadBedsheet"
+      ],
+      "baseMetaSha256": "583e91a23fb58b4aa7e41c4717f37a636916bf67bd923c6970e1b24617110124",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "sheetbrigmedic",
+          "baseSha256": "687fbccbfdb7a63ba51eea5421dac5ab70e0371da3fc9f5f00a6e8741d8d5be4",
+          "baseState": {
+            "name": "sheetbrigmedic"
+          },
+          "sha256": "0a8da703154db112f062ab2e63c3ff2b410f9ff151a9b2caf82fd89395d73ee2"
+        },
+        {
+          "name": "sheethos",
+          "baseSha256": "fa4d50b01a673ea5edf0ade35174ee15440947c9345afe3c8a028dd86aa788f3",
+          "baseState": {
+            "name": "sheethos"
+          },
+          "sha256": "b237c42e49d4992f0e344f412ebada161d4d604d4a81435ef607a725139d0d70"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Misc/books.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Objects/Misc/books.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Base sprite taken at: https://github.com/tgstation/tgstation/commit/37fb6bc6dd20005775dde8d886f48f7722606b77 , splitted on layers by TheShuEd (github)\nicon_law changed by lzk228",
+      "consumers": [
+        "BaseGuidebook",
+        "BaseSpellbook",
+        "BlinkBook",
+        "BookAurora",
+        "BookBase",
+        "BookCafe",
+        "BookEarth",
+        "BookFeather",
+        "BookIanAntarctica",
+        "BookIanArctic",
+        "BookIanCity",
+        "BookIanDesert",
+        "BookIanLostWolfPup",
+        "BookIanMountain",
+        "BookIanOcean",
+        "BookIanRanch",
+        "BookInspiration",
+        "BookJanitorTale",
+        "BookJourney",
+        "BookMap",
+        "BookMedicalOfficer",
+        "BookMorgue",
+        "BookNames",
+        "BookNarsieLegend",
+        "BookPossum",
+        "BookRufus",
+        "BookSlothClownMMD",
+        "BookSlothClownPranks",
+        "BookSlothClownSSS",
+        "BookStruck",
+        "BookSun",
+        "BookTemple",
+        "BookTruth",
+        "BookWatched",
+        "BookWorld",
+        "FireballSpellbook",
+        "ForceWallSpellbook",
+        "KnockSpellbook",
+        "NotekeeperCartridge",
+        "ServiceBooks",
+        "ServiceGuidebooks",
+        "SmiteBook",
+        "WantedListCartridge",
+        "WizardsGrimoire"
+      ],
+      "baseMetaSha256": "654a9b705ab2814bb7583b890ddbba3eb8cb7fe89264332228465b3a6ccf061a",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "icon_law",
+          "baseSha256": "9acbde6b02f9083e74b7fdc6664688def88fd9040e01dd1a9b4e34b4e531fb97",
+          "baseState": {
+            "name": "icon_law"
+          },
+          "sha256": "f747ce3987ff651cf74341118b43dcff5c2dd99753bfa27f298d7d60fa40a3df"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Misc/brbsign.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Objects/Misc/brbsign.rsi",
+      "license": "CC0-1.0",
+      "copyright": "Made by efzapa, inhands and neck sprites by TiniestShark (github).\nResprite by lapatison, based on brb sign by efzapa; equipped and inhand sprites changed by lzk228",
+      "consumers": [
+        "BrbSign"
+      ],
+      "baseMetaSha256": "6365fae1bf2d0977d132fd3a276df8385688bc157d05000428aa3c6b15048758",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-NECK",
+          "baseSha256": "d7e8fce1e5ff31968ed6b3597bc74e3d923ddf9b3ed16b535ddc7fd64a49c1d1",
+          "baseState": {
+            "name": "equipped-NECK",
+            "directions": 4
+          },
+          "sha256": "f37317f88b5fc029425e5da81dc876a4d307c49a281922cb14f64c67a09689a0"
+        },
+        {
+          "name": "equipped-NECK-vox",
+          "baseSha256": "002c09c356565cfb9f713fafbaedfb2e41d84752a270760ebc0e1a33a808c1ff",
+          "baseState": {
+            "name": "equipped-NECK-vox",
+            "directions": 4
+          },
+          "sha256": "c4a46d9556d856f00c977bc13e807945b8a19f9bc34b93148fe7b3229c140fc8"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "78deee4da2ef54edd75ac73e4c7ed370c9a2a2ceb75bf2f09e44406d8bb154fb",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "2b7be795e38a74270a119cbe9e4d5b009994c4fbbfb59cd37a7570fddc0aabd7"
+        },
+        {
+          "name": "inhand-left",
+          "baseSha256": "280efec32379d998a22a78286e6f78799b98e5d928123ab4d28aeb9921f58b8d",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "sha256": "2f328ce1854b5f023295eb73ff5502d17c9770be596b8e8fe496da7708705ccb"
+        },
+        {
+          "name": "inhand-right",
+          "baseSha256": "2471c672a2e2b120ef04eb334badc96e454a0c7cd2ee155173d91dde8f98361e",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "sha256": "37ba811929d8449611484a70a970e3ae90a42c2eaba4e6360aae03d9d4b81018"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Misc/bureaucracy.rsi",
+      "source": "SS14_SS220@56ff814176b0b3a81f7600ad68e3df804f01ebd1:Resources/Textures/Objects/Misc/bureaucracy.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at https://github.com/tgstation/tgstation/commit/e1142f20f5e4661cb6845cfcf2dd69f864d67432. paper_stamp-syndicate by Veritius. paper_receipt, paper_receipt_horizontal by eoineoineoin. paper_stamp-greytide by ubaser. paper_stamp-psychologist by clinux. syndicate_card by Aserovich. paper_stamp_wizard by brassicaprime69 (Discord), acquisition_form acquisition_form_words and acquisition_form_header by sowelipililimute (GitHub), paper_stamp_iaa tweak by Estkemran (Github) for SS220, paper_stamp-magistrate sprited by Estkemran (Github) for SS220",
+      "consumers": [
+        "Content.Client/Fax/AdminUI/AdminFaxWindow.xaml.cs#L15",
+        "DiagnosisReportPaper",
+        "Envelope",
+        "ForensicPad",
+        "ForensicReportPaper",
+        "MakeshiftCentrifuge",
+        "Paper",
+        "PaperBin",
+        "PaperNanoTaskItem",
+        "PaperScrap",
+        "SyndicateBusinessCard"
+      ],
+      "baseMetaSha256": "302202010eeae3c2282f8750e63c76d1448677ca80c0c740c4f151f0db02374b",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "paper_bin0",
+          "baseSha256": "7fe88660b8b7ac5eb9127c99018ad6e9d6aa579b06d29d70856055a43cd7a759",
+          "baseState": {
+            "name": "paper_bin0"
+          },
+          "sha256": "3d93327d7db21b061f8b1988b93a346a3eef6ad7d8b05d996f621642f85ff04f"
+        },
+        {
+          "name": "paper_bin1",
+          "baseSha256": "f65d5c2f8c60d669094bc005d6548607b5e7469ba36985b27aa3b23ce4bb86f0",
+          "baseState": {
+            "name": "paper_bin1"
+          },
+          "sha256": "3975a4ac5b81229f541a2c2969dfe0adff9cdbcef67d215ccb4fe15cc3f5fa4c"
+        },
+        {
+          "name": "paper_stamp-cap",
+          "baseSha256": "4a37471384f03fec4706955d26c0101033ebc36637dd518339d6eac5b8afb540",
+          "baseState": {
+            "name": "paper_stamp-cap"
+          },
+          "sha256": "2d15c675c20866cdd6f465d2b283620f778cbcd0781ef646d7dda1c9933041ff"
+        },
+        {
+          "name": "paper_stamp-ce",
+          "baseSha256": "02466e52c4f5bb4af756a5685018b8f98a530444af494aff9b9853a1155c3c48",
+          "baseState": {
+            "name": "paper_stamp-ce"
+          },
+          "sha256": "299e5548b8591eed42347dc78af3cf602fd07b3b125684c751cc40681b863b19"
+        },
+        {
+          "name": "paper_stamp-centcom",
+          "baseSha256": "d60e34ac8d4104dbea0b9056f4ca46c4c81b45df9188c425f9d31b7a90175522",
+          "baseState": {
+            "name": "paper_stamp-centcom"
+          },
+          "sha256": "07eb6658b610c24aeb720f0ff407f3366e0040e5a54d5b573d53201d7d8c606e"
+        },
+        {
+          "name": "paper_stamp-clown",
+          "baseSha256": "4fee6452e24a1c4853996bbe060c73adf1bd610c84f374305acf770a25e5c810",
+          "baseState": {
+            "name": "paper_stamp-clown"
+          },
+          "sha256": "ce5d5dc8355f73ecb422227299930b44fcf493ecae2235c41c150a3e33ecc5b0"
+        },
+        {
+          "name": "paper_stamp-cmo",
+          "baseSha256": "6a427684f1fd7d7d895791a92219a64f56c610f55016a2dbd6d667260b4cb5dc",
+          "baseState": {
+            "name": "paper_stamp-cmo"
+          },
+          "sha256": "7aed8ff9942f3a0d6fca1fbaf3f365295f29c66e6aacb5d6157428379871a8f8"
+        },
+        {
+          "name": "paper_stamp-deny",
+          "baseSha256": "b873a5e67bf8b8c0188616f8a88e3de8d44def0da4101360b8b92d3ea814fd11",
+          "baseState": {
+            "name": "paper_stamp-deny"
+          },
+          "sha256": "86df17e5a329d61863f563724a73ce200f0ead0f0748ae0a35abfc0a93defd69"
+        },
+        {
+          "name": "paper_stamp-hop",
+          "baseSha256": "481222a739bb0aacf06bd417187162e08f8475f8f6172d4814a45ff1d5f00286",
+          "baseState": {
+            "name": "paper_stamp-hop"
+          },
+          "sha256": "1fb4ba6aa40c559c64dcbe6e553b2e0fb8e6070490195b5667313ce7e16e0881"
+        },
+        {
+          "name": "paper_stamp-hos",
+          "baseSha256": "480a425031c9d83208386cc84f39a65b0205a667c2495837130d9893b9312b46",
+          "baseState": {
+            "name": "paper_stamp-hos"
+          },
+          "sha256": "62c8933c09ee36ea660bdd8f9d957208c2453a9a686dbbc902307e9b5d6c4d9d"
+        },
+        {
+          "name": "paper_stamp-mime",
+          "baseSha256": "8e5e865d1868aa9f2877ab6607c9cc466ac1cccf53c27bd4b7bdd80954e54a19",
+          "baseState": {
+            "name": "paper_stamp-mime"
+          },
+          "sha256": "b4ff3fbd5d6b05bacb4019b26b7a2c1d954e20e1e42c8705d48393ef9d31ab0c"
+        },
+        {
+          "name": "paper_stamp-ok",
+          "baseSha256": "129f6aef031d4129ed9f804ba49f4261cc6a9e0daaf34beab67d0071f8767c31",
+          "baseState": {
+            "name": "paper_stamp-ok"
+          },
+          "sha256": "e39416438a21d8f240c415f595e97ce8641a966d27e8a468220e0350a2483842"
+        },
+        {
+          "name": "paper_stamp-psychologist",
+          "baseSha256": "9100bb1c317cd162fed97c0fc9a58f0ecd0a743480293eaa80a60b85fe8e286f",
+          "baseState": {
+            "name": "paper_stamp-psychologist"
+          },
+          "sha256": "02bf2c05ef024911309274c9964325bbf0f91860c7f6fd3927709e4d692f4534"
+        },
+        {
+          "name": "paper_stamp-qm",
+          "baseSha256": "f46cd06601274f38909d169abc1435c3dbf83cb3429124f1a1056967a400b010",
+          "baseState": {
+            "name": "paper_stamp-qm"
+          },
+          "sha256": "105e171506d36dfbb34808c553389514ad903e5c7dfd5fed3b5b2d5bb088ffbc"
+        },
+        {
+          "name": "paper_stamp-rd",
+          "baseSha256": "512498163f96880af91b1d4c51dd99d19c9eb2f485da7957c303fe500ffd0d4d",
+          "baseState": {
+            "name": "paper_stamp-rd"
+          },
+          "sha256": "862b0bd27679191a2c25ee005235cfd25435768c2ccaf5d68f91f9a31cd60f25"
+        },
+        {
+          "name": "paper_stamp-syndicate",
+          "baseSha256": "d75bc4201ab3255f42f9dc7f4d679330a55cabbaa98d885a623cd4433361d5b9",
+          "baseState": {
+            "name": "paper_stamp-syndicate"
+          },
+          "sha256": "e7dd8695c9abc08301ef78e72d0402fd13cb78cd1f3aafc4b3f23d05e2c2cc03"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Misc/eggspider.rsi",
+      "source": "SS14_SS220@56ff814176b0b3a81f7600ad68e3df804f01ebd1:Resources/Textures/Objects/Misc/eggspider.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from at https://github.com/ss220club/Paradise-SS220/blob/master/icons/mob/actions/actions_animal.dmi",
+      "consumers": [
+        "EggSpider"
+      ],
+      "baseMetaSha256": "9a4e57b5de31b9362db01167729a3014fec3050ce6d1c3b85cfcca1d8ab87a7c",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "icon",
+          "baseSha256": "b1dc16eadd1044178cd763674327c1b449fdc86fd28f4e43f5fc19ca1ade729e",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "08a8b259267440d663fd7aa799fc258fcf86f18c4cada74048a587f389e524ca"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Misc/fire_extinguisher.rsi",
+      "source": "SS14_SS220@56ff814176b0b3a81f7600ad68e3df804f01ebd1:Resources/Textures/Objects/Misc/fire_extinguisher.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from https://github.com/tgstation/tgstation at commit https://github.com/tgstation/tgstation/commit/9155407fc0da85fa30d7ed4a1af530ce2e35ed3f",
+      "consumers": [
+        "EmergencyFire",
+        "FireBot",
+        "FireExtinguisher"
+      ],
+      "baseMetaSha256": "25e774beeed5725ae74c41178bc7c0845f82387b57f5d5f01ed0af685bf64b9f",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "fire_extinguisher_closed",
+          "baseSha256": "5addfcbd111128af5ae7b782e0fb662f093058d651402e2cab7b3461e5301013",
+          "baseState": {
+            "name": "fire_extinguisher_closed"
+          },
+          "sha256": "10939a4477d91106652c8df02fa68ab345821e8f5b7a340cf247a1be31129355"
+        },
+        {
+          "name": "fire_extinguisher_open",
+          "baseSha256": "41de355458a0fa320edf16b8317e0219382607a9c89fbf819f7a381b3e74ec6a",
+          "baseState": {
+            "name": "fire_extinguisher_open"
+          },
+          "sha256": "74853ef380497f33d38f24075c61b61e4771d22645870713ec78aaaac2dc7371"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Misc/id_cards.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Objects/Misc/id_cards.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken and modified from /tg/station 13 at commit https://github.com/tgstation/tgstation/commit/ab90ddbf8216aa2708b21d70ba2c04292330323a, | inhands taken and modified from /vg/station13 at https://github.com/vgstation-coders/vgstation13/blob/2c2b9966ea0d03b10e6e9c59626f72bbe8475d9d/icons/mob/in-hand/left/items_lefthand.dmi | black-inhands by DinnerCalzone (github) | ninja, pirate and admin states made by _Svist_. (Discord)",
+      "consumers": [
+        "CaptainIDCard",
+        "Content.Server/Administration/Systems/AdminVerbSystem.Tools.cs#L348",
+        "Content.Server/Administration/Systems/AdminVerbSystem.Tools.cs#L363",
+        "Content.Server/Administration/Systems/AdminVerbSystem.Tools.cs#L381",
+        "Content.Server/Administration/Systems/AdminVerbSystem.Tools.cs#L396",
+        "FakeIDBase",
+        "FakeIDCard",
+        "FakeIDSoldered",
+        "IDCard",
+        "IDCardStandard",
+        "ServicePersonnel",
+        "UniversalIDCard"
+      ],
+      "baseMetaSha256": "18dea49a7a413d5cd2f1cf531ce8fa4a7d93e3fe5f9913376fd0a36b62193dd8",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "admin",
+          "baseSha256": "6a6dac962fd99fa1b9972ad139d8723d00136a407714c65371b13eeb27c1d92f",
+          "baseState": {
+            "name": "admin"
+          },
+          "sha256": "e0d315be34b7c9835e59e7d9080628968573f175c4a253dbcdcd21c1785aeb14"
+        },
+        {
+          "name": "black",
+          "baseSha256": "c3f4e59dadd9f14ca2f556aa96ec1adec780fa0e78b49e36c80d20a57116d812",
+          "baseState": {
+            "name": "black"
+          },
+          "sha256": "946396891f62c63fefb7cac47e2476333cf31f9f3b3a63637f567094476eb357"
+        },
+        {
+          "name": "centcom",
+          "baseSha256": "11a2e1468cde768464a4230a2382dbb68f0d4fc9856f4cd83a0806d217f9ba56",
+          "baseState": {
+            "name": "centcom"
+          },
+          "sha256": "87a4feb9087f87afbbecf96bd8d0b052aa329966b8c9e1d35fb976b4e8575819"
+        },
+        {
+          "name": "default",
+          "baseSha256": "726f69645042aacced17092c3ff712698bd9415f16fdb93585c75bd30b38d23f",
+          "baseState": {
+            "name": "default"
+          },
+          "sha256": "fec8cd5f414ab0986e0afa7b7a693251c574f50fc237705c7425dbe5a0b51eb6"
+        },
+        {
+          "name": "gold",
+          "baseSha256": "951a9ec0add22f305eb8ccaf751ca71846e825cfa40924abb4a4b08f869af305",
+          "baseState": {
+            "name": "gold"
+          },
+          "sha256": "59e2a82b002b8aa85881b647df24a8f599dabac63df2b02ac6354976090111eb"
+        },
+        {
+          "name": "icon-captain",
+          "baseSha256": "5dc25ff90b3dfc01e7fbde73ffe5db7a4ee5db9780153c5c0f0fa5d060061f4f",
+          "baseState": {
+            "name": "icon-captain"
+          },
+          "sha256": "3530b856d3ee825fc68f639f9e9e8cb58cf3edbc1d3733d5768a5e5f055b40b3"
+        },
+        {
+          "name": "ninja",
+          "baseSha256": "a429d6ff1c9b877f833fbc927ae89c2cd9b5048f1552d41426f08f1fd352d077",
+          "baseState": {
+            "name": "ninja"
+          },
+          "sha256": "babfab90b4f9c1f16954b207e51c91a36c25c7fc65d04421bb793cb757e69379"
+        },
+        {
+          "name": "orange",
+          "baseSha256": "44505fecbd6a9d187d328ce486048645424eda27136a3015eb349b1e0352dea9",
+          "baseState": {
+            "name": "orange"
+          },
+          "sha256": "5e2a23951ffca005a3860a85abdbce1c4d392587e9a89e563ff717bdf30d6b1d"
+        },
+        {
+          "name": "pirate",
+          "baseSha256": "5655b089a81f2723eb0d30f9360313dbc90f51d00c3cb3a134bdf2ef5be23cc5",
+          "baseState": {
+            "name": "pirate"
+          },
+          "sha256": "43999cb0b35cdea860bcc7b1900bbd29c4dea946d82bea020a8a02c52e7f8682"
+        },
+        {
+          "name": "silver",
+          "baseSha256": "e9f7bfa5f27d3e0c30394f6aaaf9a9b88129e11867864830242bf8b314afe173",
+          "baseState": {
+            "name": "silver"
+          },
+          "sha256": "ba7ef1e994195ee2696e1921119baf2d729fc2720b85ed459485cc44444c9044"
+        },
+        {
+          "name": "stripe_clown",
+          "baseSha256": "3b689b8209f50de96cb5dfd4b10422311c213e3f99ce2cc9280be508e508559d",
+          "baseState": {
+            "name": "stripe_clown"
+          },
+          "sha256": "e17e911aa2cf474c5d0e650d6b2b7360ddfd7c0cd573416ec6ec7036ad3d9658"
+        },
+        {
+          "name": "stripe_top",
+          "baseSha256": "3ac0ca7b9e456f71b716c60ada1cf565c3dfebce390aa1ba97530d6b1bca31d4",
+          "baseState": {
+            "name": "stripe_top"
+          },
+          "sha256": "2b1ed75da389c93d6b930e0c4bb15c478235eb473c2a22c03efa1cd63c356032"
+        },
+        {
+          "name": "wizard",
+          "baseSha256": "067c44f4b6f2b882b470cb7cf9e1df2d48853e60d4e775449af2b79c20bdd2aa",
+          "baseState": {
+            "name": "wizard"
+          },
+          "sha256": "a765a7c1510d6c29030591af2bbca2a6dc9fc971ad0a8548408b001ff03c5a52"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Misc/killsign.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Objects/Misc/killsign.rsi",
+      "license": "CC-BY-NC-SA-3.0",
+      "copyright": "Created by github user @moonheart08 | bald, cat, dog, furry, it, nerd, peak, raider, stinky and icon-hidden states edited by ScarKy0(Github)\nsign and icon resprited by lzk228",
+      "consumers": [
+        "AdminSmiteHiddenKillSign",
+        "AdminSmiteKillSign",
+        "Content.Shared/Administration/Components/KillSignComponent.cs#L18"
+      ],
+      "baseMetaSha256": "954980852023e88edd585066577b687df1b1809ec75e57bbfca6bad1a83292c4",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "icon",
+          "baseSha256": "028b28d0677d5d510e69887cf722abfb6461ff214c284c3c88c992db6414ab73",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "1a5ee0f72eae1242bdd5b3ed67c28e89a4c322b649051c4c4667c837ffcd0701"
+        },
+        {
+          "name": "kill",
+          "baseSha256": "0c0ea35d0ac6cfd67fea38437813e2098c16cfa69a8a5305cfc56544cd665271",
+          "baseState": {
+            "name": "kill",
+            "delays": [
+              [
+                0.15,
+                0.15
+              ]
+            ]
+          },
+          "sha256": "0777713d151bc0298c3a8d30345402c57890857069c073e900c0b111f4dceabb"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Misc/module.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Objects/Misc/module.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from https://github.com/tgstation/tgstation at 0d9c9a8233dfc3fc55edc538955a761a6328bee0, generic, service, command, science, security, medical, supply, and engineering taken from shiptest at https://github.com/shiptest-ss13/Shiptest/pull/1473, additional sprites created by EmoGarbage404, cpu_syndicate sprite derived from previous examples and created by Alpaccalypse at https://github.com/space-wizards/space-station-14/pull/34104, cpu_wizard by ScarKy0, datadisk_t2_marks, datadisk_t3_marks, datadisk_t2_border and datadisk_t3_border by aliser\nTaken from https://github.com/tgstation/tgstation at 0d9c9a8233dfc3fc55edc538955a761a6328bee0, generic, service, command, science, security, medical, supply, and engineering taken from shiptest at https://github.com/shiptest-ss13/Shiptest/pull/1473, additional sprites created by EmoGarbage404, cpu_syndicate sprite derived from previous examples and created by Alpaccalypse at https://github.com/space-wizards/space-station-14/pull/34104, cpu_wizard by ScarKy0, data disks taken from tgstation at commit https://github.com/tgstation/tgstation/commit/be49484f2fa932a16adc24b8ce4179d86a372ab8 datadisk_t2_marks, datadisk_t3_marks, datadisk_t2_border and datadisk_t3_border by aliser",
+      "consumers": [
+        "APC",
+        "APCElectronics",
+        "AirAlarm",
+        "AirAlarmElectronics",
+        "Airlock",
+        "AirlockShuttle",
+        "AmmoTechFabCircuitboard",
+        "BaseComputerCircuitboard",
+        "BaseElectronics",
+        "BaseMachineCircuitboard",
+        "BaseSiliconLawboard",
+        "BlastDoor",
+        "BorgChargerCircuitboard",
+        "CargoShuttleConsoleCircuitboard",
+        "CellRechargerCircuitboard",
+        "ClosetFreezer",
+        "Computer",
+        "CrateFreezer",
+        "DisposalMachine",
+        "DoorElectronics",
+        "FireAlarm",
+        "FireAlarmElectronics",
+        "Firelock",
+        "FirelockElectronics",
+        "FreezerElectronics",
+        "Hamtr",
+        "HamtrCentralElectronics",
+        "HamtrPeripheralsElectronics",
+        "Honker",
+        "HonkerCentralElectronics",
+        "HonkerPeripheralsElectronics",
+        "HonkerTargetingElectronics",
+        "Intercom",
+        "IntercomElectronics",
+        "Machine",
+        "MailingUnitElectronics",
+        "MedicalTechFabCircuitboard",
+        "PowerCageRechargerCircuitboard",
+        "RandomBoard",
+        "ResearchAndDevelopmentServerMachineCircuitboard",
+        "Ripley",
+        "RipleyCentralElectronics",
+        "RipleyPeripheralsElectronics",
+        "SMESAdvancedMachineCircuitboard",
+        "SMESMachineCircuitboard",
+        "SalvageExpeditionsComputerCircuitboard",
+        "Shutters",
+        "SignalTimerElectronics",
+        "SolarPanel",
+        "SolarTrackerElectronics",
+        "StationAiCore",
+        "StationAiCoreElectronics",
+        "StationMap",
+        "StationMapCircuitboard",
+        "TechnologyDisk",
+        "Timer",
+        "TreasureCDDrive",
+        "TreasureCPUSupercharged",
+        "TreasureDatadiskEncrypted",
+        "TreasureFlopDiskDrive",
+        "TreasureHardDiskDrive",
+        "TurboItemRechargerCircuitboard",
+        "WallmountGenerator",
+        "WallmountGeneratorAPUElectronics",
+        "WallmountGeneratorElectronics",
+        "WallmountSubstation",
+        "WallmountSubstationElectronics",
+        "WallmountTelescreen",
+        "WallmountTelevision",
+        "WeaponCapacitorRechargerCircuitboard",
+        "WeaponEnergyTurretAIControlPanelElectronics",
+        "WeaponEnergyTurretAIMachineCircuitboard",
+        "WeaponEnergyTurretCommandControlPanelElectronics",
+        "WeaponEnergyTurretCommandMachineCircuitboard",
+        "WeaponEnergyTurretControlPanel",
+        "WeaponEnergyTurretSecurityMachineCircuitboard",
+        "WeaponEnergyTurretStationControlPanelElectronicsBase",
+        "WeaponEnergyTurretStationMachineCircuitboardBase",
+        "WeaponPistolCHIMPUpgradeKit",
+        "Windoor"
+      ],
+      "baseMetaSha256": "c07f83536a69ff3f071374765ab380dfda07d8abb85463f9ab012a71aba8839d",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "datadisk_base",
+          "baseSha256": "205ac63d222825f80042c8bd2324f3b068dd48e11f0a784d45832404da7c4996",
+          "baseState": {
+            "name": "datadisk_base"
+          },
+          "sha256": "d4891c3908c924715eaa0ef3ffbfe4ef27fdf25ca27a8d41cf77aac2311f934c"
+        },
+        {
+          "name": "datadisk_encrypted",
+          "baseSha256": "3761a4a4e3832a278d44901d1eed835e82293d8909b6f7c1d1add91e650b8038",
+          "baseState": {
+            "name": "datadisk_encrypted",
+            "delays": [
+              [
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1
+              ]
+            ]
+          },
+          "sha256": "255f8163f8cda5bce3340bb532dc0676c43628a892a6cefff97df8a2097011a9"
+        },
+        {
+          "name": "datadisk_label",
+          "baseSha256": "899492f85a9c52fd982c7582fd036de57535dd4db49fe0816a127bbd69c5eb42",
+          "baseState": {
+            "name": "datadisk_label"
+          },
+          "sha256": "fa56e0f130636968e6cb215af0aafe11044fa5866025cab910912186ddbc526d"
+        },
+        {
+          "name": "datadisk_t2_border",
+          "baseSha256": "d572e9ff58069dc399fd6a10c779e7c35d9ca303b71c7267bbb0859093f3275c",
+          "baseState": {
+            "name": "datadisk_t2_border"
+          },
+          "sha256": "e0432f673fd623ca58e1aa12f8a0677325e8a4a633eecae1a06c92ad674d623f"
+        },
+        {
+          "name": "datadisk_t2_marks",
+          "baseSha256": "59616cd1537be707233b12b899896ee1f624cbb4a989e09907d142a5a3256651",
+          "baseState": {
+            "name": "datadisk_t2_marks"
+          },
+          "sha256": "0f5c57cbff46aad4d423e66808e00f7a4893cffe50457de496ebe49a6b3e904a"
+        },
+        {
+          "name": "datadisk_t3_border",
+          "baseSha256": "7e43c8bbf3b1d1b8d6771a829de445628156536aeb88bb31e19fb31dae104ddc",
+          "baseState": {
+            "name": "datadisk_t3_border"
+          },
+          "sha256": "17b60eddced337ccc4e6a527ffda8aa0ee9a9ba82f0ca2d5b72035fd91d11064"
+        },
+        {
+          "name": "datadisk_t3_marks",
+          "baseSha256": "1da897204ff4189917709573ad0c6d699b53476c7d55dd6c512bd63648e27725",
+          "baseState": {
+            "name": "datadisk_t3_marks"
+          },
+          "sha256": "1d12f929c64a2094015d729c08cda1cf41c27bc56f7c745837ea096eb5c7b42d"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Misc/monkeycube.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Objects/Misc/monkeycube.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from https://github.com/ss220-space/Paradise, edited by andrew_fenriz for Space Station 14 server Мёртвый Космос",
+      "consumers": [
+        "BaseWrappedCube",
+        "Biomass",
+        "KoboldCubeBox",
+        "LivestockKoboldCube",
+        "LivestockMonkeyCube",
+        "LivestockSlimeCube",
+        "MaterialBiomass",
+        "MonkeyCubeBox",
+        "RehydratableAnimalCube",
+        "SlimeCubeBox",
+        "SyndicateSpongeBox",
+        "UplinkSyndicateSpongeBox",
+        "VariantCubeBox"
+      ],
+      "baseMetaSha256": "1ca04a9d0e1b366c424d03b4960fac217d11c5bcab3cbad5cd44cf323a738240",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "box",
+          "baseSha256": "25186f39f032e0100892759cde01a0e0b0cf2532d745d4f1d59dcf7d64daddcb",
+          "baseState": {
+            "name": "box"
+          },
+          "sha256": "caa4672b99b4b44da4e6d8b5b108394050266233cb2b37b5a79067485e64aca0"
+        },
+        {
+          "name": "box_kobold",
+          "baseSha256": "776cc922755599f44bbf6abc169f0234bce156033a630d58c95ca4d85777b6cd",
+          "baseState": {
+            "name": "box_kobold"
+          },
+          "sha256": "813b74872a21fb5fa15e3bfd324461aa1dc29c924e51f55ec81c518bb9ed56f6"
+        },
+        {
+          "name": "box_variant",
+          "baseSha256": "55ac2af4a2cfa937ce38370b9ca36581881fe5166c60c5e33afee13fa82f3ae8",
+          "baseState": {
+            "name": "box_variant"
+          },
+          "sha256": "4127c4dfe7d164b662d0586f44488442e0e0be381cdfc87afe58c802c9d3caa1"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Misc/nukedisk.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Objects/Misc/nukedisk.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/be49484f2fa932a16adc24b8ce4179d86a372ab8",
+      "consumers": [
+        "NukeDisk",
+        "NukeDiskFake"
+      ],
+      "baseMetaSha256": "b69f3ba0accd090ed0a2ce79d0686603abf07611660ea7cf3d4beec2e082d1fe",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "icon",
+          "baseSha256": "da51c388660c783ffe752e649f00172bbe6167193e8ab1107959838eefc94a42",
+          "baseState": {
+            "name": "icon",
+            "delays": [
+              [
+                0.1,
+                0.1
+              ]
+            ]
+          },
+          "sha256": "4c924fdaaafb714311f8d4387cbb59704c83180dd370cf504318de452aa2231d"
+        },
+        {
+          "name": "inhand-left",
+          "baseSha256": "810a53394526059c729c949abc0c8b86df702eef6e04e4af02ce8676396d3fbd",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4,
+            "delays": [
+              [
+                0.1,
+                0.1
+              ],
+              [
+                0.1,
+                0.1
+              ],
+              [
+                0.1,
+                0.1
+              ],
+              [
+                0.1,
+                0.1
+              ]
+            ]
+          },
+          "sha256": "011c2caa3c20b9924dcc5b6ac4de58460af14369896105b4f083da652143e2ff"
+        },
+        {
+          "name": "inhand-right",
+          "baseSha256": "810a53394526059c729c949abc0c8b86df702eef6e04e4af02ce8676396d3fbd",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4,
+            "delays": [
+              [
+                0.1,
+                0.1
+              ],
+              [
+                0.1,
+                0.1
+              ],
+              [
+                0.1,
+                0.1
+              ],
+              [
+                0.1,
+                0.1
+              ]
+            ]
+          },
+          "sha256": "011c2caa3c20b9924dcc5b6ac4de58460af14369896105b4f083da652143e2ff"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Misc/pens.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Objects/Misc/pens.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at https://github.com/tgstation/tgstation/commit/e1142f20f5e4661cb6845cfcf2dd69f864d67432. pen_centcom is a resprited version of pen_cap by PuroSlavKing (Github). Luxury pen is drawn by Ubaser. pen_wizard based on overpriced_pen by Velken.",
+      "consumers": [
+        "Pen",
+        "ServiceBureaucracy",
+        "UplinkExplodingPen",
+        "UplinkHypopen"
+      ],
+      "baseMetaSha256": "be5614b72bab1f0b9305315ccca5b55206c0dcaf54605a6f83ea468dcb9c6c8c",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "pen_cap",
+          "baseSha256": "3ddc7d76789654ba52b5288bad5cbdc1291271fd3e68784bece1de2192f4b2f2",
+          "baseState": {
+            "name": "pen_cap"
+          },
+          "sha256": "d24a6ea5da68aa001d57a843c900229ad9cda70ec081f6505877adf2346baa64"
+        },
+        {
+          "name": "pen_centcom",
+          "baseSha256": "6b97199f95ad06f72ce725558c90fa393b5909fa311427a100aebb399578f506",
+          "baseState": {
+            "name": "pen_centcom"
+          },
+          "sha256": "b1045260f3a114ec1c2a8abf8f47ce775cf0038cc0423aedae7276b6c4aab66c"
+        },
+        {
+          "name": "pen_hop",
+          "baseSha256": "f99ca1b3e18c5d38f73ce3a3b05a1b3ff160fe8ca6ed9835bb23d0dab5d4e40f",
+          "baseState": {
+            "name": "pen_hop"
+          },
+          "sha256": "47aec6876fd65fd60b0c31ebbfbcabf78379e4100a8eb784f4ea2ba2ca791ecb"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Misc/stamps.rsi",
+      "source": "SS14_SS220@56ff814176b0b3a81f7600ad68e3df804f01ebd1:Resources/Textures/Objects/Misc/stamps.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at https://github.com/tgstation/tgstation/commit/e1142f20f5e4661cb6845cfcf2dd69f864d67432. New stamp- icons taken from tgstation at https://github.com/tgstation/tgstation/commit/fb1012102257b7b0a08d861fd2b8ba963c416e93. stamp-warden is a darker version of stamp-hos. stamp-lawyer is a darker version of stamp-cap. paper_stamp-greytide is a grey and shaded in version of stamp-hos. paper_stamp-psychologist is a recolored stamp-cmo. paper_stamp-wizard is a recolored stamp-rd by brassicaprime69 (Discord). Resprite stamp-IAA by Estkemran (Github) for SS220",
+      "consumers": [
+        "RubberStampBase",
+        "Stamp"
+      ],
+      "baseMetaSha256": "5966f85ebc5010f3db3ef85a45ca9a62593663209996952e27014a1977614767",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "stamp-detective",
+          "baseSha256": "07ae6a5e6c000ca9e96996812b99257610c99dd0705d0d362d316a7b867c793b",
+          "baseState": {
+            "name": "stamp-detective"
+          },
+          "sha256": "ff1774ffa5c358ac4718e98697f15339ab95910bac4aa8ccee658ac20dc4b3db"
+        },
+        {
+          "name": "stamp-psychologist",
+          "baseSha256": "aec744875e2e85088249e2eed5c328e75d4b2645c932ba017d80c97d732346fb",
+          "baseState": {
+            "name": "stamp-psychologist"
+          },
+          "sha256": "0b19f6cf5ac7b0f8c92e13e937b11aab24141e5d83802c37d0d2907602e69f3e"
+        },
+        {
+          "name": "stamp-warden",
+          "baseSha256": "ec7c1c5dc49a0af0568af60a0f7c3f4c0c5bdfdf2e626f101bc5de3b9fb556e0",
+          "baseState": {
+            "name": "stamp-warden"
+          },
+          "sha256": "ff1774ffa5c358ac4718e98697f15339ab95910bac4aa8ccee658ac20dc4b3db"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Misc/stock_parts.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Objects/Misc/stock_parts.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from https://github.com/tgstation/tgstation at 0d9c9a8233dfc3fc55edc538955a761a6328bee0, micro_mani by EmoGarbage404 (github)",
+      "consumers": [
+        "BaseStockPart",
+        "Machine",
+        "Manipulator"
+      ],
+      "baseMetaSha256": "365784f67cba3e8afcb39723994daf2c432d01eca6648ddfd09f286185c4a661",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "micro_mani",
+          "baseSha256": "b8182fdd5c841493b4e6ffc04dc7505c5073d986f6a0057f8456366537f57b27",
+          "baseState": {
+            "name": "micro_mani"
+          },
+          "sha256": "b5f73dc73e1a40fee3426bdc0f37371fb325e9fe26f203665de7242b119985a4"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Weapons/Bombs/hot_potato.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Objects/Weapons/Bombs/hot_potato.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from https://github.com/vgstation-coders/vgstation13/commit/1dbcf389b0ec6b2c51b002df5fef8dd1519f8068 Resprite by KREKS",
+      "consumers": [
+        "HotPotato"
+      ],
+      "baseMetaSha256": "601822976cd6f8959b8b367699f324521881f077a96f059fdff1e141049aa07f",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "activated",
+          "baseSha256": "8cf16456509ff51cf6b4bb40a1440ff3d7822a2c3a68abd5f7bc9438c7e5774a",
+          "baseState": {
+            "name": "activated",
+            "delays": [
+              [
+                0.1,
+                0.1
+              ]
+            ]
+          },
+          "sha256": "b9a04d591dafbf2caa66d5c0cb1ae8924dd66b751fcdb807bbf9a8dc211e0ca7"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "e00d8cf96dc1442eb49eabf61dcc2153b3c6803850df7466958ce4e5ad052e55",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "207b38a76f6a6b4a86717b6b72c3ae31499bff618d6eba9938c1a174aef105dc"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Weapons/Grenades/clusterbang.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Objects/Weapons/Grenades/clusterbang.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation and modified by Swept at https://github.com/tgstation/tgstation/commit/29c0ed1b000619cb5398ef921000a8d4502ba0b6 and modified by Swept. Inhands by TiniestShark (github).",
+      "consumers": [
+        "ClusterBang",
+        "ClusterBangFull"
+      ],
+      "baseMetaSha256": "e0c27c5b63873148c90c843e1996470a54cc47dfaae882b0913385ca5e781628",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "base-0",
+          "baseSha256": "566394769adf1fa384e45450d08de5f679ce7382550ac9eef1a825a8666d7ca9",
+          "baseState": {
+            "name": "base-0",
+            "directions": 1
+          },
+          "sha256": "f4208a5d27ce147c6b104ff0133a16d07e3c0d86777a7a3831c21288d0080041"
+        },
+        {
+          "name": "base-1",
+          "baseSha256": "ecac72875172975ee08f0486535e689b790e8452ec1f5d0f023523d8a0dcf0e0",
+          "baseState": {
+            "name": "base-1",
+            "directions": 1
+          },
+          "sha256": "8165888ea51642a277e21f017c5f1a995956e83e0d791d9c359432e3b9bec9c0"
+        },
+        {
+          "name": "base-2",
+          "baseSha256": "920d62fbc0f4a3ce6f83f94e4be78ce85b27e77b509f13dc9d44273817deabe2",
+          "baseState": {
+            "name": "base-2",
+            "directions": 1
+          },
+          "sha256": "42b6f2f43ef7d93bab8c2d63cbe3efff73067ea7ae71847b345ae3d59b25c51c"
+        },
+        {
+          "name": "base-3",
+          "baseSha256": "80ff4c6eeed9c2b150b51ab38293cb6b3c219d8064279ed4de3552b21cd7afce",
+          "baseState": {
+            "name": "base-3",
+            "directions": 1
+          },
+          "sha256": "a431b747940e74ee77d20ca3c600917e25ac6969df731a9bbca275db7acc9e36"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "80ff4c6eeed9c2b150b51ab38293cb6b3c219d8064279ed4de3552b21cd7afce",
+          "baseState": {
+            "name": "icon",
+            "directions": 1
+          },
+          "sha256": "3f057595d0f76eb54d03299c3b625408b9b42e6b3b7c24e18d2bc82ee1ecfb05"
+        },
+        {
+          "name": "primed",
+          "baseSha256": "4a4a1f0303673982282185d98f20a7571f4ff1c3d7ee173519b9bc13db82ea0c",
+          "baseState": {
+            "name": "primed",
+            "delays": [
+              [
+                0.1,
+                0.1
+              ]
+            ]
+          },
+          "sha256": "edcb0b48f97cf6f6bf0315c37ffdb8ee85fbf7ef58459559f979421d5bc0f9be"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Weapons/Grenades/clusterbomb.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Objects/Weapons/Grenades/clusterbomb.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation and modified by Swept at https://github.com/tgstation/tgstation/commit/29c0ed1b000619cb5398ef921000a8d4502ba0b6 and modified by Swept. Inhands by TiniestShark (github)",
+      "consumers": [
+        "ClusterGrenade"
+      ],
+      "baseMetaSha256": "a8127899a48593f926754504827e2e8d9c78804787a090ff787e749a821cf44b",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "base-1",
+          "baseSha256": "ca8560adc03b59fa1b9b932f2eeeba30d0d086b4f5c37226dca09958936cfbbc",
+          "baseState": {
+            "name": "base-1"
+          },
+          "sha256": "da74f141a6efc872c58a6965b8db40ea24d582fb15b1acbe9db88a6b84a64a08"
+        },
+        {
+          "name": "base-2",
+          "baseSha256": "00032004cb4a07e934807dc4384579ec209935d75cf72c3a19b97b0614bab4e4",
+          "baseState": {
+            "name": "base-2"
+          },
+          "sha256": "4b5d92bc8f9d9e5193b8962fcc828fba09ebcbfd890ab724e78a78a112a6951f"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "167a2079af1e1e1c58839a971d166ebcc0025788525ed6745dabdc1b74469df3",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "b8ef2ebdd0f8b554ba856431d87af856679315a30a8db157451fd357b171735c"
+        },
+        {
+          "name": "primed",
+          "baseSha256": "9a91583d914798097a3404e3d18dcbb07d2afaf0c060ec95fcade394543605bd",
+          "baseState": {
+            "name": "primed",
+            "delays": [
+              [
+                0.1,
+                0.1
+              ]
+            ]
+          },
+          "sha256": "bce0ad5ba3208b7aef06a84d475349710408844fa29838fa2d621110412e6ef3"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Weapons/Grenades/empgrenade.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Objects/Weapons/Grenades/empgrenade.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Resprited by @mishutka09 (discord:1152277579206774854)",
+      "consumers": [
+        "ActionActivateEmpImplant",
+        "ActionNinjaEmp",
+        "EmpGrenade"
+      ],
+      "baseMetaSha256": "143c9df03d9ab3628878593201f67aed8a5c126b271d16771ec398956e00190e",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "icon",
+          "baseSha256": "9750a4f94a38421c6bd900593fa46aa3aa71a0352bfe3d36b07038ce414fc83f",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "6715718ada33f74f18d43ef4940b423e0ce316195d7f95d07af891bbb6b3f18d"
+        },
+        {
+          "name": "primed",
+          "baseSha256": "387cb64f0e3039ecf901291c8256a73f940c93cd61f6445d1c121250995944e2",
+          "baseState": {
+            "name": "primed",
+            "delays": [
+              [
+                0.1,
+                0.1
+              ]
+            ]
+          },
+          "sha256": "1246be8e18517896bc1e3e482791907e3662b2815844f41eb7abbe0a38bf2ad3"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Weapons/Grenades/flashbang.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Objects/Weapons/Grenades/flashbang.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at https://github.com/tgstation/tgstation/commit/d91390a4474e511279b6ee7525c5982266b9a858, created by K-Dynamic (github). Inhands by TiniestShark (github)",
+      "consumers": [
+        "GrenadeFlashBang"
+      ],
+      "baseMetaSha256": "d5b133cd9949508edd1782e7ddac6c53c4afde843ad39afb009ec7f4ff336cb0",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "icon",
+          "baseSha256": "651c25215e6c92fa7abc6ebd53228ec45823b0749925895b8dacda9c6439b125",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "fbcd1f9844764176a623203fc49f05d14c359cb2f85171de967f1c49f6b537f1"
+        },
+        {
+          "name": "primed",
+          "baseSha256": "94848b656c45787b2b01bc206f4dcefe16e3205d9109701d5dc5fac1d79cf2ea",
+          "baseState": {
+            "name": "primed",
+            "delays": [
+              [
+                0.1,
+                0.1
+              ]
+            ]
+          },
+          "sha256": "2f3017291623c813aac2abc983f77ab5e36e7d7fa2b0ce7ef1893d61ac927fc4"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Weapons/Grenades/grenade.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Objects/Weapons/Grenades/grenade.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at https://github.com/tgstation/tgstation/commit/d91390a4474e511279b6ee7525c5982266b9a858. Inhands by TiniestShark (github)",
+      "consumers": [
+        "GrenadeBase",
+        "GrenadeDummy",
+        "NukeOpsGrenadeSpawner"
+      ],
+      "baseMetaSha256": "eccbdf57f0b803be1480c4bb230017dad9f7d966b6992687c69b91fe64ee791e",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "icon",
+          "baseSha256": "004052131e2992aa7c528d079fadcade7c9a586bd88e49725c24e381c1c67433",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "c024642cafc4c866897166d57ba2394fe0f5288e609c2f3d9355087880032572"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Weapons/Grenades/metalfoam.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Objects/Weapons/Grenades/metalfoam.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Resprited by @mishutka09 (discord:1152277579206774854). Inhands by TiniestShark (github)",
+      "consumers": [
+        "EngineeringFoamGrenade",
+        "MetalFoamGrenade"
+      ],
+      "baseMetaSha256": "ab1f6941fbca59934d11b68514308d85f4b0e80fedf1cc61fc2bcb3b8dfd87d4",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "icon",
+          "baseSha256": "18a3d4e3487dbf8c9c5fafc2b189d615615955385c403d95921024b8231dada3",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "67cd6f28fa36ad8c73037ee902db6977c726e38fd8d9778d818232ca6a44ddf2"
+        },
+        {
+          "name": "primed",
+          "baseSha256": "9238367dc1720dc5ca686548d8a540116577d915f7147dad459093f4688e94da",
+          "baseState": {
+            "name": "primed",
+            "delays": [
+              [
+                0.2,
+                0.1
+              ]
+            ]
+          },
+          "sha256": "62f7d64a7e3b811d0cb0b549448be885322217872a0babc1d58f7e18af717853"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Weapons/Grenades/modular.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Objects/Weapons/Grenades/modular.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/29c0ed1b000619cb5398ef921000a8d4502ba0b6 and modified by Swept & ElectroSR. Inhands by TiniestShark (Github)",
+      "consumers": [
+        "ModularGrenade"
+      ],
+      "baseMetaSha256": "a612315b323e98e42ac2e32c19f9b71d3940a606e25b36b2970c91095db18267",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "complete",
+          "baseSha256": "778ea89c2bced531839e0a5ad530eeecac2b0d3e2186ea95156c0c3522057c20",
+          "baseState": {
+            "name": "complete",
+            "directions": 1
+          },
+          "sha256": "a010b25c270fa5a8719fbc1d5b0b3f684ceecb93bf8e873d58737bc9338785cf"
+        },
+        {
+          "name": "empty",
+          "baseSha256": "50fdcf9d89d76eb01e81c0795ab7e89a7cafe4048ebb7d11f9d80cd3b7261078",
+          "baseState": {
+            "name": "empty",
+            "directions": 1
+          },
+          "sha256": "bee3b519813406594a0b648d747a99b6bb8b6d31480d05672a40e401196cdbd7"
+        },
+        {
+          "name": "no-payload",
+          "baseSha256": "b899d19145bbb160a026199e20efcac888246030095c4288cbbed98ec6e67561",
+          "baseState": {
+            "name": "no-payload",
+            "directions": 1
+          },
+          "sha256": "a010b25c270fa5a8719fbc1d5b0b3f684ceecb93bf8e873d58737bc9338785cf"
+        },
+        {
+          "name": "primed",
+          "baseSha256": "c612970002aad1969ca145fae5c2baec9b439bd9d3eaa2dac636d6b5c611ea69",
+          "baseState": {
+            "name": "primed",
+            "directions": 1,
+            "delays": [
+              [
+                0.2,
+                0.2
+              ]
+            ]
+          },
+          "sha256": "35676aa98758e9db85203b7e5dad370f3bf97d686373e99987135ec6dfcd770c"
+        },
+        {
+          "name": "wired",
+          "baseSha256": "79b167f2b7fdc91ddec3f6ec1a4eaa670d0b67f4a8a34e1ed1a50cd36b6e494c",
+          "baseState": {
+            "name": "wired",
+            "directions": 1
+          },
+          "sha256": "99c1d8354c86041cca012b1e5a08fa7c6f234beefae3ab6d91dae331329579b1"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Weapons/Grenades/nukenade.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Objects/Weapons/Grenades/nukenade.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Resprited by @mishutka09 (discord:1152277579206774854). Inhands by TiniestShark (github)",
+      "consumers": [
+        "NuclearGrenade"
+      ],
+      "baseMetaSha256": "f60d7926c8b0cd2713216bbcb106f958e420cc6a40c84e988396886ddf9196f2",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "icon",
+          "baseSha256": "c9b8ef295b98ebd184db6425ecfdf003d634374b8dbdd40f07860a9778fdf485",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "a8e037d2b0a91d7f76dfa4789837d31cb12b5abda0bf1a2849bfb2b60ade9180"
+        },
+        {
+          "name": "primed",
+          "baseSha256": "f8c8bba13b315126d3cfb2569a8997f96f169166576e3f8da12f78fd8fccb1fc",
+          "baseState": {
+            "name": "primed",
+            "delays": [
+              [
+                0.1,
+                0.1
+              ]
+            ]
+          },
+          "sha256": "50458834a9fb35cc4b0e16457abbda0c4e1e105df82aa42fb3b402a5b1856e69"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Weapons/Grenades/pyrogrenade.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Objects/Weapons/Grenades/pyrogrenade.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Resprited by @mishutka09 (discord:1152277579206774854). Inhands by TiniestShark (github)",
+      "consumers": [
+        "GrenadeIncendiary"
+      ],
+      "baseMetaSha256": "eccbdf57f0b803be1480c4bb230017dad9f7d966b6992687c69b91fe64ee791e",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "icon",
+          "baseSha256": "c0be2733e1da5115b84770a52c0e0325bd1a980d6281a97ceadc16d6e4928f49",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "cfe8fceaff44e8133c7487f628acf3c39bbf453c9d46c2e700434604ecdb6ece"
+        },
+        {
+          "name": "primed",
+          "baseSha256": "be53c178dcce6fc0d9d8afc096e7212fb0ea689226155c81e87519b9d8c36b06",
+          "baseState": {
+            "name": "primed",
+            "delays": [
+              [
+                0.1,
+                0.1
+              ]
+            ]
+          },
+          "sha256": "4df05f042058f13fa8dea0145729ec0fa930a3067dc564ba818c915fdcdb6697"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Weapons/Grenades/shrapnelgrenade.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Objects/Weapons/Grenades/shrapnelgrenade.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Resprited by @mishutka09 (discord:1152277579206774854). Inhands by TiniestShark (github)",
+      "consumers": [
+        "GrenadeShrapnel"
+      ],
+      "baseMetaSha256": "eccbdf57f0b803be1480c4bb230017dad9f7d966b6992687c69b91fe64ee791e",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "icon",
+          "baseSha256": "96ce6f9f23e5423808e345f2a6df807ee3d0ed79ee9e1ef274ad986d85ad6a38",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "3a15eb8853015c9142ae42ce9cd977d49aac930a6eb67ebfe9228569fc54be5a"
+        },
+        {
+          "name": "primed",
+          "baseSha256": "ace03e320f00ebe1ddc03617835815288cab07f1553458174d68f08f0239e0e2",
+          "baseState": {
+            "name": "primed",
+            "delays": [
+              [
+                0.1,
+                0.1
+              ]
+            ]
+          },
+          "sha256": "9df9eca227bd14544eb3414e74fa741dc6b5d6249cf982fcf6aad50034bebe12"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Weapons/Grenades/singularitygrenade.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Objects/Weapons/Grenades/singularitygrenade.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Resprited by @mishutka09 (discord:1152277579206774854). Inhands by TiniestShark (github)",
+      "consumers": [
+        "SingularityGrenade"
+      ],
+      "baseMetaSha256": "eb542c69dc517d53e7a99ca03506e60271bf2b15d34dae330f410a5472a9c171",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "icon",
+          "baseSha256": "7ae81981b74c370a940fd78c253ad8fd80b0eb4b1aa2369820857169d67e0aa8",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "19cdf053f80be79dc41f0bdadde392c2fef81b5c5041491fda27953ada778023"
+        },
+        {
+          "name": "primed",
+          "baseSha256": "c79912a1e1d77c82985572735a8157e132f254fed64563af8633349822e24a3e",
+          "baseState": {
+            "name": "primed",
+            "delays": [
+              [
+                0.1,
+                0.1
+              ]
+            ]
+          },
+          "sha256": "6cb7006c0e5eb6f389759686f3dff4d720a0c88a734c2104df3a6d852ef053c0"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Weapons/Grenades/stingergrenade.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Objects/Weapons/Grenades/stingergrenade.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Resprited by @mishutka09 (discord:1152277579206774854). Inhands by TiniestShark (github)",
+      "consumers": [
+        "GrenadeStinger",
+        "SecurityNonlethalThrowables"
+      ],
+      "baseMetaSha256": "288d275c716a9d959f42926c21ea100b084eb2ef262691db3427a7d7f19307f1",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "icon",
+          "baseSha256": "757e198c9e92485a8301fe4bb3da0f01bb9e28345cc92a320aa4e03b0f645d6d",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "cd7d403174e3b219edba197851e83f07943b32a996300ef91bb0ffcdfa4c1a0a"
+        },
+        {
+          "name": "primed",
+          "baseSha256": "d70761deaf64176f3deed3d4f87ef705903a6c85d1366885938e227225da919f",
+          "baseState": {
+            "name": "primed",
+            "delays": [
+              [
+                0.1,
+                0.1
+              ]
+            ]
+          },
+          "sha256": "8f27e705ea3dc05978cd6db3e791fe0d0254c4d91c95fdc3405847cb9058305a"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Weapons/Grenades/syndgrenade.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Objects/Weapons/Grenades/syndgrenade.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Resprited by @mishutka09 (discord:1152277579206774854). Inhands by TiniestShark (github)",
+      "consumers": [
+        "SyndieMiniBomb",
+        "SyndieTrickyBomb"
+      ],
+      "baseMetaSha256": "9b785449252d3d4ef630742e6e8f1eb787121acdd12bbccbf3be95e2af2d01ef",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "icon",
+          "baseSha256": "2a84e4c1437154f3fb20c78b9f7f327d0f5accc654b5c3ac8d393c541df3e5b0",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "7284f11a9045f0824dd34ecbabdd1a8b5cdd23bbc354e48dcd7a3e35247db50b"
+        },
+        {
+          "name": "primed",
+          "baseSha256": "8ad77bd0a6378c1f73c895f9ae12c31b53a24473bf9a16cb97882a6dbfbfbc9c",
+          "baseState": {
+            "name": "primed",
+            "delays": [
+              [
+                0.2,
+                0.2,
+                0.2
+              ]
+            ]
+          },
+          "sha256": "48baa3a4452dabebabb048a507fff56b1c224a19d85da5d903cd2f334e43e1ad"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Weapons/Grenades/whiteholegrenade.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Objects/Weapons/Grenades/whiteholegrenade.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Resprited by @mishutka09 (discord:1152277579206774854). Inhands by TiniestShark (github)",
+      "consumers": [
+        "WhiteholeGrenade"
+      ],
+      "baseMetaSha256": "eb542c69dc517d53e7a99ca03506e60271bf2b15d34dae330f410a5472a9c171",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "icon",
+          "baseSha256": "4e33bef4274933f5cdbca602b1513d2eaad0c75a198f9169762cd9baf2315aee",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "c6a50fa8c066f1afafd59a64a7207b7dea3d756a1c26e81f47ea6521ea61fe6e"
+        },
+        {
+          "name": "primed",
+          "baseSha256": "8d593ac8ca59de9632daad4d94ce06c2d9d2db0f809829ebcdd4e59e78fa9e7e",
+          "baseState": {
+            "name": "primed",
+            "delays": [
+              [
+                0.1,
+                0.1
+              ]
+            ]
+          },
+          "sha256": "fb14b064793008a570166ba974742c1e18b36daa8e1cb9060727be36f2622353"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Weapons/Melee/baseball_bat.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Objects/Weapons/Melee/baseball_bat.rsi",
+      "license": "CC-BY-NC-SA-3.0",
+      "copyright": "Created by discord:𝘽𝙚𝙡𝙖𝙮#7441, vertical icon sprite by TiniestShark",
+      "consumers": [
+        "BaseBallBat"
+      ],
+      "baseMetaSha256": "2bbab608ff7b45581a4be3e09c580a1906e574fe5b320c3bb96e57d09851d21d",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-BACKPACK",
+          "baseSha256": "b1fb745ac66b48ecc3a4fdfcfe697fbddf842738122ad5151132ea9909edfd61",
+          "baseState": {
+            "name": "equipped-BACKPACK",
+            "directions": 4
+          },
+          "sha256": "c8d1b5f809f65f461ff821e25ea13c6291798aa9faef1c75353f5189137e3952"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "682cc3375e2e738bd91f6cfde1c54f78c0aea86711b54379cd337b80d97a41aa",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "af0d5e5b8e8a16c568f82d18b2d740bcf64c626ca155d98ff731af9740d01125"
+        },
+        {
+          "name": "inhand-left",
+          "baseSha256": "fc6ca7179085805040a97526d04d4dd3c343ce46d99361208220cf30ffaa7f91",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "sha256": "ea039e37e9fca3c01a413ef30fd1579ea61ff4bb0ae510e74cf173e4355a3066"
+        },
+        {
+          "name": "inhand-right",
+          "baseSha256": "76dd9c8e1d912e28243c05cf0bc43060d48306af19c3f058ffe65ab8f5e30c96",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "sha256": "85e31c45ccfc3a06ca70f80aca19873fa4962348970436dce695ff835670f156"
+        },
+        {
+          "name": "wielded-inhand-left",
+          "baseSha256": "17f5aeca4013e15a201bb6a78baf086f04e5496ff66ec99ada50a981935a5bb4",
+          "baseState": {
+            "name": "wielded-inhand-left",
+            "directions": 4
+          },
+          "sha256": "a973b6fb63759e62c657c2da1541fe206e8ab362447a00d1da3ce53bdd054c7f"
+        },
+        {
+          "name": "wielded-inhand-right",
+          "baseSha256": "f56b241c26a054fcc9ba6eb047e5959ec93a8bcdb1e23137687685413d884c3e",
+          "baseState": {
+            "name": "wielded-inhand-right",
+            "directions": 4
+          },
+          "sha256": "dc48b558dcf7276938d3332200739986532dd8643b91440dfd437a1997d81591"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Weapons/Melee/captain_sabre.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Objects/Weapons/Melee/captain_sabre.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Created by discord:𝘽𝙚𝙡𝙖𝙮#7441",
+      "consumers": [
+        "CaptainSabre",
+        "CaptainSword"
+      ],
+      "baseMetaSha256": "8c04534c8da15dcece4f7587a2ae1fd9eedaab6f27fcf004f24900351513464f",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "icon",
+          "baseSha256": "b7bf6842993f8a38d144cc4c5aeee35d846de2208ebacf97c78a9cebfdf90b19",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "5a80c531ec26e38393c49b8b1ed7b71f957921f232db604457f6c50064313011"
+        },
+        {
+          "name": "inhand-left",
+          "baseSha256": "ce615e7e64779edaa4be82c93c40b86aff68eff478671f0846b4665bf2b32ae3",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "sha256": "55d4c6a463056950c0dc0c2113563f5afaee4a9daa9991f8903bf8ad357eefc5"
+        },
+        {
+          "name": "inhand-right",
+          "baseSha256": "8a1cef521f3172440a698f1a366bda62bfb20456390c9f8ce67fb06cadafc71c",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "sha256": "6d434e9b96779cc38749c0d2fff5a00d77cef7646aca099d09b24cf432fdc22d"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Weapons/Melee/claymore.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Objects/Weapons/Melee/claymore.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Created by discord:𝘽𝙚𝙡𝙖𝙮#7441",
+      "consumers": [
+        "Claymore"
+      ],
+      "baseMetaSha256": "4aeedebfce49b1e344cdd3a18c4da13930f976eb242538b80d48912374fa4def",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-BACKPACK",
+          "baseSha256": "1a0c31357b1950ab0fbd9981ff1b6f6a212ca8a4dde76c8a354bf7b0bee9cede",
+          "baseState": {
+            "name": "equipped-BACKPACK",
+            "directions": 4
+          },
+          "sha256": "627623d09744ed1d364784fd527b29a5c608b2ea4237f902949f87bc18607c63"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "8ad34b7cd1ccc1769f8c7ebf36d9c064625a2a63c57d47d0c6a19419a4866fca",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "636d409cb639766e4b3023845336b5e10ae6dcdff6e0a89041385320af75d8f6"
+        },
+        {
+          "name": "inhand-left",
+          "baseSha256": "13d6b58071499f4feb69100e095b2782af7fac6f9508e742bfad521ad422e318",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "sha256": "9f5dbcfaf6c5af08195efbcbd4e28bcd828dc4ef0435ea9f6a37d0ad1323b5ee"
+        },
+        {
+          "name": "inhand-right",
+          "baseSha256": "bd501d4d6396419238ef25a43cc60e0130021293b5a18cb8e5d1a7dc2280a41e",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "sha256": "0b1502b923342337dbeb55ecf2837d65388945ef554f3ef740f7054665a42b7d"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Weapons/Melee/cleaver.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Objects/Weapons/Melee/cleaver.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Created by discord:𝘽𝙚𝙡𝙖𝙮#7441",
+      "consumers": [
+        "ButchCleaver"
+      ],
+      "baseMetaSha256": "691a9f9f55ae6c8b73ef0c0c07552d645b29bf4b0a2b9b1ac4b94d589668f1bf",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "butch",
+          "baseSha256": "8da2fc7ebc9a65340fa69b9a2ed43b8129fa54ba205915f8a38b6997842c2415",
+          "baseState": {
+            "name": "butch"
+          },
+          "sha256": "a13d801bb27cfb204d9d5c6b562d5dea04056915f8562e1f07b7c25b35f0de38"
+        },
+        {
+          "name": "inhand-left",
+          "baseSha256": "949f2ffba15d7959b62201690c081996554c45d7e62a2fda7457d9f63b437847",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "sha256": "993e29c23d26d03a9dd57d584a02f0ca2608a39421dd693e44b1fa00c145a737"
+        },
+        {
+          "name": "inhand-right",
+          "baseSha256": "3481ba737a2614a8cadcd1ba05c568f1dfc7820e4cef44f5deec9956fd0b9a9c",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "sha256": "7d0ee1022fd0fc9a45aa4335b8428a3208820312323f243a7994c9f461312800"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Weapons/Melee/combat_knife.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Objects/Weapons/Melee/combat_knife.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Created by discord:𝘽𝙚𝙡𝙖𝙮#7441",
+      "consumers": [
+        "CombatKnife"
+      ],
+      "baseMetaSha256": "6e11db76ff5c11840d4d6783196054c51c41e59ce7833bbc36014fa04811c71d",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-BELT",
+          "baseSha256": "acfe459907273f092f05ac9ccd8c2267ca76321eb0ce4416b3a68eab0497b0ef",
+          "baseState": {
+            "name": "equipped-BELT",
+            "directions": 4
+          },
+          "sha256": "037f8bdf0bb762ccb066ac884b010464e259144d3ffa585d4ea2a353fe72ac0d"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "c4a103007ec720a4f8a06bd8a6bbb874422664788f64775cf804f183340d3e98",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "5096edc731926098c9379ca5b569482e0f311a1e3ffb9de8935e2677b0c86092"
+        },
+        {
+          "name": "inhand-left",
+          "baseSha256": "5211395391c5e2428f1deb714019554b206341030435c0958f9b7588ffe85db1",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "sha256": "0897c5d154a1ce9bcd3412b3e6ef5379b1fabcb5f5eda9e7149be08ecf083c23"
+        },
+        {
+          "name": "inhand-right",
+          "baseSha256": "1fceeab03e8b6b4bb0ae43d55b046072f44653ff0c9c966bb9021400614ff43f",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "sha256": "79f68b488ac090abd1bb9e5688a7589de1db35e785b7f339aa1ad29af7ceb50b"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Weapons/Melee/crusher.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Objects/Weapons/Melee/crusher.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "https://github.com/Citadel-Station-13/Citadel-Station-13-RP/blob/817e7c1f225876b45891e3f06908e6d032f0a8bc/icons/obj/mining.dmi and modified by alzore_ (discord). Back/Suit sprites by Redbookcase (github).",
+      "consumers": [
+        "CargoCrusher",
+        "SalvageLootSpawner",
+        "WeaponCrusher"
+      ],
+      "baseMetaSha256": "16fac834afac35ff2a0205290bb739bcbadd530f08dfab0b9512ce9594de6d88",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-BACKPACK",
+          "baseSha256": "908ea8500da936b5d7890b8ac66976afd830ced378df7cb1db4a1425e1b82989",
+          "baseState": {
+            "name": "equipped-BACKPACK",
+            "directions": 4
+          },
+          "sha256": "ffda7d60db6b8054b9d1f39f4a2c71975c3fd7aa781f94288639022a1fecb5e0"
+        },
+        {
+          "name": "equipped-SUITSTORAGE",
+          "baseSha256": "908ea8500da936b5d7890b8ac66976afd830ced378df7cb1db4a1425e1b82989",
+          "baseState": {
+            "name": "equipped-SUITSTORAGE",
+            "directions": 4
+          },
+          "sha256": "ffda7d60db6b8054b9d1f39f4a2c71975c3fd7aa781f94288639022a1fecb5e0"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Weapons/Melee/crusher_glaive.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Objects/Weapons/Melee/crusher_glaive.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "https://github.com/Citadel-Station-13/Citadel-Station-13-RP/blob/817e7c1f225876b45891e3f06908e6d032f0a8bc/icons/obj/mining.dmi and modified by alzore_ (discord). Back/Suit sprites by Redbookcase (github).",
+      "consumers": [
+        "CargoCrusherGlaive",
+        "WeaponCrusherGlaive"
+      ],
+      "baseMetaSha256": "16fac834afac35ff2a0205290bb739bcbadd530f08dfab0b9512ce9594de6d88",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-BACKPACK",
+          "baseSha256": "25b214b7b68eb7c51bb5b93433e65c32c85ea6df3da9d6d06ac12c5b9ef60e66",
+          "baseState": {
+            "name": "equipped-BACKPACK",
+            "directions": 4
+          },
+          "sha256": "a4cdc1671778b6c805364e7c24fb57cf6a8a3d5aefcdd3ffa0802fd8a5ff1d83"
+        },
+        {
+          "name": "equipped-SUITSTORAGE",
+          "baseSha256": "25b214b7b68eb7c51bb5b93433e65c32c85ea6df3da9d6d06ac12c5b9ef60e66",
+          "baseState": {
+            "name": "equipped-SUITSTORAGE",
+            "directions": 4
+          },
+          "sha256": "a4cdc1671778b6c805364e7c24fb57cf6a8a3d5aefcdd3ffa0802fd8a5ff1d83"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Weapons/Melee/cult_blade.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Objects/Weapons/Melee/cult_blade.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Created by discord:𝘽𝙚𝙡𝙖𝙮#7441",
+      "consumers": [
+        "EldritchBlade"
+      ],
+      "baseMetaSha256": "794997c1a7f9785d832b31b4f7b5c5e1160492a7a0e99ace5392c4f3d91944bf",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "icon",
+          "baseSha256": "81c389068d7270423ae0374e496720492b9a9153292f391fe5477fbefad5f976",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "a138c4cd6e04130a2267497d4dadd727285ff4f9bb2f4b9b9991deffadb7e64a"
+        },
+        {
+          "name": "inhand-left",
+          "baseSha256": "53e3d73d994a9c3f908e1a0ac28e71e450be3ef231b14ae8f25a613ecf66d587",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "sha256": "83f2e7f0a4970d6d0d071871f8fd8d7d0e6a4a96d7aa9e1bbb898fe6d02ca234"
+        },
+        {
+          "name": "inhand-right",
+          "baseSha256": "de3bd89a3dc452db657bdfd39b1ba57f9d06b3e7febf799e78224cd45f09efb3",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "sha256": "5c8d834b7dd7bf21602f244230b6e0a4498cc76ae2a558a2a923d3df7f83f94e"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Weapons/Melee/cult_dagger.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Objects/Weapons/Melee/cult_dagger.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Created by discord:𝘽𝙚𝙡𝙖𝙮#7441",
+      "consumers": [
+        "RitualDagger"
+      ],
+      "baseMetaSha256": "9529a1e84e11dd35e25b81b33f1d0c3d16200821c7d5d5669c999d36c24daeea",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "icon",
+          "baseSha256": "207ede4e4c8c0ca65b2fc177c420c4d25e9f00cc8021a123091c461927f09c75",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "a518b0c98ec260a968376abe91c72584391314698a21ba72b0e3167930a3502a"
+        },
+        {
+          "name": "inhand-left",
+          "baseSha256": "3d7283a377137d6a616483d66651e278aaa4ca384da90ea16db6b67844273e33",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "sha256": "4e94ce6eaa320889e3f9e414f63d1f3c5e7d99df5d250198bef89aa054ae409e"
+        },
+        {
+          "name": "inhand-right",
+          "baseSha256": "bd1cad51fe8c095deb6ea3b4911742acf6bda5d133efe90be9109acd80a20c15",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "sha256": "0d9ef6ba93e9a1206b8367bfd1316dd67a76a508fed6a51c848d4d40c89728ec"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Weapons/Melee/debug.rsi",
+      "source": "SS14_SS220@56ff814176b0b3a81f7600ad68e3df804f01ebd1:Resources/Textures/Objects/Weapons/Melee/debug.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "swept by discord:𝘽𝙚𝙡𝙖𝙮#7441",
+      "consumers": [
+        "ImmovableRodGibstick",
+        "MeleeDebugGib",
+        "MeleeDebugUnbang"
+      ],
+      "baseMetaSha256": "2b311bb37adbdd4222117078a79fe8f6a905fe45d73f9d632ef0181d6b44f704",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "icon",
+          "baseSha256": "92960d1070e87f95d4dc62d74f85296f7998f36e83849ff02a32550bff9aa0ea",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "5f90f90a0963e5495c9376561992bac8da41a9a3c1aa867bc57c6a36dfe2665e"
+        },
+        {
+          "name": "inhand-left",
+          "baseSha256": "554c4034c2a90db8a12952dad9e3abd30bb1f0370c88456dba4d64fcb426bade",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "sha256": "be9dd26a9b2b17002e5248d20d86cde357efd791d76f40a714b19fff177edd1e"
+        },
+        {
+          "name": "inhand-right",
+          "baseSha256": "4c50382de97172802eae9f0b1f8521b4a38d72afc7610190b5127480a54c43bf",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "sha256": "f4f3958df37a5a84ea5355300035d4069259f736ee1d22126cc6c185a7e444f3"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Weapons/Melee/energykatana.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Objects/Weapons/Melee/energykatana.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation ss13, resprite by yri_nouri (discord), blue and red version sprited by sakent0 (discord) for Space Station 14 server Мёртвый Космос",
+      "consumers": [
+        "ActionRecallKatana",
+        "Content.Server/Administration/Systems/AdminVerbSystem.Antags.cs#L235",
+        "EnergyKatana",
+        "SpawnPointGhostSpaceNinja"
+      ],
+      "baseMetaSha256": "a3306e31994ed9359d8600a1195fda6b082e2ab7e36cf2fae78d7d0c7eef8662",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-BACKPACK",
+          "baseSha256": "5800d883dcb01eab82719e842a4bea10b0059a583096c3aa7743187f8b4917fb",
+          "baseState": {
+            "name": "equipped-BACKPACK",
+            "directions": 4
+          },
+          "sha256": "9b015c875be275c410ecb969c80b0c84264c712315419b930481e5a470a4bf25"
+        },
+        {
+          "name": "equipped-BELT",
+          "baseSha256": "155aa6321671c605061be0f006a0c1c32980081f89ffed188134f33ef1f01268",
+          "baseState": {
+            "name": "equipped-BELT",
+            "directions": 4
+          },
+          "sha256": "0e75769ef7189bf089736ac9057a29911bfccdb754870ec51f2bba39de75dd53"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "8d468365f50fc9d0c4a410fb9dae5ebb69490c37241a2bac612eab49a42926a4",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "e919ab86f6c64dbc06ecee9d3c00fae1def07073d2772813f6ec6df41ff3fecd"
+        },
+        {
+          "name": "inhand-left",
+          "baseSha256": "09768480ecf1820227425b0156fc4a418af9a2f36713584268965519a2599b97",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "sha256": "7035edce49aa30f41c36b42f8f9163cb1e6e25f4dace8a35eaa2a3737530fee6"
+        },
+        {
+          "name": "inhand-right",
+          "baseSha256": "e1ba760d5f82cc152be22158f000c3ef24a04f71e5e5949dc3b5c1b688b9f300",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "sha256": "5785c623da496dead584dca91929f77d662466056a318660e4ef5fe1b550e010"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Weapons/Melee/energykatana_storage_64x.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Objects/Weapons/Melee/energykatana_storage_64x.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Storage sprite by RedBookcase on Github.",
+      "consumers": [
+        "EnergyKatana"
+      ],
+      "baseMetaSha256": "2795344702eb1275720ab6d986fbad4776377cad1ae0034ba76605587bc7e89e",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 64,
+          "y": 64
+        }
+      },
+      "states": [
+        {
+          "name": "storage",
+          "baseSha256": "3636a60b6bb1d10f51d8214a8a76bfa76aecdb6fd188b794afad27e1558f449f",
+          "baseState": {
+            "name": "storage"
+          },
+          "sha256": "eef3814e2a87e4b799aa6fa07eec533d3ecad94fdef5f07872c4364730138f2d"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Weapons/Melee/fireaxe.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Objects/Weapons/Melee/fireaxe.rsi",
+      "license": "CC-BY-NC-SA-3.0",
+      "copyright": "Taken and modified by Taral from goonstation at commit https://github.com/goonstation/goonstation/pull/2816/commits/b99c5dff45a6527bbf698bc00f7d24b8ca75a806\nCreated by discord:belay5(old Belay#7441)",
+      "consumers": [
+        "FireAxe"
+      ],
+      "baseMetaSha256": "09ec060b0cc5cd6fc404794bfc60482c882d028030bc58283c9317738c37d1f8",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-BACKPACK",
+          "baseSha256": "2115f2a4d452157a164ae5e98a4f93a4c3de25c5b7fff5286542734a24f2a347",
+          "baseState": {
+            "name": "equipped-BACKPACK",
+            "directions": 4
+          },
+          "sha256": "f69c4b9fea0b1b4cd7183ec3603fcb52022fb17678ce1f0cab6ad5cec5dd6867"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "25158279deaa575984a7bb92290a4de509ef6730df6c32e9b3d18882cd9637d2",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "03fd5e7195e1d2883f42ff39366d57826e30f59655e54e2ce279cda14f81f9cf"
+        },
+        {
+          "name": "inhand-left",
+          "baseSha256": "610e666bf5c3ab489614f197c1dc3a3de649bcbfd97faf6b203e827b08150a02",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "sha256": "4439a1d0188efe570eda5971229bc6d226ccd1dc487918c39d47f1d3ed5695f0"
+        },
+        {
+          "name": "inhand-right",
+          "baseSha256": "bacbd3f176db10123933505d66b8b3619aad3b7158b95ef6eae594976bbd832a",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "sha256": "89eb6227f2aae197dbe667506888bc6e504a140a4ab9c05b58a290499e14fddf"
+        },
+        {
+          "name": "wielded-inhand-left",
+          "baseSha256": "6c72c24ac8cf776073fe2ad6f951e32fb2c61882b92d7433e3ebb72f3e9c7c40",
+          "baseState": {
+            "name": "wielded-inhand-left",
+            "directions": 4
+          },
+          "sha256": "183a4df46d52df9162887a6e69f73b7de4f00bc4655a12ffc19ad7501cb79630"
+        },
+        {
+          "name": "wielded-inhand-right",
+          "baseSha256": "be9d98c20025682acdbadfd5b7c78fc04585cc407b652822fdc41c07e547ff6d",
+          "baseState": {
+            "name": "wielded-inhand-right",
+            "directions": 4
+          },
+          "sha256": "bd1736c0cd097d4396aeb99ed3cce0d9d107ae1eadc1944346857b6128752e7a"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Weapons/Melee/fireaxeflaming.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Objects/Weapons/Melee/fireaxeflaming.rsi",
+      "license": "CC-BY-NC-SA-3.0",
+      "copyright": "Taken and modified by Taral from goonstation at commit https://github.com/goonstation/goonstation/pull/2816/commits/b99c5dff45a6527bbf698bc00f7d24b8ca75a806 and then further modified by EmoGarbage404\nCreated by discord:belay5(old Belay#7441)",
+      "consumers": [
+        "FireAxeFlaming"
+      ],
+      "baseMetaSha256": "bb85d450a6958ce075945c9af59bef44b5e22a4146e4ca97268ab304abeb73cf",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-BACKPACK",
+          "baseSha256": "c3cfac479e856decc22beb9552fc35d2ca9535dc4a1e020f34e2a0090eb5fe59",
+          "baseState": {
+            "name": "equipped-BACKPACK",
+            "directions": 4
+          },
+          "sha256": "a76d2e00c6a8b95d02c771608ff94770485aed58156331fd951b02256bc87aca"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "d4d90265202fc70b7b719b2ce3eadba6efeac8c3130281992396d0add0f67114",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "5cf2b1abbd785bf0627b46a02de9a9ca35260c89042590dd05001bfd16609e53"
+        },
+        {
+          "name": "inhand-left",
+          "baseSha256": "58505432706f79029e78552ed60444044f36ee260c98f3735e7a845204261dcf",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "sha256": "ae45c2277482121ef687bfe5b3cdb8e2b76dd6e9a4d7f6d2ba811c894fdd8ae3"
+        },
+        {
+          "name": "inhand-right",
+          "baseSha256": "fa1a1d03180f837d243b37ae693d3d829ff546aafef3784ec4e7080e00c64ad1",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "sha256": "4944837a55a80344a3a04e0ac4cfa106845bb8efaa538a3c4ee75704c0103aec"
+        },
+        {
+          "name": "wielded-inhand-left",
+          "baseSha256": "b9a170499162403c7bf2a192ed0db2f6a75953ede769af96c745431b19105a71",
+          "baseState": {
+            "name": "wielded-inhand-left",
+            "directions": 4
+          },
+          "sha256": "109059bb2902b769dd07f4ac43a1cb4086e358f1b54588543beb36cf679e04a6"
+        },
+        {
+          "name": "wielded-inhand-right",
+          "baseSha256": "fdcd495abc51aba6081bce04b0ea23e9505b85f6fb9fc5233e3f0c709ea3eb2b",
+          "baseState": {
+            "name": "wielded-inhand-right",
+            "directions": 4
+          },
+          "sha256": "7b5236061a373b24a9f134d993d6ca514bb3b2bda1670e98e49013f1dd8a56df"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Weapons/Melee/gohei.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Objects/Weapons/Melee/gohei.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Created by discord:𝘽𝙚𝙡𝙖𝙮#7441",
+      "consumers": [
+        "Gohei"
+      ],
+      "baseMetaSha256": "b2af8881ab10df9731702007b6da4b22689855fdee6c84516d1800d064574e6f",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "gohei",
+          "baseSha256": "fb5f5f9c53d93a00d9479293256b7bb7a57134fad4ca7d699aad9a52cf9cc31a",
+          "baseState": {
+            "name": "gohei"
+          },
+          "sha256": "2e0628798acfdf6e0647fd8a4b40d1dcc095b5237d6dd4835cb209488179a2d3"
+        },
+        {
+          "name": "inhand-left",
+          "baseSha256": "3c1167a942a7c5bb32a0c31c70b3a1788c7ff33cb71051e896799db121458ce1",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "sha256": "29574f1680173e9eef71b80667773e6a949c0920fb985fe77dcf84be1871c6f5"
+        },
+        {
+          "name": "inhand-right",
+          "baseSha256": "90e2f0440e430789f05ae61b54efa674cbba9dff8a86df04ef80a3ddd366b92c",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "sha256": "9d05fade5c2536aba8da37632ab8ecf7c4a87c1d6a8f8ec0cd83b303743300de"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Weapons/Melee/katana.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Objects/Weapons/Melee/katana.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Created by discord:𝘽𝙚𝙡𝙖𝙮#7441",
+      "consumers": [
+        "Katana"
+      ],
+      "baseMetaSha256": "ce949db0f6700689d6b5ba0455c1216eeb80685c718892ddb0a3dcdef2fc56e0",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-BACKPACK",
+          "baseSha256": "618d554c41a1831b8d5fb8a05926b71f50da997b36fdb81ae8c8ea622c2b96aa",
+          "baseState": {
+            "name": "equipped-BACKPACK",
+            "directions": 4
+          },
+          "sha256": "5f57dbefc113fc76768a8d6df741cfbf8fd83ed82dac1346c0729d0be37d7bfe"
+        },
+        {
+          "name": "equipped-BELT",
+          "baseSha256": "30c97812f7d36455105b9b1b5a4b0f6ecea57bf538da0f7b4424c6b05d176328",
+          "baseState": {
+            "name": "equipped-BELT",
+            "directions": 4
+          },
+          "sha256": "343d15cd5aed22df3796ebf6f5c51de65c34a9969a316c28ac5e35c17901698d"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "3343c046923af713296d98c5296b7f5f4c49ebdaecc0c0242a55e923659e33ab",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "da8e750ea21d38b622b58b64d3a50a4cd80461ccd100bd66fe4897aa80ed3c29"
+        },
+        {
+          "name": "inhand-left",
+          "baseSha256": "418fb090c6abcdc5a3fc972eb23b7117aabe158a71eddaae1eb47392d475c6ce",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "sha256": "7a2e9eafd36baf38d9be50fcb039ebf5583324aae730e5ef3a5cf468abe2c999"
+        },
+        {
+          "name": "inhand-right",
+          "baseSha256": "cf247d15afb34ad2748354db1270365d6dda0151ae381d278235a0743d87a5c2",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "sha256": "baa97a9b8f69a1938fb6fc271b9505d038235dd05203d04dff8b8868941af15c"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Weapons/Melee/kitchen_knife.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Objects/Weapons/Melee/kitchen_knife.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Created by discord:𝘽𝙚𝙡𝙖𝙮#7441",
+      "consumers": [
+        "KitchenKnife",
+        "Slicing"
+      ],
+      "baseMetaSha256": "14480e462fe1ca50c933ee4f1d78b4218f8d0201d94aa0cd7a0b47fa2e354cbd",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-BELT",
+          "baseSha256": "f2bdfb506195527afd0566ad0789433a3353b5330bc37012aa45226076aa92b0",
+          "baseState": {
+            "name": "equipped-BELT",
+            "directions": 4
+          },
+          "sha256": "9902f12a5fd317068344ed28e7e8dbe9665b8fcd15c45d05b14f9a0b14cd7f40"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "51a87c0bc8ce2ac3326b20668c0b52c06f3fa5d79088070830c0907a98c33572",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "3e42b1f4eec1b7df15dabe237c6c9d9031ef117316ba54c0aee2febb706caadd"
+        },
+        {
+          "name": "inhand-left",
+          "baseSha256": "36a5397ae81ca808124021589f6aa5c7267734190e7de04b8353561d02b7b1e1",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "sha256": "b4cd6ece7bb9946d92fdfa236e4cc65f77be73e8b3ffe8ee8b50dc83e7b5143c"
+        },
+        {
+          "name": "inhand-right",
+          "baseSha256": "68cbf546fee69ef305db9b22d7d45f175886505439bd47c96af23770578c5f4f",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "sha256": "296f4ed28da7e7cc1ffd3566aaf13d294144484b24bf657d3718967864197704"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Weapons/Melee/pickaxe.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Objects/Weapons/Melee/pickaxe.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Made by Nano_Jump (discord)",
+      "consumers": [
+        "Pickaxe"
+      ],
+      "baseMetaSha256": "de0a08ac779108369be58fe24b2c2e6613d502cc1e07461b81f1d9e33a12fda6",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "inhand-left",
+          "baseSha256": "e701ba9178c6e5fb0736d21c7f71eae500d770eab37747dc6a8f640fcfe407a1",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "sha256": "ab615be1ef00643b3e6840f3b3bfcb5b44c017d79f2e23b6904d2a7ccb78249a"
+        },
+        {
+          "name": "inhand-right",
+          "baseSha256": "00a3ea24327463b6e736a5cb25fcf5fb8263f3ce82aa632b8bcb2701bf2d5656",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "sha256": "5a0620e9eaf5f89dbf70105b1ae869a6d491eaba9eb433ca4f1daa62c335aa7b"
+        },
+        {
+          "name": "pickaxe",
+          "baseSha256": "0254b75f7fd5e28bcc3643fb47dbab3fa3fb08893d4ec2695e6490012ccfc274",
+          "baseState": {
+            "name": "pickaxe"
+          },
+          "sha256": "a41a652502d651cc157e6f054dd1c5e47113c1363340864f472ed00a17aa92d4"
+        },
+        {
+          "name": "wielded-inhand-left",
+          "baseSha256": "876d07bec63d44f3ef3ceec2df525e5600e6f1d095ff4ed60173445062174c3c",
+          "baseState": {
+            "name": "wielded-inhand-left",
+            "directions": 4
+          },
+          "sha256": "fb326f7c4b1abdcf433273c826b9746457a3c03a6314417643dfb0e45c4fa229"
+        },
+        {
+          "name": "wielded-inhand-right",
+          "baseSha256": "ae191da507e046c44684f387707f5b604573cc18ef47b9edd0bd2eb559bd2623",
+          "baseState": {
+            "name": "wielded-inhand-right",
+            "directions": 4
+          },
+          "sha256": "21e81e9e2061cc732f564b3ffe4371f60fc5dc5ec67ab4b9b83c91bc89cdc24a"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Weapons/Melee/plasma_shiv.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Objects/Weapons/Melee/plasma_shiv.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Created by discord:𝘽𝙚𝙡𝙖𝙮#7441",
+      "consumers": [
+        "PlasmaShiv"
+      ],
+      "baseMetaSha256": "751e0d7bca8da14ed0ce580ed81a8a0a288feed4694298114e01d0818bfedb4a",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-BELT",
+          "baseSha256": "fbfdcac55b580b6385cf927cef4e3e9364878ba5626448fff8a211e68c427892",
+          "baseState": {
+            "name": "equipped-BELT",
+            "directions": 4
+          },
+          "sha256": "eb1f12d62502684d562bac6a9afeb101a733cc92727523e1b302392bd684ede6"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "ae1c44ade2c4794a05e06c188a31a81b242a58e3d21ae95ccd5ecc191ef6a223",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "45db76c24b618cd4f73ccdb85f10f041ffb33544d670e305461ac26494d2206c"
+        },
+        {
+          "name": "inhand-left",
+          "baseSha256": "5de06e61d258f963abe1c3bce53ddf2568abb6f93cde3e9552d10bfe1fd73230",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "sha256": "065d8d6c41f8c6f6b9c04ff0ee6ec8452c031c18ccdfd9929f9242c933cf5a4d"
+        },
+        {
+          "name": "inhand-right",
+          "baseSha256": "7c516b855fe975be4bd8734ef44d8af03d47445e8b0ed43c3ab6ece2722ed554",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "sha256": "a208494d27685734ebb76dffa73b8933ac75861a70fc0ba91a0de65261a19127"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Weapons/Melee/plasma_spear.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Objects/Weapons/Melee/plasma_spear.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Created by discord:𝘽𝙚𝙡𝙖𝙮#7441",
+      "consumers": [
+        "SpearPlasma"
+      ],
+      "baseMetaSha256": "8f81d73a3eb084a5bc908994e988f2be6550c6ba76b4fd22e99886bac84c9569",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "spear",
+          "baseSha256": "6a1fc7793388462dc5623662b97b4c159d19196e7ae998ef7e20856a21d520d4",
+          "baseState": {
+            "name": "spear"
+          },
+          "sha256": "e433fb46884fe755f477991d9d22c4df9afec825b19c1bfab5b30522dcdaa303"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Weapons/Melee/reinforced_shiv.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Objects/Weapons/Melee/reinforced_shiv.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Created by discord:𝘽𝙚𝙡𝙖𝙮#7441",
+      "consumers": [
+        "ReinforcedShiv"
+      ],
+      "baseMetaSha256": "751e0d7bca8da14ed0ce580ed81a8a0a288feed4694298114e01d0818bfedb4a",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-BELT",
+          "baseSha256": "9b438babb1731114e875a44dea492a97a87fe3093cfa7720c041759dbc2a9c34",
+          "baseState": {
+            "name": "equipped-BELT",
+            "directions": 4
+          },
+          "sha256": "d297a110956f6f7d3421d5c30a198e3aefc0cc048cb9d8b4a32bccf988e3afb1"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "f724b5ae35ae14df4cfd755f76dde8bccd102d40d00fafffb2919d5c5b5f1b23",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "bdd9146d026bc26e9585b987d35851eff71bbfdf9a4d8a849d832f0f5272b5a9"
+        },
+        {
+          "name": "inhand-left",
+          "baseSha256": "ff4080d1bdc07a3697badeb013a110cc47d9cb52ec45e5a7908b09cd8b8a773d",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "sha256": "040cae9debb0905a95f3adb95464ceb700d6a1aa55226676a03f347adb1e2c36"
+        },
+        {
+          "name": "inhand-right",
+          "baseSha256": "9aceacfa10d49724accbfaec1316430c6fc8865b4e61b61b1c83cf12997cb1f8",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "sha256": "a5612bab636b4837059282af7d07af603f8a26b7526df7073b52dfe8880da808"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Weapons/Melee/reinforced_spear.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Objects/Weapons/Melee/reinforced_spear.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Created by discord:𝘽𝙚𝙡𝙖𝙮#7441",
+      "consumers": [
+        "SpearReinforced"
+      ],
+      "baseMetaSha256": "f940154c43f2e67e640b74449e5fd6e7bfb642a1bbddf8bd407af3f532e666d0",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "spear",
+          "baseSha256": "d4311d330a525384a99c6c0c9c01f645dbef358df00189373376544296aaa20c",
+          "baseState": {
+            "name": "spear"
+          },
+          "sha256": "39938fe4331d04041a4c9e60be894789b27ea2a38617b82dc2010bdbe8224651"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Weapons/Melee/shields.rsi",
+      "source": "SS14_CorvaxGoob@ac1a461b21d69e213a1fc11e7c89cef514677333:Resources/Textures/Objects/Weapons/Melee/shields.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from https://github.com/Citadel-Station-13/Citadel-Station-13/commit/84223c65f5caf667a84f3c0f49bc2a41cdc6c4e3, card shield sprites by TaoNewt (github), buckler sprite change by 4_ydo",
+      "consumers": [
+        "ActionToggleBlock",
+        "BaseShield"
+      ],
+      "baseMetaSha256": "e2586ade558c1aa205045296fcc5b6d974d215f05977bf7e10dbbd5c3878f889",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "buckler-icon",
+          "baseSha256": "96f9e12ce8fb8a6f1c605289036a6d51fd0b0baed5bdcc7879f5309a6cc557f6",
+          "baseState": {
+            "name": "buckler-icon"
+          },
+          "sha256": "75a8d6a6d6e5534691582a58741e46fbd93aadb7ebaca6c9a27f3b5f00ade24e"
+        },
+        {
+          "name": "buckler-inhand-left",
+          "baseSha256": "38afaefa09c7a8948099731f745e8af3dba962c8a5164cb5e6a93454e92b982e",
+          "baseState": {
+            "name": "buckler-inhand-left",
+            "directions": 4
+          },
+          "sha256": "44943ccb7a7ebc78ed1fc4de5aae15ffa853b7770c8a6b2862c91f21d90d914a"
+        },
+        {
+          "name": "buckler-inhand-right",
+          "baseSha256": "477221aed072310625acab4eabe481b151d405c4a435afb8e41f1c021957dd72",
+          "baseState": {
+            "name": "buckler-inhand-right",
+            "directions": 4
+          },
+          "sha256": "460952f6474ebfc9b3324a3a1f0ed6dec53e31cf39b43e3b7a615d290b515575"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Weapons/Melee/shiv.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Objects/Weapons/Melee/shiv.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Created by discord:𝘽𝙚𝙡𝙖𝙮#7441",
+      "consumers": [
+        "Shiv"
+      ],
+      "baseMetaSha256": "751e0d7bca8da14ed0ce580ed81a8a0a288feed4694298114e01d0818bfedb4a",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-BELT",
+          "baseSha256": "f6760801b5d77613461f9ddaa5b57e0d8da7d41afa6a93138de65906d68c3095",
+          "baseState": {
+            "name": "equipped-BELT",
+            "directions": 4
+          },
+          "sha256": "4a57d44bcf6a7256507b6f20b08d4e5101aeb8a1f666531b765d159b26c5038e"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "7ba9f1bcae3a02bb8d2ba8993e12f71c3849d489fc5a65bbbd0a74b81bb878a4",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "13660edfc29bebafcc085ebadc4ca0fa398cc33acc838209557074df2b359e9e"
+        },
+        {
+          "name": "inhand-left",
+          "baseSha256": "e5715cd613181a5ca05fe845ae4fb52a22853ebf7c93dd06a8b41587319527c0",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "sha256": "6b82092aed0a73c58fa3286bf740e25acba41a5c9e22278de64596ac2ed205e6"
+        },
+        {
+          "name": "inhand-right",
+          "baseSha256": "70733c69db583a043f81cd10f2e4f49f86eecd8bf175b8507d8f50ae79a8cb8e",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "sha256": "debd6fd55fa53850327e020ea8cdd574c7b6674e275d4d2ffb93d2aadd4e7013"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Weapons/Melee/spear.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Objects/Weapons/Melee/spear.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Created by discord:𝘽𝙚𝙡𝙖𝙮#7441",
+      "consumers": [
+        "Spear"
+      ],
+      "baseMetaSha256": "7026f27b36482169795b3dbce696e92a0ebc67cbe74c281f4ede008f38cc55c0",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "spear",
+          "baseSha256": "70723da721d0694b04f91195939a7db81d6dc5bf4e4ec72b6f1b8bf079f02d9e",
+          "baseState": {
+            "name": "spear"
+          },
+          "sha256": "dde530c4b74fe6e1592887cdc998020cf0c05327ad19ae1f871b77b4d126cba6"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Weapons/Melee/survival_knife.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Objects/Weapons/Melee/survival_knife.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Created by discord:𝘽𝙚𝙡𝙖𝙮#7441",
+      "consumers": [
+        "SurvivalKnife"
+      ],
+      "baseMetaSha256": "6e11db76ff5c11840d4d6783196054c51c41e59ce7833bbc36014fa04811c71d",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-BELT",
+          "baseSha256": "f2bdfb506195527afd0566ad0789433a3353b5330bc37012aa45226076aa92b0",
+          "baseState": {
+            "name": "equipped-BELT",
+            "directions": 4
+          },
+          "sha256": "0a3f8209f7b5ef788da634832b8ad1baf9522362d361035d4113a2be0dc7951f"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "97caf9268a4f36fdac68beb36768d6bd4c4603f79524cc0782138ffa87e63ebc",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "32c9303ec89075477ed358401f05fdc779569056c30df011baa1f3dd78e9ff2b"
+        },
+        {
+          "name": "inhand-left",
+          "baseSha256": "d51a5957cb2140972496c5b78ca696e4aaca3391268e6a1b788ae16bbe6f8038",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "sha256": "ead9c941e7b123e8a771dc3c33a2d4c312dec054f38bfc0c8374460ec3e7b910"
+        },
+        {
+          "name": "inhand-right",
+          "baseSha256": "cb924fd7d433edc226938032fd846247240853a0cac7316fcb8d6296b36a3e44",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "sha256": "f3dddc15be1ae3c6e704a1e09480c62306e9931e3b30b5663dcf7ac2d43b05c0"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Weapons/Melee/teleriot_shield.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Objects/Weapons/Melee/teleriot_shield.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from https://github.com/Citadel-Station-13/Citadel-Station-13/commit/84223c65f5caf667a84f3c0f49bc2a41cdc6c4e3, resprite by pyfya (discord) for Space Station 14 server Мёртвый Космос",
+      "consumers": [
+        "TelescopicShield"
+      ],
+      "baseMetaSha256": "de00f880d2d067bb8d9b24d62e0e1475437e8fd0d79900e3674a6b224bcf1ae3",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "inhand-left-shield",
+          "baseSha256": "49f7d404ffebf4da8a98ba5895dcd6ac2d3b7a4d8bd06b3d96ebe557f586dc67",
+          "baseState": {
+            "name": "inhand-left-shield",
+            "directions": 4
+          },
+          "sha256": "fad0917411f5d4131bc7f650db417664992a311042db59dad2c0df7b379627f5"
+        },
+        {
+          "name": "inhand-right-shield",
+          "baseSha256": "276828a5f63be11092ac80b88b2969ad0f69f64d10c6b410f838c9afe2f7b5d5",
+          "baseState": {
+            "name": "inhand-right-shield",
+            "directions": 4
+          },
+          "sha256": "44e42812cef177e4eb4bdb50217e8a198a31e688f8322a9ad9bbb93859d6228d"
+        },
+        {
+          "name": "teleriot-on",
+          "baseSha256": "798b70a68b6a82b31580f39ae65126e5ad576199c9cc22325235e41d2faacf1d",
+          "baseState": {
+            "name": "teleriot-on"
+          },
+          "sha256": "b2d8323e1a4f5418145a747d4c201032a06c1af947c3678a69295826f31c076e"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Weapons/Melee/throwing_knife.rsi",
+      "source": "SS14_SS220@56ff814176b0b3a81f7600ad68e3df804f01ebd1:Resources/Textures/Objects/Weapons/Melee/throwing_knife.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "sprite by ss13 tgbuild",
+      "consumers": [
+        "ThrowingKnife"
+      ],
+      "baseMetaSha256": "27da204f2329462869aaac34fee7e7ac1a65d5be8d487d5d6086ed6beefe0237",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-BELT",
+          "baseSha256": "5644e35a3df9ebf80a171dda2efb7a16b9871f26e764a008b50bb91074af1bd6",
+          "baseState": {
+            "name": "equipped-BELT",
+            "directions": 4
+          },
+          "sha256": "2cc4c7984b5eaa3bdd325c2ce682370e4a4d0b8e2d64793bfce803552633aab0"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "b9782decc0b67ff7179476bf7ee276707e3e7c4cc220c1f514497ff7573719da",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "dee266c8a4c62f3b1b4e536c1cfc13991b7464cc4dee90e6ef6ed3d3a72dea41"
+        },
+        {
+          "name": "inhand-left",
+          "baseSha256": "361e1e1606d7c078b68433dc2e241c707b67a552e564466d2fa05487505fe536",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "sha256": "4661b2733d109f431e9b139a401f26c66fc43dee9c5687bf6d51b7df1cf848bb"
+        },
+        {
+          "name": "inhand-right",
+          "baseSha256": "72006f351f20963f164f86b43aa0883a9b787169d1b809c8355f9c91d5c301e7",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "sha256": "2e56185c4a1e1ecef29c1481e7930669ffc8b7db8d80ca03cf836c67ac1b5d29"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Weapons/Melee/uranium_shiv.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Objects/Weapons/Melee/uranium_shiv.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Created by discord:𝘽𝙚𝙡𝙖𝙮#7441",
+      "consumers": [
+        "UraniumShiv"
+      ],
+      "baseMetaSha256": "751e0d7bca8da14ed0ce580ed81a8a0a288feed4694298114e01d0818bfedb4a",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-BELT",
+          "baseSha256": "97f03c7ca473f40e7ba1857fe9d5806d464a64de0bdb98ae4b6893cbaa3fd087",
+          "baseState": {
+            "name": "equipped-BELT",
+            "directions": 4
+          },
+          "sha256": "779cddcb33c844d67b7c5f73f335b8aea8fec575b33e7b327465dfda1a1ac43e"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "7276b85fdc304012050bfc03d44319bc8bb7415fe0934ecbec85b383877a06d1",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "ea629e69289e7615a3df57dfcabffc68d08b774a4e1db7af892a3bea8af9b2ac"
+        },
+        {
+          "name": "inhand-left",
+          "baseSha256": "740e744fca9288dc27e2bb88beb83c7fec8a22421898bcad3baf18f435c2839f",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "sha256": "562b485b324b62348ecb2a3ce06abb711a203419bd8c68414a7667f78558805c"
+        },
+        {
+          "name": "inhand-right",
+          "baseSha256": "84e7377d70662513005a2814456e819df62cc7c43904cb85839419aba1391f30",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "sha256": "ae9884851e1f56d29466f236a0af6b4e5f0a985daad390c1e5b10cbf255dd227"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Weapons/Melee/uranium_spear.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Objects/Weapons/Melee/uranium_spear.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Created by discord:𝘽𝙚𝙡𝙖𝙮#7441",
+      "consumers": [
+        "SpearUranium"
+      ],
+      "baseMetaSha256": "8f81d73a3eb084a5bc908994e988f2be6550c6ba76b4fd22e99886bac84c9569",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "spear",
+          "baseSha256": "ce11bf8394dd79def739f6670ee8b87b4796490664065710c35511f3b04191ec",
+          "baseState": {
+            "name": "spear"
+          },
+          "sha256": "3ff24fb8a4fac267320f83d2de644ed05a5441de8530167bc2f10774ec04766b"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Weapons/pflash.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Objects/Weapons/pflash.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/f349b842c84f500399bd5673e5e34a6bc45b001a\nTaken from TauCetiStation at commit https://github.com/TauCetiStation/TauCetiClassic/commit/b9a629d13b54be97631e4aa83a06c6a6225136d9",
+      "consumers": [
+        "PortableFlasher"
+      ],
+      "baseMetaSha256": "dc85beb33b5689dae5c5763b3c1bf8242b8fca09f86f178cd42683cf5458c672",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "flashing",
+          "baseSha256": "1cd598c7eef64e2199b7f05e1da81a959912b9f3bb14dc275dc40c6e12028add",
+          "baseState": {
+            "name": "flashing",
+            "delays": [
+              [
+                0.1,
+                0.1,
+                0.1
+              ]
+            ]
+          },
+          "sha256": "3f05dc8f28e22de3a79548dfac70ad99eebc1d747d27997626c1949f44947b57"
+        },
+        {
+          "name": "off",
+          "baseSha256": "6672408fbd66937b9ef6e7175ee170e8317d74ebf0331bba67cf410a93cabc76",
+          "baseState": {
+            "name": "off"
+          },
+          "sha256": "9631110e644391327e81ebaec170b44bfa7e114b3e54f7366de196c5fad4af1c"
+        },
+        {
+          "name": "on",
+          "baseSha256": "786951cbbcbb1ca2a53cd1929a58531af4b269777406448b606c0e2f9347df4f",
+          "baseState": {
+            "name": "on"
+          },
+          "sha256": "b9ed9e42c346a4db9357882158e2489818e9b0622a8a229619d815c90fcbdd26"
+        },
+        {
+          "name": "on-unlit",
+          "baseSha256": "67a7060558d4911fe87ab138627fe52c1d07907f1846e2c2bfe2e9a392b8f4c2",
+          "baseState": {
+            "name": "on-unlit"
+          },
+          "sha256": "89a71e8a06903b0986fd91f2030870dbf67e3a945e1b82215271d0145c717e14"
+        }
+      ]
+    }
+  ]
+}

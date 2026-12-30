@@ -1,0 +1,1953 @@
+{
+  "version": 1,
+  "id": "shared-consumables",
+  "dependsOn": [],
+  "sprites": [
+    {
+      "path": "Objects/Consumable/Drinks/changelingsting.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Objects/Consumable/Drinks/changelingsting.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "https://github.com/discordia-space/CEV-Eris/raw/f7aa28fd4b4d0386c3393d829681ebca526f1d2d/icons/obj/drinks.dmi. Inhands by Tiniest Shark (Github)\nhttps://github.com/tgstation/tgstation/blob/e10fd978b89bbc951d3f3546426aa7e4191c6967/icons/obj/drinks/soda.dmi",
+      "consumers": [
+        "DrinkChangelingStingCan"
+      ],
+      "baseMetaSha256": "25458f7d8da9b04be0e7cbb0722f9336ee3099421572b715a7166053064c6d6a",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "icon",
+          "baseSha256": "15d141ce39c54be8ab5854af9090ef9511a53d49ad88f6bf5d5051e8fb72003b",
+          "baseState": {
+            "name": "icon",
+            "delays": [
+              [
+                10.0,
+                0.1,
+                10.0,
+                0.1,
+                10.0,
+                0.1,
+                10.0,
+                0.1,
+                10.0,
+                0.1
+              ]
+            ]
+          },
+          "sha256": "88bc8a4808b2046437a932a40b13cfb9a483b4a78913f0dc1cbbec6412c463a2"
+        },
+        {
+          "name": "icon_open",
+          "baseSha256": "3899014985540c20ada7da4e29057dcb8b3099c6bfdd01f43ffbd5a29d3e4312",
+          "baseState": {
+            "name": "icon_open",
+            "delays": [
+              [
+                10.0,
+                0.1,
+                10.0,
+                0.1,
+                10.0,
+                0.1,
+                10.0,
+                0.1,
+                10.0,
+                0.1
+              ]
+            ]
+          },
+          "sha256": "7150ffd99f5abe5e09eecf48433f86eceeb797264485a5d56f4ff95ef41357a0"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Consumable/Drinks/cola.rsi",
+      "source": "SS14_SS220@56ff814176b0b3a81f7600ad68e3df804f01ebd1:Resources/Textures/Objects/Consumable/Drinks/cola.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "https://github.com/discordia-space/CEV-Eris/raw/9c980cb9bc84d07b1c210c5447798af525185f80/icons/obj/food.dmi, inhands by Tiniest Shark (Github)",
+      "consumers": [
+        "DrinkColaCanBase",
+        "FireBomb",
+        "FoodSoftdrinks"
+      ],
+      "baseMetaSha256": "e8ab2bee7b43e81a5cd6d464efa62a866f316ec1627b631e61aace38951be796",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "icon",
+          "baseSha256": "ef4f248a87169ab24aca6a6e0348599827f6d5e632a884e29623ce9d8d315fa4",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "c33d62c8e55e6ec5a678be55aebbe21e16062c79bee73adf2414ac1570bb6ce3"
+        },
+        {
+          "name": "icon_open",
+          "baseSha256": "5ad75641bdcdc29bd890eff4daffb4c6ca6ec314aa899608f92f6cf43a4ad93b",
+          "baseState": {
+            "name": "icon_open"
+          },
+          "sha256": "08c900ccf5b5daa1a7192c51d54e8a19768a1e8c8e227d6bedb9b970449fe76a"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Consumable/Drinks/dr_gibb.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Objects/Consumable/Drinks/dr_gibb.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "https://github.com/discordia-space/CEV-Eris/raw/9c980cb9bc84d07b1c210c5447798af525185f80/icons/obj/food.dmi. Inhands by Tiniest Shark (Github)\nResprite made by discord:kuro_0001 (388673708753027083)",
+      "consumers": [
+        "DrinkDrGibbCan",
+        "RandomDrinkSoda"
+      ],
+      "baseMetaSha256": "7c7a34e52cbc758c7a889210534d9456a1a6343e181ab0a58ecd0f9e1a008dad",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "icon",
+          "baseSha256": "9e0a3ef79165c19ca321cd655819240f0750ef4a608533449911a4473c4e65d3",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "60695393547fbb5d41479cd5cce63805ef8e746bfc641dd7ac7236fe7d2c2929"
+        },
+        {
+          "name": "icon_open",
+          "baseSha256": "d8dd3533454dbea6be65eca420a1a502b1333dbda0b16d838a060d006616df1d",
+          "baseState": {
+            "name": "icon_open"
+          },
+          "sha256": "09b68cedc16376be134e465b9f7550605f40d4a999134f6be6f2aa0608588551"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Consumable/Drinks/energy_drink.rsi",
+      "source": "SS14_SS220@56ff814176b0b3a81f7600ad68e3df804f01ebd1:Resources/Textures/Objects/Consumable/Drinks/energy_drink.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "https://github.com/discordia-space/CEV-Eris/raw/9c980cb9bc84d07b1c210c5447798af525185f80/icons/obj/food.dmi. Inhands by Tiniest Shark (Github)",
+      "consumers": [
+        "DrinkEnergyDrinkCan"
+      ],
+      "baseMetaSha256": "7c7a34e52cbc758c7a889210534d9456a1a6343e181ab0a58ecd0f9e1a008dad",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "icon",
+          "baseSha256": "5290caaa6f2332f7a16f8ab49f86d17b9a4f5438c823d1e8e85d9a80952972db",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "1ccc164390c2ca57b03b1cb6139e48bd76801acc54d21bef4ddf5f33136f7233"
+        },
+        {
+          "name": "icon_open",
+          "baseSha256": "2405512bf7b8f8da8213f6197542a3b33f4eaf100e0c4b4113d6ccd1c1ba921d",
+          "baseState": {
+            "name": "icon_open"
+          },
+          "sha256": "5acaf3aa2f11da6541c26a486fac575b89e824353e97cb6d66a4f20f3f215f79"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Consumable/Drinks/fourteen_loko.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Objects/Consumable/Drinks/fourteen_loko.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "https://github.com/discordia-space/CEV-Eris/raw/9c980cb9bc84d07b1c210c5447798af525185f80/icons/obj/food.dmi. Inhands by Tiniest Shark (Github)\nSprite made by discord:kuro_0001 (388673708753027083)",
+      "consumers": [
+        "DrinkFourteenLokoCan"
+      ],
+      "baseMetaSha256": "7c7a34e52cbc758c7a889210534d9456a1a6343e181ab0a58ecd0f9e1a008dad",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "icon",
+          "baseSha256": "7f103aed3277541c59486aaeb7a330285001dc57c3db812ef6194381d4eaad51",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "fadd2a2d4d0ff3fac692b1388d0bba0cc911097ebed4f707e4d64fcbeef7efe4"
+        },
+        {
+          "name": "icon_open",
+          "baseSha256": "ead0b6e11fba9c0720c734457a3019e9cacf4fb0da616b47f0c74ff8995a788b",
+          "baseState": {
+            "name": "icon_open"
+          },
+          "sha256": "16407cb4c2c172cbca9beab6be5f2b936d2eef0ba180039ce09fe32b8caa3abb"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Consumable/Drinks/ice_tea_can.rsi",
+      "source": "SS14_SS220@56ff814176b0b3a81f7600ad68e3df804f01ebd1:Resources/Textures/Objects/Consumable/Drinks/ice_tea_can.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "https://github.com/tgstation/tgstation/blob/e10fd978b89bbc951d3f3546426aa7e4191c6967/icons/obj/drinks/soda.dmi",
+      "consumers": [
+        "DrinkIcedTeaCan"
+      ],
+      "baseMetaSha256": "b0e9acdf95db790a404c9e6fa7a3ffb729c6bdb0a1079c4033295b10c8b882e1",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "icon",
+          "baseSha256": "8080f0ad31d243a4d4f36ee5528c5de1ff2bc3784f167d5331d56f23abfb201e",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "5ee31a745a7b8930331d2cd2932c42f8d773c2b432f2f9f7db1f6e0c205f895b"
+        },
+        {
+          "name": "icon_open",
+          "baseSha256": "a7831deee14990be9284c4f3eaf3915ec8ab35d765cf52f4d21a98ee707dd07c",
+          "baseState": {
+            "name": "icon_open"
+          },
+          "sha256": "a2303db7b9cac79a99bad5c42c3f9847bbd758c33708dbc2f3e38485b8af0f93"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Consumable/Drinks/lemon-lime.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Objects/Consumable/Drinks/lemon-lime.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "https://github.com/discordia-space/CEV-Eris/raw/9c980cb9bc84d07b1c210c5447798af525185f80/icons/obj/food.dmi. Inhands by Tiniest Shark (Github)\nhttps://github.com/tgstation/tgstation/blob/e10fd978b89bbc951d3f3546426aa7e4191c6967/icons/obj/drinks/soda.dmi",
+      "consumers": [
+        "DrinkLemonLimeCan"
+      ],
+      "baseMetaSha256": "7c7a34e52cbc758c7a889210534d9456a1a6343e181ab0a58ecd0f9e1a008dad",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "icon",
+          "baseSha256": "6d92b2dd1e8ddcfaa9c7b9be14f2f06231bb9461687fe7bd1a3d847566c051ea",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "a20488b45a5aef8ed72ef242ebc8f1d8acbfd7f730b5b1232d9eaffc5b33ef81"
+        },
+        {
+          "name": "icon_open",
+          "baseSha256": "61af686c2dde143388e5fa0adbfade5da5b808e28f363e6f1681f746219df88e",
+          "baseState": {
+            "name": "icon_open"
+          },
+          "sha256": "c7c2ca7f4806c8ee58ce70e17d0530694d24d43b6aca164437888b510b01fc25"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Consumable/Drinks/mreflask.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Objects/Consumable/Drinks/mreflask.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Created by EmoGarbage, inhands by TiniestShark (github), icon_open by Prole0 (GitHub)",
+      "consumers": [
+        "DrinkMREFlask"
+      ],
+      "baseMetaSha256": "2e923672250600bde7489fcd62ac848b3ed500758d7ba3cef5ec1bfb1c19d937",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "icon",
+          "baseSha256": "2d395315c032228e7a81a9f0e32ba9de7af6c42a60e693f08fcd95d0fd012c3a",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "4ef99d18f4d4431e2e2cb6a50868ab53bcaad9d058ca555a1b39b727b064006d"
+        },
+        {
+          "name": "icon_open",
+          "baseSha256": "eb2d1614cd879f708f0fcd66f6e10f91f7f5754ca2c38366ed3e42cfb86977eb",
+          "baseState": {
+            "name": "icon_open"
+          },
+          "sha256": "d410fe473e76e50e184b03f97569688fcafec0e86f1c2a232169ca3bda597dd2"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Consumable/Drinks/purple_can.rsi",
+      "source": "SS14_SS220@56ff814176b0b3a81f7600ad68e3df804f01ebd1:Resources/Textures/Objects/Consumable/Drinks/purple_can.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "https://github.com/tgstation/tgstation/blob/e10fd978b89bbc951d3f3546426aa7e4191c6967/icons/obj/drinks/soda.dmi",
+      "consumers": [
+        "DrinkGrapeCan"
+      ],
+      "baseMetaSha256": "7c7a34e52cbc758c7a889210534d9456a1a6343e181ab0a58ecd0f9e1a008dad",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "icon",
+          "baseSha256": "e59212a6141734d7f43073c5620b2c3e8356e53003216972278679f7135f0bb5",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "fbb680c6075c17381095b67456d6253fd76f4c4377fd38af6daacb354b5f5266"
+        },
+        {
+          "name": "icon_open",
+          "baseSha256": "aa820c531e18177c78d219ca301067bad0820e50e4d110b3f17c52ca12d12821",
+          "baseState": {
+            "name": "icon_open"
+          },
+          "sha256": "0c145cecb8879519c7e93443a1b8a441f998d3059834265f4f32ad15da0aea2a"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Consumable/Drinks/pwrgame.rsi",
+      "source": "SS14_SS220@56ff814176b0b3a81f7600ad68e3df804f01ebd1:Resources/Textures/Objects/Consumable/Drinks/pwrgame.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/70ccd0f2305286a1312425a85365881fac16fcac. Modified by potato1234x (github) for SS14. Inhands by Tiniest Shark (Github)",
+      "consumers": [
+        "DrinkPwrGameCan"
+      ],
+      "baseMetaSha256": "d20d7bd9a286cc5303a6a94c1444b54f7935240e51a1d7aed717e4cd806e543c",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "icon",
+          "baseSha256": "2807b6852f0986036afb8ab7794931fa79fabd18d48a8f45579ecf5b0b3d9a91",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "d4fc3d17f78ee73392a9ef386daa0fd50e803881e6750f8d81054aca6c17b430"
+        },
+        {
+          "name": "icon_open",
+          "baseSha256": "c24acfb236995db39d99569927a263de867c6c3a8c95f770fe7309895e7ee561",
+          "baseState": {
+            "name": "icon_open"
+          },
+          "sha256": "14ffa497fcae7a7e032eaa2348d8adb2d4dd7341ff904238032675d2087b1079"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Consumable/Drinks/robustnukie.rsi",
+      "source": "SS14_SS220@56ff814176b0b3a81f7600ad68e3df804f01ebd1:Resources/Textures/Objects/Consumable/Drinks/robustnukie.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Sprite made by discord:kuro_0001 (388673708753027083)",
+      "consumers": [
+        "DrinkNukieCan"
+      ],
+      "baseMetaSha256": "8d8e372cccfe163572f5e423c9c8733ed03ae69a353eebc50e5e826ef31b6eda",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "icon",
+          "baseSha256": "84397f531500f65a2d5214e7d8cc138b5980aa3b4508d2bdb1c0bbf9386579e1",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "6f7bd6089ee8e14d8737971a88cc938f762dc585f92272cca5b6cf82f7874b3b"
+        },
+        {
+          "name": "icon_open",
+          "baseSha256": "8bd17c7855ba85b1ab3f1c2dfea52a252491c27f2bdd8d6b307ea36b165be1f5",
+          "baseState": {
+            "name": "icon_open"
+          },
+          "sha256": "08c2bbd8afb70e77600e88ee655870de4a4476a58556331e29b52b659aa13781"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Consumable/Drinks/rootbeer.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Objects/Consumable/Drinks/rootbeer.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Sprite made by discord:kuro_0001 (388673708753027083)",
+      "consumers": [
+        "DrinkRootBeerCan"
+      ],
+      "baseMetaSha256": "c4ea94c09cb944f0b6450a5f0968f2b4fb476828580346c3b9b30433926a7f84",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "icon",
+          "baseSha256": "53f61db225ac4127281e3e08feebc71164be190265f85bd3c111f3d2ea04a4a3",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "38d6637f4422e10aba7836081897b747e1d3d16e88e3a30e941d75ad499eda24"
+        },
+        {
+          "name": "icon_open",
+          "baseSha256": "b8d71a80c4a68c3b3af98bde4550853e4eda8bfccfad83ea634472fb87d50e20",
+          "baseState": {
+            "name": "icon_open"
+          },
+          "sha256": "4b8c7ae2d0b8a6502bd62d4cae00e56fdaa07934b4cb8cc225d6d0b15772bf2d"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Consumable/Drinks/shaker.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Objects/Consumable/Drinks/shaker.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "icon taken from https://github.com/discordia-space/CEV-Eris/raw/f7aa28fd4b4d0386c3393d829681ebca526f1d2d/icons/obj/drinks.dmi ; inhand sprites made by Failed (Discord: greetings_), resprited by sastr. (discord) for Space Station 14 server Мёртвый Космос",
+      "consumers": [
+        "DrinkShaker",
+        "Shake"
+      ],
+      "baseMetaSha256": "974b438c74e8fe6807b911510e36231cf70b23d43a45dd0e9112c4df146e8baf",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "icon",
+          "baseSha256": "76509ed0f1076527613190c8e84532b0ed3303a0b5dbd47e614b2da5a4df9dbe",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "be64c3aa766d33ebdec465e53050a5a64c126179876ab70349fb1d083d583a34"
+        },
+        {
+          "name": "inhand-left",
+          "baseSha256": "9d46b3eae598aab2e32164e718d020986e04149349fc42f052be7b750b3a7391",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "sha256": "2e934e81b335ac9194975b4d3f14c0f53774870e70567447f8fba7985ad16db7"
+        },
+        {
+          "name": "inhand-right",
+          "baseSha256": "3fe6e3cf90f1775b5a684505f76643a990ead329ae645c5662b9804bba509c44",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "sha256": "5b4ba646ecd47b03d3e3363e0f9b0ce775da8616ee77ef60e3cb17fddd58b89f"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Consumable/Drinks/shaker_gold.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Objects/Consumable/Drinks/shaker_gold.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "icon taken from https://github.com/discordia-space/CEV-Eris/raw/f7aa28fd4b4d0386c3393d829681ebca526f1d2d/icons/obj/drinks.dmi ; inhand sprites made by Failed (Discord: greetings_). Color adjustments by Hitlinemoss., resprited by sastr. (discord) for Space Station 14 server Мёртвый Космос",
+      "consumers": [
+        "DrinkShakerGold"
+      ],
+      "baseMetaSha256": "f4075519c989f374799b238cf7e731385cc73280168c86c21c76d95a5ae81f36",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "icon",
+          "baseSha256": "6fc292d1bb9fdc49f68749dd49286360be493a4d6762bc0012e4dcc9c2e37aba",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "a3347335f572fc54f68ca3aea2d03cf219490a093211d21b81a0e9227e12bfb4"
+        },
+        {
+          "name": "inhand-left",
+          "baseSha256": "f228ce31d8b3a32b5c7ff86c750bf32314b6d6501ef06752b37f54f73c458a44",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "sha256": "a8deed478458cef34e945e5a8104bb72f54874dca819b92154111eebf5a545c0"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Consumable/Drinks/shamblersjuice.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Objects/Consumable/Drinks/shamblersjuice.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/70ccd0f2305286a1312425a85365881fac16fcac. Modified by potato1234x (github) for SS14. Inhands by Tiniest Shark (Github)\nhttps://github.com/tgstation/tgstation/blob/e10fd978b89bbc951d3f3546426aa7e4191c6967/icons/obj/drinks/soda.dmi",
+      "consumers": [
+        "DrinkShamblersJuiceCan"
+      ],
+      "baseMetaSha256": "d20d7bd9a286cc5303a6a94c1444b54f7935240e51a1d7aed717e4cd806e543c",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "icon",
+          "baseSha256": "290374bec61c728a79441256d1c9379d89bd9d8175a6d0d9594b371cbdab4170",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "1ef2fe18cedee1eeccea57b5d09b24e1546fffe3dbe146b7f9a48b4ffdef6031"
+        },
+        {
+          "name": "icon_open",
+          "baseSha256": "035ba8fd4f0297bce0beec355ba74367fc3bac197b1e958d652807728dcca11c",
+          "baseState": {
+            "name": "icon_open"
+          },
+          "sha256": "70d41cebb67e7e68c8b95b3b619a2bd32c1f4a722ef46699c27ced30ee3a600f"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Consumable/Drinks/sodawater.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Objects/Consumable/Drinks/sodawater.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "https://github.com/tgstation/tgstation/blob/e10fd978b89bbc951d3f3546426aa7e4191c6967/icons/obj/drinks/soda.dmi\nhttps://github.com/discordia-space/CEV-Eris/raw/9c980cb9bc84d07b1c210c5447798af525185f80/icons/obj/food.dmi. Inhands by Tiniest Shark (Github)",
+      "consumers": [
+        "DrinkSodaWaterCan"
+      ],
+      "baseMetaSha256": "7c7a34e52cbc758c7a889210534d9456a1a6343e181ab0a58ecd0f9e1a008dad",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "icon",
+          "baseSha256": "e48beabc023e622a5371928986f0b9ebc828e9edf92eaed61392f99687ac0d0b",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "abb13de02406da192ba07e526d3b2da4642f7215f4e221d3bd8e4f89466750be"
+        },
+        {
+          "name": "icon_open",
+          "baseSha256": "65baf5b9148ab1754cfb25a8d3734a37d2ae880f20102deb84531c7ea9d4b7be",
+          "baseState": {
+            "name": "icon_open"
+          },
+          "sha256": "d55b09c984cf2db63f858079b4c2a55af5a7901310f08b8db97d909b5937410b"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Consumable/Drinks/space-up.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Objects/Consumable/Drinks/space-up.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "https://github.com/discordia-space/CEV-Eris/raw/9c980cb9bc84d07b1c210c5447798af525185f80/icons/obj/food.dmi. Inhands by Tiniest Shark (Github)\nhttps://github.com/tgstation/tgstation/blob/e10fd978b89bbc951d3f3546426aa7e4191c6967/icons/obj/drinks/soda.dmi",
+      "consumers": [
+        "DrinkSpaceUpCan"
+      ],
+      "baseMetaSha256": "7c7a34e52cbc758c7a889210534d9456a1a6343e181ab0a58ecd0f9e1a008dad",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "icon",
+          "baseSha256": "ae9cfde200631619a0b3a024d3539f9eff22c1db53ae4e5806b816d54d860a03",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "e10867e6a95380b450ec31305a2af75894494758d31e7676230db3b07a6c2fda"
+        },
+        {
+          "name": "icon_open",
+          "baseSha256": "fa57bb343af80b70f3faa8cd5ba4aecceaa6cb461271084383bc8a93189332bd",
+          "baseState": {
+            "name": "icon_open"
+          },
+          "sha256": "bf814cb9fe7a6a164dafcf21e52c72a93add8fe7384fe86e7ce148ca883ea000"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Consumable/Drinks/space_mountain_wind.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Objects/Consumable/Drinks/space_mountain_wind.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "https://github.com/discordia-space/CEV-Eris/raw/9c980cb9bc84d07b1c210c5447798af525185f80/icons/obj/food.dmi. Inhands by Tiniest Shark (Github)\nSprite made by discord:kuro_0001 (388673708753027083)",
+      "consumers": [
+        "DrinkSpaceMountainWindCan"
+      ],
+      "baseMetaSha256": "7c7a34e52cbc758c7a889210534d9456a1a6343e181ab0a58ecd0f9e1a008dad",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "icon",
+          "baseSha256": "dd3130cd43c9d2b9bb3a46ec8a2344036172f0b606566b39bb00d7ad3753e892",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "f28bcc198336a5257fbc583412f903e666cd98d954c18dc1061c7bbd77ccf8d0"
+        },
+        {
+          "name": "icon_open",
+          "baseSha256": "1c5029423112e83f6b0962e003b8823b583edcbbce8eb00849a494b6be8b9f2e",
+          "baseState": {
+            "name": "icon_open"
+          },
+          "sha256": "6c9947da7664ed03444a7516f5c6b2165cd1d043a2ba61969bd5fa86ce2cb1b4"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Consumable/Drinks/starkist.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Objects/Consumable/Drinks/starkist.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "https://github.com/discordia-space/CEV-Eris/raw/9c980cb9bc84d07b1c210c5447798af525185f80/icons/obj/food.dmi. Inhands by Tiniest Shark (Github)\nhttps://github.com/tgstation/tgstation/blob/e10fd978b89bbc951d3f3546426aa7e4191c6967/icons/obj/drinks/soda.dmi",
+      "consumers": [
+        "DrinkStarkistCan"
+      ],
+      "baseMetaSha256": "7c7a34e52cbc758c7a889210534d9456a1a6343e181ab0a58ecd0f9e1a008dad",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "icon",
+          "baseSha256": "07c667a4d112c3655082f7426cc5b4b37851a2ae7cd911c056b41806deb847dc",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "f7a4651ea4a45f256801b344af2c269fed8a029248d69953152aa8d69e94491e"
+        },
+        {
+          "name": "icon_open",
+          "baseSha256": "ec8ad225e71a6ac1777866d2886c9133dfb26efdee65a353e5ff06d18757bd33",
+          "baseState": {
+            "name": "icon_open"
+          },
+          "sha256": "0330428db15bacc73a58d65cc74a8e6d1bdb3f057856ee61a17b9f39805bb90e"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Consumable/Drinks/tonic.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Objects/Consumable/Drinks/tonic.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "https://github.com/discordia-space/CEV-Eris/raw/9c980cb9bc84d07b1c210c5447798af525185f80/icons/obj/food.dmi. Inhands by Tiniest Shark (Github)\nhttps://github.com/tgstation/tgstation/blob/e10fd978b89bbc951d3f3546426aa7e4191c6967/icons/obj/drinks/soda.dmi",
+      "consumers": [
+        "DrinkTonicWaterCan"
+      ],
+      "baseMetaSha256": "7c7a34e52cbc758c7a889210534d9456a1a6343e181ab0a58ecd0f9e1a008dad",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "icon",
+          "baseSha256": "2e8a0cf81373771db25c94167c10d2f2566b977c57e7f1ab8caa05633069ac7e",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "fa16468226b71e59df14a6a42da8eaa9815ebd2e75c6307e80a8db3b4ad2df44"
+        },
+        {
+          "name": "icon_open",
+          "baseSha256": "bec260c9fac4aab36512d133d47859e00922b485cdf216d89d3e7449e5cd1906",
+          "baseState": {
+            "name": "icon_open"
+          },
+          "sha256": "3e8a107c5188fbade01200f8dd3a6e48f8056ae1098fc70683d80b8ed7c11c4f"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Consumable/Food/Baked/brownie.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Objects/Consumable/Food/Baked/brownie.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/c6e3401f2e7e1e55c57060cdf956a98ef1fefc24, brownie-batch by Velcroboy, resprited by @mishutka09",
+      "consumers": [
+        "FoodBakedBrownieBatch",
+        "FoodBakedCannabisBrownieBatch"
+      ],
+      "baseMetaSha256": "b1fe461ac302597816ca3839407328289969637886b1bdce945f1c263ccf295b",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "brownie-batch",
+          "baseSha256": "2710876b15daef70db166c864610f08a6dedcaf5dc0061758da3971ff5055169",
+          "baseState": {
+            "name": "brownie-batch"
+          },
+          "sha256": "8be01c6e50635e9c34c0c8d07260a4191a668c65935d83733d893b047251caa8"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Consumable/Food/Baked/donkpocket.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Objects/Consumable/Food/Baked/donkpocket.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/c6e3401f2e7e1e55c57060cdf956a98ef1fefc24. Stonk pocket by Tayrtahn on GitHub. Carp pocket by deltanedas (GitHub). Modified by ps3moira (GitHub). 'moth-box' and 'moth' States by kosticia on GitHub",
+      "consumers": [
+        "DonkpocketBoxSpawner",
+        "FoodBoxDonkpocket",
+        "FoodDonkpocketBase"
+      ],
+      "baseMetaSha256": "e4df589f8813f00076e6ad7df178bd443911bb7d0c35b5ef2c7625f70593729d",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "banana-box",
+          "baseSha256": "3f841059d8e21d0d424b69c190ad29dc9e679d7ef0387d90f5c2e7ac591dbb05",
+          "baseState": {
+            "name": "banana-box"
+          },
+          "sha256": "a41784a823db80943a6a27be5ff16399547e074eec9fa66f545ca6e98f6de698"
+        },
+        {
+          "name": "berry-box",
+          "baseSha256": "09880aa6b026843ffad867b9a43f472761bcad31c65491305890c8bbaee25c56",
+          "baseState": {
+            "name": "berry-box"
+          },
+          "sha256": "278425f27aea5edeb270bbc0dd5a28ffa0a6c8d5cdc73378a2f647be2dd350c4"
+        },
+        {
+          "name": "box",
+          "baseSha256": "ca7fecba6f25206275f74811bfcbcd05382d2847e29efdc4d3691801ca1e1af5",
+          "baseState": {
+            "name": "box"
+          },
+          "sha256": "18a95dd04080fb0b1d6af10b97beff453e6245dd25d4ef8986a3e340545364b6"
+        },
+        {
+          "name": "carp-box",
+          "baseSha256": "20dca8bf2bf7cb3baba1af6c980ea272e0de7ce798606cd608352f9aaba15db1",
+          "baseState": {
+            "name": "carp-box"
+          },
+          "sha256": "f1184cb2ac54ce955c1e30056f7761f0d98f2661891218260cc116fe9a5ed8ab"
+        },
+        {
+          "name": "dink-box",
+          "baseSha256": "3a40c6fb4a80948f5b5f0efd031cf67e51e9912a01d716c843d226f52ad0d4fa",
+          "baseState": {
+            "name": "dink-box"
+          },
+          "sha256": "051e1225461de38fe50395c96020597f5270fd26b960c2c05121cb7b944cb7b0"
+        },
+        {
+          "name": "moth-box",
+          "baseSha256": "a8dbba11dba072fa6358131855ba2f51f58557e65ab8c600084c4f4a419ec929",
+          "baseState": {
+            "name": "moth-box"
+          },
+          "sha256": "522aa0c2619c0a038fc5ad490b3ae0426758502c6a168c4abc90a46f9e325577"
+        },
+        {
+          "name": "pizza-box",
+          "baseSha256": "4a024ae4835f455546a46a048f37ca625b9411e5a5394cdd1fe97eede039dba8",
+          "baseState": {
+            "name": "pizza-box"
+          },
+          "sha256": "9133edfcff750c68260f5415aa348dcce306e66fdd7fbe2c65b79562cd50e4b0"
+        },
+        {
+          "name": "spicy-box",
+          "baseSha256": "f54bc7ba3e071834a62891d71da356a4ae8e224e3e9104f905a94f3858fa4fe9",
+          "baseState": {
+            "name": "spicy-box"
+          },
+          "sha256": "e35c2cebe44a22414be9305a00b8cf5a36d7dfba6f8e7bce35f59958c629cd80"
+        },
+        {
+          "name": "stonk-box",
+          "baseSha256": "4ecc043d2f08f982f72c5d0864520916005afbe1102763609961c071715681a8",
+          "baseState": {
+            "name": "stonk-box"
+          },
+          "sha256": "f7f607401e57932d23627142ed9e3303f23689522ebcb5091ce3d5e90a5b3f73"
+        },
+        {
+          "name": "teriyaki-box",
+          "baseSha256": "9369f1ee946dde2b24a9888927d79750ccd4ca66b4fa5c3ed5643ca6e889865e",
+          "baseState": {
+            "name": "teriyaki-box"
+          },
+          "sha256": "66685e10edf3e05515935d5a79f303e55296bdc4fe9ba2e3b4bb69589df3092f"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Consumable/Food/Baked/misc.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Objects/Consumable/Food/Baked/misc.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation and modified by Swept at https://github.com/tgstation/tgstation/commit/40d75cc340c63582fb66ce15bf75a36115f6bdaa. Chevrechaud created by Github user deathride58, croissant taken from tgstation at commit https://github.com/tgstation/tgstation/commit/7ffd61b6fa6a6183daa8900f9a490f46f7a81955. Muffin-chocolate, muffin-banana and muffin-cherry sprites modified from the original muffin sprite by RumiTiger. Chevrechaud-cotton and croissant-cotton created by JuneSzalkowska. Grilled-cheese created by AdipemDragon, take from tgstation at commit https://github.com/tgstation/tgstation/commit/716c6db05ab9df28fee81ceb7cf2b6c25f21176d, resprited by @mishutka09\nTaken from tgstation and modified by Swept at https://github.com/tgstation/tgstation/commit/40d75cc340c63582fb66ce15bf75a36115f6bdaa. Chevrechaud created by Github user deathride58, croissant taken from tgstation at commit https://github.com/tgstation/tgstation/commit/7ffd61b6fa6a6183daa8900f9a490f46f7a81955. Muffin-chocolate, muffin-banana and muffin-cherry sprites modified from the original muffin sprite by RumiTiger. Chevrechaud-cotton and croissant-cotton created by JuneSzalkowska. Grilled-cheese created by AdipemDragon, take from tgstation at commit https://github.com/tgstation/tgstation/commit/716c6db05ab9df28fee81ceb7cf2b6c25f21176d. Grilled-cheese-cotton modified from grilled-cheese by MadeOfHeartAndStone on Discord.",
+      "consumers": [
+        "FoodBakedBase",
+        "FoodBakedGrilledCheeseSandwich",
+        "FoodBakedGrilledCheeseSandwichCotton",
+        "FoodBakedMuffin",
+        "Pancake",
+        "PancakeBb",
+        "PancakeCc"
+      ],
+      "baseMetaSha256": "69470df5d69c6a409e0c30c379f329792c04bb7f5673077e53aae244dfaaea1e",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "waffles",
+          "baseSha256": "b5d2162ac67b89f88f2245a3326197ad22c9a59cf4edb4cead0608aee3e2bbea",
+          "baseState": {
+            "name": "waffles"
+          },
+          "sha256": "5c6e4f39daa0b5e19e2e6d215451b30fbb38c47fb8a749d4f092a657f9cfee13"
+        },
+        {
+          "name": "waffles-roffle",
+          "baseSha256": "f10b44b27458700fc32f450fbd464c7f41f8014deeb395106fa84851aac2c003",
+          "baseState": {
+            "name": "waffles-roffle"
+          },
+          "sha256": "0ada329deb98b5a58b8eab0eac1fda32bf60d7fff15bb8aff34a04d27f492630"
+        },
+        {
+          "name": "waffles-soy",
+          "baseSha256": "02155ac0206a96eb9751a81e504eec980999a31f6c4f77df2edf9c644901d8bb",
+          "baseState": {
+            "name": "waffles-soy"
+          },
+          "sha256": "179d557d0d94e955d2b11a5ea47f6c555054f4cbd213a085d0a90b4ecb71edcb"
+        },
+        {
+          "name": "waffles-soylent",
+          "baseSha256": "3c90a615b2b8c47b36f6777eb1960ee798c3395dc3d7a84277007f94ea41a85b",
+          "baseState": {
+            "name": "waffles-soylent"
+          },
+          "sha256": "d716106c6ade34fa6eb34eba4b9ce4eb54f429dd0952d4bb2a02515748518459"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Consumable/Food/egg.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Objects/Consumable/Food/egg.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from cev-eris at https://github.com/discordia-space/CEV-Eris/raw/9c980cb9bc84d07b1c210c5447798af525185f80/icons/obj/food.dmi\nbox-closed changed by lzk228",
+      "consumers": [
+        "ActionAnimalLayEgg",
+        "Eggshells",
+        "FoodContainerEgg",
+        "FoodEggBase"
+      ],
+      "baseMetaSha256": "077f6be5bccd87e8e40dd97d7763ae8d9b3a6c7af0c4b7265bd8864447536640",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "box-closed",
+          "baseSha256": "ed6b61f70715920fd739f10b97f19dab56e762fea63c332a143ae8cc2d8dffbf",
+          "baseState": {
+            "name": "box-closed"
+          },
+          "sha256": "47116f21f08d0e5d4e9dc791cc8a494c3092f619782c55a1b6fb53ad91d1d7f7"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Consumable/Food/snacks.rsi",
+      "source": "SS14_SS220@56ff814176b0b3a81f7600ad68e3df804f01ebd1:Resources/Textures/Objects/Consumable/Food/snacks.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/c6e3401f2e7e1e55c57060cdf956a98ef1fefc24, from Shiptest at commit https://github.com/shiptest-ss13/Shiptest/commit/498d1b32708c014044ca7b9cbb1766d8ecef7cf0, chocolate from goonstation, chinese from paradise, ticket by peptide, cnds-trash based on boritos-trash and syndicakes modified by potato1234x, ramen from https://github.com/discordia-space/CEV-Eris/raw/f7aa28fd4b4d0386c3393d829681ebca526f1d2d/icons/obj/drinks.dmi. Some inhands by Orsoniks.",
+      "consumers": [
+        "FoodBakedBrownie",
+        "FoodBakedCannabisBrownie",
+        "FoodMRE",
+        "FoodPacketTrash",
+        "FoodSnackBase",
+        "FoodSnackChocolate",
+        "FoodSnackCookieFortune",
+        "FoodSnackMREBrownie",
+        "FoodSnackNutribrick",
+        "FoodTinBase",
+        "FoodTinBaseTrash",
+        "RandomSnacks",
+        "RandomSpawner",
+        "ServiceCookGetmore"
+      ],
+      "baseMetaSha256": "9f26217a97bf28a19276faf13a7a20354f377e58f3baeeb4af274a7f8696bca5",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "cheesiehonkers",
+          "baseSha256": "c3235f536343d6890899aef3ac14a71439b95397ede850062cef83dc68f6ab7e",
+          "baseState": {
+            "name": "cheesiehonkers"
+          },
+          "sha256": "fecd61153d0403e081dc71fc3a7be90ab0428e3a81ce26c352710cb4a50c0ffc"
+        },
+        {
+          "name": "chips",
+          "baseSha256": "137579ac1362b47c1c15a6d8b36ba7b7434db25d0985ec1ee47f25340e85052c",
+          "baseState": {
+            "name": "chips"
+          },
+          "sha256": "913695d294e165fb6954e8ae97759013efc749b10b8638f9c11a484a88cf6bc4"
+        },
+        {
+          "name": "chocolatebar",
+          "baseSha256": "2f05765beb0d6cc375bf31f250bc82cdfd2132449544862a5a3b360da4d1f992",
+          "baseState": {
+            "name": "chocolatebar"
+          },
+          "sha256": "6871ee722cebd12ed0d661bb318a1a39e3ab98a48656f97554282c8aac26baec"
+        },
+        {
+          "name": "chocolatebar-open",
+          "baseSha256": "c51c7faae64ba09c386f1f568c7e933ca3074d5013252d44b32e988c919d4078",
+          "baseState": {
+            "name": "chocolatebar-open"
+          },
+          "sha256": "620c1d1b5d2d21d602c44437d995a11853b6f6baf30c52c24b040cbebdb08d7b"
+        },
+        {
+          "name": "popcorn",
+          "baseSha256": "bf6e4e4e3425db0962aefbc8bde4049d5ca6f272ee2ab6ce0904d469419407aa",
+          "baseState": {
+            "name": "popcorn"
+          },
+          "sha256": "f1e22a1594b60a9d4f28bf7acd892e14cb80889128eaf53edbeccbf8064a393a"
+        },
+        {
+          "name": "raisins",
+          "baseSha256": "cb437ef01f3cde6b45725452d7029699988c6da4439d73b9e52e565284832fad",
+          "baseState": {
+            "name": "raisins"
+          },
+          "sha256": "4da1ef05ffdafd165a8949b7b7fca9cf2d529e05c00803112900f91b3c33f166"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Consumable/Food/snacks.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Objects/Consumable/Food/snacks.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/c6e3401f2e7e1e55c57060cdf956a98ef1fefc24, chinese from paradise, ticket by peptide, cnds-trash based on boritos-trash and syndicakes modified by potato1234x, ramen from https://github.com/discordia-space/CEV-Eris/raw/f7aa28fd4b4d0386c3393d829681ebca526f1d2d/icons/obj/drinks.dmi. Some inhands by Orsoniks, resprite nutribrick&mrebrownie include inhands by mutemaid (Discord/GitHub-for ss14 server Мёртвый Космос).",
+      "consumers": [
+        "FoodBakedBrownie",
+        "FoodBakedCannabisBrownie",
+        "FoodMRE",
+        "FoodPacketTrash",
+        "FoodSnackBase",
+        "FoodSnackChocolate",
+        "FoodSnackCookieFortune",
+        "FoodSnackMREBrownie",
+        "FoodSnackNutribrick",
+        "FoodTinBase",
+        "FoodTinBaseTrash",
+        "RandomSnacks",
+        "RandomSpawner",
+        "ServiceCookGetmore"
+      ],
+      "baseMetaSha256": "9f26217a97bf28a19276faf13a7a20354f377e58f3baeeb4af274a7f8696bca5",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "mre-brownie",
+          "baseSha256": "d97f5d8caae5e931a4818b00ff4e91365a4287719c6e8306895b0d24642c8072",
+          "baseState": {
+            "name": "mre-brownie"
+          },
+          "sha256": "20c01a17c5b2e0c85620ff1cda6f201c9abfeb5abe289d0ff986e72fc8a356d8"
+        },
+        {
+          "name": "mre-brownie-inhand-left",
+          "baseSha256": "88578264fbcda09a564cbb4ebe585924a35f1caa53f0d7b21cb0d71a924482a3",
+          "baseState": {
+            "name": "mre-brownie-inhand-left",
+            "directions": 4
+          },
+          "sha256": "387865d110b7346482b59088c46c128fef337865fdd1f687628780c1a7e04a0b"
+        },
+        {
+          "name": "mre-brownie-inhand-right",
+          "baseSha256": "3a00563113088f4db8eb199a09ff629f5ef66130bc827865b1e4acde7196f8c9",
+          "baseState": {
+            "name": "mre-brownie-inhand-right",
+            "directions": 4
+          },
+          "sha256": "eb21bfc2c1c2a5ecccbe553f3c0d557270d7219c677350a7a0d74e1c028b5799"
+        },
+        {
+          "name": "mre-brownie-open",
+          "baseSha256": "24830d95131ded706bd0ba594f3c230d33b8e0878c37ae06ab5ee95cd847e559",
+          "baseState": {
+            "name": "mre-brownie-open"
+          },
+          "sha256": "527614238e5fa9325267ed2f39bc511fc45b4150b6359a2cffd523336a957775"
+        },
+        {
+          "name": "mre-brownie-open-inhand-left",
+          "baseSha256": "80121bffd58e4f9ef3ba148e399d796397769533e30333ebaf466567b0674aef",
+          "baseState": {
+            "name": "mre-brownie-open-inhand-left",
+            "directions": 4
+          },
+          "sha256": "b1946329c3cf2d4d08615c3fc1d7b6f5653b58f6a79e89f24f295cd947c912ac"
+        },
+        {
+          "name": "mre-brownie-open-inhand-right",
+          "baseSha256": "fb42c4091b476659ca3ad42c4c84cef3d3508d9d0eac4a0f6611d24366d8677f",
+          "baseState": {
+            "name": "mre-brownie-open-inhand-right",
+            "directions": 4
+          },
+          "sha256": "63e720aaffea9d2d8a1e81852c8a5ae8897df4ac6668378a32c9cdaf0852fa00"
+        },
+        {
+          "name": "nutribrick",
+          "baseSha256": "2c0ef8d6f3dc8ad118b87a7373b0a49f4ddcc9a8283697ad7ffd5c8eea8b30b3",
+          "baseState": {
+            "name": "nutribrick"
+          },
+          "sha256": "2c0e88b92cf45da0fc562849292d661389fe6d4298b3b29b4b2d9190552e5de4"
+        },
+        {
+          "name": "nutribrick-inhand-left",
+          "baseSha256": "eb7037f0144d872f96dcc5aab8d9133b15e3516a6fbd95ae7cf4c9abd481584a",
+          "baseState": {
+            "name": "nutribrick-inhand-left",
+            "directions": 4
+          },
+          "sha256": "0cf11e9a33023a6db4a2b04b732a2d2a13f884110b76f43eb3e37a910bf37221"
+        },
+        {
+          "name": "nutribrick-inhand-right",
+          "baseSha256": "2a2bd6e016cc9d4cbf06f14fa3d87826dc26508af463551980e22b2680561ac9",
+          "baseState": {
+            "name": "nutribrick-inhand-right",
+            "directions": 4
+          },
+          "sha256": "b5eabfe7b78f99c6828940fa481848b76c1b8ecc9ad6ca38cedae29297336670"
+        },
+        {
+          "name": "nutribrick-open",
+          "baseSha256": "8e945228eb6a36e1044422a29a7b0a742602d278f2dca383bde7146bc3999103",
+          "baseState": {
+            "name": "nutribrick-open"
+          },
+          "sha256": "af1b5f15243a27a1e836e14ae984cb187ce46aab66c0a11762cc72c97e0becce"
+        },
+        {
+          "name": "nutribrick-open-inhand-left",
+          "baseSha256": "b3e4af5814235b8b2b92be7ac73b1284d0de6d0043fceed9d54b15f5cfe34512",
+          "baseState": {
+            "name": "nutribrick-open-inhand-left",
+            "directions": 4
+          },
+          "sha256": "2397a4949ed0c4ef95df4bbde49a50f645de2c036657933e4b379970b460051b"
+        },
+        {
+          "name": "nutribrick-open-inhand-right",
+          "baseSha256": "18e00ffe564ffc143f09b9eaeaf3a18127d606f7abcd00c23137dc15f183daa3",
+          "baseState": {
+            "name": "nutribrick-open-inhand-right",
+            "directions": 4
+          },
+          "sha256": "1bed4062fd2a86989dfb7f4a6c4eb0fb70b7856255b0fab4843391e32d3e7220"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Consumable/Smokeables/Cigarettes/Cartons/black.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Objects/Consumable/Smokeables/Cigarettes/Cartons/black.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from cev-eris at commit https://github.com/discordia-space/CEV-Eris/commit/f18aa05685f13c8b424867e4219a1e727019c026, Resprited by @mishutka09(discord:1152277579206774854)",
+      "consumers": [
+        "CigCartonBlack"
+      ],
+      "baseMetaSha256": "58080b6299e5aeead5d433fc7516c877078e4e0f9e03410a983ea8fcdceea52b",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "icon",
+          "baseSha256": "e2757490c40a938883ffa01f383fb08edd018f1642a11d11424f6a21c7a72ceb",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "d0667bba71640748bed856fb9ac17f9bd659940cedc3a14305842bd324a167bf"
+        },
+        {
+          "name": "inhand-left",
+          "baseSha256": "330c3d5c8e2679586e7a83975761f47d4e3145066a68be60bc65a487ca5d2ebc",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "sha256": "734c3ad79ac29b9bb2a353fde15759d92de8e2259631c3c3c42c2efac8d6c80c"
+        },
+        {
+          "name": "inhand-right",
+          "baseSha256": "42a8ab5cb92c4d551f365740f218bbac95ade6dfc2162bbac894782825d33c02",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "sha256": "634e66ffd8ebcc7afce67023eb4f5a68fb6b2a1c1fc512265d2495e5c7d17242"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Consumable/Smokeables/Cigarettes/Cartons/blue.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Objects/Consumable/Smokeables/Cigarettes/Cartons/blue.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from cev-eris at commit https://github.com/discordia-space/CEV-Eris/commit/f18aa05685f13c8b424867e4219a1e727019c026, Resprited by @mishutka09(discord:1152277579206774854)",
+      "consumers": [
+        "CigCartonBlue"
+      ],
+      "baseMetaSha256": "58080b6299e5aeead5d433fc7516c877078e4e0f9e03410a983ea8fcdceea52b",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "icon",
+          "baseSha256": "07194f62721ac02bfeeb647eb5dc594b2180493090ea84a55d2e3c9bd6448f44",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "54513bc0e426542fe1f377086720fc636190ac46f378bf6743f7671d434848b8"
+        },
+        {
+          "name": "inhand-left",
+          "baseSha256": "f29ceed44b7675a3a05db49f405c620f0d6f88f4327347952b5b320174f705f3",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "sha256": "bb2d9b674e1a996e634ce34ee452c530ccae8f13f35c383d7fd8699b46e4ad7c"
+        },
+        {
+          "name": "inhand-right",
+          "baseSha256": "bb9bd5cd993f24d7d892e3c89a80e9728c96aba3d1fa794746c5a672f7be17b5",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "sha256": "6d2d006bb67af625d3da555a79ca6560e919b5a32083de006a2392a3c10594d6"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Consumable/Smokeables/Cigarettes/Cartons/green.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Objects/Consumable/Smokeables/Cigarettes/Cartons/green.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from cev-eris at commit https://github.com/discordia-space/CEV-Eris/commit/f18aa05685f13c8b424867e4219a1e727019c026, Resprited by @mishutka09(discord:1152277579206774854)",
+      "consumers": [
+        "CigCartonGreen",
+        "ServiceCustomSmokable",
+        "ServiceSmokeables"
+      ],
+      "baseMetaSha256": "58080b6299e5aeead5d433fc7516c877078e4e0f9e03410a983ea8fcdceea52b",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "icon",
+          "baseSha256": "3abd2f059482ddcffacb52307ee71d03e2393450088fdd39bf21ace06426c58e",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "3788da670e4e518d06ca146c8e5b168edc7561ae766c1a6fc18175e9edc8ed3a"
+        },
+        {
+          "name": "inhand-left",
+          "baseSha256": "a8bd331bdf8883e0d036e3c918e3a60446eed75c471bd697ab919a7f98608dc3",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "sha256": "43f193e7ce561cb34b0a8cc10cccc950cade4a9cd214d445a7a1c9c8addd953c"
+        },
+        {
+          "name": "inhand-right",
+          "baseSha256": "55c603fc0e2d92cbf4a2e97108dc17efe00b3fc6c3c10697f0075f5e6cb88069",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "sha256": "07f005ede218d9edadbed93a4907dd5c12ccc498f6f7bd3d62e258756fc3e3bf"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Consumable/Smokeables/Cigarettes/Cartons/mixed.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Objects/Consumable/Smokeables/Cigarettes/Cartons/mixed.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from cev-eris at commit https://github.com/discordia-space/CEV-Eris/commit/f18aa05685f13c8b424867e4219a1e727019c026, Resprited by @mishutka09(discord:1152277579206774854)",
+      "consumers": [
+        "CigCartonMixed"
+      ],
+      "baseMetaSha256": "58080b6299e5aeead5d433fc7516c877078e4e0f9e03410a983ea8fcdceea52b",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "icon",
+          "baseSha256": "3e7ff24f121c296432300a007818313ac6d7e3d5e12119a643c742e003821f48",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "41a1cdd8f5f9b2eb99f2fda5b27a5086f30f1206b30918cb1356a0644439e5ab"
+        },
+        {
+          "name": "inhand-left",
+          "baseSha256": "d40170724c263a747ae7697bf24b547dd9dcf660396e7850f17fa6414c970f9e",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "sha256": "6a7a7a169229655c0d4113cb0e796847576731e72614ceb0d1143d574209ddbc"
+        },
+        {
+          "name": "inhand-right",
+          "baseSha256": "8e5cc70425bb00be4918bb475227a309fb7638e185a9679e02959f3dbc5bfda2",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "sha256": "66abf3d1153f5e2c3aa40c125d561e3c3959672e55e5e382a10aa15063a2ab9a"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Consumable/Smokeables/Cigarettes/Cartons/red.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Objects/Consumable/Smokeables/Cigarettes/Cartons/red.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from cev-eris at commit https://github.com/discordia-space/CEV-Eris/commit/f18aa05685f13c8b424867e4219a1e727019c026, Resprited by @mishutka09(discord:1152277579206774854)",
+      "consumers": [
+        "CigCartonRed"
+      ],
+      "baseMetaSha256": "58080b6299e5aeead5d433fc7516c877078e4e0f9e03410a983ea8fcdceea52b",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "icon",
+          "baseSha256": "758c72848be03ffc84bfc5dd3931cd080bd3d3f04390210a5fba2fab60b07a8b",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "7f7d700ba50d7a0dadfa87d8caa93e47131b68f31dac9f0c381d0156b60878a6"
+        },
+        {
+          "name": "inhand-left",
+          "baseSha256": "39308beee5198e87970052ad94fb653f31847b7f8894745c9e63e6fb604863a6",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "sha256": "5e7cd84f536b3ddd77ed1af1d1ee69a8bd27bce352ad2b7f17119f04da436204"
+        },
+        {
+          "name": "inhand-right",
+          "baseSha256": "22d609f8225d76d88f139f12b3ec167cd0480fd94ee0a7998d9a38076d7f2772",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "sha256": "43a99f1c6278260b0157f182f652c551a066ca1572e1b479d49e8b65425d5cc5"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Consumable/Smokeables/Cigarettes/Packs/black.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Objects/Consumable/Smokeables/Cigarettes/Packs/black.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Made by ps3moira (github)\nTaken from cev-eris at commit https://github.com/discordia-space/CEV-Eris/commit/f18aa05685f13c8b424867e4219a1e727019c026, Resprited by @mishutka09(discord:1152277579206774854)",
+      "consumers": [
+        "CigPackBlack",
+        "RandomSmokables"
+      ],
+      "baseMetaSha256": "13f95ef206f6307bfb54fff69b4ab7bb684b3f942bb9c329465a309b9c660fb5",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "closed",
+          "baseSha256": "07b37f815a60c66c03d018b64b19bee2ece4ed2172f8820bf216d5ee85ad8814",
+          "baseState": {
+            "name": "closed"
+          },
+          "sha256": "7c2992dd40d2da82ab034e8f617a11de91e4e943c855907835aba777480a0988"
+        },
+        {
+          "name": "inhand-left",
+          "baseSha256": "330c3d5c8e2679586e7a83975761f47d4e3145066a68be60bc65a487ca5d2ebc",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "sha256": "f22d9a5c3d216207efbe1f6263d70bde0dbe260a3606577b6edb872f49ae4103"
+        },
+        {
+          "name": "inhand-right",
+          "baseSha256": "42a8ab5cb92c4d551f365740f218bbac95ade6dfc2162bbac894782825d33c02",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "sha256": "f97f17c6305ddc3c3f7a8e5af0c13573b900bf75d8d49a1ab7ec8e2758b1b3fd"
+        },
+        {
+          "name": "open",
+          "baseSha256": "71ccb64b5860b4597c4c7a5228d4ce4d29ea835d8db5e7e97d72532f09c18b4e",
+          "baseState": {
+            "name": "open"
+          },
+          "sha256": "191c399b4a70a645968d37f01e66a35ad4e092c985b5b2e814ec8b3a8eb6855e"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Consumable/Smokeables/Cigarettes/Packs/blue.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Objects/Consumable/Smokeables/Cigarettes/Packs/blue.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Made by ps3moira (github)\nTaken from cev-eris at commit https://github.com/discordia-space/CEV-Eris/commit/f18aa05685f13c8b424867e4219a1e727019c026, Resprited by @mishutka09(discord:1152277579206774854)",
+      "consumers": [
+        "CigPackBlue"
+      ],
+      "baseMetaSha256": "13f95ef206f6307bfb54fff69b4ab7bb684b3f942bb9c329465a309b9c660fb5",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "closed",
+          "baseSha256": "eff516d158bd062199457448199247c6691b6ab9922eb113efb9f899451da73a",
+          "baseState": {
+            "name": "closed"
+          },
+          "sha256": "0aac65e3a83c8ceeeaa190b6d53a30bf6ec5dd4da928dd1a7d8a9b3cb65334da"
+        },
+        {
+          "name": "inhand-left",
+          "baseSha256": "f29ceed44b7675a3a05db49f405c620f0d6f88f4327347952b5b320174f705f3",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "sha256": "efd0a8cf41865eaed1837cb5f44d548210ff0926dcbb013447ef8e209963f5c1"
+        },
+        {
+          "name": "inhand-right",
+          "baseSha256": "bb9bd5cd993f24d7d892e3c89a80e9728c96aba3d1fa794746c5a672f7be17b5",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "sha256": "29522b35ac29bdf4d541fc9b69d0b5bdd1a2752ee3a3f65f07103214171a2b42"
+        },
+        {
+          "name": "open",
+          "baseSha256": "483855994d57d6433aa59d2bc383a80fe457a8f20020ab16cdfeaed44bdbe4b4",
+          "baseState": {
+            "name": "open"
+          },
+          "sha256": "a2cc798f3e3b4e68c6f0f61f1ed65db2ffccb814efd0e914d9b8ddc37a7861ba"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Consumable/Smokeables/Cigarettes/Packs/green.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Objects/Consumable/Smokeables/Cigarettes/Packs/green.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Made by ps3moira (github)\nTaken from cev-eris at commit https://github.com/discordia-space/CEV-Eris/commit/f18aa05685f13c8b424867e4219a1e727019c026, Resprited by @mishutka09(discord:1152277579206774854)",
+      "consumers": [
+        "CigPackGreen"
+      ],
+      "baseMetaSha256": "13f95ef206f6307bfb54fff69b4ab7bb684b3f942bb9c329465a309b9c660fb5",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "closed",
+          "baseSha256": "40344f3126155727d6ae4f9846033d054cb2c3bd969922413110eae13ff6f252",
+          "baseState": {
+            "name": "closed"
+          },
+          "sha256": "1d9f2489b902f990f33d0a4f1ec12db4aeb6df62a15f8af72f29b21d1a246c2c"
+        },
+        {
+          "name": "inhand-left",
+          "baseSha256": "a8bd331bdf8883e0d036e3c918e3a60446eed75c471bd697ab919a7f98608dc3",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "sha256": "6579a5bc6437323ca714cfa08cfa027de6d55d51e389943e7b363ce30f67a73e"
+        },
+        {
+          "name": "inhand-right",
+          "baseSha256": "55c603fc0e2d92cbf4a2e97108dc17efe00b3fc6c3c10697f0075f5e6cb88069",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "sha256": "f99629ad7490d77b595960dd8e9c3051dabed1bbf10bc471ff5b8be190cd2cb8"
+        },
+        {
+          "name": "open",
+          "baseSha256": "d6f610f0630e96f1067764ddb67797ba078188596cf985af5b9413935e143bf0",
+          "baseState": {
+            "name": "open"
+          },
+          "sha256": "ce310c26a1fb3825f38c8fc922185f8ab5b617740802b5f030f0a28fbf752d49"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Consumable/Smokeables/Cigarettes/Packs/mixed.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Objects/Consumable/Smokeables/Cigarettes/Packs/mixed.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Made by ps3moira (github)\nTaken from cev-eris at commit https://github.com/discordia-space/CEV-Eris/commit/f18aa05685f13c8b424867e4219a1e727019c026, Resprited by @mishutka09(discord:1152277579206774854)",
+      "consumers": [
+        "CigPackMixed"
+      ],
+      "baseMetaSha256": "13f95ef206f6307bfb54fff69b4ab7bb684b3f942bb9c329465a309b9c660fb5",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "closed",
+          "baseSha256": "9df2ba4cf0d7ec2948af4eb33f1f53770319d4909c16e23698597cad219ab625",
+          "baseState": {
+            "name": "closed"
+          },
+          "sha256": "47e5d45e3eb2c8fb6955aa8590edf37bc259abd275519dd2470114e83d6edbbe"
+        },
+        {
+          "name": "inhand-left",
+          "baseSha256": "d40170724c263a747ae7697bf24b547dd9dcf660396e7850f17fa6414c970f9e",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "sha256": "c6bb95499b33e262d80b8808051994f61ba5f11b420f522f0f5ff3fe8d2a298c"
+        },
+        {
+          "name": "inhand-right",
+          "baseSha256": "8e5cc70425bb00be4918bb475227a309fb7638e185a9679e02959f3dbc5bfda2",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "sha256": "3f01824309f4ab5feaae1bb8282954abb40cfc9682ec840843d259a59e7bedcb"
+        },
+        {
+          "name": "open",
+          "baseSha256": "467b03a5870681b5024e044420bbd6f9d297b4c7ed8b285dc3f0118129e3811f",
+          "baseState": {
+            "name": "open"
+          },
+          "sha256": "17c4713355b77d33e2d9bc6b36596e8414afdbf969758f5c79b4478b190eabb2"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Consumable/Smokeables/Cigarettes/Packs/red.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Objects/Consumable/Smokeables/Cigarettes/Packs/red.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Made by ps3moira (github)\nModified from sprite taken from cev-eris at commit https://github.com/discordia-space/CEV-Eris/commit/f18aa05685f13c8b424867e4219a1e727019c026, Resprited by @mishutka09(discord:1152277579206774854)",
+      "consumers": [
+        "CigPackRed"
+      ],
+      "baseMetaSha256": "13f95ef206f6307bfb54fff69b4ab7bb684b3f942bb9c329465a309b9c660fb5",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "closed",
+          "baseSha256": "3dbc944cb199d8434b6501c4c32a88bac9f5347d5da63b689c19ea6f7a7e8fb0",
+          "baseState": {
+            "name": "closed"
+          },
+          "sha256": "987bb4349148cd4b86df68b496e6a1f58a7bc7a78b35ede804b96b13cb2628d7"
+        },
+        {
+          "name": "inhand-left",
+          "baseSha256": "39308beee5198e87970052ad94fb653f31847b7f8894745c9e63e6fb604863a6",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "sha256": "c49d915ac4bd9b3e47004dfadbf03fe6a499fac504044427f0dbf1e020240aac"
+        },
+        {
+          "name": "inhand-right",
+          "baseSha256": "22d609f8225d76d88f139f12b3ec167cd0480fd94ee0a7998d9a38076d7f2772",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "sha256": "2d6f4b732c2ab0c90b15041382be3a5818803573e0934309f8861decbd1cfb56"
+        },
+        {
+          "name": "open",
+          "baseSha256": "9aff93be206a366219709b5a72e36448e84f218303a896d89876eb00004319fa",
+          "baseState": {
+            "name": "open"
+          },
+          "sha256": "0f51d71dec5101b3db390f59aa39cece3403f0130234593aab0efbf4b6ffbcbb"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Consumable/Smokeables/Cigarettes/Packs/syndicate.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Objects/Consumable/Smokeables/Cigarettes/Packs/syndicate.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Made by ps3moira (github)\nMade by ps3moira (github), Resprited by @mishutka09(discord:1152277579206774854)",
+      "consumers": [
+        "CigPackSyndicate"
+      ],
+      "baseMetaSha256": "13f95ef206f6307bfb54fff69b4ab7bb684b3f942bb9c329465a309b9c660fb5",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "closed",
+          "baseSha256": "1b2cf8b6e16f51eaa17029902b5948b40591219ed91dc16827811e7507730806",
+          "baseState": {
+            "name": "closed"
+          },
+          "sha256": "01d0d81c398dc4b8f305d51b5a1e83ce699587e1eb5d21c12b24bd8bb7e0d7cb"
+        },
+        {
+          "name": "inhand-left",
+          "baseSha256": "6edf078561683432daf32c59fb8cd7671ace91ec24fb77361b7796e84157c69c",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "sha256": "d2a4523e7b9a86d18c416a4e1b8e7707eb6a03ae1b9c79c299d74f43dfc2bd58"
+        },
+        {
+          "name": "inhand-right",
+          "baseSha256": "8160d5800b7aa6ce20830f993be255d9e6afecbc44331d64113e9f60265f3244",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "sha256": "3ca795b1ff12debf45c8d1ab2ab8ca4d1f2644cceed845b908f8e9ca50d7359e"
+        },
+        {
+          "name": "open",
+          "baseSha256": "5d27faa5b7299ed00eb0dafdb88a9914817bf8c99b391c3d56fa7aa77cda1fcc",
+          "baseState": {
+            "name": "open"
+          },
+          "sha256": "17dd418f31ecf7877a7d320cbd45f4036116a2f5ff1c9044e96f8bb81b4c5678"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Consumable/Smokeables/Cigarettes/Packs/visualizer.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Objects/Consumable/Smokeables/Cigarettes/Packs/visualizer.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from cev-eris at commit https://github.com/discordia-space/CEV-Eris/commit/f18aa05685f13c8b424867e4219a1e727019c026, Resprited by @mishutka09(discord:1152277579206774854)",
+      "consumers": [
+        "CigPackBase",
+        "CigPackMixedBase"
+      ],
+      "baseMetaSha256": "b8958ce341449f9b22fc08bbd3099126ae8b40c69d85dd3b9afad1aafc700d89",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "cig1",
+          "baseSha256": "ff9e80f48a7fbf0c6d9e78a6bf7fe1348e67d58e5a43d4107483df7a8b49f0cd",
+          "baseState": {
+            "name": "cig1"
+          },
+          "sha256": "c905bbff92c714d52126c00b01b580198fc55b57c7e26022a35aa1becc1db90a"
+        },
+        {
+          "name": "cig2",
+          "baseSha256": "6772444c9e35a87a2ebcf6afdbca361736770c2364607a986adc1fe3bda1c304",
+          "baseState": {
+            "name": "cig2"
+          },
+          "sha256": "1890ae939223116c0f9ab01f69d2b93aa563ea45eaf1febceda60dee83be73f9"
+        },
+        {
+          "name": "cig3",
+          "baseSha256": "41c4a8970ae84340ff0e3a479db462643ed5393932900a00c117de0013523468",
+          "baseState": {
+            "name": "cig3"
+          },
+          "sha256": "a65f14ac5ed35fa86307dcfa14aa57cf0c7c19f4f4c21a55d0b57ce9cf0a181b"
+        },
+        {
+          "name": "cig4",
+          "baseSha256": "16f70cd91bccff3ca4b9a899c3af3ae9f45d7b3f4761d2505ef0e5018deee1c6",
+          "baseState": {
+            "name": "cig4"
+          },
+          "sha256": "09a5b09a3d0b7551c1e21338e4c64950afa1f75ee79b95de3b4ef727c0f7a3f5"
+        },
+        {
+          "name": "cig5",
+          "baseSha256": "ec05e0737b91ccb6cb887d51d0756501b9c80a140894f6421ec91711237b9c9f",
+          "baseState": {
+            "name": "cig5"
+          },
+          "sha256": "b4915f3386ff023a23889ab7d7ce34d8b2feaf41e4a15408602817166e2d4876"
+        },
+        {
+          "name": "cig6",
+          "baseSha256": "5ae70e44eb89190820836a48b03666553d341c6f2dfb223cd8f3230ba3eaac43",
+          "baseState": {
+            "name": "cig6"
+          },
+          "sha256": "f5c82b01b32e51895432ad27cad52f5ca5b453befd292d79d9b27fb3d45fee2e"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Consumable/Smokeables/Cigars/case.rsi",
+      "source": "SS14_SS220@56ff814176b0b3a81f7600ad68e3df804f01ebd1:Resources/Textures/Objects/Consumable/Smokeables/Cigars/case.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Fill sprites are made by TheArturZh for SS220. inhand sprites are modified cev-eris sprites. Case sprites are taken from tgstation at commit https://github.com/tgstation/tgstation/tree/ed71735fb3d60e834abf5771525c98809a0bb6f5",
+      "consumers": [
+        "CigarCase"
+      ],
+      "baseMetaSha256": "e90afa15efe4370581975620d4b36a3d29b34154f14c608c219f065303467bd2",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "cigar1",
+          "baseSha256": "43cbf2f344c213e3ec1e599bbe096d3f701dbe6844a76d429ecd138b2afed119",
+          "baseState": {
+            "name": "cigar1"
+          },
+          "sha256": "59391b5cc283dae99054b7b721901ff294a5768c626a8b9020ade181325674c5"
+        },
+        {
+          "name": "cigar2",
+          "baseSha256": "5a33805e0981158dd2ed1cedcdd411e32d2afd667d44d65ea71401be405abfcf",
+          "baseState": {
+            "name": "cigar2"
+          },
+          "sha256": "a6fee727dcb7373b8fca9c3f3b67003e0cd7cf27367581040412f65a0f6bcf76"
+        },
+        {
+          "name": "cigar3",
+          "baseSha256": "82911d494819934c07d6f996379c6f0af53cd6eb68fd5098ff2debd5c07331e3",
+          "baseState": {
+            "name": "cigar3"
+          },
+          "sha256": "a67c91f5c870afa36472ffe2691f5e1693703c5ff162ed746bd585eb5650a54e"
+        },
+        {
+          "name": "cigar4",
+          "baseSha256": "30c465c8dc72017190fb17aeb1ffcef47921ed2fcac4f1d84be5fbc5504417f8",
+          "baseState": {
+            "name": "cigar4"
+          },
+          "sha256": "50fef29cb54e1fe67f6c00ed7c0ce7e59369c34b904904b59ecb2a98c465dd52"
+        },
+        {
+          "name": "cigar5",
+          "baseSha256": "ae6f75c893351da99535d87c601672d0fff21f2825da28f29a82c7b30da312d1",
+          "baseState": {
+            "name": "cigar5"
+          },
+          "sha256": "f64dfde728c71b50f9cb02cae4414f6bd2d6cbfeb756983e9ed68228b2edb211"
+        },
+        {
+          "name": "cigar6",
+          "baseSha256": "c55c0474e919443d9be5a88136555328ac6d9c06cec926dd357aa011ef612141",
+          "baseState": {
+            "name": "cigar6"
+          },
+          "sha256": "02c5d50683bb5487ec90991bc8f7f765c0b91f7d5ad2e924ddcee581e41ae666"
+        },
+        {
+          "name": "cigar7",
+          "baseSha256": "63e3acd1a6c979a2a91b57474aa02884a87266e04c5523f7df6cd58c945fee56",
+          "baseState": {
+            "name": "cigar7"
+          },
+          "sha256": "3d1db054169436fca6612d16c6ca504dd6ec7ddb5f413ba4dd0d8188df2491e0"
+        },
+        {
+          "name": "cigar8",
+          "baseSha256": "cc2782910f0503208d0fa66b6926981c9b063a106f651e35f4344c9971a66329",
+          "baseState": {
+            "name": "cigar8"
+          },
+          "sha256": "092b7b1a4ccab1f51bdeb331d521f5e71b8dc2bdf7e1d1145d7787f0aac6f473"
+        },
+        {
+          "name": "closed",
+          "baseSha256": "a7f175f01cd2fe1e780890475fa184062fba324caead9d307d9834b60efb1f19",
+          "baseState": {
+            "name": "closed"
+          },
+          "sha256": "3a16309d22460d346a4af80fe5313abc31435c33f04c4e20df51566e03888f9a"
+        },
+        {
+          "name": "inhand-left",
+          "baseSha256": "4110d1e7c2573b57b2a6f6c7401f6c0a0710fbfe66227b0405ff88b3fa29c2e0",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "sha256": "a202d52cd262cccab5973c7bf34c5512faa502c6b07e68394d7adf1aa2cbd182"
+        },
+        {
+          "name": "inhand-right",
+          "baseSha256": "9394f62a27b8fcfb558d0beab7c9ffc198b1ac2b4f3facb17243f802b98f8d03",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "sha256": "b66b7f505d70314dd2aabab586c104c17975f86c4df7200570aec32c847340a2"
+        },
+        {
+          "name": "open",
+          "baseSha256": "e0a620ef35adb2f48577a0fa2c5d63c0c31f2a8def0f280f68b54750f6a27974",
+          "baseState": {
+            "name": "open"
+          },
+          "sha256": "5d8c4f04e0592a165ebc6dbc876e269a6ebeb57a46ad076ce48bc4f35545b58a"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Consumable/Smokeables/Vapes/vape-standard.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Objects/Consumable/Smokeables/Vapes/vape-standard.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Created by Mozinov, resprite by bahamutichka (discord) for Space Station 14 server Мёртвый Космос",
+      "consumers": [
+        "Vape"
+      ],
+      "baseMetaSha256": "d681b86d8173719c6c860910ea6d50793e956f1908288b9f57de6c6336206035",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "icon",
+          "baseSha256": "07665b1de34bfe53ba8a44c724d3a9c2d467694985c4b3d4997465aace27b336",
+          "baseState": {
+            "name": "icon"
+          },
+          "state": {
+            "name": "icon",
+            "delays": [
+              [
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1
+              ]
+            ]
+          },
+          "sha256": "ba721bb91a2a61a04087c423c924ea71c0c6f5003e7a00068f9d219f7072c9d3"
+        }
+      ]
+    }
+  ]
+}

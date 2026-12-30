@@ -1,0 +1,115 @@
+{
+  "version": 1,
+  "id": "storage-bags",
+  "dependsOn": [],
+  "sprites": [
+    {
+      "path": "Objects/Specific/Chemistry/chem_bag.rsi",
+      "source": "SS14_SS220@56ff814176b0b3a81f7600ad68e3df804f01ebd1:Resources/Textures/Objects/Specific/Chemistry/chem_bag.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from ParadiseSS13/Paradise at https://github.com/ParadiseSS13/Paradise/blob/ebf9a7b5e89f5523c5e1c3d2692bf54dac322cae/icons/obj/chemical.dmi and rescaled by reapsnI, inhand sprites by lzk228(discord 455630609641897984), resprite by mureixlol",
+      "consumers": [
+        "ChemBag"
+      ],
+      "baseMetaSha256": "598f95163a9c8e11af35c65fa17282911202b02c498ae006dc68952331e86c3e",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "icon",
+          "baseSha256": "938a702d2cf7c1cf9eb42f553f3bc2ab9e55559a03eda5f3a576f6090df2e83d",
+          "sha256": "3511591a8fac654440e30f11e330e229b8571f687c34bdda40ec0bf8c2a1b327",
+          "baseState": {
+            "name": "icon"
+          }
+        },
+        {
+          "name": "equipped-BELT",
+          "baseSha256": "8a881e8e2d6e41ab3b0a9a39bc22e504ae1f7eaa40f013da613559ae62bd2f4f",
+          "sha256": "2f3a69c2c2771138d75e01c10d06bcd0ddb0ffa4d8cbbe52e7dbbfa37b45031e",
+          "baseState": {
+            "name": "equipped-BELT",
+            "directions": 4
+          }
+        },
+        {
+          "name": "inhand-left",
+          "baseSha256": "bfc280845cce9e1d58303554d65bf427220a986cab1c5129ff068a2c964065d1",
+          "sha256": "e37700f5caea8002db1f8f060b69e20953b94bddf43e4c3e3d5081055de7ecb0",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          }
+        },
+        {
+          "name": "inhand-right",
+          "baseSha256": "eff3e8e3d96cb62978d3b0872b719659a91e24adf18890c4729df36c683e5abd",
+          "sha256": "1eeeff0438ffcc9fd52895ebea34ed3abaca70b1d37d2d57c1a25df5154aa514",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          }
+        }
+      ]
+    },
+    {
+      "path": "Objects/Specific/Hydroponics/Equipment/plant_bag.rsi",
+      "source": "SS14_SS220@56ff814176b0b3a81f7600ad68e3df804f01ebd1:Resources/Textures/Objects/Specific/Hydroponics/Equipment/plant_bag.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/782006a07ef7f16f70128489b3e78b210ee4bbbe, inhand sprites by lzk228(discord 455630609641897984)",
+      "consumers": [
+        "PlantBag"
+      ],
+      "baseMetaSha256": "138bb3dcab0027e6f108a5a09c7981cc750902cc485f1b060ca2eeca7a83ee51",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "icon",
+          "baseSha256": "aba90bfd4bfdf01ed5dbccc2b152087838f341e6175661ec4b6980b1a16d9a44",
+          "sha256": "c878b9fcc0f9275f7cbe9a24a05e7e62b53c19c7d493a3215b6c9ae4095a95b3",
+          "baseState": {
+            "name": "icon"
+          }
+        },
+        {
+          "name": "equipped-BELT",
+          "baseSha256": "dd79edfa31f4a3c9848a248d379ae83c626cf152e3f9329a9a550f157020ddb0",
+          "sha256": "f2b98f37adeec3ab67677e1e8bb09a4895b99266eb229cdf8b0310e394dd7346",
+          "baseState": {
+            "name": "equipped-BELT",
+            "directions": 4
+          }
+        },
+        {
+          "name": "inhand-left",
+          "baseSha256": "c6adf53af8a876f9cbaf849bb67d2811adbc208acca1825ec634b67ceba0b46f",
+          "sha256": "79214d9a436fa55467880c4db32881cd8ec44c5047317b3af1d57ebfff2b0002",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          }
+        },
+        {
+          "name": "inhand-right",
+          "baseSha256": "fcd27f7b52e3d336417adb20045a410fddafc7355d4841cb7868029e1538a696",
+          "sha256": "8b32e8bab5090940ccb43c5af0d77f2c5df4bcc426a68aa909439c156aeee6f4",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          }
+        }
+      ]
+    }
+  ]
+}

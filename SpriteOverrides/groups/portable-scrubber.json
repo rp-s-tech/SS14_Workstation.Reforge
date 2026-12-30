@@ -1,0 +1,94 @@
+{
+  "version": 1,
+  "id": "portable-scrubber",
+  "dependsOn": [],
+  "sprites": [
+    {
+      "path": "Structures/Piping/Atmospherics/Portable/portable_scrubber.rsi",
+      "source": "SS14_SS220@56ff814176b0b3a81f7600ad68e3df804f01ebd1:Resources/Textures/Structures/Piping/Atmospherics/Portable/portable_scrubber.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from TauCetiClassic at https://github.com/TauCetiStation/TauCetiClassic/commit/4cd82f305daa552760268644ee774ee31c5ffe5b, lights modified by github:Morb0",
+      "consumers": [
+        "PortableScrubber"
+      ],
+      "baseMetaSha256": "1bf41f57facc7cc761d4ce2712f42d6426f90dc9c0f0d76e958f2c88644d12fd",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "icon",
+          "baseSha256": "e9ab1f897c56c1a4781615b601cff49ecf0fdaa9b36893f077e42d2748c0dd64",
+          "sha256": "3a894fff999f2fec568d991f5620c568f31f9fba5ea31375727c4b1c2ed98cc6",
+          "baseState": {
+            "name": "icon"
+          }
+        },
+        {
+          "name": "icon-running",
+          "baseSha256": "bc6fcc57c6de0a53aed84b95d8c2e6d6bc8ba35e87dc5b120fa8b600d438d65c",
+          "sha256": "1ffdafa439ea064511eba9f9fced11a8fb4fe0c7f6537bdcef33e2a5de3f85e0",
+          "baseState": {
+            "name": "icon-running",
+            "delays": [
+              [
+                0.2,
+                0.2
+              ]
+            ]
+          },
+          "state": {
+            "name": "icon-running",
+            "delays": [
+              [
+                0.1,
+                0.1,
+                0.1,
+                0.1
+              ]
+            ]
+          }
+        },
+        {
+          "name": "unlit",
+          "baseSha256": "ac46376c6970b0daf8475099c311fdf73da20c54eb099015c35e1455c424aad7",
+          "sha256": "de8dfb0788c510412e47f302340618e6c85642ae1c37e8b906338462d9e4db69",
+          "baseState": {
+            "name": "unlit"
+          },
+          "state": {
+            "name": "unlit",
+            "delays": [
+              [
+                0.1,
+                0.1,
+                0.1,
+                0.1
+              ]
+            ]
+          }
+        },
+        {
+          "name": "unlit-full",
+          "baseSha256": "94bed39c66d4e6074041e543b319f6b51b684b17a525d221938ffab738df6b7f",
+          "sha256": "dbf7461b991134cdcd8ebdfd27274a39670c9e0c7e7dad90fa6aaca62417a484",
+          "baseState": {
+            "name": "unlit-full"
+          }
+        },
+        {
+          "name": "draining",
+          "baseSha256": "c3d889387f4f71ded3f5c84cc6fea76be59e12c45b7595110ad51eee4e5d0436",
+          "sha256": "60d9390ea4b084a3b27d743c5be29c604d646d824a0d9cbfa48c850c89874e69",
+          "baseState": {
+            "name": "draining"
+          }
+        }
+      ]
+    }
+  ]
+}

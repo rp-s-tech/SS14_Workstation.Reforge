@@ -1,0 +1,2782 @@
+{
+  "version": 1,
+  "id": "shared-mobs",
+  "dependsOn": [],
+  "sprites": [
+    {
+      "path": "Mobs/Aliens/Asteroid/basilisk.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Mobs/Aliens/Asteroid/basilisk.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from vgstation13 at https://github.com/vgstation-coders/vgstation13/blob/9bd459b27c73575fd5e3bf2efea13b816d0ac7c8/icons/mob/animal.dmi , resprite by Amaliz, amaliz (discord) for Space Station 14 server Мёртвый Космос",
+      "consumers": [
+        "MobBasilisk"
+      ],
+      "baseMetaSha256": "7c6893e450f0fae8b66d12e37bbd20a152a7bda04ba391e1d6fba9f5de093a5f",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "basilisk",
+          "baseSha256": "f92fb298dfec659db51b83aa629031cff2e0009ded3be9c86ee80938fda34338",
+          "baseState": {
+            "name": "basilisk",
+            "directions": 4
+          },
+          "sha256": "f9882bb80af8430ed91978c4b017a02c637fd83a5bced369a231470bcd2dbad1"
+        },
+        {
+          "name": "basilisk_dead",
+          "baseSha256": "4f1d4f285f415adea9a42e7686a6e59e1c25268bfc4765372ca9117b627b0909",
+          "baseState": {
+            "name": "basilisk_dead"
+          },
+          "sha256": "a4d517a22ed4e02983695e3fd3cd5dae5570b87b4cfa75281983254a3c618706"
+        }
+      ]
+    },
+    {
+      "path": "Mobs/Aliens/Asteroid/goliath.rsi",
+      "source": "SS14_CorvaxGoob@ac1a461b21d69e213a1fc11e7c89cef514677333:Resources/Textures/Mobs/Aliens/Asteroid/goliath.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Sprites taken from Paradise at https://github.com/ParadiseSS13/Paradise/blob/5a68c5f6d3b60ee82c06e0287d1eb8108d2e1fe2/icons/mob/lavaland/lavaland_monsters.dmi",
+      "consumers": [
+        "ActionGoliathTentacle",
+        "BaseEffectGoliathTentacleSpawn",
+        "BountyGoliathPlates",
+        "GoliathTentacle",
+        "MobGoliath",
+        "SalvageSpawnerMobMiningAsteroid"
+      ],
+      "baseMetaSha256": "fb854604d0d80b71f8f6c4fc0389740e9ac0fb7c5f00801278a40249ca34285c",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "goliath",
+          "baseSha256": "ebfc4ffe4dc57d3aa409386034b878762f11234edfd946835755a6cef3b1aa68",
+          "baseState": {
+            "name": "goliath",
+            "directions": 4
+          },
+          "sha256": "d4a1a0daa8ba463ac968dd1d6ac3454d97afc87ee63753e8b2a7d1241a391829"
+        },
+        {
+          "name": "goliath_dead",
+          "baseSha256": "234b2403cecd8fca1ea43b1d60b8f8f1219f7d43e9706f0a5278a809254f5cf4",
+          "baseState": {
+            "name": "goliath_dead"
+          },
+          "sha256": "34defa91d1ab71a59f2ecaa28dc78cedcb883dedead3a5b4b9b3b6bf5a0fd73f"
+        }
+      ]
+    },
+    {
+      "path": "Mobs/Aliens/slimes.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Mobs/Aliens/slimes.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from the tgstation at https://github.com/tgstation/tgstation/blob/bb89e65aebb14d6ba0ce7fc43363fbc3f1279e79/icons/mob/simple/slimes.dmi, states blue_adult_slime, blue_adult_slime_dead, green_adult_slime, green_adult_slime_dead, yellow_adult_slime, yellow_adult_slime_dead respited by ss14nekow (discord) for Space Station 14 server Мёртвый Космос",
+      "consumers": [
+        "BaseMobAdultSlimes",
+        "MaterialSmileExtract"
+      ],
+      "baseMetaSha256": "389c6e93bbdc56f7a90f0e7cb638031afde36f03576e8312c52e87342d9a3b2f",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "blue_adult_slime",
+          "baseSha256": "dc93d8082b8df1e3029c0dc859ef3a38b8db902c29ac41ea489dee206a88128b",
+          "baseState": {
+            "name": "blue_adult_slime",
+            "delays": [
+              [
+                0.3,
+                0.3
+              ]
+            ]
+          },
+          "sha256": "1bb3667b1385b09be8818f77071e1bda9047e8f1f869aba96fd300b2202c9594"
+        },
+        {
+          "name": "blue_adult_slime_dead",
+          "baseSha256": "43a9aa37177d63df22a0d37ab498aae54d0667e568931144306982a389b7e0b9",
+          "baseState": {
+            "name": "blue_adult_slime_dead"
+          },
+          "sha256": "cc62b71044e9e75b45876de693bac32f39351abec10c8cefc0bcc9f4d112afad"
+        },
+        {
+          "name": "green_adult_slime",
+          "baseSha256": "f88a7b5774e3ea15f0cff4c89340602015e5f96d09c29882911464df74db9f19",
+          "baseState": {
+            "name": "green_adult_slime",
+            "delays": [
+              [
+                0.3,
+                0.3
+              ]
+            ]
+          },
+          "sha256": "3c025543edf7da1419d08bc4a702316158be2f49d489f711aa46e23c9e46e588"
+        },
+        {
+          "name": "green_adult_slime_dead",
+          "baseSha256": "185b6c68fdb1159ce49cc0fdb6d639128b2d0acd72656608ac9bfce280542f9f",
+          "baseState": {
+            "name": "green_adult_slime_dead"
+          },
+          "sha256": "d4e3502578e34cbf0c31d818be82155616ab590bfe9da4456a50e64fde5dc62f"
+        },
+        {
+          "name": "yellow_adult_slime",
+          "baseSha256": "e2c6a1c49e0b73b2287a9e427dfe9a060767b7aa9471482555dbfd31836e19a4",
+          "baseState": {
+            "name": "yellow_adult_slime",
+            "delays": [
+              [
+                0.3,
+                0.3
+              ]
+            ]
+          },
+          "sha256": "85afeb457935918ffe562938df35fac6028afc0c638bf75a325e1e0bc827f48b"
+        },
+        {
+          "name": "yellow_adult_slime_dead",
+          "baseSha256": "a8fb0a787dd974283b68d229826389e6366652dbc0f166d89092bc02272f3f12",
+          "baseState": {
+            "name": "yellow_adult_slime_dead"
+          },
+          "sha256": "1240dea0c02ba0f4ee31001a6dfefb208408f981977140187e06026a3810f013"
+        }
+      ]
+    },
+    {
+      "path": "Mobs/Animals/Rodents/regalrat.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Mobs/Animals/Rodents/regalrat.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from https://github.com/tgstation/tgstation/commit/53d1f1477d22a11a99c6c6924977cd431075761b Changed by Alekshhh + eyes added by jamessimo\nTaken from https://github.com/tgstation/tgstation/blob/e9d1248bc9548ab18f3fcf967e0d9dfb303fe4ad/icons/mob/simple/animal.dmi",
+      "consumers": [
+        "MobRatKing",
+        "SpawnPointGhostRatKing"
+      ],
+      "baseMetaSha256": "64ad9d4698df1b23e830303c0c66067843b8c93f9412664aa8af05d6e1bff435",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "dead",
+          "baseSha256": "a567759e121a84f3a305ac27f794249d767f3fd2a3db22f8d53947b2d7873463",
+          "baseState": {
+            "name": "dead"
+          },
+          "sha256": "fa5513c9a7f812dd524fb33fa4bb19b002dcc4cc124ebaa1652811ea4838bafa"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "c67b4793e3f877aba7f10583694c19b975e72907d56acf06d76e40344b49ec6c",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "40c6adace8eeb1cce6bc7741791bde581b311b7aa0b288ddd50678df620e7df8"
+        },
+        {
+          "name": "regalrat",
+          "baseSha256": "e7a96e68155ee2ddb6444b173e336aca04bcd5bac44ce0436a70cb526b0c3b0e",
+          "baseState": {
+            "name": "regalrat",
+            "directions": 4
+          },
+          "sha256": "5456faa9177e282616a485a3f68a1039cd1629e15da4968fa528dfda410340dc"
+        }
+      ]
+    },
+    {
+      "path": "Mobs/Customization/Vulpkanin/ear_markings.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Mobs/Customization/Vulpkanin/ear_markings.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "vulp-sharp and vulp-fade taken from https://github.com/ParadiseSS13/Paradise/ every thing else taken from https://github.com/VOREStation/VOREStation/ edited by Floofers",
+      "consumers": [
+        "VulpEar",
+        "VulpEarCoyote",
+        "VulpEarFade",
+        "VulpEarFennec",
+        "VulpEarFox",
+        "VulpEarJackal",
+        "VulpEarOtie",
+        "VulpEarSharp",
+        "VulpEarShock",
+        "VulpEarTerrier"
+      ],
+      "baseMetaSha256": "e5be15029d28136fff77e231bda79ef5e4927e09ff9154e78d93dea4a860c000",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "fennec",
+          "baseSha256": "8835543ed34b116f49af5525b2d231d7238478e63aa68bbc7292036ec3b8ae6a",
+          "baseState": {
+            "name": "fennec",
+            "directions": 4
+          },
+          "sha256": "5cdf8e7c50ed4a3fc1df9909c49ea49bccbca548dd6a9479045e5e8c4bc0c710"
+        },
+        {
+          "name": "fennec-inner",
+          "baseSha256": "307a63bc9f93f293dc17d7f40c58463abcf8157e36881207aae3fbf4b741a388",
+          "baseState": {
+            "name": "fennec-inner",
+            "directions": 4
+          },
+          "sha256": "0da7d36b3407f5c41eb1f2f5114dfc15096a2cfbaf8ef84821168d8783b9d0e3"
+        },
+        {
+          "name": "fox",
+          "baseSha256": "75feb311df62087758065d166d19c1066603bfb769f6dd7ef83d7fc9d0e98c15",
+          "baseState": {
+            "name": "fox",
+            "directions": 4
+          },
+          "sha256": "f70460e578e9bd293e03b29ba702cd086e7021ef247ca812bb507582f9499e2c"
+        },
+        {
+          "name": "jackal",
+          "baseSha256": "817cc07bbd9d918bab719f6293cc8329b1d13de4a369c36706c6723dbf034e31",
+          "baseState": {
+            "name": "jackal",
+            "directions": 4
+          },
+          "sha256": "7d8945faa3d10f567d4d4d02c31643c53418f32ebac0b4fb6cee59a882607115"
+        },
+        {
+          "name": "jackal-inner",
+          "baseSha256": "a19dd31bab8aa94200dc846eb60b3b021a539113188f1c78849fe2df4b109fbd",
+          "baseState": {
+            "name": "jackal-inner",
+            "directions": 4
+          },
+          "sha256": "2d2485783a1528fa8f93df5b918719af046069363c8df1c79dd42939a10e710b"
+        },
+        {
+          "name": "otie",
+          "baseSha256": "6adb48b9040a7ec724edef501db1b6bb73081204231a75fc5961f26122b20e13",
+          "baseState": {
+            "name": "otie",
+            "directions": 4
+          },
+          "sha256": "e615f8b9bc9ed8ff22eeec3286c574f5af362ae954bced50d4ef4980874c2dde"
+        },
+        {
+          "name": "otie-inner",
+          "baseSha256": "9247afca9bf85c3f32104fb8a4feee2a12ed746ec31a28e7829317aab5fff0f6",
+          "baseState": {
+            "name": "otie-inner",
+            "directions": 4
+          },
+          "sha256": "52558de77713c7e79544104d021a0ec4d074e580989d1582a7e50ace07481c25"
+        },
+        {
+          "name": "terrier",
+          "baseSha256": "e91e0d09e642d1e17630b627b1c354f8393471a39186c0dacbd7e8a2a0273b24",
+          "baseState": {
+            "name": "terrier",
+            "directions": 4
+          },
+          "sha256": "06859f049ca884c16de7123baf4b44fba66ff58b27d6d9c12625940b616352e3"
+        },
+        {
+          "name": "terrier-inner",
+          "baseSha256": "cbc0cc0a37a21789529630368404fe188db13fa7a13fcfdee5583905799f8ff3",
+          "baseState": {
+            "name": "terrier-inner",
+            "directions": 4
+          },
+          "sha256": "28e6e6e611d0699d3b1a88d670d8966fe17bee9d5d7e0f5bc4b6b4e8308321af"
+        },
+        {
+          "name": "vulp",
+          "baseSha256": "91be7f0423fafaa27438e2a1db931a9f1e27134b5e26b93a79e68e54d94daf99",
+          "baseState": {
+            "name": "vulp",
+            "directions": 4
+          },
+          "sha256": "88993682d8c92cbc09830d1ae2b36a11d2274b6afd00a068deb9e4d0c8d8c8f1"
+        },
+        {
+          "name": "vulp-fade",
+          "baseSha256": "d6b2b5872ada65bc9ad197d0b0ab8d7195a06044242d0d1c90afaeaa19be3d38",
+          "baseState": {
+            "name": "vulp-fade",
+            "directions": 4
+          },
+          "sha256": "5196b14e653cca435db95f5c7a06af5c4c430b1e9694786b31198ebe57178613"
+        },
+        {
+          "name": "vulp-inner",
+          "baseSha256": "4052d960c0b9c5f678c81e8294d9cd1683a312ebbf9f861d9ef443b800512b83",
+          "baseState": {
+            "name": "vulp-inner",
+            "directions": 4
+          },
+          "sha256": "7641e5d1d21b14ca97655c0607771b7a082e34f3f2a1edfbf0c4d46ab7699422"
+        },
+        {
+          "name": "vulp-sharp",
+          "baseSha256": "b6f6865a430972411c41ff570ce15b47503f9fd2ca23fcc7a610ed6adfdeaa41",
+          "baseState": {
+            "name": "vulp-sharp",
+            "directions": 4
+          },
+          "sha256": "a7c9bcbbbcf60fc1db6b3475f2080246838d0e659c110ab8b0a8c017fb2629cc"
+        }
+      ]
+    },
+    {
+      "path": "Mobs/Customization/Vulpkanin/facial_hair.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Mobs/Customization/Vulpkanin/facial_hair.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from https://github.com/ParadiseSS13/Paradise edited by Floofers",
+      "consumers": [
+        "VulpFacialHairElder",
+        "VulpFacialHairElderChin",
+        "VulpFacialHairGoatee",
+        "VulpFacialHairKita",
+        "VulpFacialHairRuff"
+      ],
+      "baseMetaSha256": "33c8a07239e91c5d5063f4cf6fa63b7cb2a201a549d57705fe5365c231678480",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "elder",
+          "baseSha256": "ca5e041efcf61cf68b7ade100fb79ac99fb4d359c24d8839008547c716afc59b",
+          "baseState": {
+            "name": "elder",
+            "directions": 4
+          },
+          "sha256": "9e5968e666737911885e053dd3425c6e34cdaaaef59e0f43663ffac694f89f83"
+        },
+        {
+          "name": "elder_chin",
+          "baseSha256": "854dd1cef93b75d9dddda3fb955e147841d9703fd88161b318b63007b5a93789",
+          "baseState": {
+            "name": "elder_chin",
+            "directions": 4
+          },
+          "sha256": "79e433e089d61847bafab228d964923c969ce8ce180576d494c73a60e19df0e1"
+        },
+        {
+          "name": "ruff",
+          "baseSha256": "6d136ef38b7624f37a69d0106da223e2fda93f9b3f5029392e725b8daccb7ada",
+          "baseState": {
+            "name": "ruff",
+            "directions": 4
+          },
+          "sha256": "194a514c33b63a65607c24810823ae6ed81677a1779ac1ec2abb15507a349e9c"
+        }
+      ]
+    },
+    {
+      "path": "Mobs/Customization/Vulpkanin/hair.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Mobs/Customization/Vulpkanin/hair.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from https://github.com/ParadiseSS13/Paradise edited by Floofers",
+      "consumers": [
+        "VulpHairAdhara",
+        "VulpHairAnita",
+        "VulpHairApollo",
+        "VulpHairBelle",
+        "VulpHairBraided",
+        "VulpHairBun",
+        "VulpHairCleanCut",
+        "VulpHairCurl",
+        "VulpHairHawk",
+        "VulpHairJagged",
+        "VulpHairJeremy",
+        "VulpHairKajam",
+        "VulpHairKeid",
+        "VulpHairKleeia",
+        "VulpHairMizar",
+        "VulpHairPunkBraided",
+        "VulpHairRaine",
+        "VulpHairRough",
+        "VulpHairShort",
+        "VulpHairShort2",
+        "VulpHairSpike"
+      ],
+      "baseMetaSha256": "fcaba42d888a1118555f6b862ba831cecb560113b02e1a9c13968ec201fbdaf1",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "adhara",
+          "baseSha256": "f132fb3f781c065a2375c9f4804dd39d6a4c1b59961de7d9e6a5a278f3746bc4",
+          "baseState": {
+            "name": "adhara",
+            "directions": 4
+          },
+          "sha256": "551b66a3a31be33b8820262d0688d8870df0789ee61b0cfcf831931c15e04a02"
+        },
+        {
+          "name": "anita",
+          "baseSha256": "fd7f6c9813cf3cf00eb539e57d366de54979ff6bcc59e9fdcad1da97ef92af10",
+          "baseState": {
+            "name": "anita",
+            "directions": 4
+          },
+          "sha256": "79d764502eb8a7e44094deca86fd3ffa083115e31d56ba00758d85358a69d40e"
+        },
+        {
+          "name": "apollo",
+          "baseSha256": "8e3e4a247b6822f7bf25a68113e1e69d90e7d4692698e856c374b65710c09d08",
+          "baseState": {
+            "name": "apollo",
+            "directions": 4
+          },
+          "sha256": "15f5cf5562489f416dec1dbf60b9ffa92e3b301b87e5af5b3a9df0919f56f349"
+        },
+        {
+          "name": "belle",
+          "baseSha256": "b8cd772e87b7b19b55d674964174712fc1f7ed45611675cbe19337c0fb435caa",
+          "baseState": {
+            "name": "belle",
+            "directions": 4
+          },
+          "sha256": "40b782b76357a4ab98434921d0781b9650bae0c5ff728b56a62c74f1c37953ca"
+        },
+        {
+          "name": "braided",
+          "baseSha256": "51bbfac7862c5145855f089211eb511fbe15af0dea881139556bfd2545244b34",
+          "baseState": {
+            "name": "braided",
+            "directions": 4
+          },
+          "sha256": "1a44bf2e976a81c4bf5e07ad8e3e4a7e3bdef1a8ecb8d5b3f17a6f883b14c2de"
+        },
+        {
+          "name": "bun",
+          "baseSha256": "5210bdfa2fc1b7d1187458a43ace87eb31bef943a8f2d6dfe8172af893f9bc62",
+          "baseState": {
+            "name": "bun",
+            "directions": 4
+          },
+          "sha256": "38651eeec41745a1ca417135693930623b75bbc87e8c283112cc74fb1720ef9c"
+        },
+        {
+          "name": "clean_cut",
+          "baseSha256": "9c9c5ce0a92ffc4efc87f61de4eb1d9b0843b51a4091057c9376d6216d0b453c",
+          "baseState": {
+            "name": "clean_cut",
+            "directions": 4
+          },
+          "sha256": "283e6cdc7ee5824bf8b641907d3b29d92a2f379990116efa5935d18459677cb3"
+        },
+        {
+          "name": "curl",
+          "baseSha256": "99694bb788240b9e6fbb4d646e95949b43341958896d7f0bab9f93e870231cce",
+          "baseState": {
+            "name": "curl",
+            "directions": 4
+          },
+          "sha256": "0ed019ba30674a4ed14dc55f97bfb02f2e11d51d38dd18ad14fbce0625704ddd"
+        },
+        {
+          "name": "hawk",
+          "baseSha256": "bbef1d588119716829e543743d11d0a2ffe250c8378ee539dd669a3ce772a22c",
+          "baseState": {
+            "name": "hawk",
+            "directions": 4
+          },
+          "sha256": "473e68d43a07947d9a757e23bfc77e5bbca54ed2a96799aa43119c5b50980414"
+        },
+        {
+          "name": "jagged",
+          "baseSha256": "02d47c4b80bf0c0571764071cef3da504143dd5013e410226825b6b74caeb6f0",
+          "baseState": {
+            "name": "jagged",
+            "directions": 4
+          },
+          "sha256": "bfbac15e2cb62f722405ad9643e1bb925aff7c1322899194ae6b04c9d19a400a"
+        },
+        {
+          "name": "jeremy",
+          "baseSha256": "80f654019aeaa3b6f1efe4f8ab46e61124189a76136379d94439a7af781d3ab8",
+          "baseState": {
+            "name": "jeremy",
+            "directions": 4
+          },
+          "sha256": "d18cf71715b5b32b19fb5503c80cd5e7b317940337ad03bc6529806e5f9d5b98"
+        },
+        {
+          "name": "kajam",
+          "baseSha256": "373a69fac5f4e4b9bb5dd84e8376ee06bbb0e76a3194650c050e248d84a8d008",
+          "baseState": {
+            "name": "kajam",
+            "directions": 4
+          },
+          "sha256": "3798f597ea06ee2b549516c8f00b998cb4948e21bcf724c8033e03d7e9d7d27c"
+        },
+        {
+          "name": "keid",
+          "baseSha256": "0218aaa9722eb5744aea136b9c7c835ae0bee9cbf64d4fa170ec3ac132b0172d",
+          "baseState": {
+            "name": "keid",
+            "directions": 4
+          },
+          "sha256": "cc84b3fdf1e6072bbcb3d7f45f6a05cf977654e34c06409c26e6200fb404ed77"
+        },
+        {
+          "name": "kleeia",
+          "baseSha256": "275b1fc89374e499268136a89c6247551956fb2131f8eec7a967cdd2330ec6bb",
+          "baseState": {
+            "name": "kleeia",
+            "directions": 4
+          },
+          "sha256": "ffd20e1ece75ab8f71440cbf904ffe860c20a945aabf4176fe9996d6d868442a"
+        },
+        {
+          "name": "mizar",
+          "baseSha256": "aeb92ed176d017bc71b4c751e12d4d73afc483c5dd9c98b7bb95c35f90602424",
+          "baseState": {
+            "name": "mizar",
+            "directions": 4
+          },
+          "sha256": "ac0b06ca043f2f172f9413561cb33bc88260dc49cc6c143fd8025e6270da0a0b"
+        },
+        {
+          "name": "punkbraided",
+          "baseSha256": "0ba83af4a2883adae3dae747d67606a6a5fcf5bb0f60e23c44c22180145bab13",
+          "baseState": {
+            "name": "punkbraided",
+            "directions": 4
+          },
+          "sha256": "9cc6e47dff283fe7c5bbfad62aafabbe235522670cd7ca549dade356716f337a"
+        },
+        {
+          "name": "raine",
+          "baseSha256": "c5f47c331695113c1fdcd76e3b433b5e5a3d81795b9a55f1fe050ea49aee87bb",
+          "baseState": {
+            "name": "raine",
+            "directions": 4
+          },
+          "sha256": "8b77c9d00f42bd537f33fbe9881c6a3c5ce133dd9f7e67db5db37a178fb43d7c"
+        },
+        {
+          "name": "rough",
+          "baseSha256": "c90d1698d4ab6cb09505dd68d7a690f7418b0472711c745c74fa11593f850c08",
+          "baseState": {
+            "name": "rough",
+            "directions": 4
+          },
+          "sha256": "49bdd28ad9ddbd2e39f42c817812900d3990a7ab451242145ed3183622841c31"
+        },
+        {
+          "name": "short",
+          "baseSha256": "03a51402e761856d11b94c6769727e097775832be0fcf177dd356091e5432e31",
+          "baseState": {
+            "name": "short",
+            "directions": 4
+          },
+          "sha256": "1080ecd360f079b875b0ea1c68628afee8a239abc19a0b72588273243b7ff2e4"
+        },
+        {
+          "name": "short2",
+          "baseSha256": "af46748dfcd7ba7ef4b2fe771ff4811acbb034bd94f8f56e55e2b69dc19d69b6",
+          "baseState": {
+            "name": "short2",
+            "directions": 4
+          },
+          "sha256": "a28e0d48cef0f40a8ece614f440367755c4c53f7a4628d1336b121a859013f00"
+        },
+        {
+          "name": "spike",
+          "baseSha256": "321c453d86e63c930902dbbce9795d2c35e779fbef4d4ee752d791aaf7e2891c",
+          "baseState": {
+            "name": "spike",
+            "directions": 4
+          },
+          "sha256": "5b065676b25195f9d6cb6f12f1f1672c4a7c326e0c6c190a5d924454f43f5594"
+        }
+      ]
+    },
+    {
+      "path": "Mobs/Customization/Vulpkanin/tail_markings.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Mobs/Customization/Vulpkanin/tail_markings.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from https://github.com/ParadiseSS13/Paradise edited by Floofers Taken from https://github.com/DeltaV-Station/Delta-v/commit/65d35d0b3c20aa4e8a0e749a4de8392e53051e86. Fluffy created by Skarletto (Github). Modified by FairlySadPanda and TiniestShark (Github/Discord). Wagging animations by TiniestShark (Github)",
+      "consumers": [
+        "ActionToggleWaggingVulpkanin",
+        "VulpTailCoyote",
+        "VulpTailCoyoteAnimated",
+        "VulpTailFennec",
+        "VulpTailFennecAnimated",
+        "VulpTailFluffy",
+        "VulpTailFluffyAnimated",
+        "VulpTailHusky",
+        "VulpTailHuskyAnimated",
+        "VulpTailLong",
+        "VulpTailLongAnimated",
+        "VulpTailVulp",
+        "VulpTailVulpAnimated",
+        "VulpTailVulpFade",
+        "VulpTailVulpFadeAnimated"
+      ],
+      "baseMetaSha256": "534eacb58f2ce8ddbc2184ee567714958c1fe166a0ba498d10ed14f1fbd355b0",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "husky",
+          "baseSha256": "70145f0bc09346c7073558e6de2c7c846999547614c0cf0b1cd4dc30564b31d2",
+          "baseState": {
+            "name": "husky",
+            "directions": 4
+          },
+          "sha256": "0290378d578d43448f5bc2c0a9aa35a2a300601efbd8ee93d1fd02797e6aafed"
+        },
+        {
+          "name": "husky-inner",
+          "baseSha256": "a5e6089bc0875ebff69cd53fe432f3372911d2a18e478c761f6bc9c7b8c1508e",
+          "baseState": {
+            "name": "husky-inner",
+            "directions": 4
+          },
+          "sha256": "916606750d0dbcafdf3d289611d65ff92c3abb8214d64b2159971530b3040151"
+        },
+        {
+          "name": "husky-outer",
+          "baseSha256": "97252d8fc6204e1dba9aca5bc91fe291f98bcc78894858a7302578d07f6abd92",
+          "baseState": {
+            "name": "husky-outer",
+            "directions": 4
+          },
+          "sha256": "d80a71031473a1dcc92fc2cf16dc9c70842ffbf2be3ba6b5713ea5d03a54827d"
+        },
+        {
+          "name": "long",
+          "baseSha256": "099b8e7ca4182d788029e58055dbe03e6ef987feca8336a6365f82923d1020e4",
+          "baseState": {
+            "name": "long",
+            "directions": 4
+          },
+          "sha256": "d01ae8e0a130c07adab5b6d9c12a17b68a597ecaeecc5ac4b0c89c82ac3429d9"
+        },
+        {
+          "name": "long-tip",
+          "baseSha256": "a3d440d4a5403d171a847aa1144cf38a74c5460f4c3742a7aae9331ad5487130",
+          "baseState": {
+            "name": "long-tip",
+            "directions": 4
+          },
+          "sha256": "0f8d06560a8b1cf6107e41bbb11a3b91290436a62ef151e6c5d3d3e7f42e2b90"
+        },
+        {
+          "name": "vulp",
+          "baseSha256": "f0bfaf30e8c07c961f5640a396539eba03fb6680ce459ef43fdda356ba0d4ce1",
+          "baseState": {
+            "name": "vulp",
+            "directions": 4
+          },
+          "sha256": "fdb1cc6ad913e126e2d795d1863c4af5e2da435e90d425a699c0d9f70e8073aa"
+        },
+        {
+          "name": "vulp-fade",
+          "baseSha256": "4b37f3fc46e2e91d812dfb672d50679169bc7840545584b0a97f05bf54ac6113",
+          "baseState": {
+            "name": "vulp-fade",
+            "directions": 4
+          },
+          "sha256": "7fb2671ef57bf7091a8c7dd810a28d9339bcf04bce9d19dd2e5139aca5c830d7"
+        },
+        {
+          "name": "vulp-tip",
+          "baseSha256": "3a62a07e63ddd8c61ade72e22fc79e7bdcb3cd2a4a9edbe634fb1920f2e50c0c",
+          "baseState": {
+            "name": "vulp-tip",
+            "directions": 4
+          },
+          "sha256": "78e1fb2df5e9b1085cf189da333ed8cd111cd89a93875e1b0fd2b4ac1340c7a3"
+        }
+      ]
+    },
+    {
+      "path": "Mobs/Customization/human_hair.rsi",
+      "source": "SS14_CorvaxGoob@ac1a461b21d69e213a1fc11e7c89cef514677333:Resources/Textures/Mobs/Customization/human_hair.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from https://github.com/tgstation/tgstation/blob/05ec94e46349c35e29ca91e5e97d0c88ae26ad44/icons/mob/species/human/human_face.dmi ,resprited by Alekshhh, a modified by potato1234x, uneven and tailed is drawn by Ubaser, doublebun_long by Emisse, longbundled and bob5 sprited by github:DreamlyJack(624946166152298517), pulato.png made by DreamlyJack, b.png and b_alt.png modified and sprited by KingFroozy (github), long_with_bangs shaped and longbow by Futuristic (and Pyvik) for SS14, cube and baby by CoolioDudio, overeyepigtail by GovnokradZXC",
+      "consumers": [
+        "Content.IntegrationTests/Tests/Markings/MarkingManagerTests.cs#L58",
+        "Content.IntegrationTests/Tests/Markings/MarkingManagerTests.cs#L68",
+        "Content.IntegrationTests/Tests/Markings/MarkingManagerTests.cs#L74",
+        "Content.IntegrationTests/Tests/Markings/MarkingManagerTests.cs#L81",
+        "Content.IntegrationTests/Tests/Markings/MarkingManagerTests.cs#L86",
+        "Content.IntegrationTests/Tests/Markings/MarkingManagerTests.cs#L91",
+        "HumanHair80s",
+        "HumanHairA",
+        "HumanHairAfro",
+        "HumanHairAfro2",
+        "HumanHairAntenna",
+        "HumanHairB",
+        "HumanHairBAlt",
+        "HumanHairBaby",
+        "HumanHairBaldfade",
+        "HumanHairBalding",
+        "HumanHairBedhead",
+        "HumanHairBedheadv2",
+        "HumanHairBedheadv3",
+        "HumanHairBeehive",
+        "HumanHairBeehivev2",
+        "HumanHairBigafro",
+        "HumanHairBigflattop",
+        "HumanHairBigpompadour",
+        "HumanHairBob",
+        "HumanHairBob2",
+        "HumanHairBob4",
+        "HumanHairBob5",
+        "HumanHairBobcurl",
+        "HumanHairBobcut",
+        "HumanHairBoddicker",
+        "HumanHairBowlcut",
+        "HumanHairBowlcut2",
+        "HumanHairBraid",
+        "HumanHairBraid2",
+        "HumanHairBraided",
+        "HumanHairBraidfront",
+        "HumanHairBraidtail",
+        "HumanHairBun",
+        "HumanHairBun3",
+        "HumanHairBunhead2",
+        "HumanHairBusiness",
+        "HumanHairBusiness2",
+        "HumanHairBusiness3",
+        "HumanHairBusiness4",
+        "HumanHairBuzzcut",
+        "HumanHairC",
+        "HumanHairCia",
+        "HumanHairClassicAfro",
+        "HumanHairClassicBigAfro",
+        "HumanHairClassicBusiness",
+        "HumanHairClassicCia",
+        "HumanHairClassicCornrows2",
+        "HumanHairClassicFloorlengthBedhead",
+        "HumanHairClassicLong2",
+        "HumanHairClassicLong3",
+        "HumanHairClassicModern",
+        "HumanHairClassicMulder",
+        "HumanHairClassicWisp",
+        "HumanHairCoffeehouse",
+        "HumanHairCombover",
+        "HumanHairCornrowbraid",
+        "HumanHairCornrowbun",
+        "HumanHairCornrows",
+        "HumanHairCornrows2",
+        "HumanHairCornrowtail",
+        "HumanHairCountry",
+        "HumanHairCrewcut",
+        "HumanHairCrewcut2",
+        "HumanHairCube",
+        "HumanHairCurls",
+        "HumanHairD",
+        "HumanHairDandypompadour",
+        "HumanHairDevilock",
+        "HumanHairDoublebun",
+        "HumanHairDoublebunLong",
+        "HumanHairDreads",
+        "HumanHairDrillhairextended",
+        "HumanHairDrillruru",
+        "HumanHairE",
+        "HumanHairEmo",
+        "HumanHairEmofringe",
+        "HumanHairF",
+        "HumanHairFather",
+        "HumanHairFeather",
+        "HumanHairFlair",
+        "HumanHairFloorlengthBedhead",
+        "HumanHairFlow",
+        "HumanHairFringetail",
+        "HumanHairGelled",
+        "HumanHairGentle",
+        "HumanHairHalfbang",
+        "HumanHairHalfbang2",
+        "HumanHairHalfshaved",
+        "HumanHairHbraid",
+        "HumanHairHedgehog",
+        "HumanHairHighfade",
+        "HumanHairHighponytail",
+        "HumanHairHimecut",
+        "HumanHairHimecut2",
+        "HumanHairHimeup",
+        "HumanHairHitop",
+        "HumanHairJade",
+        "HumanHairJensen",
+        "HumanHairJoestar",
+        "HumanHairKagami",
+        "HumanHairKeanu",
+        "HumanHairKusanagi",
+        "HumanHairLargebun",
+        "HumanHairLbangs",
+        "HumanHairLong",
+        "HumanHairLong2",
+        "HumanHairLong3",
+        "HumanHairLongBedhead",
+        "HumanHairLongBedhead2",
+        "HumanHairLongBow",
+        "HumanHairLongWithBangs",
+        "HumanHairLongWithBundles",
+        "HumanHairLongemo",
+        "HumanHairLongest",
+        "HumanHairLongest2",
+        "HumanHairLongfringe",
+        "HumanHairLongovereye",
+        "HumanHairLongsidepart",
+        "HumanHairLongstraightponytail",
+        "HumanHairLowfade",
+        "HumanHairManbun",
+        "HumanHairMedfade",
+        "HumanHairMegaeyebrows",
+        "HumanHairMessy",
+        "HumanHairModern",
+        "HumanHairMohawk",
+        "HumanHairMulder",
+        "HumanHairNitori",
+        "HumanHairNofade",
+        "HumanHairOdango",
+        "HumanHairOmbre",
+        "HumanHairOneshoulder",
+        "HumanHairOverEyePigtail",
+        "HumanHairOxton",
+        "HumanHairPart",
+        "HumanHairParted",
+        "HumanHairPigtails",
+        "HumanHairPigtails2",
+        "HumanHairPixie",
+        "HumanHairPompadour",
+        "HumanHairPonytail",
+        "HumanHairPonytail2",
+        "HumanHairPonytail3",
+        "HumanHairPonytail4",
+        "HumanHairPonytail5",
+        "HumanHairPonytail6",
+        "HumanHairPonytail7",
+        "HumanHairPoofy",
+        "HumanHairProtagonist",
+        "HumanHairPulato",
+        "HumanHairQuiff",
+        "HumanHairReversemohawk",
+        "HumanHairRonin",
+        "HumanHairRosa",
+        "HumanHairSargeant",
+        "HumanHairShaped",
+        "HumanHairShaved",
+        "HumanHairShavedpart",
+        "HumanHairShortbangs",
+        "HumanHairShortbraid",
+        "HumanHairShorthair2",
+        "HumanHairShorthair3",
+        "HumanHairShorthairg",
+        "HumanHairShorthime",
+        "HumanHairShortovereye",
+        "HumanHairSidecut",
+        "HumanHairSidetail",
+        "HumanHairSidetail2",
+        "HumanHairSidetail3",
+        "HumanHairSidetail4",
+        "HumanHairSkinhead",
+        "HumanHairSpikey",
+        "HumanHairSpiky",
+        "HumanHairSpiky2",
+        "HumanHairSpikyponytail",
+        "HumanHairSpookyLong",
+        "HumanHairStail",
+        "HumanHairSwept",
+        "HumanHairSwept2",
+        "HumanHairTailed",
+        "HumanHairTerminal",
+        "HumanHairThinning",
+        "HumanHairThinningfront",
+        "HumanHairThinningrear",
+        "HumanHairTightbun",
+        "HumanHairTopknot",
+        "HumanHairTressshoulder",
+        "HumanHairTrimflat",
+        "HumanHairTrimmed",
+        "HumanHairTwintail",
+        "HumanHairTwoStrands",
+        "HumanHairUndercut",
+        "HumanHairUndercutleft",
+        "HumanHairUndercutright",
+        "HumanHairUneven",
+        "HumanHairUnkept",
+        "HumanHairUnshavenMohawk",
+        "HumanHairUpdo",
+        "HumanHairVeryshortovereyealternate",
+        "HumanHairVlong",
+        "HumanHairVlongfringe",
+        "HumanHairVolaju",
+        "HumanHairWisp"
+      ],
+      "baseMetaSha256": "4f351d4d41be62ad671b81190e2bf20d5286069f28764540ac034445688465bc",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "classiccia",
+          "baseSha256": "8ac878f8e06defd2f8137a4e7367e46d7d84c9be3e5553db6d62565bf7f58763",
+          "baseState": {
+            "name": "classiccia",
+            "directions": 4
+          },
+          "sha256": "c0d2b23d4dbb3aae16b8d842564e563005a791f2f300ff59dfbc708565f04da1"
+        }
+      ]
+    },
+    {
+      "path": "Mobs/Customization/reptilian_parts.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Mobs/Customization/reptilian_parts.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "https://github.com/Skyrat-SS13/Skyrat-tg/tree/40e3cdbb15b8bc0d5ef2fb46133adf805bda5297, while Argali, Ayrshire, Myrsore, Bighorn and Demonic are drawn by Ubaser, and Kobold Ears are drawn by Pigeonpeas. Back fin by alzore_ (Discord), Aquatic tail modified from smooth tail by alzore_ (discord). Body_underbelly made by Nairod(github) for SS14. Large drawn by Ubaser. Wagging tail by SonicDC. Splotch modified from Sharp by KittenColony(github). Frills neckfull come from: https://github.com/Bubberstation/Bubberstation/commit/8bc6b83404803466a560b694bf22ef3c0ac266a2, resprited by @mishutka09; large wag by TiniestShark (github), Lizard Visage (Round & sharp) by Keer-Sar. All tails fix for digi legs by kotiko43 (discord).",
+      "consumers": [
+        "ActionToggleWagging",
+        "Content.Shared/Body/SharedVisualBodySystem.Modifiers.cs#L43",
+        "LizardChestBackspikes",
+        "LizardChestFin",
+        "LizardChestTiger",
+        "LizardChestUnderbelly",
+        "LizardFrillsAquatic",
+        "LizardFrillsAxolotl",
+        "LizardFrillsBig",
+        "LizardFrillsDivinity",
+        "LizardFrillsHood",
+        "LizardFrillsNeckfull",
+        "LizardFrillsShort",
+        "LizardFrillsSimple",
+        "LizardHeadTiger",
+        "LizardHornsAngler",
+        "LizardHornsArgali",
+        "LizardHornsAyrshire",
+        "LizardHornsBighorn",
+        "LizardHornsCurled",
+        "LizardHornsDemonic",
+        "LizardHornsDouble",
+        "LizardHornsFloppyKoboldEars",
+        "LizardHornsKoboldEars",
+        "LizardHornsMyrsore",
+        "LizardHornsRam",
+        "LizardHornsShort",
+        "LizardHornsSimple",
+        "LizardLArmTiger",
+        "LizardLLegTiger",
+        "LizardRArmTiger",
+        "LizardRLegTiger",
+        "LizardSnoutRound",
+        "LizardSnoutSharp",
+        "LizardSnoutSplotch",
+        "LizardSnoutVisageRound",
+        "LizardSnoutVisageSharp",
+        "LizardTailAquatic",
+        "LizardTailAquaticAnimated",
+        "LizardTailDTiger",
+        "LizardTailDTigerAnimated",
+        "LizardTailLTiger",
+        "LizardTailLTigerAnimated",
+        "LizardTailLarge",
+        "LizardTailLargeAnimated",
+        "LizardTailSmooth",
+        "LizardTailSmoothAnimated",
+        "LizardTailSpikes",
+        "LizardTailSpikesAnimated",
+        "MobBaseKobold"
+      ],
+      "baseMetaSha256": "b2966599e1a5ea7547ecc312b2a53f67c160e7386f73627fe7b6dcf783e1949a",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "body_backspikes",
+          "baseSha256": "33d8f32b2e9dceeaf67bd21f569c70f1f4c958849383b0f960e3ee6e969ab14f",
+          "baseState": {
+            "name": "body_backspikes",
+            "directions": 4
+          },
+          "sha256": "de006a1fc1ed69a4de5e103aef4d90e9578f3fab708785d3050128c07cddb096"
+        },
+        {
+          "name": "body_tiger",
+          "baseSha256": "32d7a67022e56a62aca15627fc1547b329520de51d1910134f3a4342f19d1aa5",
+          "baseState": {
+            "name": "body_tiger",
+            "directions": 4
+          },
+          "sha256": "ab368370bbf9b556a6874e01ed5f3854f57484bab05085f853dcf84d02b3611e"
+        },
+        {
+          "name": "body_underbelly",
+          "baseSha256": "98b6e9528fcf865333539fea7a4ef06a1938a6f4541b3c06cc13d5dd523a999a",
+          "baseState": {
+            "name": "body_underbelly",
+            "directions": 4
+          },
+          "sha256": "5e3260d8e07c6b4faede10145412a38c376f61d07c3000c9dc615b79d562418b"
+        },
+        {
+          "name": "frills_aquatic",
+          "baseSha256": "5e12a7296a87e4812ea1f1c8c321e04834bd4f676a91940372de60592a7f7bcd",
+          "baseState": {
+            "name": "frills_aquatic",
+            "directions": 4
+          },
+          "sha256": "ddc0a4a2d95132de2dbefa4e6379dd839a6b473b8bd6db0fc0a7f1a7efbba402"
+        },
+        {
+          "name": "frills_axolotl",
+          "baseSha256": "7aeeb830ffea57f651d1ea1d9cfa239048dcb2f6000c11b7546e5bb39c4f3c50",
+          "baseState": {
+            "name": "frills_axolotl",
+            "directions": 4
+          },
+          "sha256": "00d41d25d286eb8c897e1724b7bc2c4240785e862bbf3c72d9656f1929f8e8a1"
+        },
+        {
+          "name": "frills_big",
+          "baseSha256": "8d109e2d8c6694d5c5358e739018bdd2a55001a8bdbcac9feda243c0aa904e1b",
+          "baseState": {
+            "name": "frills_big",
+            "directions": 4
+          },
+          "sha256": "f25d0b59b79591d895cb7445aa62e54a4399a5cf6dcb1738af9dd3a88c056337"
+        },
+        {
+          "name": "frills_divinity",
+          "baseSha256": "9c411ac97334579746a2c2a21317a1075b5968565c2a14d1e9923f77a8ae3d9a",
+          "baseState": {
+            "name": "frills_divinity",
+            "directions": 4
+          },
+          "sha256": "c5ff15fd681b15bbfec793dfdbac395dd47c37fa206fa2f26024fb7a2fbed0f3"
+        },
+        {
+          "name": "frills_hood_primary",
+          "baseSha256": "960d278dfc8f976814bf3c6d3cfe5e377a95080b4a7e6a64e4d949bc958258d5",
+          "baseState": {
+            "name": "frills_hood_primary",
+            "directions": 4
+          },
+          "sha256": "1575d5a7dad020896e5db1399c264db9a473808996ce2f3b5aa1f0d2795128bc"
+        },
+        {
+          "name": "frills_hood_secondary",
+          "baseSha256": "9ee5cbb5758c9d88b03100f1ca03c3823e733ab6ec44828ee635bd9a02c8f31b",
+          "baseState": {
+            "name": "frills_hood_secondary",
+            "directions": 4
+          },
+          "sha256": "372835334dad8a1431e1020c65de0c110d388709711c8350d473971dd7ea6a85"
+        },
+        {
+          "name": "frills_neckfull",
+          "baseSha256": "2aede89b9f8a2ce07ec9e2cd1bc7d660b23fab28c3808593e67eed769f00d0a4",
+          "baseState": {
+            "name": "frills_neckfull",
+            "directions": 4
+          },
+          "sha256": "f05cc30cb8871ed9d8d7d09c34cbc90234be7bc40611b8a8241b3a07b68aa9b4"
+        },
+        {
+          "name": "frills_short",
+          "baseSha256": "26ce389c786ed8087884024e2ca55036ea5222240642ee89cf6cb7db88446591",
+          "baseState": {
+            "name": "frills_short",
+            "directions": 4
+          },
+          "sha256": "ac8743af6182fd486da9c5f5f762127e57bcfc8decec576c27cfbb05647a8cfb"
+        },
+        {
+          "name": "frills_simple",
+          "baseSha256": "8c31abfe9a3c3c43ecdbced14ac1459dd827e786d2e07406be4d75fc073cd69c",
+          "baseState": {
+            "name": "frills_simple",
+            "directions": 4
+          },
+          "sha256": "43967f64aeb8722af8acf9851d1de42021f472a7d2471ab5996d8f229793e956"
+        },
+        {
+          "name": "head_tiger",
+          "baseSha256": "e80d8fb0469eec863ad9af38bcb44335a80de14a13fe1dc955140d06bc543a41",
+          "baseState": {
+            "name": "head_tiger",
+            "directions": 4
+          },
+          "sha256": "07a5972a9e71f036c3a9931b48ff9330a2d6e7e047f54525dd9c4d54563795ad"
+        },
+        {
+          "name": "horns_angler",
+          "baseSha256": "ed328ee84ab86067159d7bb52f5906f2833aa28f42d0a7cd194158cec04d79e8",
+          "baseState": {
+            "name": "horns_angler",
+            "directions": 4
+          },
+          "sha256": "aa4ea3f25e6ccbd4f68c7e25fc8f13b9d1ae28926e21f75cb255e99499f299eb"
+        },
+        {
+          "name": "horns_argali",
+          "baseSha256": "a428246ec1bdefe3355ed3fe4ea6d01116d9de77341641e6561ab04e7bcdb937",
+          "baseState": {
+            "name": "horns_argali",
+            "directions": 4
+          },
+          "sha256": "77b1371f098c9ee9838767600c0cebdd457044238482767e90eb502260286248"
+        },
+        {
+          "name": "horns_ayrshire",
+          "baseSha256": "e2664c548d7a03551868a563f1324b560d12632ef41e1cd44a474bf0f749b41d",
+          "baseState": {
+            "name": "horns_ayrshire",
+            "directions": 4
+          },
+          "sha256": "781518bbe61f70328535ceea685f44393d7512e1cbfee25e79cd9a0e5a05cf52"
+        },
+        {
+          "name": "horns_bighorn",
+          "baseSha256": "1f8cd946b93fe80249cdfe49f60e75840fcbf9fa08d6603d0a7fb4eca9848ba5",
+          "baseState": {
+            "name": "horns_bighorn",
+            "directions": 4
+          },
+          "sha256": "08ce87c91d0ff8e4effa41ba16adf9873401a86fb6a76315036a81922a3069de"
+        },
+        {
+          "name": "horns_curled",
+          "baseSha256": "582094d013386973e2dfff0da87a6c19560afb200773d988188333142e0ac1a0",
+          "baseState": {
+            "name": "horns_curled",
+            "directions": 4
+          },
+          "sha256": "9f7400dcbca2afc1d0e8a085f14e0befc4de121747faa512886c3b2ffc817fed"
+        },
+        {
+          "name": "horns_double",
+          "baseSha256": "573e2f8eee983203c3c5d5a64e440047c74f7dd73b67742c3b75de00a1fe9800",
+          "baseState": {
+            "name": "horns_double",
+            "directions": 4
+          },
+          "sha256": "e5c6405f5c815e3f1689e6060edc950dd68369d3ee1f1a2cd32b7f7ee40618a7"
+        },
+        {
+          "name": "horns_floppy_kobold_ears",
+          "baseSha256": "db47004925a7b1857400e7594f571618b301925b4f9742fb89d1e0659168cbe1",
+          "baseState": {
+            "name": "horns_floppy_kobold_ears",
+            "directions": 4
+          },
+          "sha256": "d8468d1362fb66a8d1ac5289e80198d7cc6d6cb39edcc5aa6f6742b8f244f57a"
+        },
+        {
+          "name": "horns_kobold_ears",
+          "baseSha256": "2d5b01df03e0187dc699afcef43e6e2b8c2a8e26a07444a82505099ed75dc1ee",
+          "baseState": {
+            "name": "horns_kobold_ears",
+            "directions": 4
+          },
+          "sha256": "d2f52cf771fa708c91049a225491cce6e27aabb3fac458d4d4a8d2b0f31de44f"
+        },
+        {
+          "name": "horns_myrsore",
+          "baseSha256": "b49a397c8bdf2f15ada661e9034d95810755418fa6429d1c0c443232ff049fab",
+          "baseState": {
+            "name": "horns_myrsore",
+            "directions": 4
+          },
+          "sha256": "b4696ae3cd56f8fb861619cc0ee14ea9b37c9c4c0eae126e2d019207be1e02b1"
+        },
+        {
+          "name": "horns_ram",
+          "baseSha256": "0157798b5e17f9b07b33a07e184a52a93835b3a361373bf1f44aeb457e2cfe2b",
+          "baseState": {
+            "name": "horns_ram",
+            "directions": 4
+          },
+          "sha256": "6f33e62c2193f51bf9c564beee234d283b287c01a6a8221a7608e943dbafe7b5"
+        },
+        {
+          "name": "horns_short",
+          "baseSha256": "701f432291f04a7bd0c3a8447353f62da8c7b3c0aeffb35213b12747777e8f87",
+          "baseState": {
+            "name": "horns_short",
+            "directions": 4
+          },
+          "sha256": "0720eeaddd5a6d932dff3dbb33db0a5a59c805be8ac0d7c7019858ded0435dfc"
+        },
+        {
+          "name": "horns_simple",
+          "baseSha256": "75574fee05d8f433c25779c1d907832de2488d882ac26df5143908985bb3f918",
+          "baseState": {
+            "name": "horns_simple",
+            "directions": 4
+          },
+          "sha256": "ed3e3a55ba26af8fddcf243a88be7c69de724b81d6d5c4fd7da993f3aab8956b"
+        },
+        {
+          "name": "l_arm_tiger",
+          "baseSha256": "538f9b2c808e400c3bc216e7c3ec815fabdf078f02e5ac85ef495c112969f74c",
+          "baseState": {
+            "name": "l_arm_tiger",
+            "directions": 4
+          },
+          "sha256": "90c51e3c158c14309ef969995250929a9fd9a8e6d8d5f9682569486cebbf318a"
+        },
+        {
+          "name": "l_leg_tiger",
+          "baseSha256": "fed1c802af92d47b4f057ea715a6f1d3ae4e5d422348f12ca9660dc9b3413d45",
+          "baseState": {
+            "name": "l_leg_tiger",
+            "directions": 4
+          },
+          "sha256": "0ee00ba8641cc73b110359fc1c0b74ede8f3dfaa21536c38e76b272d7564b5e2"
+        },
+        {
+          "name": "r_arm_tiger",
+          "baseSha256": "effc34c816df0b0a3704afad699328195a057ec69dba78823f19b4dd000bc473",
+          "baseState": {
+            "name": "r_arm_tiger",
+            "directions": 4
+          },
+          "sha256": "60a2167c3665e4a031dc98fb32ff4307447011704a9d60c7db3ee3f6b2f0b969"
+        },
+        {
+          "name": "r_leg_tiger",
+          "baseSha256": "b1fe9476b2b8f7d0da015d737bbd7bb57f3c721494dd6f0e9f2b7d508917d689",
+          "baseState": {
+            "name": "r_leg_tiger",
+            "directions": 4
+          },
+          "sha256": "47c407e8ad841a3377cc924bdbc1117cd4f815b92b031ce1b62ee43dd91e642f"
+        },
+        {
+          "name": "snout_round",
+          "baseSha256": "418b7c02bd7b229cc421745985dd017c9cfa40a64ac100697b6461a5605065e6",
+          "baseState": {
+            "name": "snout_round",
+            "directions": 4
+          },
+          "sha256": "7f66dc7c3cb6d510553dff2c03fe45ccf29ec1ecc8bc788d5e0d80ce788859cc"
+        },
+        {
+          "name": "snout_roundlight",
+          "baseSha256": "fdbc418023baa4d28aebbb00e8c04920870ba301689377a141b1190f5629c3ee",
+          "baseState": {
+            "name": "snout_roundlight",
+            "directions": 4
+          },
+          "sha256": "e246f6e1c47d85b8ac65667ece79a09207742f127bf5a0fbda0f0eccc1aafc65"
+        },
+        {
+          "name": "snout_sharp",
+          "baseSha256": "0127ac0c6984481976840df09757db3d0f222dbf05cc9d224340970cb97459e2",
+          "baseState": {
+            "name": "snout_sharp",
+            "directions": 4
+          },
+          "sha256": "b102361f681d01571b3d73027fc46943fb17521ea77a0f7288eaafcf271dc6e7"
+        },
+        {
+          "name": "snout_sharplight",
+          "baseSha256": "313ef44bd4414393a104d346be6965b3125f0cdc0e2124d3ecac1a18f10e0d12",
+          "baseState": {
+            "name": "snout_sharplight",
+            "directions": 4
+          },
+          "sha256": "16a4ea04754a1d781735fe8b871a4ca3d2e2ad73d605be8efe26d16386b82f8a"
+        },
+        {
+          "name": "snout_splotch_primary",
+          "baseSha256": "2a190ea3b390558ffa7f645f5d2b8c9eaca84fcc46e5e58ef0a080bb130b8f69",
+          "baseState": {
+            "name": "snout_splotch_primary",
+            "directions": 4
+          },
+          "sha256": "34d8bb08746a760a3dfaadf5d2645af22b24cd7683c94c0e4b9759f7c6b9f172"
+        },
+        {
+          "name": "snout_splotch_secondary",
+          "baseSha256": "ea57a832a9398b13df1c8432ee0aaa673affea64cf91543f0f21dc1da484078d",
+          "baseState": {
+            "name": "snout_splotch_secondary",
+            "directions": 4
+          },
+          "sha256": "0b0ed31adfa2ffc78c09d6f50eb9dcf56ddea8d9376644f0b0df5995c393a328"
+        },
+        {
+          "name": "tail_aquatic",
+          "baseSha256": "bb017a687489aabac9b5e6715060e12e55ca28e85e17972456fc93a1c06948f5",
+          "baseState": {
+            "name": "tail_aquatic",
+            "directions": 4
+          },
+          "sha256": "5f2c88324b5e4667f1b12ab2aad81c5bf391acbb5eda7cc2673bfe29a0176c5f"
+        },
+        {
+          "name": "tail_aquatic_behind",
+          "baseSha256": "3e02d24abb947d78a7dee8c7f290a4cfa9955a20e79bdc369356db524326b123",
+          "baseState": {
+            "name": "tail_aquatic_behind",
+            "directions": 4
+          },
+          "sha256": "5d5fd9388f9d9600cefa2c9d00269459d8c70330cadc66242265220f3212db12"
+        },
+        {
+          "name": "tail_aquatic_front",
+          "baseSha256": "41962c81c84862f6b72ce9255ff9dcb008b2f72ea616d7551afd8744e0694737",
+          "baseState": {
+            "name": "tail_aquatic_front",
+            "directions": 4
+          },
+          "sha256": "d93ca8aa350913bfe70b71ee86d4e15d1e8abb628bbb0f247a909dfa96617ea8"
+        },
+        {
+          "name": "tail_aquatic_wagging",
+          "baseSha256": "8eae910f92b4c2f13d9aea9a8583d3368a9ad806aeec519303d01a3ccde16914",
+          "baseState": {
+            "name": "tail_aquatic_wagging",
+            "directions": 4,
+            "delays": [
+              [
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1
+              ],
+              [
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1
+              ],
+              [
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1
+              ],
+              [
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1
+              ]
+            ]
+          },
+          "sha256": "47b0b0b0809c27456a18fbbf3654da465e0468f740de9643afdfe165dbf58be7"
+        },
+        {
+          "name": "tail_dtiger",
+          "baseSha256": "3d9352203e4990c3fc1870f7616b993f2fe0dc03f578daeb35fbd3bd442ca074",
+          "baseState": {
+            "name": "tail_dtiger",
+            "directions": 4
+          },
+          "sha256": "679c5f16af9de34d2222897ed8e1bafd9a5acb40ed490fd52086d7d22508c7ed"
+        },
+        {
+          "name": "tail_dtiger_behind",
+          "baseSha256": "916ffd471964f95bcdda6ebad25879cec0df9a33183e2a12ab93e9a4cd37b79f",
+          "baseState": {
+            "name": "tail_dtiger_behind",
+            "directions": 4
+          },
+          "sha256": "73d9b1726d95e27eee98df7d57dff9751ea6c37884125a7549623500b59c3e5d"
+        },
+        {
+          "name": "tail_dtiger_front",
+          "baseSha256": "adde7224392984f2fa566342cd33835a814d9a6014488eaaacee139d334e9989",
+          "baseState": {
+            "name": "tail_dtiger_front",
+            "directions": 4
+          },
+          "sha256": "e07d3a1f2df1e818a052ccc1dbf0375f8c1a4d296b8912f095b057513d00de03"
+        },
+        {
+          "name": "tail_dtiger_wagging",
+          "baseSha256": "9375eabfe723895e2250355e048cb96c806e63b7fc6cb23428b341f59a7adfe4",
+          "baseState": {
+            "name": "tail_dtiger_wagging",
+            "directions": 4,
+            "delays": [
+              [
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1
+              ],
+              [
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1
+              ],
+              [
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1
+              ],
+              [
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1
+              ]
+            ]
+          },
+          "sha256": "fc1445a1e8775e99094d4d610d127b8e77b2b047c7a4aaf5e53e4eb4ca76c2ab"
+        },
+        {
+          "name": "tail_large",
+          "baseSha256": "394fc01112a54317d2b7f013972a5fea24ada93e2cbec808357d8dbd764985f6",
+          "baseState": {
+            "name": "tail_large",
+            "directions": 4
+          },
+          "sha256": "df9618c823e7a462d642d96820a430c2f44e74d87e2df42c309afb0bb03ee063"
+        },
+        {
+          "name": "tail_large_behind",
+          "baseSha256": "8e58e8426c51b523b221035f75d0f10849f17ea6be30ad8acaa5627787767cd9",
+          "baseState": {
+            "name": "tail_large_behind",
+            "directions": 4
+          },
+          "sha256": "1eb963ed26ce2c56a809f986084bd3588345c413d9937c47e4eac58b46d81731"
+        },
+        {
+          "name": "tail_large_front",
+          "baseSha256": "58c8aebb69d4d614c7c3a7096b661d4d41fbed7e6ba7495c84fd3d295c94e612",
+          "baseState": {
+            "name": "tail_large_front",
+            "directions": 4
+          },
+          "sha256": "3bb50fc31380d625a9fa48ab05c1a847eb2989e1b878c423cadc058ff7be2ab3"
+        },
+        {
+          "name": "tail_large_wagging",
+          "baseSha256": "80d3ef891a9c26142c029d2bfd9588bdf427cf20dc74b9840e973109370dab4d",
+          "baseState": {
+            "name": "tail_large_wagging",
+            "directions": 4,
+            "delays": [
+              [
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1
+              ],
+              [
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1
+              ],
+              [
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1
+              ],
+              [
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1
+              ]
+            ]
+          },
+          "sha256": "15ce0df4fa73f241e3df49e886de248760914aa86b59f799dd564437cb3ab699"
+        },
+        {
+          "name": "tail_ltiger",
+          "baseSha256": "2268e04f6f0eb501fede6471bb96b0ffc1050ca7f35ca46d7b45bf4e6c30506e",
+          "baseState": {
+            "name": "tail_ltiger",
+            "directions": 4
+          },
+          "sha256": "579ee166902020351141fa01e1319702fcb26dba408d604267c7bad23cd031a2"
+        },
+        {
+          "name": "tail_ltiger_behind",
+          "baseSha256": "69b0e3e7ca548654b7975e70e715dcbcca8ae095779e71f7ec7dac657f697242",
+          "baseState": {
+            "name": "tail_ltiger_behind",
+            "directions": 4
+          },
+          "sha256": "81cffd271b9830af1e2c254d99a77d8ee98782686ddc3f6eb601b0a3a714329b"
+        },
+        {
+          "name": "tail_ltiger_front",
+          "baseSha256": "e00c81e5811388bcf59b020bc904d73d0bffd00e9c83e8df2e9323625ccb6091",
+          "baseState": {
+            "name": "tail_ltiger_front",
+            "directions": 4
+          },
+          "sha256": "6dcd126bd7f1ec639dcbae324a967090d16918c6d0b37119885b58ebd513a929"
+        },
+        {
+          "name": "tail_ltiger_wagging",
+          "baseSha256": "208728d5969af6e64ab24e93fc21b9e82d484512448dd05d8a6d6fa18359cc84",
+          "baseState": {
+            "name": "tail_ltiger_wagging",
+            "directions": 4,
+            "delays": [
+              [
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1
+              ],
+              [
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1
+              ],
+              [
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1
+              ],
+              [
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1
+              ]
+            ]
+          },
+          "sha256": "4eaf3531cda14b476e5f0eee8937a0b5722cd67b5f47752fd00bf23dd37f20c4"
+        },
+        {
+          "name": "tail_smooth",
+          "baseSha256": "9254ed41004cfc850a2b2cdf660a1c5b59171b084699970f2c7ee86407441d3b",
+          "baseState": {
+            "name": "tail_smooth",
+            "directions": 4
+          },
+          "sha256": "89b19ac0588b53bab1796f92c7f0fff8664dd0179428a62c85225c11cf1fbd61"
+        },
+        {
+          "name": "tail_smooth_behind",
+          "baseSha256": "c639856f24d70ea10afd782822e26d6259775c6d85e90a9f84385f25d499e2cb",
+          "baseState": {
+            "name": "tail_smooth_behind",
+            "directions": 4
+          },
+          "sha256": "f22ba7856317dff647e41c2599e9cac8950ee7ecfb8501fdb5ea812003cd2d2b"
+        },
+        {
+          "name": "tail_smooth_behind_primary",
+          "baseSha256": "4c85056e87afe229ddfead1ad8c239f2bb946a572ca31e13a413e5f3a7ded331",
+          "baseState": {
+            "name": "tail_smooth_behind_primary",
+            "directions": 4
+          },
+          "sha256": "252820f2723ca61100af23f32f9035dc3e221a53ab0424ec03a4d7d38bf2ac79"
+        },
+        {
+          "name": "tail_smooth_behind_secondary",
+          "baseSha256": "5e64cd658c421e6be8180452e413521b5283ced3ba78c1c46ac4e7f9730f00b3",
+          "baseState": {
+            "name": "tail_smooth_behind_secondary",
+            "directions": 4
+          },
+          "sha256": "c044043f750fb4fa914155e5146bda16c98171e7193a18864d5fe2584907bbd5"
+        },
+        {
+          "name": "tail_smooth_front",
+          "baseSha256": "55c169080c992f153452eca3b037c8f4cccd6a84be8666d0b12bc99a3ede9dfb",
+          "baseState": {
+            "name": "tail_smooth_front",
+            "directions": 4
+          },
+          "sha256": "f3fed4777975559948e09446e3f5aa565a2ac5eae0043c3bf7eb6fd8e5ae7e48"
+        },
+        {
+          "name": "tail_smooth_primary",
+          "baseSha256": "09c050a0c67ab545a3899e42ae04c4cd8d94428cdb1602bd95f57121640636df",
+          "baseState": {
+            "name": "tail_smooth_primary",
+            "directions": 4
+          },
+          "sha256": "b1dc80fe64e6e1c2349fa255972c9533abfdd6a7858c14c8236d93616a8b023b"
+        },
+        {
+          "name": "tail_smooth_secondary",
+          "baseSha256": "ef2c3fc28c3288c44f31e3eb4e0549fa0fba69f2fa90c4033d541889a5c39ee8",
+          "baseState": {
+            "name": "tail_smooth_secondary",
+            "directions": 4
+          },
+          "sha256": "cff6500b186c6944b3f9c30a834918c2d20a34aa2135e0b3863d63ad28ac1126"
+        },
+        {
+          "name": "tail_smooth_wagging_primary",
+          "baseSha256": "9f1812d28ef2d28272303e8cf6e26e43cd91748caa171dfe8a1bfbe6c880e4ea",
+          "baseState": {
+            "name": "tail_smooth_wagging_primary",
+            "directions": 4,
+            "delays": [
+              [
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1
+              ],
+              [
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1
+              ],
+              [
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1
+              ],
+              [
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1
+              ]
+            ]
+          },
+          "sha256": "3adf37dd634c540e0d6172d97fe927052adb50ca70da273135586698dd5d85b7"
+        },
+        {
+          "name": "tail_smooth_wagging_secondary",
+          "baseSha256": "c298d68fc735f3f2fac36a50fe4d92004b4c514b3a136806b09a0c331faccfac",
+          "baseState": {
+            "name": "tail_smooth_wagging_secondary",
+            "directions": 4,
+            "delays": [
+              [
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1
+              ],
+              [
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1
+              ],
+              [
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1
+              ],
+              [
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1
+              ]
+            ]
+          },
+          "sha256": "8ba1a2e86d1dadd49a040545fcd493b90b67ff21051f0fe1ea1eaf34a477f2e1"
+        },
+        {
+          "name": "tail_spikes",
+          "baseSha256": "6e5fa26d6f8146fbc74ad47e697bef8160d057307d1a087b213b249239126db8",
+          "baseState": {
+            "name": "tail_spikes",
+            "directions": 4
+          },
+          "sha256": "0f4e20ebf18411a1f412fc768dbc38f63ae5ac95819b5811941169c8b6ee1bed"
+        },
+        {
+          "name": "tail_spikes_behind",
+          "baseSha256": "910ccd7bb7bb1f55dbc069871cdb30c042bc19b8348b9cdff6160b442e170856",
+          "baseState": {
+            "name": "tail_spikes_behind",
+            "directions": 4
+          },
+          "sha256": "5279a3ae47c16f15cd1ef2797c7caf2c6cbeddce5280e2080b1450d57e226909"
+        },
+        {
+          "name": "tail_spikes_front",
+          "baseSha256": "5193a27c62e9e558ae11182d5c83312d05307e80d7ab506f73468b166b7dd306",
+          "baseState": {
+            "name": "tail_spikes_front",
+            "directions": 4
+          },
+          "sha256": "6a74c546ef802ff9751d724c75898e751c46f22a90119699ffcc98b1169286a0"
+        },
+        {
+          "name": "tail_spikes_wagging",
+          "baseSha256": "faccc3f48257ac7669d3bce6d8ffd2bcc40e30d9ec4313e802cf1f35229cc90d",
+          "baseState": {
+            "name": "tail_spikes_wagging",
+            "directions": 4,
+            "delays": [
+              [
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1
+              ],
+              [
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1
+              ],
+              [
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1
+              ],
+              [
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1
+              ]
+            ]
+          },
+          "sha256": "293bb07b6944e5d4aea74bdb7c05300fd546930fe854d72a504f3770be59d479"
+        }
+      ]
+    },
+    {
+      "path": "Mobs/Demons/tomatokiller.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Mobs/Demons/tomatokiller.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": " taken from TG on commit https://github.com/tgstation/tgstation/commit/7e5f13f558253e76865e81c9641b7ec68e57754b, inhands by mubururu_ (github)",
+      "consumers": [
+        "MobTomatoKiller"
+      ],
+      "baseMetaSha256": "652bb444f2d8a289b21a553abcac6dba2f851297f84dbe36a096833f9d3f2cc3",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "alive",
+          "baseSha256": "654c11abb57d096bc36aa5c61bcd6f288855faceb31c9fe118cf6a83bc69122f",
+          "baseState": {
+            "name": "alive",
+            "directions": 4,
+            "delays": [
+              [
+                0.2,
+                0.2,
+                0.2
+              ],
+              [
+                0.2,
+                0.2,
+                0.2
+              ],
+              [
+                0.2,
+                0.2,
+                0.2
+              ],
+              [
+                0.2,
+                0.2,
+                0.2
+              ]
+            ]
+          },
+          "sha256": "412a029dbd09e65a21ce75bf3a99c1129bd225b3464956c4740095bfe9925281"
+        },
+        {
+          "name": "dead",
+          "baseSha256": "7c4f3d6f84360315374928828697dfd20bb1c73bcf9ebdff3b1047a29e260460",
+          "baseState": {
+            "name": "dead"
+          },
+          "sha256": "cbfc1b11cbe559a9df17bfb0c7b3ccfd46741d76c1c92d0af72eb58d4e116881"
+        }
+      ]
+    },
+    {
+      "path": "Mobs/Pets/shiva.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Mobs/Pets/shiva.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Redid the original tarantulas. Made by Nimfar11 (github) for SS14, recolored by andrew_fenriz (discord) for Space Station 14 server Мёртвый Космос",
+      "consumers": [
+        "AnimalShiva",
+        "MobSpiderShiva",
+        "SpawnMobShiva"
+      ],
+      "baseMetaSha256": "1cfc16ab8f742fde69b633753739d68ae4b6c31470c1935144a0d02c80bcd3a9",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "shiva",
+          "baseSha256": "b41ad3a1ea2b47d83b7e8e472d500a1f5de1afbe36fa63e801d80370c91a1e79",
+          "baseState": {
+            "name": "shiva",
+            "directions": 4
+          },
+          "sha256": "51e897d871062786e50cf71d2e7722cca0cb580f4339a20b0fcdc410bed95e15"
+        },
+        {
+          "name": "shiva-moving",
+          "baseSha256": "4ebe35ad1a38d0f73172c3bdecef6175c6ec0720e672ca68816885e646ba467f",
+          "baseState": {
+            "name": "shiva-moving",
+            "directions": 4,
+            "delays": [
+              [
+                0.2,
+                0.2,
+                0.2
+              ],
+              [
+                0.2,
+                0.2,
+                0.2
+              ],
+              [
+                0.2,
+                0.2,
+                0.2
+              ],
+              [
+                0.2,
+                0.2,
+                0.2
+              ]
+            ]
+          },
+          "sha256": "2fe3b6b80fd6c89c4aed58e3e5b69d04f13688a8afb09a0731f6ce9a0be7f641"
+        }
+      ]
+    },
+    {
+      "path": "Mobs/Silicon/chassis.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Mobs/Silicon/chassis.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at https://github.com/tgstation/tgstation/commit/faf6db214927874c19b8fa8585d26b5d40de1acc, derelict generic sprites modified by GoldenCan(GitHub), xenoborg sprites, created and modified by Samuka-C (github), Derelict Engineer, Janitor, Miner, Medical, and Assault Borg sprites by _miket on Discord, minor resprite of the service borg by Kittygyat (github), red cross on Syndi Medical Borg changed to blue to avoid Geneva issues by CDWimmer (GitHub), xenoborg_heavy_rad by august-sun (Github), universal by amaliz (discord)",
+      "consumers": [
+        "BaseBorgChassisNotIonStormable",
+        "BaseXenoborgChassis",
+        "BorgChassisSelectable",
+        "Content.Server/Silicons/Borgs/BorgSwitchableTypeSystem.cs#L36",
+        "MechanizedTreatment",
+        "SpawnPointBorg",
+        "SpawnPointGhostDerelictCyborg",
+        "SpawnPointGhostRoleXenoborg",
+        "SpawnPointXenoborg",
+        "XenoborgEngi",
+        "XenoborgHeavy",
+        "XenoborgModuleGuidedMissileLauncher",
+        "XenoborgModuleHeavyRadioactive",
+        "XenoborgScout",
+        "XenoborgStealth"
+      ],
+      "baseMetaSha256": "00f7edae6c580527eed67f5c4b8808a57de47fed6e2dee23612b598fdc2aa629",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "medical",
+          "baseSha256": "43ac03567e2579247e733f3b2cbb52cb61218c5484ae065249c248f4f27b93c9",
+          "baseState": {
+            "name": "medical",
+            "directions": 4,
+            "delays": [
+              [
+                0.1,
+                0.2,
+                0.1
+              ],
+              [
+                0.1,
+                0.2,
+                0.1
+              ],
+              [
+                0.1,
+                0.2,
+                0.1
+              ],
+              [
+                0.1,
+                0.2,
+                0.1
+              ]
+            ]
+          },
+          "state": {
+            "name": "medical",
+            "directions": 4,
+            "delays": [
+              [
+                0.1,
+                0.2,
+                0.2,
+                0.1
+              ],
+              [
+                0.1,
+                0.2,
+                0.2,
+                0.1
+              ],
+              [
+                0.1,
+                0.2,
+                0.2,
+                0.1
+              ],
+              [
+                0.1,
+                0.2,
+                0.2,
+                0.1
+              ]
+            ]
+          },
+          "sha256": "b34e781bc0c7f964f042260496665f1d3b44396db523c2cb1b9e2d3b25736722"
+        },
+        {
+          "name": "medical_moving",
+          "baseSha256": "e7fd33e6832ea249c48e5bbedda97f9bf9aa993d2b8740c6d212b4e73e265a05",
+          "baseState": {
+            "name": "medical_moving",
+            "directions": 4,
+            "delays": [
+              [
+                0.1,
+                0.2,
+                0.1
+              ],
+              [
+                0.1,
+                0.2,
+                0.1
+              ],
+              [
+                0.1,
+                0.2,
+                0.1
+              ],
+              [
+                0.1,
+                0.2,
+                0.1
+              ]
+            ]
+          },
+          "state": {
+            "name": "medical_moving",
+            "directions": 4,
+            "delays": [
+              [
+                0.1,
+                0.1,
+                0.1,
+                0.1
+              ],
+              [
+                0.1,
+                0.1,
+                0.1,
+                0.1
+              ],
+              [
+                0.1,
+                0.1,
+                0.1,
+                0.1
+              ],
+              [
+                0.1,
+                0.1,
+                0.1,
+                0.1
+              ]
+            ]
+          },
+          "sha256": "3885f291bc6029dca876cf3bf2b7ba106efafec3fe3f0ed1f664f7f65fabaf95"
+        }
+      ]
+    },
+    {
+      "path": "Mobs/Silicon/station_ai.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Mobs/Silicon/station_ai.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from vgstation at https://github.com/vgstation-coders/vgstation13/blob/e2923df112df8aa025846d0764697bad6506586a/icons/mob/AI.dmi - modified by chromiumboy, base modified by monotheonist.\nai_camera changed by lzk228",
+      "consumers": [
+        "Content.Client/Silicons/StationAi/StationAiFixerConsoleWindow.xaml.cs#L24",
+        "Content.Client/Silicons/StationAi/StationAiFixerConsoleWindow.xaml.cs#L25",
+        "Content.Shared/Silicons/StationAi/SharedStationAiSystem.Customization.cs#L15",
+        "KillStationAiObjective",
+        "PlayerStationAiAssembly",
+        "PlayerStationAiEmpty",
+        "PlayerStationAiPreview",
+        "StationAiCore",
+        "StationAiHolo",
+        "StationAiIconAi",
+        "StationAiIconAngel",
+        "StationAiIconBase",
+        "StationAiIconBliss",
+        "StationAiIconClown",
+        "StationAiIconDorf",
+        "StationAiIconHeartline",
+        "StationAiIconSmiley"
+      ],
+      "baseMetaSha256": "83682402b3caffa0fb082a7c26efa7891ad81180bf5e8b090c14fb7dd35986f2",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "ai_camera",
+          "baseSha256": "56c3bd55610e0a61939129c0043462386acea90b11630889d761ecb4ebf5b412",
+          "baseState": {
+            "name": "ai_camera",
+            "delays": [
+              [
+                1.0,
+                1.0
+              ]
+            ]
+          },
+          "sha256": "0850cf0c83ddb2f0c21457e73445fdb1411685a4388ffeaf77e765e67a23eaca"
+        }
+      ]
+    },
+    {
+      "path": "Mobs/Species/Human/parts.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Mobs/Species/Human/parts.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "https://github.com/tgstation/tgstation/blob/8024397cc81c5f47f74cf4279e35728487d0a1a7/icons/mob/human_parts_greyscale.dmi and modified by DrSmugleaf. eyelid* by qrwas (GitHub).\nhttps://github.com/tgstation/tgstation/blob/8024397cc81c5f47f74cf4279e35728487d0a1a7/icons/mob/human_parts_greyscale.dmi and modified by DrSmugleaf, also modified by Ko4erga (discord)",
+      "consumers": [
+        "AITimedSpawner",
+        "AnomalyTrapBluespace",
+        "AnomalyTrapElectricity",
+        "AnomalyTrapFlesh",
+        "AnomalyTrapFlora",
+        "AnomalyTrapGravity",
+        "AnomalyTrapIce",
+        "AnomalyTrapPyroclastic",
+        "AnomalyTrapRock",
+        "AnomalyTrapSanta",
+        "AnomalyTrapShadow",
+        "AnomalyTrapTech",
+        "ChameleonDisguise",
+        "OrganDwarfAppearance",
+        "OrganHumanExternal",
+        "OrganHumanEyes",
+        "OrganReptilianEyes",
+        "OrganSlimePersonEyes",
+        "RandomHumanoidSpawnerNukeOp",
+        "RandomHumanoidSpawnerSyndicateAgent",
+        "RitualSeat",
+        "SpawnMobHuman",
+        "SpawnMobSyndicateFootSoldier",
+        "UplinkDnaScramblerImplant"
+      ],
+      "baseMetaSha256": "eceee3d245635914dd6b0056d591f010518c86719fe981349ce97a733355803c",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "head_f",
+          "baseSha256": "5d97d21e994a918d6666cc5d839bac2ce156746b11c0edafd37816be1de02e1b",
+          "baseState": {
+            "name": "head_f",
+            "directions": 4
+          },
+          "sha256": "7c4bd0e9f65566158214597b7c7028b387a52d3bd1f063d4c3d915c65758a0d6"
+        },
+        {
+          "name": "head_m",
+          "baseSha256": "6602f37ca07c49892951631ebfba0e9110042d94070e172ba8d31ac62272c5b1",
+          "baseState": {
+            "name": "head_m",
+            "directions": 4
+          },
+          "sha256": "91d7dbb484e77042f867da8b295e05fa1e6d33133b1545870e22d34371adf530"
+        },
+        {
+          "name": "l_arm",
+          "baseSha256": "1e0007c0a7978d8d966f1f24a24a9490f7a4e3d1db07fe59a866ed6385361d9a",
+          "baseState": {
+            "name": "l_arm",
+            "directions": 4
+          },
+          "sha256": "4a325d4957888eb4c6def4554846c8c5d49af52905d306f9802125d3757e23c7"
+        },
+        {
+          "name": "l_foot",
+          "baseSha256": "830d514a18b800fa4d37532cc5b531cdb5b834c230375cbb9971fd03476ba71b",
+          "baseState": {
+            "name": "l_foot",
+            "directions": 4
+          },
+          "sha256": "a0f5c0870c7294fd560f7e51937f0c5d0b399f83aa91b9d73198a7310fbe71ff"
+        },
+        {
+          "name": "l_hand",
+          "baseSha256": "23e25d1378cd5d486f9ff22a392ed1de52d79db9f6c1a377ee70fe7fec1a2486",
+          "baseState": {
+            "name": "l_hand",
+            "directions": 4
+          },
+          "sha256": "c09f5389ab7ad0947f189e24838b1ed4e824fdd94b36bd6a22fff61eb9855cd3"
+        },
+        {
+          "name": "l_leg",
+          "baseSha256": "f776ed024ed057a92275bc859b3aa1229a943631b5faf2a3ca9c2ed908ae90ae",
+          "baseState": {
+            "name": "l_leg",
+            "directions": 4
+          },
+          "sha256": "99ffee91f5faee19a180f03990a69970122e051465cdde3d65dd746e94a4e6a0"
+        },
+        {
+          "name": "r_arm",
+          "baseSha256": "eda0e05f9f2b44ff0e6cd8035cc76910553f0d798305e0d505789dd91f3d3b19",
+          "baseState": {
+            "name": "r_arm",
+            "directions": 4
+          },
+          "sha256": "97304934133b5052798a67669b51192b51699e2f181c494372c9650ac394210f"
+        },
+        {
+          "name": "r_foot",
+          "baseSha256": "9c4a850ba8340711af2a94f70c75a7d371b9a1c6fb78019f81b6346e9b51e5dc",
+          "baseState": {
+            "name": "r_foot",
+            "directions": 4
+          },
+          "sha256": "9a3a6bc3e38355d5d02678a11ece8c04e593562dffa1b39ed238a40bb9f330a1"
+        },
+        {
+          "name": "r_hand",
+          "baseSha256": "1015a6def68fa6fbc9867140b760c93f1cce49eb44d481dbe01df664da9001f5",
+          "baseState": {
+            "name": "r_hand",
+            "directions": 4
+          },
+          "sha256": "d5dcd8376b69580c884388e0eb99ba9d5ec006be583ac9ff77301d1f9ddbc8f2"
+        },
+        {
+          "name": "r_leg",
+          "baseSha256": "62a59859ffaec108d4b94df433b962959124d0975645faaae886043af6e376d9",
+          "baseState": {
+            "name": "r_leg",
+            "directions": 4
+          },
+          "sha256": "a77b37f4938f689d1170efb0e5cea88453d14f5f5e4c61b863402ae70201a0ac"
+        },
+        {
+          "name": "torso_f",
+          "baseSha256": "62e6524ba4262710b7232016bbaf19787fb0935b0d438e09ebbae243cc8d0255",
+          "baseState": {
+            "name": "torso_f",
+            "directions": 4
+          },
+          "sha256": "7baa6ff0cd986ded47856f4fd01c256ee8a27cb3b03947ba40b2f43aa1c42227"
+        },
+        {
+          "name": "torso_m",
+          "baseSha256": "a1efdde1c3d3383128ee1efccd04d0ba837d63885b6d386e3b6aec8936055013",
+          "baseState": {
+            "name": "torso_m",
+            "directions": 4
+          },
+          "sha256": "61f937c469f495c0f099107cd58f183d7724e86c1727982fd741169bd2a1b5f9"
+        }
+      ]
+    },
+    {
+      "path": "Mobs/Species/Reptilian/parts.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Mobs/Species/Reptilian/parts.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "https://github.com/tgstation/tgstation/blob/08898964e67a0d517ca4e47eec7039394b694ac2/icons/mob/species/lizard/bodyparts.dmi",
+      "consumers": [
+        "OrganReptilianExternal"
+      ],
+      "baseMetaSha256": "ad143c912201073986e1dd2339698537cf4f8f90369af4eb51e00976643befaa",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "head_f",
+          "baseSha256": "f3cf3f1b195115f47b3b329d76a65a5f09e631453e1d6d87c8d871d58f454c1b",
+          "baseState": {
+            "name": "head_f",
+            "directions": 4
+          },
+          "sha256": "d8649c5c038b8708f0f26c1c3b30c819e508a0e6329faf055ac8dbcb3dca2a6b"
+        },
+        {
+          "name": "head_m",
+          "baseSha256": "ff66881fe4447a2a1054bd16932571438460cfefb5e93468c59e5cf9aab89a85",
+          "baseState": {
+            "name": "head_m",
+            "directions": 4
+          },
+          "sha256": "fec3c12573cd6a79a2703271ffffcec343968cd12cbfba2f837b15ae9b6803d1"
+        },
+        {
+          "name": "l_arm",
+          "baseSha256": "94fda77adf8ba447521057da5fc61aa5b9e996c500f9b4016aa2ffe8d6da6fe4",
+          "baseState": {
+            "name": "l_arm",
+            "directions": 4
+          },
+          "sha256": "171554f5a660d8c1e1a1f5e500131bd5ad9c1a8ee2cf5f5456e172a41d192f43"
+        },
+        {
+          "name": "l_foot",
+          "baseSha256": "0832e4921098f9b24afc481bffa22fa9a75f0abfed861df58bf6f158a6097256",
+          "baseState": {
+            "name": "l_foot",
+            "directions": 4
+          },
+          "sha256": "cb9acd976b7ee243b31e854186bdc0763102918ee603a5bbe82339df67ce9675"
+        },
+        {
+          "name": "l_hand",
+          "baseSha256": "7c9d5bf3c1187618f2f92bcd7084a0430ba7ba62113c2a31eb55697df7a01dff",
+          "baseState": {
+            "name": "l_hand",
+            "directions": 4
+          },
+          "sha256": "5fa707978df14e0997c1ca97667dc160166decff45920f2968f25d978bb6c773"
+        },
+        {
+          "name": "l_leg",
+          "baseSha256": "bdbeabec3c343c18e8c2ff26c53350ea08bd6ea7e4a9f129c2b4dda21d2a4bbb",
+          "baseState": {
+            "name": "l_leg",
+            "directions": 4
+          },
+          "sha256": "1a69306a6fb1b9a79eb9156f386b38f0db9ea84ace09eb83d4648dcbf002e0c1"
+        },
+        {
+          "name": "r_arm",
+          "baseSha256": "4003c244d5972c879671c0cb4e8445c603d38af0fd244555eeb010a048cc679c",
+          "baseState": {
+            "name": "r_arm",
+            "directions": 4
+          },
+          "sha256": "5a6991f0a89f2f69def12f73209037c72ee5c166e1b76f5822d890d783aa3adc"
+        },
+        {
+          "name": "r_foot",
+          "baseSha256": "c176a396d5e1839f320acd026843495a37359919cc64ee94ce74f5b481b01eba",
+          "baseState": {
+            "name": "r_foot",
+            "directions": 4
+          },
+          "sha256": "1347c62e851ca25da41491f5ba6eb109c2962da9e80ead47470d0af40cc1eb4e"
+        },
+        {
+          "name": "r_hand",
+          "baseSha256": "adc5d92aa731a6cde8fbccb2318df2c3d1c0740a90e038fe600d9e16e0d2fabc",
+          "baseState": {
+            "name": "r_hand",
+            "directions": 4
+          },
+          "sha256": "1cf23c1dbb7a1708bd368fbc988a639bfb5562cf049f501ad80ce0d1b125f372"
+        },
+        {
+          "name": "r_leg",
+          "baseSha256": "954199e13bf98edee8efff948c337fe5662756b2cd019501c08c3957e17f5c1d",
+          "baseState": {
+            "name": "r_leg",
+            "directions": 4
+          },
+          "sha256": "8871532778a3e72896a154a5b4bf7b15ffb95d24b12a14132834179f090dcdc4"
+        },
+        {
+          "name": "torso_f",
+          "baseSha256": "5c061af010e835d02e8fd8285e53f62765d8835dbc2ef47b5027dde95df6d1f9",
+          "baseState": {
+            "name": "torso_f",
+            "directions": 4
+          },
+          "sha256": "e570bbd117d33aca3d41dd7d2d60768038c5082003a7df6e7edd70fb9fe77008"
+        },
+        {
+          "name": "torso_m",
+          "baseSha256": "05e0c1fa8f428d15106ac619cd5d172a0d78490954d17c9a39bf7829f49c9da8",
+          "baseState": {
+            "name": "torso_m",
+            "directions": 4
+          },
+          "sha256": "4a51ed7167b88cf8f32b52a4fd1b1ab1eefdecc9b4a529ba723992af060939c1"
+        }
+      ]
+    },
+    {
+      "path": "Mobs/Species/Vox/displacement.rsi",
+      "source": "SS14_SS220@56ff814176b0b3a81f7600ad68e3df804f01ebd1:Resources/Textures/Mobs/Species/Vox/displacement.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "jumpsuit state made by PJB3005. back, hand, head, and eyes states made by Flareguy, ears, hand_l, hand_r, hair and shoes made by TheShuEd, neck and belt made by Dinazewwr (Discord) for SS220, eyes and hand resprited by Dinazewwr (Discord) for SS220, outer sprited by EstKemran (Github)",
+      "consumers": [
+        "AppearanceVox",
+        "OrganVoxHead"
+      ],
+      "baseMetaSha256": "fa98942a2f5960eae04e9d550b0336a1f5be0e572d5f2e43a618af596f152d22",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        },
+        "load": {
+          "srgb": false
+        }
+      },
+      "states": [
+        {
+          "name": "eyes",
+          "baseSha256": "a3e96fddd749c83b0ce92cb802546c6dc739e9402d2a8111eb3169c322ef24c6",
+          "baseState": {
+            "name": "eyes",
+            "directions": 4
+          },
+          "sha256": "6196d8c2b96d387b726851e3760545d68d46df08d1264cfe4a3b66af6ae2f226"
+        },
+        {
+          "name": "hand",
+          "baseSha256": "f857cec32558d6b76c37a75d5d2368009492e4487898af0b4916f0037b4b647f",
+          "baseState": {
+            "name": "hand",
+            "directions": 4
+          },
+          "sha256": "1ea139ab6e83982dbc5d8ab06039ccc8cf9c1dec4756f46efb2476f5169f3524"
+        }
+      ]
+    }
+  ]
+}

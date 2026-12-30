@@ -1,0 +1,5021 @@
+{
+  "version": 1,
+  "id": "shared-guns",
+  "dependsOn": [],
+  "sprites": [
+    {
+      "path": "Objects/Weapons/Guns/Ammunition/Boxes/rifle.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Objects/Weapons/Guns/Ammunition/Boxes/rifle.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from vgstation at commit https://github.com/vgstation-coders/vgstation13/commit/ca674eff9d23e04357b7609ef7e07eadfc1a993f, modified by ps3moira (github)\nTaken from cev-eris at https://github.com/discordia-space/CEV-Eris/raw/89456d18dd3e7c330839121e3c6bc8c609700137/icons/obj/ammo.dmi , tweaked by Alekshhh",
+      "consumers": [
+        "BaseMagazineBoxRifle"
+      ],
+      "baseMetaSha256": "e22a0ad6b0146d4b8e1f67112688fb2ecba036acaed4ccac0bcf1f03f199a21c",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "base-big",
+          "baseSha256": "dd65e539332296e95e70462f2fc97a643b088842d15fa7c71942e059da03ae08",
+          "baseState": {
+            "name": "base-big"
+          },
+          "sha256": "bccf53a5db8adc9e254d5a64b63809076957cf0e107201146b80bc8ec48703f3"
+        },
+        {
+          "name": "mag-big-1",
+          "baseSha256": "dc7a8592d9fa83819b4cfe9e7126e863f7c2fc364b5dad97a0c5edbac4bd7c3c",
+          "baseState": {
+            "name": "mag-big-1"
+          },
+          "sha256": "e4a38e2d46bda799ad914048d75f3f23926b33ecec87c24832bf07bbaa686130"
+        },
+        {
+          "name": "mag-big-2",
+          "baseSha256": "2a214a55207aff20148421df17dc0f178c06591cc24921d324ea49ae0f8ccea2",
+          "baseState": {
+            "name": "mag-big-2"
+          },
+          "sha256": "40a842c96d595d06237b66153a4485c49223db73b0ef055a00d77d0d82fef6a5"
+        },
+        {
+          "name": "mag-big-3",
+          "baseSha256": "cb92a60f753324861955cafa1a56b37ffd0ae8a2e24748980a6b3bca0014f856",
+          "baseState": {
+            "name": "mag-big-3"
+          },
+          "sha256": "d4e8d7120a508a46c8a1c2810a06cd72b7f757ad212ca0ff8957647067a88f09"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Weapons/Guns/Ammunition/Boxes/shotgun.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Objects/Weapons/Guns/Ammunition/Boxes/shotgun.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Sprites by SpaceRox1244, another sprites mags by @mishutka09(discord:1152277579206774854)",
+      "consumers": [
+        "AmmoProviderShotgunShell"
+      ],
+      "baseMetaSha256": "80c9e09a7460f066d5a830bc29eb903acd3949ef5d9d9c9015b68f9ccd665516",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "mag-beanbag-1",
+          "baseSha256": "b885e27d2bfc9a6e45735ab04f4d7e94315c5e951c3bb65e4a7ab2d0bd15dbb7",
+          "baseState": {
+            "name": "mag-beanbag-1"
+          },
+          "sha256": "f73f036f9bf20e2e7384cb3659854f7ea3f848a900ffba6a4bf7a2828f492ec1"
+        },
+        {
+          "name": "mag-beanbag-2",
+          "baseSha256": "f93f12d509f112c648b6e5ed56512663f082ae9cfadfcccb817dad3600fed535",
+          "baseState": {
+            "name": "mag-beanbag-2"
+          },
+          "sha256": "00bacf8c29260e9b3a59327c2389ec99262e29c29541a12abb4524152b1b9407"
+        },
+        {
+          "name": "mag-beanbag-3",
+          "baseSha256": "a72e3553ab631de5796317b92e8aa8b90b7a65fd2e14f79d848839320981ce21",
+          "baseState": {
+            "name": "mag-beanbag-3"
+          },
+          "sha256": "bd6b6068a307725de137be17e6d8a48561cf2b6727050e9852447813848f32df"
+        },
+        {
+          "name": "mag-beanbag-4",
+          "baseSha256": "8b9302e7e34f6aed4df97c656da8b79e21e95482bbda3b71f41009f8a016e634",
+          "baseState": {
+            "name": "mag-beanbag-4"
+          },
+          "sha256": "63f46116f381b73fa0551a06ab3158980465209f2cc0a884253e1a39c39630e1"
+        },
+        {
+          "name": "mag-flare-1",
+          "baseSha256": "3d6a78bb363b6af13ca5108be903d7ef670b4c8a8f97ff966fdc9cd96871ad7d",
+          "baseState": {
+            "name": "mag-flare-1"
+          },
+          "sha256": "de54b9ff4abaffc5e7241fae22aff423a38a6b7fd03f57a4e00b835895b71ee5"
+        },
+        {
+          "name": "mag-flare-2",
+          "baseSha256": "13c7cfe11f119ed1e392d881c38410219ebb43ec08e2c73c4c81e4e44d6cb541",
+          "baseState": {
+            "name": "mag-flare-2"
+          },
+          "sha256": "f43dd5342302fd88fd3d83c6f207b858800935cf338df74fcc90be9c55c19657"
+        },
+        {
+          "name": "mag-flare-3",
+          "baseSha256": "18673450cffa78b62e06c283394692b90860d8089c998f0941f1295bada9ebc9",
+          "baseState": {
+            "name": "mag-flare-3"
+          },
+          "sha256": "3c82d4ab97dd6bee1b5d8f2f218814281b094ceadc69158106571edf6f0bbafa"
+        },
+        {
+          "name": "mag-flare-4",
+          "baseSha256": "bdf4d040751a3c098108c7d2cc91b4054b77b682b98b51af709efa453ce4fd95",
+          "baseState": {
+            "name": "mag-flare-4"
+          },
+          "sha256": "1bdff1ecd388e934b444bceb985b9023155044eccf01b61088942a4f8e518d26"
+        },
+        {
+          "name": "mag-incend-1",
+          "baseSha256": "eee12a740af2de18f4b1fde4137e3e0289d85cae58001e6d3cb80e046153273c",
+          "baseState": {
+            "name": "mag-incend-1"
+          },
+          "sha256": "d398d67defba096fa83b7908af34bc788f33a080e382c506b930ec1f8c8434f4"
+        },
+        {
+          "name": "mag-incend-2",
+          "baseSha256": "2d5f6ae53598175d8f8b1eb0a31364fdf5fee7ffd243308582e7f4fe223b6a80",
+          "baseState": {
+            "name": "mag-incend-2"
+          },
+          "sha256": "fe063cccfbde3396ef383fb320809d8e64e2d3e0e5a70a7a25c50383f38a255a"
+        },
+        {
+          "name": "mag-incend-3",
+          "baseSha256": "ee19bbc8b78221ee674b16d0dce3e50a7f1565642966f2000445b6b9fea37f63",
+          "baseState": {
+            "name": "mag-incend-3"
+          },
+          "sha256": "8933cfc7dfea62baabd31a6acd425ac861ee9841ca2eda21e166dcc0bb6a1899"
+        },
+        {
+          "name": "mag-incend-4",
+          "baseSha256": "7d26421e47c88352f807d1469d7424ffb746c7042519f293ded9d29a30913b09",
+          "baseState": {
+            "name": "mag-incend-4"
+          },
+          "sha256": "204d9b482821d319faa9434c01aa0034e0a6302f66b1ecaecc08e8ce3a50c04a"
+        },
+        {
+          "name": "mag-practice-1",
+          "baseSha256": "dfcb493dbc5aaaee6f1ae60771009f9237863bf24b015414cc421cc0ae488c31",
+          "baseState": {
+            "name": "mag-practice-1"
+          },
+          "sha256": "de49570edbfdd97bf0295dadb4cf8ab6a7e288411bb49f7e774a1d38114d6c88"
+        },
+        {
+          "name": "mag-practice-2",
+          "baseSha256": "9bbf499d19f087aa78f37ff1bff62f1744203d0d2a415bbe0e786833226f29ef",
+          "baseState": {
+            "name": "mag-practice-2"
+          },
+          "sha256": "2976808605aab62694ccf369373bda6e2e61ddc21c0d1ec0353fcaeafd56ef63"
+        },
+        {
+          "name": "mag-practice-3",
+          "baseSha256": "9f02d5ee8f7fe479c842688cf5967dc6fefeab33779f25a7e00234be724889b5",
+          "baseState": {
+            "name": "mag-practice-3"
+          },
+          "sha256": "65d39e123cfa8c0624d468fdd319275e31ab6798283e92a5ef754995b4b5841a"
+        },
+        {
+          "name": "mag-practice-4",
+          "baseSha256": "2fe1d0ebea26ce6c870a207349e78ce9ef23503321292da1f691f09dc2b2cd84",
+          "baseState": {
+            "name": "mag-practice-4"
+          },
+          "sha256": "f8a845ae9d7420302d0724178bf038ecce23682621b8148b302f09b75d9b2ef3"
+        },
+        {
+          "name": "mag-slug-1",
+          "baseSha256": "856f2afcddaa71e2474aef3492e1629a69f60b8eb67cac7d900fd7e97d4037fe",
+          "baseState": {
+            "name": "mag-slug-1"
+          },
+          "sha256": "0e558a603f85b2f6583276ea54818505ecf72784f3d80b23f9f1ccd7c84de44a"
+        },
+        {
+          "name": "mag-slug-2",
+          "baseSha256": "b175b70ae63d2f660e2cce30f20b92fa0baca09035d3dc666ad0ee4155227d4d",
+          "baseState": {
+            "name": "mag-slug-2"
+          },
+          "sha256": "ed33316cec220d8dea65a9737c588adcf7c5f6820a2cbfa7242edb1734320d4c"
+        },
+        {
+          "name": "mag-slug-3",
+          "baseSha256": "4aaec05faa20b6bcd960030b9a0ed2d1c70867429f92995fb4edfa6f7a29d9bf",
+          "baseState": {
+            "name": "mag-slug-3"
+          },
+          "sha256": "1e0201297132a30a8cbf4cd5a4ba1ff243e0c4b67bcee4450d59aa44fea54ac9"
+        },
+        {
+          "name": "mag-slug-4",
+          "baseSha256": "551dd2971dd916eb5a4800720cb53c67fd69bbb1cb90d392b29e61312f033859",
+          "baseState": {
+            "name": "mag-slug-4"
+          },
+          "sha256": "a3d012002a0380c25348b13fe6a24dea7e409990560a908046c2b36558097fc2"
+        },
+        {
+          "name": "mag-tranq-1",
+          "baseSha256": "c6b25d19fdc3a3b294421d3b2a8ce5730502825d31c43c69b6d04c5844303a6d",
+          "baseState": {
+            "name": "mag-tranq-1"
+          },
+          "sha256": "1c2418b410a115fd9d15455b6fc11f289b44021cb80c6c63a267a5e72912ade9"
+        },
+        {
+          "name": "mag-tranq-2",
+          "baseSha256": "62812bb4446ccabac1c3748b377ca6ecfb127d51f3deec0152a6c30098215e1f",
+          "baseState": {
+            "name": "mag-tranq-2"
+          },
+          "sha256": "8e713252e9a69364e24c2faad36eb65fa254559fdb1ad20cf39a4ce8af2392ee"
+        },
+        {
+          "name": "mag-tranq-3",
+          "baseSha256": "a1fc7fd7df948584a212dc2e22206c84113a945933f11be56ee53e8eecd603f5",
+          "baseState": {
+            "name": "mag-tranq-3"
+          },
+          "sha256": "e9c56fe8505d292e0e50a55a78c4f219c1e1a461de89984c473886bcc3e272b3"
+        },
+        {
+          "name": "mag-tranq-4",
+          "baseSha256": "43e3e71983139421bb7ea8775f612099c0431974a9a991886fc411964bf4e2a8",
+          "baseState": {
+            "name": "mag-tranq-4"
+          },
+          "sha256": "a7837755a2c55e93ee570b3b8280fd678a6332e8178a0649f36be0a4af1efb0e"
+        },
+        {
+          "name": "mag-uranium-1",
+          "baseSha256": "2980d57db2034a1b2804ff79e2e2bb859c7c7bb6549cd36e79feb317865698cf",
+          "baseState": {
+            "name": "mag-uranium-1"
+          },
+          "sha256": "30ebd0c24c8ce63f5a64bc8f5a882178aa2a537585a5ef7884f58a7520640fd6"
+        },
+        {
+          "name": "mag-uranium-2",
+          "baseSha256": "9449961591486c2ca76139b09c1b1d85defd1bd95f847016783ed37694c09b2f",
+          "baseState": {
+            "name": "mag-uranium-2"
+          },
+          "sha256": "3c5b6388396cb29bd5d655b08cdf929c8c99a9ce326c49b384e67825dbd471f2"
+        },
+        {
+          "name": "mag-uranium-3",
+          "baseSha256": "e1443bd32d175650ef61d79065a9f17e727f5d0d106d597e84d923b909f9562b",
+          "baseState": {
+            "name": "mag-uranium-3"
+          },
+          "sha256": "a81230df18bb87eb2f9ee9478d3253834b48f783e6d4fbcdc2a3054a6dccf1fb"
+        },
+        {
+          "name": "mag-uranium-4",
+          "baseSha256": "7729d4864e7889ef42a17c12d9819d58afb429c8aabbc325c2bf01f8bfb20216",
+          "baseState": {
+            "name": "mag-uranium-4"
+          },
+          "sha256": "9417f4403d9798445fbe12da33282d920f65a3d22826cde1a786c3ada1c2acb8"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Weapons/Guns/Ammunition/Casings/shotgun_shell.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Objects/Weapons/Guns/Ammunition/Casings/shotgun_shell.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "https://github.com/discordia-space/CEV-Eris/raw/e1d495c3faf4642b6ec1c4be8acc7cd5bc51d785/icons/obj/ammo.dmi, improvised ammo from https://github.com/tgstation/tgstation/ at commit fb2d71495bfe81446159ef528534193d09dd8d34, uranium ammo is a modification of the slug sprite by Boaz1111, resprite by sastr. (discord) for Space Station 14 server Мёртвый Космос",
+      "consumers": [
+        "BaseShellShotgun"
+      ],
+      "baseMetaSha256": "a3736385d58f8d21cc226ea1969521154e68f811e5afe632c34ae2ce1edcdc69",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "base",
+          "baseSha256": "74a3417993a6723bb4e9e8fbbba4eed62773f15b187bc1d1cfdb534e0569bcf1",
+          "baseState": {
+            "name": "base"
+          },
+          "sha256": "74e9a6ff4c067f2621a753a82e4cd63641a1f80e5e1d5dd5e8fb0b665f1cc796"
+        },
+        {
+          "name": "base-spent",
+          "baseSha256": "68f96867614301dff68fecdebbbd5bf103ce18bf95f2abc3ce391212731a8d5b",
+          "baseState": {
+            "name": "base-spent"
+          },
+          "sha256": "4fa4e88127a869d56fd04dc8dbb90e4897a1141f59bfa9d5314fb91be625b3dd"
+        },
+        {
+          "name": "beanbag",
+          "baseSha256": "c2e61237c8c6de3e0f0b6166bf99c4beb61b55fa965d4ed7df979af2060640cd",
+          "baseState": {
+            "name": "beanbag"
+          },
+          "sha256": "98be24145e2e00de751bd3f9b579ab153f6306d061a06ddff14ae4e42258cb61"
+        },
+        {
+          "name": "beanbag-spent",
+          "baseSha256": "33afd6abdf3d7a6837b137abc15846a9f38a973547adf459e489b26d32c98572",
+          "baseState": {
+            "name": "beanbag-spent"
+          },
+          "sha256": "a967045b5ec8304c12d53fb8839b38ad23380e2040043644276d2117e546ecf6"
+        },
+        {
+          "name": "blank",
+          "baseSha256": "5fd42405259748e39198461ef9efdd0dc46dbc0dae97b67feefff77f8c2bff2e",
+          "baseState": {
+            "name": "blank"
+          },
+          "sha256": "b8b6e01fc23091306386496891faa613c39e51b50a6656c52cb8af4bca2b037d"
+        },
+        {
+          "name": "blank-spent",
+          "baseSha256": "12db5ce80c76c7056b8975c129240557130929a265f2acb465a89f21f4bd201e",
+          "baseState": {
+            "name": "blank-spent"
+          },
+          "sha256": "163731fbbeaada581394240f45a7c25d6a89cfce51f2aac94cdbdae0d5bb1b32"
+        },
+        {
+          "name": "depleted-uranium",
+          "baseSha256": "714099a74447f8d05128f6b1d9883b6004fb653b9c485e604dd203ce447fccfc",
+          "baseState": {
+            "name": "depleted-uranium"
+          },
+          "sha256": "80dc46750be21fe7c51c61a7301c9651550435d6ee2583aeb599356b1a135dbf"
+        },
+        {
+          "name": "depleted-uranium-spent",
+          "baseSha256": "de8d1cbbf72a6fd82825283fb1cd74af21dd5d5291e58d153d6363e3b29fe989",
+          "baseState": {
+            "name": "depleted-uranium-spent"
+          },
+          "sha256": "3a4cd4c1e31ef9fe3c804c19cd7ad7a3346a07268fe0b66e1f1e7af03f40fe9d"
+        },
+        {
+          "name": "flare",
+          "baseSha256": "f956d31bb0ee4239464bd0351aaa52d710fc50670dc6292a54e00e1174ea89b5",
+          "baseState": {
+            "name": "flare"
+          },
+          "sha256": "a390381d61d53e8720748f1432d55f90c09efb33e2907d4974efa3d63ab4d9ac"
+        },
+        {
+          "name": "flare-spent",
+          "baseSha256": "a3d2319a5009cbf2d9af1373f7cf9bc5df9d0ac28e70fc0ea4e1fc3193bbc96f",
+          "baseState": {
+            "name": "flare-spent"
+          },
+          "sha256": "6363e8b148a817d1398f9224ad9e8cff099849cc9585f373a0896c53298dc8cb"
+        },
+        {
+          "name": "improvised",
+          "baseSha256": "a44743279a8b45f73a832956632f5ebc42027131baec8bd227cddd5c27639665",
+          "baseState": {
+            "name": "improvised"
+          },
+          "sha256": "f47be2543229ce4eaa448b11e7a93039fddf37490db8499dd3315297420aae5c"
+        },
+        {
+          "name": "improvised-spent",
+          "baseSha256": "9c12199cd35bebb870a555716aab08d1e80dba1b9e9f1df9f53de1f4299b7ca7",
+          "baseState": {
+            "name": "improvised-spent"
+          },
+          "sha256": "f8385780bca573767fa2fdf869964beac135feedcb0a47669d56f2aac42160c3"
+        },
+        {
+          "name": "incendiary",
+          "baseSha256": "11a80c9fc5f633ae2fe73ff7290ce7ecb43fb405fc87b71cc7d15fab7a8443fb",
+          "baseState": {
+            "name": "incendiary"
+          },
+          "sha256": "1502b5aeae8ae936a13a7e86a5a33738a7446eb7599c09e667b1f6f2700e9f57"
+        },
+        {
+          "name": "incendiary-spent",
+          "baseSha256": "b7ec1ca2cd882a82a9519f911229138b263fa349a868c9a853bbdfd6c9490d1d",
+          "baseState": {
+            "name": "incendiary-spent"
+          },
+          "sha256": "61ea3e9f74200877468dbb3e80b898e1af7bd1748e788cda76888a7265b3c5de"
+        },
+        {
+          "name": "practice",
+          "baseSha256": "f464ea742cee65d009b703c1e9128a001639d8e65abf64629f9cdb493cf1f62f",
+          "baseState": {
+            "name": "practice"
+          },
+          "sha256": "d2421aa766a83971c5127e9a6dab7085470752ccfe5655e42c5f82b721037449"
+        },
+        {
+          "name": "practice-spent",
+          "baseSha256": "97a478f4f9c7e95b6d0eab3c4e391d7c76b11a10e9c6ccfb18b1c330f1e9b43a",
+          "baseState": {
+            "name": "practice-spent"
+          },
+          "sha256": "1608d866e7ff606f451b5e022d0675f94952942dfacb7eb70255bb0b13d29707"
+        },
+        {
+          "name": "slug",
+          "baseSha256": "bbe8b16b2a20f442f512c1448e2fca471abbda5263f3b1727425f80be41786a4",
+          "baseState": {
+            "name": "slug"
+          },
+          "sha256": "65f657b08f45e52f2805850d4d2bdb65992724080efb74579d739df6e3dff347"
+        },
+        {
+          "name": "slug-spent",
+          "baseSha256": "80dc7ed62d0884d6db2aeebd3af5dcfb369d0262720fa17631a61839d069c755",
+          "baseState": {
+            "name": "slug-spent"
+          },
+          "sha256": "143cea843fa0b7acaf18670b1fcbf8160b0212d7e8ff20790ea953730ce4cb94"
+        },
+        {
+          "name": "tranquilizer",
+          "baseSha256": "6adead13673ca055827393728667db2483e854348aacc50cde6f5e82ead67f95",
+          "baseState": {
+            "name": "tranquilizer"
+          },
+          "sha256": "f57249bb1397b2299076baf4d7e7752e81a48380e353e828290423eb62c5246c"
+        },
+        {
+          "name": "tranquilizer-spent",
+          "baseSha256": "bb2f8fa3b4cffe7ffe2acd80483040819a94b0dae4e18a17301a73d63b31f7d8",
+          "baseState": {
+            "name": "tranquilizer-spent"
+          },
+          "sha256": "7975014c0611595e77b286d03d648629291c61f91c446bad0cce3bef443eb4e1"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Weapons/Guns/Ammunition/Explosives/explosives.rsi",
+      "source": "SS14_CorvaxGoob@ac1a461b21d69e213a1fc11e7c89cef514677333:Resources/Textures/Objects/Weapons/Guns/Ammunition/Explosives/explosives.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "https://github.com/discordia-space/CEV-Eris/raw/e1d495c3faf4642b6ec1c4be8acc7cd5bc51d785/icons/obj/ammo.dmi,  ball, glassshot and grapeshot Made by Alekshhh (Github) for ss1, emp made by TheShuEd (github), buster modified from rpg by Spessmann, cleanade made by southbridge-fur (github)",
+      "consumers": [
+        "CannonBall",
+        "CannonBallGlassshot",
+        "CannonBallGrapeshot",
+        "CartridgeRocket",
+        "CartridgeRocketSlow",
+        "GrenadeBaton",
+        "GrenadeBlast",
+        "GrenadeCleanade",
+        "GrenadeEMP",
+        "GrenadeFlash",
+        "GrenadeFrag"
+      ],
+      "baseMetaSha256": "1978b2f8dd6e6723ffdcea8512799f995e597af51d642a9cc6406abaef39de7f",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "baton",
+          "baseSha256": "755099cfe31e78add31caf7f748df62219fcb5826fb34c49c0412a069f77ef19",
+          "baseState": {
+            "name": "baton"
+          },
+          "sha256": "01188478fd94ddff30b2a6645ac919719816c7bde5119ece27fa98ffc59f81c9"
+        },
+        {
+          "name": "blast",
+          "baseSha256": "6bc5124b92782b5d567c17b530d828412fa1374d1024122bf3dad734548d6109",
+          "baseState": {
+            "name": "blast"
+          },
+          "sha256": "51dae1838687dcf3726d9212fabf234baa1988ae9ed161e875990ff9f5661871"
+        },
+        {
+          "name": "flash",
+          "baseSha256": "deb3c53c68151da5abee96f75d3ce77a4c78d6103dfbf8b6d7e4236f9a6da5c8",
+          "baseState": {
+            "name": "flash"
+          },
+          "sha256": "29194aa47115d3a1a37e0dab6fe11e6f2075fb4bdb57cbed862f87ddcc315cb9"
+        },
+        {
+          "name": "frag",
+          "baseSha256": "2f9b23332dd345ddc86a179b02ffe7e667c040ec240661b194fe4a29f7a105ce",
+          "baseState": {
+            "name": "frag"
+          },
+          "sha256": "0e438271a672d3d6b9ab6f654f0ee6ad7b2441565d6d4c223cbbab51ba29912a"
+        },
+        {
+          "name": "spent",
+          "baseSha256": "d4c1598ed6feb653fc78063396950d040f7daddaec258644f0ee93ae890e6621",
+          "baseState": {
+            "name": "spent"
+          },
+          "sha256": "e013f48566c3ff0d5367c1212e8a128a6a3c0f35202a5d1e6a0377dc0ae4d561"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Weapons/Guns/Ammunition/Magazine/CaselessRifle/caseless_pistol_mag.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Objects/Weapons/Guns/Ammunition/Magazine/CaselessRifle/caseless_pistol_mag.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "https://github.com/tgstation/tgstation/pull/1684/commits/19e51caef09e78ca1122d26455b539ff5968d334, inhands by TiniestShark (github), resprite by sastr. (discord) for Space Station 14 server Мёртвый Космос",
+      "consumers": [
+        "BaseMagazinePistolCaselessRifle",
+        "UplinkMagazinePistolCaselessRifle"
+      ],
+      "baseMetaSha256": "53c24ab78a726569e68ca58e4a5793f8d107e716c32a770d9e5f302cec53b613",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "base",
+          "baseSha256": "0d77e0596d9d72b11d6f39688dba3174905d682b3427cb996968d5dfedc8ed29",
+          "baseState": {
+            "name": "base"
+          },
+          "sha256": "84a40bed33b80f19e1eba3d2b348e2742337a18b99274d6f58a5ccbd52ad8138"
+        },
+        {
+          "name": "mag-1",
+          "baseSha256": "3aff9c46faa7e24b450852f8715a186251b7c8d22273ed136eab7cbbac997117",
+          "baseState": {
+            "name": "mag-1"
+          },
+          "sha256": "513654803d9be8aaadf055345b40694587b24a7c2d2a4fd61608509cdd8fa915"
+        },
+        {
+          "name": "mag-2",
+          "baseSha256": "2b173b01e3a0dfa210db4d8eff81186f40c4ceacf7c3c7be9b8fcea91f524d6d",
+          "baseState": {
+            "name": "mag-2"
+          },
+          "sha256": "8d5138b05ebd1e84f86e4141b51f31ee29269eb637a32d03a75ee43df0f2e8d7"
+        },
+        {
+          "name": "mag-3",
+          "baseSha256": "a7c81667d4227a9d0e2a014b56b9fbc9f49920c09d9c35c41e150e7a8e2addfb",
+          "baseState": {
+            "name": "mag-3"
+          },
+          "sha256": "b26c1116af80a46c1c430ca99194e3677a36be32eab5ae8ed5625c0b736331de"
+        },
+        {
+          "name": "mag-4",
+          "baseSha256": "f2c0b95b9efc3184da57d41d74d4781327c81c18a7753685916eca050f364692",
+          "baseState": {
+            "name": "mag-4"
+          },
+          "sha256": "62c3f5a9612a032e0a587247cd375398c8eced4a00a015cf26b2ecb1bf9d71a7"
+        },
+        {
+          "name": "mag-5",
+          "baseSha256": "0a2d961e9f855eeeef5d1d9f4e2337551af14e56fd7c15593d78f119ef017aec",
+          "baseState": {
+            "name": "mag-5"
+          },
+          "sha256": "190607cd24ef437e769e6b19265d7b89357abcd68b46894c6eaa9718293c219a"
+        },
+        {
+          "name": "red-icon",
+          "baseSha256": "b3b3c9803c1266b8463f1397113f0328e6eef8df7a319c559cae550d8b50e8ad",
+          "baseState": {
+            "name": "red-icon"
+          },
+          "sha256": "84a40bed33b80f19e1eba3d2b348e2742337a18b99274d6f58a5ccbd52ad8138"
+        },
+        {
+          "name": "stripe",
+          "baseSha256": "e38fd76b95c943f05317ace83425f905c44f9703b4aaf54125bc2f98d40d3b65",
+          "baseState": {
+            "name": "stripe"
+          },
+          "sha256": "d47203148c403be69733f8bcec4f8c140d97168ff96ecb5b5e8745c96b3c6467"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Weapons/Guns/Ammunition/Magazine/LightRifle/light_rifle_box.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Objects/Weapons/Guns/Ammunition/Magazine/LightRifle/light_rifle_box.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "https://github.com/discordia-space/CEV-Eris/raw/aed9cbddbf9039dae1e4f02bab592248b0539431/icons/obj/ammo_mags.dmi, inhands by TiniestShark, resprite by sastr. (Dicord) for Space Station 14 Мёртвый Космос",
+      "consumers": [
+        "MagazineLightRifleBox"
+      ],
+      "baseMetaSha256": "1e578c7869a8bdc534b85928f5c1049707c9fe09248e9e9359d9b9eaea59330e",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "inhand-left",
+          "baseSha256": "d63f079c81e6466003075c483503ee41d3d749f20a99b69bd10fd93e46ec2ca3",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "sha256": "d2a23bee4be9ea9a1c08a740379ae0f7258d8bd9c2524001067558ed431da45d"
+        },
+        {
+          "name": "inhand-right",
+          "baseSha256": "63c0911e1b746ca70644805c27d788ba04c3bc24527563cbd6f109b2f20fd8c7",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "sha256": "6f4a18cdea5e15ffdc4dca72ec6350bb66877a2da517e37b3fa4138c478060a6"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Weapons/Guns/Ammunition/Magazine/LightRifle/light_rifle_mag.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Objects/Weapons/Guns/Ammunition/Magazine/LightRifle/light_rifle_mag.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "https://github.com/shiptest-ss13/Shiptest/pull/1602/commits/3e6cfea9d468508a7f64ad5543c3b22479cb465f , https://github.com/shiptest-ss13/Shiptest/blob/master/icons/obj/ammo.dmi, inhands by TiniestShark (GitHub), stripes by SeamLesss (GitHub), resprite by sastr. (discord) for Space Station 14 server Мёртвый Космос",
+      "consumers": [
+        "BaseMagazineLightRifle"
+      ],
+      "baseMetaSha256": "0f0f21e4890822ea8ace42eaf8e633c31f3227b726844fa29886d04b81085a35",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "base",
+          "baseSha256": "d71d995d89e3e9f5667d3bd2cccc996b2c49d38dc961f24f5bfe27f23d000406",
+          "baseState": {
+            "name": "base"
+          },
+          "sha256": "e3f19a3491010270922e831109612317ea4a3bfb043f942ad65dd7b041af3c77"
+        },
+        {
+          "name": "mag-1",
+          "baseSha256": "62a5f316e64fa411c83ce5dbe3e8f65561c7820e602bd83247d5804c3238a060",
+          "baseState": {
+            "name": "mag-1"
+          },
+          "sha256": "f6c9152cbccde95fd15088bc19f95e7fc9944b351e745be2993f30652e2c3e80"
+        },
+        {
+          "name": "stripe",
+          "baseSha256": "ecc17944162e9089e8303520a8c99a96743bffa7f1f7f9d4792211ac5c20c8be",
+          "baseState": {
+            "name": "stripe"
+          },
+          "sha256": "bc3a67f950ddbdb1d918078d5af6e5ccff6974045c6abec3b7ec450efae63c2a"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Weapons/Guns/Ammunition/Magazine/Pistol/pistol_high_capacity_mag.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Objects/Weapons/Guns/Ammunition/Magazine/Pistol/pistol_high_capacity_mag.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "https://github.com/tgstation/tgstation/pull/1684/commits/19e51caef09e78ca1122d26455b539ff5968d334, https://github.com/tgstation/tgstation/blob/master/icons/obj/weapons/guns/ammo.dmi, inhands by TiniestShark (github), resprite by sastr. (discord) for Space Station 14 server Мёртвый Космос\nmag-2 <- mag-3\nmag-3 <- mag-4\nmag-4 <- mag-6\nmag-5 <- mag-7",
+      "consumers": [
+        "BaseMagazinePistolHighCapacity",
+        "UplinkPistol9mmMagazine"
+      ],
+      "baseMetaSha256": "2e9f797a170b58cf83d427033594b9b8f55bfa9146dafa59946d26e7cdf0f372",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "base",
+          "baseSha256": "53699e1fd9df3a85fb4db005acc2880d7562c96c43d39f8089fd02262a824f60",
+          "baseState": {
+            "name": "base"
+          },
+          "sha256": "52e06e88766aa79732a44261bd7c16fef5e3cbfca05f6933c813baa6fb98ed9d"
+        },
+        {
+          "name": "base-icon",
+          "baseSha256": "b20d1218459d9a1eb03ab089359ab55d0f46b29d3a95af8bb7a24a39a018c62f",
+          "baseState": {
+            "name": "base-icon"
+          },
+          "sha256": "a0c9c3df2ea3887a742a5aaa68f116a620b40575ef510ed88c1a568f2f2ab1ba"
+        },
+        {
+          "name": "mag-1",
+          "baseSha256": "6bd1c38958a54db5f6619cb52dd052a3349a56d1f914299db225e261f1e0c4df",
+          "baseState": {
+            "name": "mag-1"
+          },
+          "sha256": "4f5b1fd4a4ef43a0ae4c65a38352d9635ebb15de93c5e1be3391f5f3045f30b8"
+        },
+        {
+          "name": "mag-2",
+          "baseSha256": "dc43da26e60f6a65d805ef81e320a702378cb6f919c76906a04463f2837f90e1",
+          "baseState": {
+            "name": "mag-2"
+          },
+          "sha256": "8953925fd3ef0e8a92dc7bed2ae426f05b3e0112b159ccc5784d86cc8e3c3ee3"
+        },
+        {
+          "name": "mag-3",
+          "baseSha256": "1391f4f01c0ac8a279d7d51e6f0532335711e77bad621a13e80284fa270f5c9e",
+          "baseState": {
+            "name": "mag-3"
+          },
+          "sha256": "8e2d07ff81326c31587df467c868cde78716dc7bb13ae1de11c142df5475768f"
+        },
+        {
+          "name": "mag-4",
+          "baseSha256": "5d6fee4083cfa6937e22bbaf575191e63d59d0256209dd3ed15d252194dec7db",
+          "baseState": {
+            "name": "mag-4"
+          },
+          "sha256": "a8d6ed813b0aff86c5b4954f5d7203f16df61e1fa0c50ef352f552653e96227c"
+        },
+        {
+          "name": "mag-5",
+          "baseSha256": "f4bb3f0faab1b0b109bb96d0120e6da08ed590011088222f4c212c066ada891d",
+          "baseState": {
+            "name": "mag-5"
+          },
+          "sha256": "49fd1528d002257ec6089630475758b3fffe40a30fef31467e455489bfdd9ff4"
+        },
+        {
+          "name": "stripe",
+          "baseSha256": "aec946f06c665a5175adebebd2d3660cdd4a2a737bf9ac39780d03e66af5f009",
+          "baseState": {
+            "name": "stripe"
+          },
+          "sha256": "35874c5158fe40ca7c42f4dc90de34be6d8a27609f128a14fc36aa4e77fbb62b"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Weapons/Guns/Ammunition/Magazine/Pistol/pistol_mag.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Objects/Weapons/Guns/Ammunition/Magazine/Pistol/pistol_mag.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "https://github.com/tgstation/tgstation/pull/1684/commits/19e51caef09e78ca1122d26455b539ff5968d334, https://github.com/tgstation/tgstation/blob/master/icons/obj/weapons/guns/ammo.dmi, inhands by TiniestShark (GitHub), stripes by SeamLesss (GitHub), resprite by sastr. (discord) for Space Station 14 server Мёртвый Космос",
+      "consumers": [
+        "BaseMagazinePistol",
+        "MagazinePistolDebug"
+      ],
+      "baseMetaSha256": "977d2076fda1f41d7a76ec814fe4314ae90fdd15861caae67d2f78a4e2b6ba4f",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "base",
+          "baseSha256": "0bb0bdcc3109c32d41a3501e0a19f6c667a8f092bc3055f3538ef49f684d9a7e",
+          "baseState": {
+            "name": "base"
+          },
+          "sha256": "700390d0b5dee3d33992ebb85da9d94c93265b6553b960626caf1100fab47ecc"
+        },
+        {
+          "name": "mag-1",
+          "baseSha256": "55c0cb40795a41a00241c1bc75654141c2acf0976153633b919b95a97ecb22db",
+          "baseState": {
+            "name": "mag-1"
+          },
+          "sha256": "8f8db7ff96dfc8c3d2dbcd1085b0f12fbe392b477696c01bb658e93757299519"
+        },
+        {
+          "name": "mag-2",
+          "baseSha256": "563ed50e84af2b769407f82a9a924552365a85d64691dde39953bac281bd43c2",
+          "baseState": {
+            "name": "mag-2"
+          },
+          "sha256": "cd33dcf2988ae05f87dc0075fa315a89eca9ac38cc56dc7b01e16e031fd5f0de"
+        },
+        {
+          "name": "mag-3",
+          "baseSha256": "ff8f1c8cf9012278743072b9c077f97c1e2abdeb368b507d938bfd12296cb84c",
+          "baseState": {
+            "name": "mag-3"
+          },
+          "sha256": "a16e41b8b816cb9f7cd3e8067e3a36f08b2bef1b34bd16cde56d9c3eb442f327"
+        },
+        {
+          "name": "mag-4",
+          "baseSha256": "eee086494a142d45abe5759b8e3d52c550e2e30e1e18f966e456cf7f2067cc30",
+          "baseState": {
+            "name": "mag-4"
+          },
+          "sha256": "b41b1769e62b3cdfb3fb76743c15d0e41f610fe4615b635be433a618f84ce52b"
+        },
+        {
+          "name": "mag-5",
+          "baseSha256": "e1d4e39b94782efd21db102d449c49880de270f5092673e9699839d366a707b4",
+          "baseState": {
+            "name": "mag-5"
+          },
+          "sha256": "ded5c9b71177155dcf84d858621d1fd454589e9a9b1f3e45fc3436942c9d183a"
+        },
+        {
+          "name": "red-icon",
+          "baseSha256": "1d90e81ef11142b08a1a23c39d80157a394cde53fccdb0ec6e7f76184467dd8a",
+          "baseState": {
+            "name": "red-icon"
+          },
+          "sha256": "700390d0b5dee3d33992ebb85da9d94c93265b6553b960626caf1100fab47ecc"
+        },
+        {
+          "name": "stripe",
+          "baseSha256": "634a1006d9fbcda255b415c73724d329efc4e9711049429d73d283077fb21b6d",
+          "baseState": {
+            "name": "stripe"
+          },
+          "sha256": "c070a0833693c6de8ac7b84b7fcf704f4dc865d2fd643b261ae61f238fbeeab2"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Weapons/Guns/Ammunition/Magazine/Pistol/smg_mag.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Objects/Weapons/Guns/Ammunition/Magazine/Pistol/smg_mag.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "https://github.com/tgstation/tgstation/pull/1684/commits/19e51caef09e78ca1122d26455b539ff5968d334, https://github.com/tgstation/tgstation/blob/master/icons/obj/weapons/guns/ammo.dmi, inhands by TiniestShark (GitHub), stripes by SeamLesss (GitHub), resprite by sastr. (discord) for Space Station 14 server Мёртвый Космос\nmag-2 <- mag-3\nmag-3 <- mag-4\nmag-4 <- mag-6\nmag-5 <- mag-7",
+      "consumers": [
+        "BaseMagazinePistolSubMachineGun",
+        "NukeOpsAmmoSpawner",
+        "UplinkMagazinePistolSubMachineGun"
+      ],
+      "baseMetaSha256": "977d2076fda1f41d7a76ec814fe4314ae90fdd15861caae67d2f78a4e2b6ba4f",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "base",
+          "baseSha256": "060dc371a24f924eb8690c6e28d38d060098d01af2cd242eae48af9c895d13b1",
+          "baseState": {
+            "name": "base"
+          },
+          "sha256": "a757fd004102c74e7a449333f956228dd0b247346247ee11a63593d725b75b0c"
+        },
+        {
+          "name": "mag-1",
+          "baseSha256": "e624d83517a8566a27d9aae755d92500e9b7e2935a1348e62e64c0976207a1bc",
+          "baseState": {
+            "name": "mag-1"
+          },
+          "sha256": "253efad5487de54c0ffd093b14659bf7f7516ad50f48d87fdf5701d412af2b8e"
+        },
+        {
+          "name": "mag-2",
+          "baseSha256": "c14cf7358e69bc431c6d38eb2947d6d5cce4d7edfd21aeffe68c6e3b4e0440c0",
+          "baseState": {
+            "name": "mag-2"
+          },
+          "sha256": "f3bfcc76da74bc69fc7e67deb35187613cb7a5bcbc74933f4e6fdf119cececc5"
+        },
+        {
+          "name": "mag-3",
+          "baseSha256": "15313079def68d8588e3c145f431e5655eb1166bf8cacf05f004414f6c070cf3",
+          "baseState": {
+            "name": "mag-3"
+          },
+          "sha256": "54518c8b6ba00937ee88350b4e600633194c362bedd81c86bdf328ab6d410472"
+        },
+        {
+          "name": "mag-4",
+          "baseSha256": "a0532a569cfed51fa6a8a180234de30155599f2d2f862720d959f249e6c937ea",
+          "baseState": {
+            "name": "mag-4"
+          },
+          "sha256": "0e3ca49f5d4887129a99761b0b8b06c90ec5d98e8d2b65f18b5e7f963df1e90b"
+        },
+        {
+          "name": "mag-5",
+          "baseSha256": "d6dd3ad7f018fd44d454964dd7608a25f410f980ed7e2d4f28b5916fe8bdffff",
+          "baseState": {
+            "name": "mag-5"
+          },
+          "sha256": "e71bcca8533176a0417e518d6e94e6560eabaa8d6ec0c754310728833a4dc4bd"
+        },
+        {
+          "name": "red-icon",
+          "baseSha256": "4459183bef90d265eac1127c0e739cb6191b82cafb1b2ddbb668d839e55894e8",
+          "baseState": {
+            "name": "red-icon"
+          },
+          "sha256": "03cb41165061f220bacceabff966b515756ac2e94c2f63ea1d1d8a0ebcede905"
+        },
+        {
+          "name": "stripe",
+          "baseSha256": "116b2981ac8202887437eb94220b7b69b8b8f91cf4196b9d945eeddad57a25a8",
+          "baseState": {
+            "name": "stripe"
+          },
+          "sha256": "05919c03c62d64a86bf2366793e6f9039bb75fe08f9c43387651ee9d2ace78ee"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Weapons/Guns/Ammunition/Magazine/Rifle/rifle_mag.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Objects/Weapons/Guns/Ammunition/Magazine/Rifle/rifle_mag.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "All sprites by https://github.com/august-sun, inhands by TiniestShark (GitHub), stripes by SeamLesss (GitHub), resprite by sastr. (discord) for Space Station 14 server Мёртвый Космос",
+      "consumers": [
+        "BaseMagazineRifle"
+      ],
+      "baseMetaSha256": "329eb945ef7e184fd5fc40400c348eb4363b7fe74c3cda1eb52d6cb50e8594b0",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "base",
+          "baseSha256": "d6cd0c3ef5a7a75737ccde27ea4abf3518e577c300b1adfc1413ed4b1db3098b",
+          "baseState": {
+            "name": "base"
+          },
+          "sha256": "5a2134696ab8b56304fedad50380f5921d0f84eb6d1c1af0b8f8dd57a13d0135"
+        },
+        {
+          "name": "mag-1",
+          "baseSha256": "1126c914b1f6458e4e0565db6f5dc49686874b87732edd6b6b650b5e498acaac",
+          "baseState": {
+            "name": "mag-1"
+          },
+          "sha256": "7f6f7a2cd3303aac132d8a4a5f8fd41520ebbdb9b4f187bbc52341f0a6a79cac"
+        },
+        {
+          "name": "stripe",
+          "baseSha256": "923024ae3f1d65cb270a77d1df14df4ab608061cbbb34eb9779da381a761148a",
+          "baseState": {
+            "name": "stripe"
+          },
+          "sha256": "bc3a67f950ddbdb1d918078d5af6e5ccff6974045c6abec3b7ec450efae63c2a"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Weapons/Guns/Ammunition/SpeedLoaders/LightRifle/light_rifle_speed_loader.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Objects/Weapons/Guns/Ammunition/SpeedLoaders/LightRifle/light_rifle_speed_loader.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "https://github.com/discordia-space/CEV-Eris/raw/d1120fc8287cca2632e834069b5019bf941a0170/icons/obj/ammo_speed.dmi, inhands by TiniestShark",
+      "consumers": [
+        "SpeedLoaderLightRifle"
+      ],
+      "baseMetaSha256": "20ebe4e21128479bab308841bf9353af2657567aefd6aa2687a35cb7a12cfbc5",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "base",
+          "baseSha256": "907a76cb080ed09766d40b521e88e76280b3c1fdced82ffc290b83749983e472",
+          "baseState": {
+            "name": "base"
+          },
+          "sha256": "42bed1f955fac6cffdccb5557d5db2531e96fdfa01d203b30e351bacddd5cde2"
+        },
+        {
+          "name": "mag-1",
+          "baseSha256": "1d78de9dad1fdb3b1db5046479fa63fad6b172f7cecd957a6fb4a5c4645059ed",
+          "baseState": {
+            "name": "mag-1"
+          },
+          "sha256": "77e084ebf8ca197388994b7359e52daf513ce3c65a560f8ada932d236fc92b5a"
+        },
+        {
+          "name": "mag-2",
+          "baseSha256": "209e9af029b4b476683fce6248ce5aa87f2948087cb3a024bdd2077ca5df9f1a",
+          "baseState": {
+            "name": "mag-2"
+          },
+          "sha256": "fa621dfe97d29a7cb7f0aec4802939810e9ffb7e9d210259514dc99cd4bc66a4"
+        },
+        {
+          "name": "mag-3",
+          "baseSha256": "de3ca58422923c9e11eb9467c462ab114db59cbcbb47ca12b910c18cd108390e",
+          "baseState": {
+            "name": "mag-3"
+          },
+          "sha256": "c7702cafdca2ae1bbffb3e7c4bbbad8ea472d5397fd4d510c85e32103dc5036c"
+        },
+        {
+          "name": "mag-4",
+          "baseSha256": "df6effeb6fb4e959a43dd0d0a1f85870b7559d7ff15031b8d078ed459538a377",
+          "baseState": {
+            "name": "mag-4"
+          },
+          "sha256": "ccc2643fc036d51c78b5d57bef21ca4c6a4c988e79bfe8b2bad3d0dc9b4989f2"
+        },
+        {
+          "name": "mag-5",
+          "baseSha256": "f2b0d739fe6a19c842893e9c68ac3d6e0502113fed3ed05f34ffd1e19276efc6",
+          "baseState": {
+            "name": "mag-5"
+          },
+          "sha256": "81ad9b8e38894d8c26d145d5945c7f0b71fae7549afedf83e44643d983cd68db"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Weapons/Guns/Basic/kinetic_accelerator.rsi",
+      "source": "SS14_CorvaxGoob@ac1a461b21d69e213a1fc11e7c89cef514677333:Resources/Textures/Objects/Weapons/Guns/Basic/kinetic_accelerator.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "icon by RiceMar1244 based on tgstation at https://github.com/tgstation/tgstation/commit/8b7f8ba6a3327c7381967c550f185dffafd11a57; inhand, wield, and belt equip sprites by RiceMar1244, bayonet and flashlight taken from Monkestation at commit https://github.com/Monkestation/Monkestation2.0/commit/914d185332f0487f6da39bb43711019282fe2fae",
+      "consumers": [
+        "SalvageWeapons",
+        "WeaponProtoKineticAccelerator",
+        "WeaponProtoKineticAcceleratorBase"
+      ],
+      "baseMetaSha256": "7c1e2af8cd3f31b486c4bef0e7cbb0c04a4df19fbd4ba7703346809316b48553",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "animation-icon",
+          "baseSha256": "2a7263b965e615b2b815a466c81a2e2e7aeb3cc38fbba993c74bf4936a8cf410",
+          "baseState": {
+            "name": "animation-icon",
+            "delays": [
+              [
+                0.2,
+                0.2
+              ]
+            ]
+          },
+          "sha256": "1039a22f819a7e05bea0735a2c1d97fd4a377b55943aa57785359c60c0b85bfd"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "abf2621ed836924f1d6149e98a40abf99afb85b19f8bc41c04cb88eb8dbc70e4",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "b749d2cb15bf71ffdd8f582fc5ffb4de042bc92c62abdb82863b0e625a23962a"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Weapons/Guns/Battery/advancedlasergun.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Objects/Weapons/Guns/Battery/advancedlasergun.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from Paradise at https://github.com/ParadiseSS13/Paradise/commit/1d0e3dde0f89e7926be32a3706883c3f003931f8, resprite by semkagamez (discord) for Space Station 14 server Мёртвый Космос",
+      "consumers": [
+        "PortableMicrofusionWeaponry",
+        "WeaponAdvancedLaser"
+      ],
+      "baseMetaSha256": "5f46811701d372b65d611c1060a93dd33795d55384a2a444f783943fe82d2cd7",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "base",
+          "baseSha256": "b1ebac34dd68b897608dac4844c534b87c9066db6765ae6ab269aa01ea3c925d",
+          "baseState": {
+            "name": "base"
+          },
+          "sha256": "e83f158c775e941fef0399aaca344a3866e1fa29e44b1cf54fc564b2323aa90a"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "71ffd3bdefc14d9223551a4b8335d3379813b6f204d418ac59406deea7c82bd1",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "f0eda8322a1839679969a088413db416b1a79607c189aa368e20e0e7a991b90f"
+        },
+        {
+          "name": "inhand-left",
+          "baseSha256": "877e6fab74de32ab07b5b04d5cfa9180c086e3f4bd67fe8b70544d65700feb2a",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "sha256": "187e8cafe1032d94683b5c2ce626b24cf0eff7150f95be82fe8fe070172ebbcc"
+        },
+        {
+          "name": "inhand-right",
+          "baseSha256": "c7b607e009a06a70a5b3e4cae4cc3a8be29eea89d7832046feb01e564cd4a04d",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "sha256": "3cc7dcc980cec41ddedade341b59f66f5fe6bed44e05652dace9f2e77f65fc9b"
+        },
+        {
+          "name": "mag-unshaded-0",
+          "baseSha256": "96bd886e85af8dc0cf2a3b7f2c93b66cca57cac52bae4686a729192eb1f1aaa0",
+          "baseState": {
+            "name": "mag-unshaded-0"
+          },
+          "state": {
+            "name": "mag-unshaded-0",
+            "delays": [
+              [
+                0.3,
+                0.3
+              ]
+            ]
+          },
+          "sha256": "5c7dca678e541eba786052640055c6df67e7f454b2cff805beadf8c4be2236b4"
+        },
+        {
+          "name": "mag-unshaded-1",
+          "baseSha256": "17de98f6ebb3a33f2cecc4a9c41c14ab777d20eeae92d5274b61c40596fd1025",
+          "baseState": {
+            "name": "mag-unshaded-1"
+          },
+          "sha256": "be04453e6cbe3af510dfbaf65cffa1e85cc04cc252adb4b610de2683d765d63e"
+        },
+        {
+          "name": "mag-unshaded-2",
+          "baseSha256": "fc6f0f0ccf4f4ef787e2d293924799a0de9d257d4fc6963adbddbdcc95dee8d8",
+          "baseState": {
+            "name": "mag-unshaded-2"
+          },
+          "sha256": "36cea146ef5ce15d054c24a1043becf1ef97ebc10af6a8b09a5f411934db9fea"
+        },
+        {
+          "name": "mag-unshaded-3",
+          "baseSha256": "6f40b90413e954e969e0478ce772148a5a94dfa32eefd22360ca986c02c815ff",
+          "baseState": {
+            "name": "mag-unshaded-3"
+          },
+          "sha256": "160d746706c1867d42f9a0bfa9204092e9670a8fe2d983364467b82d4b89767d"
+        },
+        {
+          "name": "mag-unshaded-4",
+          "baseSha256": "8be0d624b9de5b959509a5c7b5019036af57090759456777a24592416ddbe3aa",
+          "baseState": {
+            "name": "mag-unshaded-4"
+          },
+          "sha256": "62afbcbbe51aef0c0b21251f69c8dae748b9393ccc58a786b7083c17d388e8d4"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Weapons/Guns/Battery/antiquelasergun.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Objects/Weapons/Guns/Battery/antiquelasergun.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "icon by RiceMar1244 based on icon taken from tg station at commit https://github.com/tgstation/tgstation/commit/8b7f8ba6a3327c7381967c550f185dffafd11a57, edited by GaussiArson",
+      "consumers": [
+        "WeaponAntiqueLaser"
+      ],
+      "baseMetaSha256": "a21e704b268c0f07eba001199a8766b023580630068072bf6df9e92b3da43f27",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "base",
+          "baseSha256": "ac58075d0b51c3eb3442ac01016cc96591a4b3464ec6834be4d7e4f7af114c2c",
+          "baseState": {
+            "name": "base"
+          },
+          "sha256": "3fd5cdc46dd189fb3590b0bfcf38355b6a1bab288d78dac115095cec16c1e91e"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "8b3a9eca15f70dad0b24ae319f7f1d1d9f0244486285796228b0c3de5530ffdb",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "47577b84a13e2672906f67d1b39712c506f73dc8ae966c614f4befc68bdf5ad2"
+        },
+        {
+          "name": "inhand-left-0",
+          "baseSha256": "9cea4be5c725129e3243d5aff03ff680959eedec0145e2dcbc80a8e06920f6e9",
+          "baseState": {
+            "name": "inhand-left-0",
+            "directions": 4
+          },
+          "sha256": "fb54ff304b166cea3e03c3fd657bf4899a20500dd51facc990300e1e61962c3a"
+        },
+        {
+          "name": "inhand-right-0",
+          "baseSha256": "2944553697e7db05346b9fe5fa6e5c4b5308f168ff21ad56ff3f60c690ecbd5f",
+          "baseState": {
+            "name": "inhand-right-0",
+            "directions": 4
+          },
+          "sha256": "df0f6da4e50a71828da9e623fae47f37e61beeb553441fd4d1e531fd398980f0"
+        },
+        {
+          "name": "mag-unshaded-0",
+          "baseSha256": "65e89d706b1067b4b490c5e3f44b2399bf399893a612dafd4ffdafdb5ce432d0",
+          "baseState": {
+            "name": "mag-unshaded-0"
+          },
+          "sha256": "d1d5ad6de2cef2ae7e8563c42bc6ed8fc943107d6412ae96a0e2df937b6321d0"
+        },
+        {
+          "name": "mag-unshaded-1",
+          "baseSha256": "8dc521dce67e9427015dd3e94ab31c1770622ed53e51bbadbe532b5a50cef277",
+          "baseState": {
+            "name": "mag-unshaded-1"
+          },
+          "sha256": "7b906d7caa0cf7c7c5cd0361266ee40db668098b8cc27294a94146b3fbd79646"
+        },
+        {
+          "name": "mag-unshaded-2",
+          "baseSha256": "f6f0495acd017388ffdad15209377fb53cc9cbd361efdf86c776f10f5af66125",
+          "baseState": {
+            "name": "mag-unshaded-2"
+          },
+          "sha256": "0ed1869ddef33ea8fff0ff18787b00627d24ccaed8e205804ec6fcb660c2521f"
+        },
+        {
+          "name": "mag-unshaded-3",
+          "baseSha256": "290f482abfcb954662738ff5450b95ec701b63bf7b029bfd0e8419830516f690",
+          "baseState": {
+            "name": "mag-unshaded-3"
+          },
+          "sha256": "f26211a436f0b6fc275432cd09e7a35774b611f7f748df16e66c7343a35ecf40"
+        },
+        {
+          "name": "mag-unshaded-4",
+          "baseSha256": "1cfabedfb38049f8936bc363eedf79e35afc3eb47c1a9dccd449bd8e925cc374",
+          "baseState": {
+            "name": "mag-unshaded-4"
+          },
+          "sha256": "94d5d2671331106fcc400f6c5ac115d10ea53d44b743d8bd4ca37fee5b8096c8"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Weapons/Guns/Battery/disabler.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Objects/Weapons/Guns/Battery/disabler.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "taken from tg station at commit https://github.com/tgstation/tgstation/blob/832ae532766d491d91db53746d15b4b55be3f2b0, resprite by semkagamez (discord) for Space Station 14 server Мёртвый Космос",
+      "consumers": [
+        "SecurityNonLethal",
+        "WeaponDisabler"
+      ],
+      "baseMetaSha256": "03578524565b312cfd8d1e8639145e93dbd1487815e3904eb0b170b6a3cfdd21",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "base",
+          "baseSha256": "d7ccaff700c739d2880b66d22f9fc7258c3e1d3bd88b9da5222df0cf26ea6f83",
+          "baseState": {
+            "name": "base"
+          },
+          "sha256": "372b2b1cce8373cb0e6c94a2a7a67d6374199380bb1cc48143671c1876d115eb"
+        },
+        {
+          "name": "inhand-left",
+          "baseSha256": "b9b17f5917eb688d758dead7779d0ebb5f77f54fb5eb844748ae534afc0c98c3",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "sha256": "597dfe917d9085d6b364f2838040462943a5b5aab8b74d741071cb4b00eed6c3"
+        },
+        {
+          "name": "inhand-left-0",
+          "baseSha256": "a429d4eb1078633cb742fc22e8db376999bfc00d118e9c6369e04d69310cf4e8",
+          "baseState": {
+            "name": "inhand-left-0"
+          },
+          "sha256": "8f4050092b41e86a06de1536c693c85f3f3efee2b1e0a74714f2cf56fca474c6"
+        },
+        {
+          "name": "inhand-left-1",
+          "baseSha256": "055481c42215ab96bb6fa8f83243da53552d9da2f942b84ccb663499b0d1990c",
+          "baseState": {
+            "name": "inhand-left-1"
+          },
+          "sha256": "cc5dc55e0a2539ed10d9a7c5b413578ea64e24971a97d184fd131b934b2622ce"
+        },
+        {
+          "name": "inhand-left-2",
+          "baseSha256": "1d874a3f858785ce54ac1376887d058a2eb16c7adeef186ade1fae2da11cbd5f",
+          "baseState": {
+            "name": "inhand-left-2"
+          },
+          "sha256": "cce1a0185c4ebf9fe2c81ab82dd41582e21a002893953bf7f3a386a9201c512e"
+        },
+        {
+          "name": "inhand-left-3",
+          "baseSha256": "6ac1ccfd6cadc74e7a344e298791341d4db364718cfe45de222a8331a5022563",
+          "baseState": {
+            "name": "inhand-left-3"
+          },
+          "sha256": "49e4a6256e30be1a30c78e5c80f3e2fd992100a4cdb9e51430e5d48da6ce6ff3"
+        },
+        {
+          "name": "inhand-left-4",
+          "baseSha256": "217a067e1e7a65191c610e835bbb9472ddb8b70c2aaebde1d86af5d04a2dcec5",
+          "baseState": {
+            "name": "inhand-left-4"
+          },
+          "sha256": "146d6e6af2d7350d4376c656bd25036442a7f9aa261c92bafa4b15b4ffe3f202"
+        },
+        {
+          "name": "inhand-right",
+          "baseSha256": "8ca0ac02eddb845b1a290ec37d3ad72796e8c1a3972eb70ac273b53d4d3e968d",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "sha256": "ce22884ecc45f6756676a87ba3093600be15bf8165c55c89d3e6c366eecba668"
+        },
+        {
+          "name": "inhand-right-0",
+          "baseSha256": "94bc25d91825b22d84a99b7f9359da158f4201731f497c1362eb541b34f4f578",
+          "baseState": {
+            "name": "inhand-right-0"
+          },
+          "sha256": "ae26f2d10fc3563f00acf8c492d75de945f89ea790be95df021cd98f53c6f1dc"
+        },
+        {
+          "name": "inhand-right-1",
+          "baseSha256": "0182adc3640f0813af9d4199364638cdc83dd33b3fa2880bcfacac4d2de3990a",
+          "baseState": {
+            "name": "inhand-right-1"
+          },
+          "sha256": "0bbe6dd4458c8346abd4fc8089cee5255c0f81232a0daa837fe884c0d4f64ff2"
+        },
+        {
+          "name": "inhand-right-2",
+          "baseSha256": "f978eeb290dfed0283695dde8ab514d2015b8a855871922cffa690b5a8639c06",
+          "baseState": {
+            "name": "inhand-right-2"
+          },
+          "sha256": "0af0276e9b44f45fa2c7684697a7a0ad6e3c03e061b6396286c2fe7cbcaa92ab"
+        },
+        {
+          "name": "inhand-right-3",
+          "baseSha256": "927c6aec9ff0558b149de4ba73c5e98527b109085aaf82adfc915e0673e105fc",
+          "baseState": {
+            "name": "inhand-right-3"
+          },
+          "sha256": "9083250c9be525ce6d100107ab5d5ace1f9879193bd57733b2afb19080527bcd"
+        },
+        {
+          "name": "inhand-right-4",
+          "baseSha256": "a71216f3616b80cf369aeda4e24eec0339fe269c243d85598a4c9d80ffd54bcd",
+          "baseState": {
+            "name": "inhand-right-4"
+          },
+          "sha256": "41c59b5060a5740a471875158151d34fe79815b2e9bbff375e530ba6630d9815"
+        },
+        {
+          "name": "mag-unshaded-0",
+          "baseSha256": "2469f85448488d5a9122e5c2f5a2ef59b87a1757bd7a85e7f76d88364a8cc97e",
+          "baseState": {
+            "name": "mag-unshaded-0",
+            "delays": [
+              [
+                0.3,
+                0.3
+              ]
+            ]
+          },
+          "sha256": "d0dd049764754c4b893c094323bb018906f4d9bbdc24c38ae9019366ffb71035"
+        },
+        {
+          "name": "mag-unshaded-1",
+          "baseSha256": "00e704803bca9b8e5ca96f37b3f52b07e8b5702ef1848750f053952b08d45568",
+          "baseState": {
+            "name": "mag-unshaded-1"
+          },
+          "sha256": "22cfa750f52850d2b1c02a66f6575779bd560b1a0329e60c1c6c131f9f90551b"
+        },
+        {
+          "name": "mag-unshaded-2",
+          "baseSha256": "e8591059e3885f7e373b7c96d0b8aecbbb68b45e17836d2647d66de5e4475228",
+          "baseState": {
+            "name": "mag-unshaded-2"
+          },
+          "sha256": "800f504f69755e2432234ec4b5469dcd025cbad1168774aeb50d91c3621e0bf0"
+        },
+        {
+          "name": "mag-unshaded-3",
+          "baseSha256": "711f877bc0ae2111f153e7e05bf6fbe282824811ef951873982c0baa01eb8cd3",
+          "baseState": {
+            "name": "mag-unshaded-3"
+          },
+          "sha256": "ccb79ce5721421a18d60a4f640316fe2e04e5526b240320763cea1b692737484"
+        },
+        {
+          "name": "mag-unshaded-4",
+          "baseSha256": "ed596d7976fd8f44ed5338fdb92fe4435f517340e665b639b665f18a8e890bb8",
+          "baseState": {
+            "name": "mag-unshaded-4"
+          },
+          "sha256": "6d8be530450d628c7c35c092ae31912e0633fcdb41c851e9732580647935406e"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Weapons/Guns/Battery/disabler_smg.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Objects/Weapons/Guns/Battery/disabler_smg.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at https://github.com/tgstation/tgstation/blob/26818af618762ff52319b3417be8cdc1279e99b7/icons/obj/weapons/guns/energy.dmi, resprite by semkagamez (discord) for Space Station 14 server Мёртвый Космос",
+      "consumers": [
+        "NonlethalAmmunition",
+        "WeaponDisablerSMG"
+      ],
+      "baseMetaSha256": "cecc22c375f4d91098f5539a8b22ef6522ac900bf9662f4799387a122bfb2c04",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "base",
+          "baseSha256": "d33a18a7df4d3997dfce136f29d874800a5f216c64bd61afeb9d93d4a0127b12",
+          "baseState": {
+            "name": "base"
+          },
+          "sha256": "dafa62cba34a918cc15689ea11b6a5673bcb5878b45d2ed5c4afdc0eb3166757"
+        },
+        {
+          "name": "inhand-left",
+          "baseSha256": "a15f594df7c6d44e4196cbe3f71affa1e266094cb2e52c1b5a003e8afbb13676",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "sha256": "f0b3ff66484d258a40e83c9d9d6f19ceb9546e4fd2278f0900bf873cd8c72e0d"
+        },
+        {
+          "name": "inhand-left-0",
+          "baseSha256": "c62f7baa9d892df88ebae865a894c5c6de2d352398c02a2f612e1cf83d0c8e6c",
+          "baseState": {
+            "name": "inhand-left-0"
+          },
+          "sha256": "d28ba232dcfdd37e9526e6ff93dc4acdda71664bf8c2cfb2f88572eb32778e7e"
+        },
+        {
+          "name": "inhand-left-1",
+          "baseSha256": "032094edb45813ffbdacf61445dac5aa6dc316261cf7a91ce58ffc0d632c3088",
+          "baseState": {
+            "name": "inhand-left-1"
+          },
+          "sha256": "89aafbcafaa20e76279eb57f3edf44b5bc469897ea462951985a4636ef2231ea"
+        },
+        {
+          "name": "inhand-left-2",
+          "baseSha256": "109f25b81ff7a7ac9e80c502ca058ab27e18f905ee500b8edc1489211a52464d",
+          "baseState": {
+            "name": "inhand-left-2"
+          },
+          "sha256": "40f450a7b0bfd1471e8c6722b0eeb9f6e137d4fd08ea6f948117a8ec1d87200d"
+        },
+        {
+          "name": "inhand-left-3",
+          "baseSha256": "b997db432d382b20e1ceedaeb16a8862419973d0edf2353226959496af43096c",
+          "baseState": {
+            "name": "inhand-left-3"
+          },
+          "sha256": "a331657c389a083ae9cc65f57781ae2fe4ba5dcdf3eaefdd9d32b8610512dd56"
+        },
+        {
+          "name": "inhand-left-4",
+          "baseSha256": "a15f594df7c6d44e4196cbe3f71affa1e266094cb2e52c1b5a003e8afbb13676",
+          "baseState": {
+            "name": "inhand-left-4"
+          },
+          "sha256": "f0b3ff66484d258a40e83c9d9d6f19ceb9546e4fd2278f0900bf873cd8c72e0d"
+        },
+        {
+          "name": "inhand-right",
+          "baseSha256": "00373d4f8ecce68c4dce4621a20e644354e3945d945bbb2d5068169faf05fe9b",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "sha256": "27bfa68db94a3a0a52343a427b06d6b2d294ea81a80d8246aa746f9d2df935f6"
+        },
+        {
+          "name": "inhand-right-0",
+          "baseSha256": "cfeb5d478f372a62c2de8a7a108ff2148f08abd818fc01a632bad67ae3c29c3e",
+          "baseState": {
+            "name": "inhand-right-0"
+          },
+          "sha256": "04acf87652a7dda8e37ad8975cb1bfa28d7250640160155ab0e9462c079c81b4"
+        },
+        {
+          "name": "inhand-right-1",
+          "baseSha256": "e12e33db493d47cf1bfa157bc4ebf0528cedc876b45e009dc8d47e8b08c43305",
+          "baseState": {
+            "name": "inhand-right-1"
+          },
+          "sha256": "c92175df8d8e8cfd0f2de62d3f03d97c545933c09fe4d560b1d69d778fb8f526"
+        },
+        {
+          "name": "inhand-right-2",
+          "baseSha256": "f9d2c7e55e17166f78e45799fac6672a085a0c168fd7b1b4f800ab799aa7399c",
+          "baseState": {
+            "name": "inhand-right-2"
+          },
+          "sha256": "a8ea76d60ce336e7d6f3566ec8c6e9acd52119da2a454dbcd70a33af6ca0b1db"
+        },
+        {
+          "name": "inhand-right-3",
+          "baseSha256": "d79649bc6aece9383657647a3b596ecdfe6b1ccca802878aa69cfd5b4d35c10a",
+          "baseState": {
+            "name": "inhand-right-3"
+          },
+          "sha256": "3e596807ca431aedf02e366684aaf357b3e9b5f4d528d7f53089a4e84f1f0d9d"
+        },
+        {
+          "name": "inhand-right-4",
+          "baseSha256": "00373d4f8ecce68c4dce4621a20e644354e3945d945bbb2d5068169faf05fe9b",
+          "baseState": {
+            "name": "inhand-right-4"
+          },
+          "sha256": "27bfa68db94a3a0a52343a427b06d6b2d294ea81a80d8246aa746f9d2df935f6"
+        },
+        {
+          "name": "mag-unshaded-0",
+          "baseSha256": "e10f84afc01846b08a9cf73aa07816a65a8c517853190f213af09a4bbfe288f9",
+          "baseState": {
+            "name": "mag-unshaded-0",
+            "delays": [
+              [
+                0.4,
+                0.4
+              ]
+            ]
+          },
+          "sha256": "9ececf2e47ce8997a2f26d9df728ebcc1a5cc1a3ed802dad07eba36d0e2ae0cd"
+        },
+        {
+          "name": "mag-unshaded-1",
+          "baseSha256": "5f6cd5afb4b39ef7b1df325a27da30da415573bc17119136047c8c4a2d77ea0e",
+          "baseState": {
+            "name": "mag-unshaded-1"
+          },
+          "sha256": "a79502ce8cf7ef630bf056f4f88624ebddc6322cfef3e8e629153a14fec1661e"
+        },
+        {
+          "name": "mag-unshaded-2",
+          "baseSha256": "e9afc6625e4db55632cc3368f03b43a7e4b32bd03b0fe80fc24f7d364b9cbf88",
+          "baseState": {
+            "name": "mag-unshaded-2"
+          },
+          "sha256": "f24ac2272d53ef9b4989d4438c0d89b230020df14cfc1f3e67f5fcd071d0619e"
+        },
+        {
+          "name": "mag-unshaded-3",
+          "baseSha256": "bd562061599fd94e26d1e9b2f7303462e0197c8ce9916f877a317ed92b2a59c2",
+          "baseState": {
+            "name": "mag-unshaded-3"
+          },
+          "sha256": "77af47b94730cf06ada22e6ed450db3395bc4b61be8f8f98a02b569474317508"
+        },
+        {
+          "name": "mag-unshaded-4",
+          "baseSha256": "c006bf8529e7ade486d389d88a9dff38ebeaaf9766aacd5040b88295dcd389fb",
+          "baseState": {
+            "name": "mag-unshaded-4"
+          },
+          "sha256": "331e2f72d4bf6da4e48cf526f2a9af158e5b4df42d1ca48849c08ce747074ecd"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Weapons/Guns/Battery/energy_shotgun.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Objects/Weapons/Guns/Battery/energy_shotgun.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Icon sprite made by Papermaker48 for SS14, other sprites made by Boaz1111 with that sprite as reference, resprite by semkagamez (discord) for Space Station 14 server Мёртвый Космос",
+      "consumers": [
+        "SpawnPointWardenWeapon",
+        "WeaponEnergyShotgun"
+      ],
+      "baseMetaSha256": "e5ce89c0842e229d755990a0f4cc4730ffacb766a53de16f4f2bf57a279fa30a",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "base",
+          "baseSha256": "49043b98781099b559fd0edd6d80e3f6a297aaea31708edd66690981825e414e",
+          "baseState": {
+            "name": "base"
+          },
+          "sha256": "47c81372cb91331e288322172bdbc7a1a9d920017ebfe6a133a96fa34e8f9e21"
+        },
+        {
+          "name": "equipped-BACKPACK",
+          "baseSha256": "bd7b847195cd9f902095748d45c48b63c64a683c85d12efcea40e84ee216ff45",
+          "baseState": {
+            "name": "equipped-BACKPACK",
+            "directions": 4
+          },
+          "sha256": "4b92edf90a1c35eeded20bd3213753ca46f2ed961b2e0a65d884acc6ccf62bb7"
+        },
+        {
+          "name": "equipped-SUITSTORAGE",
+          "baseSha256": "bd7b847195cd9f902095748d45c48b63c64a683c85d12efcea40e84ee216ff45",
+          "baseState": {
+            "name": "equipped-SUITSTORAGE",
+            "directions": 4
+          },
+          "sha256": "145b4cf1cfa4ea38e899a9e4d9b21c56c478fdf7a5c8f900a883df337c2c0da7"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "af24e9efda3e93d43ad49184158057fb78f1b19fb54ddaff4fac8cc4d25f1523",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "bd469c09340d077f4db0daca6d330bcf16e7ce9cab11d4ca9763be1a18044f63"
+        },
+        {
+          "name": "mag-unshaded-1",
+          "baseSha256": "a11350421acfe7d4b6c409c8ade6cc2ccffc4c46f8a4554aef0c95e229fbee23",
+          "baseState": {
+            "name": "mag-unshaded-1"
+          },
+          "state": {
+            "name": "mag-unshaded-1",
+            "delays": [
+              [
+                0.3,
+                0.3
+              ]
+            ]
+          },
+          "sha256": "4ee6663ed8502df0fb9f481d253d97edf68ab8841f0ba83f6ef0c0a2cd47777f"
+        },
+        {
+          "name": "mag-unshaded-2",
+          "baseSha256": "5579ff059ed0a6a09ff2f35f772cfb3a2e680b8b3b7d4319afe1978a714ecea1",
+          "baseState": {
+            "name": "mag-unshaded-2"
+          },
+          "sha256": "7072ab34ce4ef7512755e3bedd6e0de03e9897043162a5170838da8e656148a3"
+        },
+        {
+          "name": "mag-unshaded-3",
+          "baseSha256": "671f68b904e659fc27ba0e3bae3dab9772060bfb8d97bac0e6764cef0f349208",
+          "baseState": {
+            "name": "mag-unshaded-3"
+          },
+          "sha256": "ab7011c5218abfda53fd4e12d129e696db06e8f0c8562230102b3dfbd2a617c2"
+        },
+        {
+          "name": "mag-unshaded-4",
+          "baseSha256": "845b9b7265fffcfa376f284e9cd4efbb4a0d87befbccbb128d4bdc0c731fbdd4",
+          "baseState": {
+            "name": "mag-unshaded-4"
+          },
+          "sha256": "962b8e205ffdff8d098f4a3139d75cd431d76347ca58148637a5452d383ccfd7"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Weapons/Guns/Battery/laser_cannon.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Objects/Weapons/Guns/Battery/laser_cannon.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from vgstation at https://github.com/vgstation-coders/vgstation13/commit/125c975f1b3bf9826b37029e9ab5a5f89e975a7e, backpack sprite by Peptide, backpack sling sprite edited by Boaz1111, wield sprites by RiceMar1244, resprite by semkagamez (discord) for Space Station 14 server Мёртвый Космос",
+      "consumers": [
+        "ConcentratedLaserWeaponry",
+        "WeaponLaserCannon"
+      ],
+      "baseMetaSha256": "fed2ed5c4fe6fc950ead07bd94d16d5ae84894311f3ada710a308f70d9d83999",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "0-inhand-left",
+          "baseSha256": "97a44ba4690073644a520869ec20bd223a3066273214f62b1b82f9e99eb9111d",
+          "baseState": {
+            "name": "0-inhand-left",
+            "directions": 4
+          },
+          "sha256": "9b7e0db246450856a0a6083b249ffd6a12d799d10f795f07c741677db4411ff1"
+        },
+        {
+          "name": "0-inhand-right",
+          "baseSha256": "49a0dd6416dcc07ecba75f19f3a63b81c300567391ed317ea3a8a282c3c78017",
+          "baseState": {
+            "name": "0-inhand-right",
+            "directions": 4
+          },
+          "sha256": "e85c11c039a0db6fed4c9406fdfa1b615066cb6ef5871e1061e46985a6ff659c"
+        },
+        {
+          "name": "25-inhand-left",
+          "baseSha256": "f9c588c92befbd0ec30740e0233e03bea0309d86c29c3b1cfca9109c7a9e318c",
+          "baseState": {
+            "name": "25-inhand-left",
+            "directions": 4
+          },
+          "sha256": "196080ad80d7465f86603c17e81f4444dfdb442f2ff974e94cb3a559b6dae1f9"
+        },
+        {
+          "name": "25-inhand-right",
+          "baseSha256": "eaeb1053679dca21981b783926ee559798c9fe875a237b13b3a63471e2de53f1",
+          "baseState": {
+            "name": "25-inhand-right",
+            "directions": 4
+          },
+          "sha256": "91849c84caf31872f6f1e58ad49648f2d47cbcc2b175709e8d86e6bdf4070b31"
+        },
+        {
+          "name": "50-inhand-left",
+          "baseSha256": "77b25a4290a7d4006391ee7404617af0bf6c5405468f23a92c3ffc0d2eed92ea",
+          "baseState": {
+            "name": "50-inhand-left",
+            "directions": 4
+          },
+          "sha256": "31a338aff376cb99d04472bc02317a302ded0f3192414fc6b73e921b141301a4"
+        },
+        {
+          "name": "50-inhand-right",
+          "baseSha256": "d6857b6e8cb8a910402f3aec7cd8a9f5943e8c234382a5fe0048fd3560d09414",
+          "baseState": {
+            "name": "50-inhand-right",
+            "directions": 4
+          },
+          "sha256": "7353f8c7ca8828cab8e5ee8d0b9666538c930184d9d1c41b812499fffe3bd425"
+        },
+        {
+          "name": "75-inhand-left",
+          "baseSha256": "4b909bcee87587622166480e472c57c92e0de9575869277197d2336d6d22073b",
+          "baseState": {
+            "name": "75-inhand-left",
+            "directions": 4
+          },
+          "sha256": "8979279ccc778163f3ea16977ef39cd02067374dd3ccae51c8d65ad8a1b00c74"
+        },
+        {
+          "name": "75-inhand-right",
+          "baseSha256": "61bbdf54972027203d4bd211cf2a86095d7fe2e59f958936f1d79be17bff22b1",
+          "baseState": {
+            "name": "75-inhand-right",
+            "directions": 4
+          },
+          "sha256": "bc5837abb75387262034090794fae6c02140e7a48e84fc508562191c52e6dc32"
+        },
+        {
+          "name": "base",
+          "baseSha256": "b2702dc4433a123b70cc52274c026ab7748ea0c70132dd8c98818e3841828797",
+          "baseState": {
+            "name": "base"
+          },
+          "sha256": "28648587cb48eb7bf4770a3d4c6c83f84df61d371baff8aeec7cf839c56ebc0f"
+        },
+        {
+          "name": "equipped-BACKPACK",
+          "baseSha256": "7c161045799e86a2b596ad551bee8eae31af7b2d8983c539d1343e267ef64c09",
+          "baseState": {
+            "name": "equipped-BACKPACK",
+            "directions": 4
+          },
+          "sha256": "d686a1d1566b7c2908a587cdaac3f112c02b142cbaee2cd960a80bcf244b6a0b"
+        },
+        {
+          "name": "equipped-SUITSTORAGE",
+          "baseSha256": "7c161045799e86a2b596ad551bee8eae31af7b2d8983c539d1343e267ef64c09",
+          "baseState": {
+            "name": "equipped-SUITSTORAGE",
+            "directions": 4
+          },
+          "sha256": "b4a6ba3d931e8ddc69adf05cd30a42b24185f1bdcb24c670a417e06c269222a0"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "5c3c1d13899932eb33c045565765e5cbbd88ab6eaa791f113cfe64575d7f729e",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "c3e57ab9b0fc191ac2bb3dfe6a4f28908c4368f280f5a6ed56258f6b4b57a829"
+        },
+        {
+          "name": "inhand-left",
+          "baseSha256": "df226ac2d53dbc4bee6e803f044f027d6eff368b5fba865530277660ff3fb034",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "sha256": "98a0971dc19335b628e223479cc2d5eeb416df9ec3388688ab4e25499c9a7aff"
+        },
+        {
+          "name": "inhand-right",
+          "baseSha256": "a68ea5fa668bd0c6b8a580c42d8379559e0e8080a7d40a4fe7da574e3e3fb87e",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "sha256": "74e25f8f80cb8563be1505cb86fdb62f760a65f2e010bfe20c6e4f7d41041c01"
+        },
+        {
+          "name": "mag-unshaded-1",
+          "baseSha256": "f6f8b4f6d31637bb581352cb2d0eb3e6052635c1e9438a0290d72ff8e3a08869",
+          "baseState": {
+            "name": "mag-unshaded-1"
+          },
+          "sha256": "58590eace4b1240bd2899a912f118962d2682794a293d823fbf20c8a5ddc0e09"
+        },
+        {
+          "name": "mag-unshaded-2",
+          "baseSha256": "2d797b48f7b079410fcee4edd51f43afcf31d8a76f826b68b46f543c04f76c61",
+          "baseState": {
+            "name": "mag-unshaded-2"
+          },
+          "sha256": "e69481b5615596ef029ce322167758f07b09665e7575369c3e70bf9cdf917f1f"
+        },
+        {
+          "name": "mag-unshaded-3",
+          "baseSha256": "e4e8900c57602d989eaa653f2ed60f7d71e03485b0436141247062a8db6ffb74",
+          "baseState": {
+            "name": "mag-unshaded-3"
+          },
+          "sha256": "bdc842612eabed6c06896628e617f2f270f52ab9de4429a9be7ef9322d6a4c11"
+        },
+        {
+          "name": "mag-unshaded-4",
+          "baseSha256": "d45177ea8b2a48b1f12829601adb96c554497639c0caea83bdb0edac7eab72cd",
+          "baseState": {
+            "name": "mag-unshaded-4"
+          },
+          "sha256": "29b318b1be8f120a71408f5ba9baf31b7eb501680e2116169d06e34db257674a"
+        },
+        {
+          "name": "wielded-inhand-left",
+          "baseSha256": "1eb07aa293a59bd8795ffa0dd6a866e3e9351544375eb2604f34e57f04fc18a2",
+          "baseState": {
+            "name": "wielded-inhand-left",
+            "directions": 4
+          },
+          "sha256": "19cd1b8fd3be81f2a330d4b3e92c098d01e802970e9195f1b2fbad1e446a59b8"
+        },
+        {
+          "name": "wielded-inhand-right",
+          "baseSha256": "f4b50511573589efe46c20afca62aa0bc21758683418e21df7c2900e0fb736e0",
+          "baseState": {
+            "name": "wielded-inhand-right",
+            "directions": 4
+          },
+          "sha256": "00fc937ddf801c9ee5dce5e13c96db6bfe72ed24875af70724f12e94e6f65b8d"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Weapons/Guns/Battery/laser_gun.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Objects/Weapons/Guns/Battery/laser_gun.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from Polaris at https://github.com/PolarisSS13/Polaris/commit/9ded73fb85b9106d6bbf1c9a34d1d2fa27ee0e2e, backpack sprite by Peptide, backpack sling sprite edited by Boaz1111, wield sprites by RiceMar1244, resprite by semkagamez (discord) for Space Station 14 server Мёртвый Космос",
+      "consumers": [
+        "ArmoryLaser",
+        "BaseLaserRifle",
+        "WeaponizedLaserManipulation"
+      ],
+      "baseMetaSha256": "e1af837079011dcd85817dba5c47c06e0aade9d2520321eafe1b1032514b681a",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "base",
+          "baseSha256": "8599e460f0687f7505c581f173297706702f775c28844d10d1a68f9837263f90",
+          "baseState": {
+            "name": "base"
+          },
+          "sha256": "b06558a3fd67612a0bb2991134ac7b1bf74a92d402a3815ad745deea283cb70e"
+        },
+        {
+          "name": "equipped-BACKPACK",
+          "baseSha256": "a55bd378ceaa1b77c74e0f93a779581868ee9b825c3b1fb69e323df55fcbcaa1",
+          "baseState": {
+            "name": "equipped-BACKPACK",
+            "directions": 4
+          },
+          "sha256": "a6a7ad9a6ac72411502c84cd0fa831424f60d8220e06b82129a9f69a18531eb2"
+        },
+        {
+          "name": "equipped-SUITSTORAGE",
+          "baseSha256": "a55bd378ceaa1b77c74e0f93a779581868ee9b825c3b1fb69e323df55fcbcaa1",
+          "baseState": {
+            "name": "equipped-SUITSTORAGE",
+            "directions": 4
+          },
+          "sha256": "63207075f67e4e8a2a07082884d4b62ec9e3ef58ca1d8340943da0f224400760"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "101c7f77f46e6d4f6803ef4b9b94a2bbcc67e87dcb8a1a7c7c3b493d28dc4f32",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "842fbbaa560ca6840febe2f750e10aabb345cec495e414452daf22fb9c32694b"
+        },
+        {
+          "name": "inhand-left",
+          "baseSha256": "15106c22c43fef1456a9b72a4372b9bc00cb31c3c97c427a93f26211719399e9",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "sha256": "3dc3085af8dbb69ad84111e15325707a3d3bb242c14aa0c3d2a53feac0c38f9c"
+        },
+        {
+          "name": "inhand-right",
+          "baseSha256": "1efe7bbdbaa0440b41c9a43b7aa20fa17839819f7d8ef1018d00d74de82b6ccf",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "sha256": "80aa9cafff768a978c374ad7fa281b49885bcb3b95e72ddcd4f3db73bab88689"
+        },
+        {
+          "name": "mag-unshaded-1",
+          "baseSha256": "616918621510cec4925de06d79964e08d50ac805659f4b1d8578c0b1377fa6aa",
+          "baseState": {
+            "name": "mag-unshaded-1"
+          },
+          "sha256": "fa2d20197aa3b5f941c7a752b25e3d41d9b8b6987fe599551caf8655bdf7862f"
+        },
+        {
+          "name": "mag-unshaded-2",
+          "baseSha256": "46ed3ddcf34dd5c437532147e217adf57b8004a0078066b58415d03689efb126",
+          "baseState": {
+            "name": "mag-unshaded-2"
+          },
+          "sha256": "ed3ab0a0987981e4145b2ed9d86406c6d88d0e61cb76aab333fb11249e6c328e"
+        },
+        {
+          "name": "mag-unshaded-3",
+          "baseSha256": "52921f1e3b5343dc5b4864ec4b31a0ebdf91d7beb7b21331c97f1cca5f592ddb",
+          "baseState": {
+            "name": "mag-unshaded-3"
+          },
+          "sha256": "45e1835c7d11287f92498f4eedfb2850052d24918d448cf239561ac87970ded8"
+        },
+        {
+          "name": "mag-unshaded-4",
+          "baseSha256": "066a22dcb4ed838dd2f0deb5c20ff14db5ee4fd528205b34156364b2c0f4d23c",
+          "baseState": {
+            "name": "mag-unshaded-4"
+          },
+          "sha256": "0470e1fddbb391bdb2f3b6bb94ccc4fd261b26a3af4edccb073b2052185ed060"
+        },
+        {
+          "name": "wielded-inhand-left",
+          "baseSha256": "3c45e95eba69064572cb4c63bfb7bd6140efdc9ed95735e60b94a774da237a7f",
+          "baseState": {
+            "name": "wielded-inhand-left",
+            "directions": 4
+          },
+          "sha256": "a946d7b73042bed9957323ced1dca0ed7cc48cb04ad41313cdcb06231030b572"
+        },
+        {
+          "name": "wielded-inhand-right",
+          "baseSha256": "ebe8cc5f7d4037b0bcec05aaa76585b26ba38fe07e53e46d3709c2285e5a6d28",
+          "baseState": {
+            "name": "wielded-inhand-right",
+            "directions": 4
+          },
+          "sha256": "f9358fd906ffbaaf88f746c0d46bdfc6bc77d4bdac8214db18f20e74e4d08c93"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Weapons/Guns/Battery/laser_retro.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Objects/Weapons/Guns/Battery/laser_retro.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from vgstation at https://github.com/vgstation-coders/vgstation13/commit/125c975f1b3bf9826b37029e9ab5a5f89e975a7e, resprite by semkagamez (discord) for Space Station 14 server Мёртвый Космос",
+      "consumers": [
+        "BaseWeaponBatteryNoAmmoCounter",
+        "WeaponLaserGun"
+      ],
+      "baseMetaSha256": "7b3d5ff842ff326532264ee769236bf2fbe4560f34cb97f2253d3fafdaf8791c",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "base",
+          "baseSha256": "fada613aa851ba8f1a203ed6d7c6ec6e4dd5691ac6ee6bb6fa847268c5cb9184",
+          "baseState": {
+            "name": "base"
+          },
+          "sha256": "d4623540164939617a9d4a5d681e41b27d28e278f4fedab83cfe73ae3d50e75a"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "fd86104722848eea1ac44ca3ce6b03a40287329fe466585caea6fd2367e9ae53",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "d34463a1ef43f67ef71853f303bdd13a703c9eb28fc9d3d448f3955c753d4bff"
+        },
+        {
+          "name": "inhand-left",
+          "baseSha256": "799119e1767c39f927bb81c8998bd14c824f14dd12b086ac4b29e8175cc162a1",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "sha256": "ca29100f40cd5c4c7ff888c206736de8389aea2b9bcc038abf442778cffd4d48"
+        },
+        {
+          "name": "inhand-left-0",
+          "baseSha256": "5a1f4632d6851bb5316804e914cbd12c8e6180505c04d6a2aa0ac9cd1162d78a",
+          "baseState": {
+            "name": "inhand-left-0",
+            "directions": 4
+          },
+          "sha256": "4472eaa871b8ce3af28e2b7b2a2e9477f74ba1ab8a0d1aa2927620aad051e100"
+        },
+        {
+          "name": "inhand-left-1",
+          "baseSha256": "cc1ac45c77907ed3ffbea491648ee181f5f2b4f32f23c1b57af0bd25a58bf2d1",
+          "baseState": {
+            "name": "inhand-left-1",
+            "directions": 4
+          },
+          "sha256": "f28e223e316abd03a07dd7b06bdfb206b53e9ce6d337aac287cb9beafdb57dde"
+        },
+        {
+          "name": "inhand-left-2",
+          "baseSha256": "410dc4e296a65a416579d355c249c1c5af53309d61415068052de18f0cadf7cc",
+          "baseState": {
+            "name": "inhand-left-2",
+            "directions": 4
+          },
+          "sha256": "81cf52a6659eceaebe5ab0cd08553d4cf5401cb2cd65bd4610b52ea98cdc6f05"
+        },
+        {
+          "name": "inhand-left-3",
+          "baseSha256": "799119e1767c39f927bb81c8998bd14c824f14dd12b086ac4b29e8175cc162a1",
+          "baseState": {
+            "name": "inhand-left-3",
+            "directions": 4
+          },
+          "sha256": "ca29100f40cd5c4c7ff888c206736de8389aea2b9bcc038abf442778cffd4d48"
+        },
+        {
+          "name": "inhand-right",
+          "baseSha256": "2bdad57afa3c90f885f5f83f257b4b4587577676ac67d98dd9a130944ba715bf",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "sha256": "cd8db1b01caa3e9f7b771eee3c60c141d7a7898f2fa4f5307b72e921e9bf05e4"
+        },
+        {
+          "name": "inhand-right-0",
+          "baseSha256": "177ec407fd3d073a53d2ea9571866859e427f8307015838db665b6e465d1fd19",
+          "baseState": {
+            "name": "inhand-right-0",
+            "directions": 4
+          },
+          "sha256": "f2319c70728853706c62050870d3b6aa33e5abf17406449e9cd3b9d06a53cd13"
+        },
+        {
+          "name": "inhand-right-1",
+          "baseSha256": "79bba420f11c974cd6d16c16daa288bf3ee63623090b5fa59bb6c3a8b1203d43",
+          "baseState": {
+            "name": "inhand-right-1",
+            "directions": 4
+          },
+          "sha256": "014f47fa3db79b79a80ba3f865ba8e6abcfe86f381e0bccf084a4859e2345775"
+        },
+        {
+          "name": "inhand-right-2",
+          "baseSha256": "218005acfc2dc1091239455fd3557b88d0f3a98d9de84dae90706f99b66f52b5",
+          "baseState": {
+            "name": "inhand-right-2",
+            "directions": 4
+          },
+          "sha256": "abcc4342d21c2e73684867d3d3694e1a58f3f90dd9c331175fae52cb1b39a09c"
+        },
+        {
+          "name": "inhand-right-3",
+          "baseSha256": "2bdad57afa3c90f885f5f83f257b4b4587577676ac67d98dd9a130944ba715bf",
+          "baseState": {
+            "name": "inhand-right-3",
+            "directions": 4
+          },
+          "sha256": "afb7f3c655aab30b9fb67d7815a8fcb75f634fb6ee1129b64fe58710d626ad65"
+        },
+        {
+          "name": "mag-unshaded-0",
+          "baseSha256": "defa70b5a233967569cf3e1b8de03c9e11711fb8267f17d8fd4e38460e411716",
+          "baseState": {
+            "name": "mag-unshaded-0"
+          },
+          "sha256": "30f34a678e2f9de9ede273d2250b089665733a30733f95ab962355ab11776fbe"
+        },
+        {
+          "name": "mag-unshaded-1",
+          "baseSha256": "365e8578afcab606adb774e7d91233313f70d83e1f57e2625708f9c26f4f475e",
+          "baseState": {
+            "name": "mag-unshaded-1"
+          },
+          "sha256": "86152cc662dbf1a0a60319de3ff6233c1b6541da52b5754a62f7be986edc0644"
+        },
+        {
+          "name": "mag-unshaded-2",
+          "baseSha256": "1fa71301bdd635a789761007296f09e0f1ef6e0ea4a99ba8ad139fe11b5908c3",
+          "baseState": {
+            "name": "mag-unshaded-2"
+          },
+          "sha256": "d21d3a3c12a2e2c4754aeed68f5989333ba6aaa61bc568494894af79a0d0895e"
+        },
+        {
+          "name": "mag-unshaded-3",
+          "baseSha256": "dcfc542824920a56e2bd68f353b9abf72e0616558669a9d552d12f9e153ee595",
+          "baseState": {
+            "name": "mag-unshaded-3"
+          },
+          "sha256": "2236cba184510551f7adc5634b7a35004caba3ddd196a9dd5cab6d991daeadae"
+        },
+        {
+          "name": "mag-unshaded-4",
+          "baseSha256": "ba72d82f20e40e88877c242b135fa02db7fb512eb4bfd2ed2c5516de5cf454e0",
+          "baseState": {
+            "name": "mag-unshaded-4"
+          },
+          "sha256": "0b28f0796dd7d36c8918cbb9e543706575a274488f6960340b27085d7cd3de5b"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Weapons/Guns/Battery/makeshift.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Objects/Weapons/Guns/Battery/makeshift.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at https://github.com/tgstation/tgstation/commit/1b6831dab1e1a74c0d91f2229adb87abbb089d31, backpack sprite by Peptide, backpack sling sprite edited by Boaz1111,  resprite by the.gypsybaron (discord) for Space Station 14 server Мёртвый Космос",
+      "consumers": [
+        "WeaponMakeshiftLaserConstructionBase",
+        "WeaponMakeshiftLaserNoCell"
+      ],
+      "baseMetaSha256": "4aa4757bdceba492c82912225ca0550d3b50563790a4ed07bb0d31ffce179168",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "base",
+          "baseSha256": "c07e8030de961747afc907619ffde7d8ca12dbb7587ef4fcc56b168eadd084bd",
+          "baseState": {
+            "name": "base"
+          },
+          "sha256": "ed88fc8484461323b20e58116ba7ff8ea9160c9eebfc7362397a26fc5f326920"
+        },
+        {
+          "name": "equipped-BACKPACK",
+          "baseSha256": "c07ee29f0d7d83dd208f5f5bc00bc3a42be3e61e171d9f870481731bcebcb222",
+          "baseState": {
+            "name": "equipped-BACKPACK",
+            "directions": 4
+          },
+          "sha256": "fc321a4aeade7fa4c98f6aca3a76d66b3ef75ae49feb9a9a8f7faa7d1915abef"
+        },
+        {
+          "name": "equipped-SUITSTORAGE",
+          "baseSha256": "c07ee29f0d7d83dd208f5f5bc00bc3a42be3e61e171d9f870481731bcebcb222",
+          "baseState": {
+            "name": "equipped-SUITSTORAGE",
+            "directions": 4
+          },
+          "sha256": "fc321a4aeade7fa4c98f6aca3a76d66b3ef75ae49feb9a9a8f7faa7d1915abef"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "f664a611076930bb6921cf760c5b71068d0eb5fa7b97611754f74cb6dac7203b",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "3decd8bdbc2b682bafa92397896a07727feedc1e4d253775b52486ad010af2a7"
+        },
+        {
+          "name": "inhand-left",
+          "baseSha256": "51e2ad1314d0931a159e10c3276c7b8ec49c3c8bee0e4bb0f7000e12d8601779",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "sha256": "47085c41cabf72ddd74350e2f39a807413154baabcc190bd4d7e607ebcbd77c3"
+        },
+        {
+          "name": "inhand-right",
+          "baseSha256": "de885450de7225b0517de7273e83aa020ec89d041d434b9ee8a50cad52d10401",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "sha256": "a08cc3fff869d485c8afab8705e5b8857eadc3f04f8784433bee1dc4e57c2c3d"
+        },
+        {
+          "name": "mag-unshaded-1",
+          "baseSha256": "68005ef8cbdc970b14d5e804e80c8bf42ce409a5d450145df73ae00facb9ec5c",
+          "baseState": {
+            "name": "mag-unshaded-1"
+          },
+          "sha256": "a84d54efff4e05a7f7c12b31e0b760a3d74162ec482246690ef1e3ce7760f784"
+        },
+        {
+          "name": "mag-unshaded-2",
+          "baseSha256": "b84289d93b332c800b2112919f598dc72abd9b344eac7476077fa5ed9e4963bc",
+          "baseState": {
+            "name": "mag-unshaded-2"
+          },
+          "sha256": "8069ee4484188ca8a3d47c989f32b9096a8fc8e910ec61d70e8fb1620fc74b45"
+        },
+        {
+          "name": "mag-unshaded-3",
+          "baseSha256": "a4b4290d1c303aa450bc9b4a9a439fb7c6fa760403456e7e4f5db65ef36b8e07",
+          "baseState": {
+            "name": "mag-unshaded-3"
+          },
+          "sha256": "d7c80ccb5650aea0f15496095fba1cfc40e2d00d85f5a5b2722e06aed67b677a"
+        },
+        {
+          "name": "mag-unshaded-4",
+          "baseSha256": "4575f48fff69ca40894f6e629f6c5659ad4edfd7e86c12925c968646ba1af625",
+          "baseState": {
+            "name": "mag-unshaded-4"
+          },
+          "sha256": "70fc61cdd3c6b2d4176ab6055fe86d88a7d095e0fb0d792419412bf5f88309b3"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Weapons/Guns/Battery/practice_disabler.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Objects/Weapons/Guns/Battery/practice_disabler.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "taken from tg station at commit https://github.com/tgstation/tgstation/blob/832ae532766d491d91db53746d15b4b55be3f2b0, resprite by semkagamez (discord) for Space Station 14 server РњС‘СЂС‚РІС‹Р№ РљРѕСЃРјРѕСЃ taken and recolored from tg station at commit https://github.com/tgstation/tgstation/blob/832ae532766d491d91db53746d15b4b55be3f2b0, Wielded inhand sprites edited by Liem",
+      "consumers": [
+        "WeaponDisablerPractice"
+      ],
+      "baseMetaSha256": "f57151638b78ba2ce53b90f3e965f279019e16e7bf715cdb381096207e1098a0",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "base",
+          "baseSha256": "d8ef25adb88db67bfd72d3e0d7e4c3dd77a35468d12100f450b41c1867e38ca8",
+          "baseState": {
+            "name": "base"
+          },
+          "sha256": "372b2b1cce8373cb0e6c94a2a7a67d6374199380bb1cc48143671c1876d115eb"
+        },
+        {
+          "name": "equipped-BELT",
+          "baseSha256": "8d4c94c5dfa59b2ea307b4f61bb62b450b66beb59070162f6fee966669f59700",
+          "baseState": {
+            "name": "equipped-BELT",
+            "directions": 4
+          },
+          "sha256": "6c45c32045e7a7fa03953695541873888e505e1f2f32076f3f7a0ccb239e2bef"
+        },
+        {
+          "name": "equipped-SUITSTORAGE",
+          "baseSha256": "8d4c94c5dfa59b2ea307b4f61bb62b450b66beb59070162f6fee966669f59700",
+          "baseState": {
+            "name": "equipped-SUITSTORAGE",
+            "directions": 4
+          },
+          "sha256": "6c45c32045e7a7fa03953695541873888e505e1f2f32076f3f7a0ccb239e2bef"
+        },
+        {
+          "name": "inhand-left",
+          "baseSha256": "70b623d55339475f139cd610fc9c0b14be468b53dea04cc728e15ce0f0c8b0b6",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "sha256": "726a91c84516f0a916f6146a9e287821276b042261031cd29ba3122bf94b4e6f"
+        },
+        {
+          "name": "inhand-left-0",
+          "baseSha256": "3984aff38beaa5202c5afd9b44e12547a64b34241077dd0b4d31bf48d44fe161",
+          "baseState": {
+            "name": "inhand-left-0"
+          },
+          "sha256": "8f4050092b41e86a06de1536c693c85f3f3efee2b1e0a74714f2cf56fca474c6"
+        },
+        {
+          "name": "inhand-left-1",
+          "baseSha256": "8ab42058308e79adb2cdd27aef5c906c3b8a2aa4b194e9fe7e6cab3e7bb0ef88",
+          "baseState": {
+            "name": "inhand-left-1"
+          },
+          "sha256": "00f0306d552e17bc1a476ed633f0a8fd53fa5898503e64c86dcebd207667f428"
+        },
+        {
+          "name": "inhand-left-2",
+          "baseSha256": "1cad97d6afb9edc86a57ce8aa387541b81f725168eb5eec592541253cb9d00d0",
+          "baseState": {
+            "name": "inhand-left-2"
+          },
+          "sha256": "8ce4a3946ba44c073490038d52ec017dfe9c3c03e04d02fb6df8dcbee8baba56"
+        },
+        {
+          "name": "inhand-left-3",
+          "baseSha256": "f53addf7d45acfecee9d03bd4b80616111dfa38efa35b1068ed4f960d7b04a71",
+          "baseState": {
+            "name": "inhand-left-3"
+          },
+          "sha256": "1db84b4fe80c039a1949413faf31e99602ba8367006bcba9646ee199e2ae0626"
+        },
+        {
+          "name": "inhand-left-4",
+          "baseSha256": "ec1cae99a7cfbe8ef9503f4e0e82a4224d4412453a9e67350c323373c10a756e",
+          "baseState": {
+            "name": "inhand-left-4"
+          },
+          "sha256": "7df8792eb17d36060992db2fc567bab33390881c48675c640a578d96f48c3e68"
+        },
+        {
+          "name": "inhand-right",
+          "baseSha256": "d0223f7bec16c68036423f817fcfd0ca11dc9cace18de88ff143734576670309",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "sha256": "e9227d91a9f66130f2f03b51173fa493e6a9ac3482d5578d6c712259387764f9"
+        },
+        {
+          "name": "inhand-right-0",
+          "baseSha256": "0aa6eadfd0a10ae5880710be66287ddfcfb8803f5bb1739371bb10f3ca988e0f",
+          "baseState": {
+            "name": "inhand-right-0"
+          },
+          "sha256": "ae26f2d10fc3563f00acf8c492d75de945f89ea790be95df021cd98f53c6f1dc"
+        },
+        {
+          "name": "inhand-right-1",
+          "baseSha256": "7a1f8b61c514f7de81c3b0acb9d4913dd6de61d0ccf317fe3d144e85ceaee2d6",
+          "baseState": {
+            "name": "inhand-right-1"
+          },
+          "sha256": "e70cc32df855eae8a014d2b3653a0af9983a68e8e660cb3da0f1faddca54cb60"
+        },
+        {
+          "name": "inhand-right-2",
+          "baseSha256": "5e53e05d4a88704e9cf3bb0a8d1235c366a1f9a1e59daad2ffe13301a7e7412e",
+          "baseState": {
+            "name": "inhand-right-2"
+          },
+          "sha256": "aa417cf140b8e15f757eccdbf81a2b6afefb51ce9bd3723ba07aba13079da492"
+        },
+        {
+          "name": "inhand-right-3",
+          "baseSha256": "c716ec1a6b85d14c9df5eb526c624ec6bc7bda8e8f9bf083748adb8622bcf003",
+          "baseState": {
+            "name": "inhand-right-3"
+          },
+          "sha256": "c962bbaa2fe1bcb34b6434e6b03064c10ddfb2fb2fbc489a4a4aa90cd70a1e1c"
+        },
+        {
+          "name": "inhand-right-4",
+          "baseSha256": "6e0f6661c17dab18744eee3aabd713855844ae733f4558dc60efb14d89b36f5a",
+          "baseState": {
+            "name": "inhand-right-4"
+          },
+          "sha256": "6dd16b0a8ac392f096e341e36deaad7df86849f85055efa879b217f8848da6e8"
+        },
+        {
+          "name": "mag-unshaded-0",
+          "baseSha256": "d8fed6ac9f468d8040560ae211d2fa3af1a5bd28ccb955555fa28207d207bf97",
+          "baseState": {
+            "name": "mag-unshaded-0",
+            "delays": [
+              [
+                0.3,
+                0.3
+              ]
+            ]
+          },
+          "sha256": "d0dd049764754c4b893c094323bb018906f4d9bbdc24c38ae9019366ffb71035"
+        },
+        {
+          "name": "mag-unshaded-1",
+          "baseSha256": "5a02121125571b820246350a560e1c7a4c5d9da7d4e7fcc358825b438df395ce",
+          "baseState": {
+            "name": "mag-unshaded-1"
+          },
+          "sha256": "8cc75e6fc10380944fe008274842cd247f9c64db29c1efa730bbf9bc01985b14"
+        },
+        {
+          "name": "mag-unshaded-2",
+          "baseSha256": "b58e3a1cc6f4c8f07b812e36f3bc901d24a2de074e0063abf1f807ef996d155c",
+          "baseState": {
+            "name": "mag-unshaded-2"
+          },
+          "sha256": "47c7b7fb93e91f7015c215a8961773974af691fc0271660cdc6f79b5a5f2bdcc"
+        },
+        {
+          "name": "mag-unshaded-3",
+          "baseSha256": "87dbd7f8c14f618f218de47431c8621b758deb76cbd35d9e7bf6976e9af5b9cf",
+          "baseState": {
+            "name": "mag-unshaded-3"
+          },
+          "sha256": "36f517a5850ed788ec1a3c0550fa54177f83d686c2fac946419d7efa26745032"
+        },
+        {
+          "name": "mag-unshaded-4",
+          "baseSha256": "04cebd2fb59e2e94f0c96ed733d80f11be28130841c25fec753091381eaef41a",
+          "baseState": {
+            "name": "mag-unshaded-4"
+          },
+          "sha256": "72e42964ace04cd5c8289973614a6479bcfb9bad314e03df2eea739e324bdef5"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Weapons/Guns/Battery/pulse_carbine.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Objects/Weapons/Guns/Battery/pulse_carbine.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at https://github.com/tgstation/tgstation/pull/27386/commits/4814da0f8e0d88f430c8b335e541e0a7734755a2 backpack sprite by Peptide (copy of pulse rifle), backpack sling sprite edited by Boaz1111, wield sprites by RiceMar1244, resprite by semkagamez (discord) for Space Station 14 server Мёртвый Космос",
+      "consumers": [
+        "WeaponPulseCarbine"
+      ],
+      "baseMetaSha256": "084d17b660b295186bb88ff561c31ce4a1bba4a5fe3e5475bad543379e6733fb",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "base",
+          "baseSha256": "0227c080b85ff1222149e044c32ccf0d987931a71c293f1d132cf42fcccf3ad2",
+          "baseState": {
+            "name": "base"
+          },
+          "sha256": "302d4e023555a5c7e0378270913680ac4b2290a2923043d5b0cee7ed50745a6a"
+        },
+        {
+          "name": "equipped-BACKPACK",
+          "baseSha256": "fa5a40dab8057ddd74389e8a470f757ff0cc1c24c43002a879623a298c3d653b",
+          "baseState": {
+            "name": "equipped-BACKPACK",
+            "directions": 4
+          },
+          "sha256": "f4f5e0e38f65c023bb19e7edb0b21cc8e69ba1204b92dd0bf23a160bbc8ee6e9"
+        },
+        {
+          "name": "equipped-SUITSTORAGE",
+          "baseSha256": "fa5a40dab8057ddd74389e8a470f757ff0cc1c24c43002a879623a298c3d653b",
+          "baseState": {
+            "name": "equipped-SUITSTORAGE",
+            "directions": 4
+          },
+          "sha256": "ea90ff00f8024b5e1bdd3789141208bf348f55868e87e4ad340b30d57eb811d0"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "ff2b5194558ca3ce53a90d3217db5d7a9f7ad67f1a5454668da249e687a3336f",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "4ffc9eb89bdac4cf430260fc91c8b4ae73a9937007b53c84e9acd061ee83e61e"
+        },
+        {
+          "name": "inhand-left",
+          "baseSha256": "7a5cd963754cb44d9b5726ab9838f1ecb2c0459210dc77689f29f532a6faa660",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "sha256": "e553e37d49f0e164c40db9e7ec675dcca088fe19fa7fbeb42fae66d216defe79"
+        },
+        {
+          "name": "inhand-right",
+          "baseSha256": "4fb9ab5420741779184b1761507f421261754a82e62cf07ade99a068331c4f98",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "sha256": "2378322f6acc55688195a42699b2c57091edd6bfe7d3aeb45e475b0259c5b2e8"
+        },
+        {
+          "name": "mag-unshaded-1",
+          "baseSha256": "95fdb5b290012f60b7c5698a65bbbe51191d01a925616a0f0f6565b1ed00920a",
+          "baseState": {
+            "name": "mag-unshaded-1"
+          },
+          "sha256": "ad34b5e3e93b58951ca8c3823426bbf1203888597c08aab784f21875f96633cd"
+        },
+        {
+          "name": "mag-unshaded-2",
+          "baseSha256": "30c0adcf9a386b8c19cfc64004c04eb8a4acb8b303a2b5bab724e6eb05f92c80",
+          "baseState": {
+            "name": "mag-unshaded-2"
+          },
+          "sha256": "0961cb7a762508e4a4f1fea8945c505df48c5979aa59345b0488ed30adabdfac"
+        },
+        {
+          "name": "mag-unshaded-3",
+          "baseSha256": "8be397cad9da68fb06d352ae9b2485232b68e95da22c2089e5bcddaf68ccd55f",
+          "baseState": {
+            "name": "mag-unshaded-3"
+          },
+          "sha256": "0d10a06dcc6664203290f941ec62ba218870572f9235d53b922f800c75780f95"
+        },
+        {
+          "name": "mag-unshaded-4",
+          "baseSha256": "535803c9e826449f7091e8f01d0c5793b3791f023f5e4f146fdc4c50ab393b82",
+          "baseState": {
+            "name": "mag-unshaded-4"
+          },
+          "sha256": "4de592f673d9d26639deae0a76d785705a0b0203024da4515429734c466109e6"
+        },
+        {
+          "name": "wielded-inhand-left",
+          "baseSha256": "8b00637f9203c6473be48a0a342315f66197ac103bdd902693d3fb6d4392e7dd",
+          "baseState": {
+            "name": "wielded-inhand-left",
+            "directions": 4
+          },
+          "sha256": "7b7f62ad62ff99dedbfb6c11454c6d3dd2ec9d9a11774f972363af9f325bd4ac"
+        },
+        {
+          "name": "wielded-inhand-right",
+          "baseSha256": "14068eece2d89afc5687fbe84ca56c0401f74ac8dd2eaa51376fb1fa35b6f669",
+          "baseState": {
+            "name": "wielded-inhand-right",
+            "directions": 4
+          },
+          "sha256": "31ef98da768b0191e0aabe139abf9e982b545638d6db30e65656898c0f7f186b"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Weapons/Guns/Battery/pulse_pistol.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Objects/Weapons/Guns/Battery/pulse_pistol.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at https://github.com/tgstation/tgstation/pull/27386/commits/4814da0f8e0d88f430c8b335e541e0a7734755a2, resprite by semkagamez (discord) for Space Station 14 server Мёртвый Космос",
+      "consumers": [
+        "WeaponPulsePistol"
+      ],
+      "baseMetaSha256": "7f4aa3e66350e43414414d088b21076b1860d7a2ec30f8563b96d3ec30c5f799",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "base",
+          "baseSha256": "61cf12b91884bf9e223b27308d3545654eeb118111b856b5ee9202eb75222d93",
+          "baseState": {
+            "name": "base"
+          },
+          "sha256": "92908ade7be532c7032e19628846187e61158a196345b4ad8886d57f4eaa8ec5"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "1d8786fce9f5f24386da1dbafb4bceb569635d24fde64ea2f8b4b60c88e2c797",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "86da9b50cf159e273e3757645e5fac9213319e10dfc25a3671eac89346d74325"
+        },
+        {
+          "name": "inhand-left",
+          "baseSha256": "a68cebe26e8fbc86ab2eb4e733f4eb2d32cccc0564e4fd1bd95a3ec60f9a2c7f",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "sha256": "ce869130c65edb1cb54209d4ad0d35c66aa2f8e1500bcebbcd793c886275b81d"
+        },
+        {
+          "name": "inhand-right",
+          "baseSha256": "70d488b10b120c616e933ceb82d14f68be3124d53bea6fa3f20609ea4277fe18",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "sha256": "ce3a388d3cd2b1b8a403b7ea4a4d2bdfea09c724ac8647b1236973704ee0e2f0"
+        },
+        {
+          "name": "mag-unshaded-1",
+          "baseSha256": "95fdb5b290012f60b7c5698a65bbbe51191d01a925616a0f0f6565b1ed00920a",
+          "baseState": {
+            "name": "mag-unshaded-1"
+          },
+          "sha256": "4b689407985f6dcefcd56c0f4c28decedba512420030e9534cb70361b7be0ad2"
+        },
+        {
+          "name": "mag-unshaded-2",
+          "baseSha256": "30c0adcf9a386b8c19cfc64004c04eb8a4acb8b303a2b5bab724e6eb05f92c80",
+          "baseState": {
+            "name": "mag-unshaded-2"
+          },
+          "sha256": "8440ca5135a78144452029ac933a8931896abefad8550b14f0a66103d2474af1"
+        },
+        {
+          "name": "mag-unshaded-3",
+          "baseSha256": "8be397cad9da68fb06d352ae9b2485232b68e95da22c2089e5bcddaf68ccd55f",
+          "baseState": {
+            "name": "mag-unshaded-3"
+          },
+          "sha256": "79d9bf8e2255bf4d4b604208cde94b083bb28fe92751ef9b95ed38082269497f"
+        },
+        {
+          "name": "mag-unshaded-4",
+          "baseSha256": "535803c9e826449f7091e8f01d0c5793b3791f023f5e4f146fdc4c50ab393b82",
+          "baseState": {
+            "name": "mag-unshaded-4"
+          },
+          "sha256": "0505510fd0a79325cf998bd8dec0db1efd085e53bb99daad437d74bbf6247b28"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Weapons/Guns/Battery/pulse_rifle.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Objects/Weapons/Guns/Battery/pulse_rifle.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at https://github.com/tgstation/tgstation/pull/27386/commits/4814da0f8e0d88f430c8b335e541e0a7734755a2, backpack sprite by Peptide, backpack sling sprite edited by Boaz1111, wield sprites by RiceMar1244, resprite by semkagamez (discord) for Space Station 14 server Мёртвый Космос",
+      "consumers": [
+        "WeaponPulseRifle"
+      ],
+      "baseMetaSha256": "9420bfe3f575db7b6106a2eced2045d3cac2c934ca5e13b49f7e055512de8e0e",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "base",
+          "baseSha256": "d73e22b4469822fad9c66234fab487d1393144e072a852d39d9ee9d403a85d82",
+          "baseState": {
+            "name": "base"
+          },
+          "sha256": "e4394d82390a43a5a72b595ec3046230fc81c0fc79bd79516c0d4a77632a05e5"
+        },
+        {
+          "name": "equipped-BACKPACK",
+          "baseSha256": "ddf758536e576c296ffba846eb35d6f8ff8dc40a571bf374bd2edc43f8966fed",
+          "baseState": {
+            "name": "equipped-BACKPACK",
+            "directions": 4
+          },
+          "sha256": "ce08b5ad07ce74c22028bca9320f1cf7b63bec84f046733f8ac3c496f39dca6d"
+        },
+        {
+          "name": "equipped-SUITSTORAGE",
+          "baseSha256": "ddf758536e576c296ffba846eb35d6f8ff8dc40a571bf374bd2edc43f8966fed",
+          "baseState": {
+            "name": "equipped-SUITSTORAGE",
+            "directions": 4
+          },
+          "sha256": "15c150d1e778de85cb93ad6ff2508ae90f49287880ea1a705a85eafad4662308"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "a3d37b707aaab533b6c0fe1e543b2f50b14b708cd79166c40434962ee48592dd",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "b8c8fe08d5e81002f0ff3bf780109c6274ef90c9028f5a0989e1bb243edeceba"
+        },
+        {
+          "name": "inhand-left",
+          "baseSha256": "0ceb7d6854005813ce3a53e5581f2021948a28eb190c9c2f80ecb06302fe70a0",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "sha256": "ba24015dc511f1b38eaf29732f75e4cd97d9b53243f80d9ac6a46301ebbe5811"
+        },
+        {
+          "name": "inhand-right",
+          "baseSha256": "f3b7b90adc6a8ed2c7b5358418226f3c337cbff21769aa19a589b043c4530941",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "sha256": "e295ccc596fae00cec0b975755af5355890ced373848e640f09e1e65a4a0427d"
+        },
+        {
+          "name": "mag-unshaded-1",
+          "baseSha256": "b67c12cf344199f8507f428ad0dfc3bb569ec10dfd025a5df073031e959ffa03",
+          "baseState": {
+            "name": "mag-unshaded-1"
+          },
+          "sha256": "55bd099e5998857025685d4c34e2efa2a1b29acafb8a080bf1fbcc08a9b2d42f"
+        },
+        {
+          "name": "mag-unshaded-2",
+          "baseSha256": "1950872ae9b460e4ecc181c08281a4df9438bfc8e458d4296c7a21e8187b83ff",
+          "baseState": {
+            "name": "mag-unshaded-2"
+          },
+          "sha256": "84a444c28fb1c0015eb4e7cfed9ca632bc2be97747d582bf3fe65e66006a34fb"
+        },
+        {
+          "name": "mag-unshaded-3",
+          "baseSha256": "00cc92272f7e60414ba447a69f308fe630ce2089fc8ff1d057f4006d2d219037",
+          "baseState": {
+            "name": "mag-unshaded-3"
+          },
+          "sha256": "7c83a72192db7278518e4e4dfdf356d463d2758a88cd974df285be07d42654cd"
+        },
+        {
+          "name": "mag-unshaded-4",
+          "baseSha256": "f080fdab28e8ed8dafdb14fd9b3cb48b7262ded93c0eb042adeef2ee5d6bb155",
+          "baseState": {
+            "name": "mag-unshaded-4"
+          },
+          "sha256": "ede4459e1610be702db773edd5c0255f2c9f470502031953ea12c6da84c13b9b"
+        },
+        {
+          "name": "wielded-inhand-left",
+          "baseSha256": "8b00637f9203c6473be48a0a342315f66197ac103bdd902693d3fb6d4392e7dd",
+          "baseState": {
+            "name": "wielded-inhand-left",
+            "directions": 4
+          },
+          "sha256": "b2faba9635dbfcede5e29eb946c1fa57048156c0d31ed489cf749be7f3066e70"
+        },
+        {
+          "name": "wielded-inhand-right",
+          "baseSha256": "14068eece2d89afc5687fbe84ca56c0401f74ac8dd2eaa51376fb1fa35b6f669",
+          "baseState": {
+            "name": "wielded-inhand-right",
+            "directions": 4
+          },
+          "sha256": "eaa3aa2bc463dec5b7269f0cbe8f7eaecfdf0bf084220349353fef19612f67cb"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Weapons/Guns/Battery/svalinn.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Objects/Weapons/Guns/Battery/svalinn.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from CEV Eris at commit https://github.com/discordia-space/CEV-Eris/commit/d75bd7c51620423bacf0b8accc8d29ffbfc387d8, edited by Emisse for SS14, resprite by semkagamez (discord) for Space Station 14 server Мёртвый Космос",
+      "consumers": [
+        "WeaponLaserSvalinn"
+      ],
+      "baseMetaSha256": "9ae9b061b34c175d711bf1b2e05af5988e35a33b99d61f58ee93c8d33f6e797a",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "base",
+          "baseSha256": "e1193deb083ad14fbc9c7ca271db866856ae246de0ef4a7c7f60c59e8f8081d7",
+          "baseState": {
+            "name": "base"
+          },
+          "sha256": "70bafb368a44835a96a451a0f625e6534ad4bdbad05b444f225d6eee7a627d4b"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "dc2d1018417797d5b56cd039c31652eb9327f7ac6867736d029476f4f2051f42",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "812ca885a097e807dd2e0399efa820c6cabaf94f9d8468742d573e0973d32b86"
+        },
+        {
+          "name": "inhand-left",
+          "baseSha256": "532be6ed3f31941446d1039cb9f8bcf10bb83e85c9d6f01d004c751c414e6ff0",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "sha256": "522f19cf6858e59458901d79c296b48154321ce4de41ea4bd6754c909dab3bba"
+        },
+        {
+          "name": "inhand-left-0",
+          "baseSha256": "5eb04b948067ccf6e9004176d2c9f012528c10e7cd119ba2e023dd68aed79b6d",
+          "baseState": {
+            "name": "inhand-left-0",
+            "directions": 4
+          },
+          "sha256": "1ae8f9955f0ac4a8687a2fff668af0e38db34cbbfe3669d1feffed4e4f23d940"
+        },
+        {
+          "name": "inhand-left-1",
+          "baseSha256": "82957607c60602503cf6549fcfa388217b1ef1a41a4c6558393cf4a4c082498b",
+          "baseState": {
+            "name": "inhand-left-1",
+            "directions": 4
+          },
+          "sha256": "387015afa718a0550c402e73990aeebb506de893c1f0c6852563d0cf27f08386"
+        },
+        {
+          "name": "inhand-left-2",
+          "baseSha256": "deb9febd4488cff53d7e2a034619e4c9b01e3990540f8569556c993106c7d5d3",
+          "baseState": {
+            "name": "inhand-left-2",
+            "directions": 4
+          },
+          "sha256": "5f6c561729e20f3a22d6830e0fcb462cafccaf5c89fa950f5118c56af4cde632"
+        },
+        {
+          "name": "inhand-left-3",
+          "baseSha256": "14d2241922ea6ffdc67e5a86889d1739b2f442ec90d36e06729a52bf399f9ebd",
+          "baseState": {
+            "name": "inhand-left-3",
+            "directions": 4
+          },
+          "sha256": "9702498ea0263a5b33980f56c5c606b1949bde166ae3d08b4f9008943ce85087"
+        },
+        {
+          "name": "inhand-right",
+          "baseSha256": "bae0aa61793d967ab054ac94ab4efa9872c552c4d73c41cd622c748e89feaf6d",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "sha256": "a4c273f9a4a5cc0e889199b417ad6129526c0243d8d6fc35850ab0e9a6bab15b"
+        },
+        {
+          "name": "inhand-right-0",
+          "baseSha256": "ad991d92d2e449a2a02ce7c70bcc9fa2f7d634f6c7ca0feb5943f8020d18ab87",
+          "baseState": {
+            "name": "inhand-right-0",
+            "directions": 4
+          },
+          "sha256": "b3af7925d6cd5452c54334cb4245c01ccfbb90722cfd030fb9313e78e92b3195"
+        },
+        {
+          "name": "inhand-right-1",
+          "baseSha256": "64863e9d5496171db106daeed71bf0ab6a74ab2f93566561cc18a677db541641",
+          "baseState": {
+            "name": "inhand-right-1",
+            "directions": 4
+          },
+          "sha256": "58e559904ad96bb75642c884e4054083dbc651d14312963aa8ea449744643654"
+        },
+        {
+          "name": "inhand-right-3",
+          "baseSha256": "52a80a49100c940f2949a236f83f9b41cbcfa18b5da9c56416be66125ada995f",
+          "baseState": {
+            "name": "inhand-right-3",
+            "directions": 4
+          },
+          "sha256": "c8e4f46ba53880958bfa8fa421c1fbb683465f3e62be4da3a765f075eb2b7028"
+        },
+        {
+          "name": "mag-unshaded-0",
+          "baseSha256": "9d6ec29edeb00ed4a0cbab31828bf2f7336b3222dc2c4e867cafa2f5134c3916",
+          "baseState": {
+            "name": "mag-unshaded-0"
+          },
+          "sha256": "c9fc4c34133609083b8ced1bc8c0be833efb9aec38dc88c9ff60fcfe9d862163"
+        },
+        {
+          "name": "mag-unshaded-1",
+          "baseSha256": "a90c64101f23299484afd8eb2979645ee33644a93ae2e54739b1e88f5a88d08f",
+          "baseState": {
+            "name": "mag-unshaded-1"
+          },
+          "sha256": "cd305b7b2542533fd161e0fc0ee5228e12145e5781e5b0c30123fd1ab670e9c0"
+        },
+        {
+          "name": "mag-unshaded-2",
+          "baseSha256": "0e04e2728f4809ceb76f3107f2bb1bc97bb2ae1c1e23ff00548e3d47838b2085",
+          "baseState": {
+            "name": "mag-unshaded-2"
+          },
+          "sha256": "5a85bfb006a643f8ad5d5cd0d4121ece0d4d1dd242b28cd95cca84266ace74a4"
+        },
+        {
+          "name": "mag-unshaded-3",
+          "baseSha256": "8f284ff38a05dc110f76ce4fbf6b4954aa915ea22f59a12263daebb6b08baaf0",
+          "baseState": {
+            "name": "mag-unshaded-3"
+          },
+          "sha256": "3a8bbc86751070ccaf07e4501c8b33ec0549316d1b0f5188d287e24b92e16131"
+        },
+        {
+          "name": "mag-unshaded-4",
+          "baseSha256": "b4ec0bc155b824ac2ecd264989c71815e1de2b772893766c6d2cccc216f0d66f",
+          "baseState": {
+            "name": "mag-unshaded-4"
+          },
+          "sha256": "433c6bc60641c8e91290c995bbb3c8b8b6ac95b117f5088dabda1bef78d20cde"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Weapons/Guns/Battery/xray.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Objects/Weapons/Guns/Battery/xray.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from cev-eris at https://github.com/discordia-space/CEV-Eris/raw/167a810bc8534a56c74ffa8f1373acd3b1ac70ee/icons/obj/guns/energy/xray.dmi, backpack sprite by peptide, backpack sling sprite edited by Boaz1111, wield sprites by RiceMar1244, resprite by semkagamez (discord) for Space Station 14 server Мёртвый Космос",
+      "consumers": [
+        "WaveParticleHarnessing",
+        "WeaponXrayCannon"
+      ],
+      "baseMetaSha256": "551833f3efd0587d8c4890c410084b9a6b9dcfcb778dee781f0f66a5c02d4895",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "base",
+          "baseSha256": "61cc1de32d4c75ba5e386836fc9f5a12830253ff6d21aaba2de7e7400978a1a2",
+          "baseState": {
+            "name": "base"
+          },
+          "sha256": "40a1043adc4a02553dfc3b59fe84f48ded85a6aa5488cfde2b8500c8091d93ca"
+        },
+        {
+          "name": "equipped-BACKPACK",
+          "baseSha256": "9f839101d3296eb2b4de5d458a37f71c8fa1d57e0af3109c48ab5ef4f1bd8df3",
+          "baseState": {
+            "name": "equipped-BACKPACK",
+            "directions": 4
+          },
+          "sha256": "6e84e076b5bf7f24929cc5c1d7803b0841b99337c53e5d417390dc0a14aaef23"
+        },
+        {
+          "name": "equipped-SUITSTORAGE",
+          "baseSha256": "9f839101d3296eb2b4de5d458a37f71c8fa1d57e0af3109c48ab5ef4f1bd8df3",
+          "baseState": {
+            "name": "equipped-SUITSTORAGE",
+            "directions": 4
+          },
+          "sha256": "b70a20d862412800137085c2e75f5d324986ea0c7f6812692b8ff784dfd61286"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "b3d1803f68ce0f937c6f0d6fb13534905ae0a910ca067c63615ebd888e34a04f",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "6b8b47c047a1735dd4f41d8a2341b91b1035971509f9b43dfb6d21c54b21d866"
+        },
+        {
+          "name": "inhand-left",
+          "baseSha256": "963c397c4b3bfb949db9bedc6ab77950757ee3df708ee189b8453d835cd83b0f",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "sha256": "cfe201a658d3c6f0f099d211c85210fd052a9be2a74f95c6f5fcb2ea9933eb7f"
+        },
+        {
+          "name": "inhand-right",
+          "baseSha256": "db4ca82e6a7f4cbfb037f58029dd98fc0d2046f58a838fb3f8f0ec7b234466e4",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "sha256": "bb79fe0d11763840090915c8d5c353f739ce7393aff3d9a5a294d6e80146ebb8"
+        },
+        {
+          "name": "mag-unshaded-0",
+          "baseSha256": "2089d0bcbc3beedc0d92785fbfc4b3d9738f3f86750943ca29bb8ec59efa26b5",
+          "baseState": {
+            "name": "mag-unshaded-0",
+            "delays": [
+              [
+                0.3,
+                0.3
+              ]
+            ]
+          },
+          "sha256": "dd39807f3e30a6868fe43d1974816e913d31d160f3815b7938da62c65345da0b"
+        },
+        {
+          "name": "mag-unshaded-1",
+          "baseSha256": "8bf66bff0419944bef24a3eae794c1d3da8a7f1842ad68b432ff584a5b9ba7b6",
+          "baseState": {
+            "name": "mag-unshaded-1"
+          },
+          "sha256": "27b3020ec818626731780eac841908c998df00d9d44cea9fbdcd17020b2c5de8"
+        },
+        {
+          "name": "mag-unshaded-2",
+          "baseSha256": "5bd8c332684a0da24f752be1f9d8907e64b09cc558b23a1b82c2629c6d141611",
+          "baseState": {
+            "name": "mag-unshaded-2"
+          },
+          "sha256": "336d6b07ad03fa14ac02f145b49332cb25f9188ed57e3f708b5e0c41a354b4a0"
+        },
+        {
+          "name": "mag-unshaded-3",
+          "baseSha256": "a82e922892c806e83822833f472fb0f3985640fabf34e91f2cf6a55c451c990c",
+          "baseState": {
+            "name": "mag-unshaded-3"
+          },
+          "sha256": "d52aaaee4872e22b55e52f534b9913484fac3e52d9836d8863ce3cf590fbf170"
+        },
+        {
+          "name": "mag-unshaded-4",
+          "baseSha256": "cbf4857203afa9c64721149dfec9577c94a2e0ee23a304a425717540d8e9ecfd",
+          "baseState": {
+            "name": "mag-unshaded-4"
+          },
+          "sha256": "ed9c65b59e33d62de2bc40de8beafbb5fa309555abbf3871b9b2a8415aaa9e7e"
+        },
+        {
+          "name": "wielded-inhand-left",
+          "baseSha256": "ddb740b7bf61ef2093bacc43822e95b07a91bc05ab82cabae45d16caf934b1cf",
+          "baseState": {
+            "name": "wielded-inhand-left",
+            "directions": 4
+          },
+          "sha256": "494c0d1ae070ee3ea149497d65a5f4d233ba912171fdd8e6f20677968c85bdcf"
+        },
+        {
+          "name": "wielded-inhand-right",
+          "baseSha256": "fd1594cd2d246d7500249ef66b7f3a07efdf04a2196ef06f7a8c64d49886d310",
+          "baseState": {
+            "name": "wielded-inhand-right",
+            "directions": 4
+          },
+          "sha256": "a24afa7b411835ee3f346ac15ee6e045ab431980730760f075f523683fc7f747"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Weapons/Guns/Cannons/pie_cannon.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Objects/Weapons/Guns/Cannons/pie_cannon.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at https://github.com/tgstation/tgstation at dc9cef40447ee86c2b9fff9f690385cd63b655fa, backpack sprite by peptide, slingshot sprite edited by Boaz1111, backpack sling sprite edited by Boaz1111",
+      "consumers": [
+        "BorgLauncherCreamPie",
+        "LauncherCreamPie"
+      ],
+      "baseMetaSha256": "c2c12b50b86c8654a976731db671f95992449c6ecaebc566e85f77504ad05447",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-BACKPACK",
+          "baseSha256": "5336bc3e82e36d4220e0b404df909be13c1cb3540690b439342c787b53aa95a0",
+          "baseState": {
+            "name": "equipped-BACKPACK",
+            "directions": 4
+          },
+          "sha256": "940cad3a2ba8ea1ca1506764bf27cd2e437f7ebb8f352d251b5c2c42e99b6adb"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Weapons/Guns/Cannons/syringe_gun.rsi",
+      "source": "SS14_CorvaxGoob@ac1a461b21d69e213a1fc11e7c89cef514677333:Resources/Textures/Objects/Weapons/Guns/Cannons/syringe_gun.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Resprited by Golden_Jerusalem (Discord) for Corvax Station",
+      "consumers": [
+        "LauncherSyringe"
+      ],
+      "baseMetaSha256": "31d53720581e5da9b781b26f5396d8dcd870bf82889ded8bbe666453a42a729c",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "inhand-left",
+          "baseSha256": "439b70065958633695825243b816a91f16b098d300ff1f2a2bfaca169a7c9f25",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "sha256": "1c81bbe2ff7f1f1b66de13309bd3c81ee52853e21c755d7993ab02daca19b568"
+        },
+        {
+          "name": "inhand-right",
+          "baseSha256": "b123d8e97fd2b1de2900ab275f0ae431ca993af637e23b0586d825c62de96dbe",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "sha256": "e8f1e0964acdea2d4924cf74005ff016b05daaee27d1fbaf00295db3ac8d778c"
+        },
+        {
+          "name": "syringe_gun",
+          "baseSha256": "87012ffbafd4e69234f50485d6c8b4655315c1ad73ed1ef447b0f09904c30b9c",
+          "baseState": {
+            "name": "syringe_gun"
+          },
+          "sha256": "de13917db9d9081a635c6776541431cbdef813b461eaa59fd4fc59aafadab680"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Weapons/Guns/LMGs/l6.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Objects/Weapons/Guns/LMGs/l6.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from cev-eris at https://github.com/discordia-space/CEV-Eris/raw/237d8f7894617007d75c71d5d9feb4354c78debd/icons/obj/guns/lmg.dmi, backpack sprite by Peptide, backpack sling sprite edited by Boaz1111, resprite by semkagamez (discord) for Space Station 14 server Мёртвый Космос",
+      "consumers": [
+        "BaseWeaponLightMachineGun",
+        "UplinkL6SawBundle",
+        "WeaponLightMachineGunL6",
+        "WeaponLightMachineGunL6C"
+      ],
+      "baseMetaSha256": "6d763c94a83c872a251413f28aedc6a80e07732127a0f275b5efbe762cfbc68e",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "base",
+          "baseSha256": "d9aab8265666ff308a41ade1f13d811d817db1cc4dd74a015e53a883c29b7291",
+          "baseState": {
+            "name": "base"
+          },
+          "sha256": "e3aebfe75d04c91c3e0770249734d98934a708535e321c1e33ff6a6cb45d10cc"
+        },
+        {
+          "name": "bolt-open",
+          "baseSha256": "cfdd25d1d6418d76c33db6ef4d5598db5a4d8a399502737a91f4375c4f69a313",
+          "baseState": {
+            "name": "bolt-open"
+          },
+          "sha256": "7f7728f6c4a4929e9c93d5b3917dd45b1945a2f87d7f1ee8bbd6c2152b7aca81"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "5ac93c5425ea21c29e52a21df294aaaf5b50ee62537dc98855bd5720c1151373",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "658d23d6b7bb4d3d1cec833232d05c422d8e7184fbe98107e28dcdb51fc0bb7d"
+        },
+        {
+          "name": "inhand-left",
+          "baseSha256": "1dc27a4c1fc156a01c357eba958b1ce14085bd60ab8c7086c2d9e75c1c6c1ae2",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "sha256": "7db5a5d3eddcde95d3fb1d44c08e95f27e485dee579a6718ca00df8ab95b6f65"
+        },
+        {
+          "name": "inhand-right",
+          "baseSha256": "70595385373e677325800a97bdba9f712911b081dfbd259458e5de2b84aa44d7",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "sha256": "6d8b0198be279cda1926ad64768cd415e18d9d1bb8038da8397e4a0f48b96227"
+        },
+        {
+          "name": "mag-0",
+          "baseSha256": "e0e2cfc9a293cf56e64ba4cd8fa8b07209db390177f7eb5f3e89e78d682a56b7",
+          "baseState": {
+            "name": "mag-0"
+          },
+          "sha256": "753cee767bfffbffd936db426ce43f5e9ab760f74f77447dd3757d44b3b1303b"
+        },
+        {
+          "name": "mag-1",
+          "baseSha256": "4c6923c9e3ec79289f06afc4030f3fd5baa2d9e84c6846bc6ad7acdeecb7020d",
+          "baseState": {
+            "name": "mag-1"
+          },
+          "sha256": "6b96286112c7329ca389d47c5e93fb46f01a546a82691d2b81f635301e84fa07"
+        },
+        {
+          "name": "mag-2",
+          "baseSha256": "b5a4e9bce23b71291676003b8ddcb804be630415db0e82c583497b3d7ad38b63",
+          "baseState": {
+            "name": "mag-2"
+          },
+          "sha256": "dccf73ab90af09376d350e6de76bab782ebb85c1ba30e241c987e2bbdfa05b43"
+        },
+        {
+          "name": "mag-3",
+          "baseSha256": "48f1c7ab64051167f83dc16149a357b5399a36e3c2f3d87cd531e1786b596d30",
+          "baseState": {
+            "name": "mag-3"
+          },
+          "sha256": "fc3f1e38473698348f5ac3688ce93c62acf052a79d0929427e0e7545acc50bf3"
+        },
+        {
+          "name": "wielded-inhand-left",
+          "baseSha256": "93f11f346ce10be0cfc47b937a68f9627bb73184774321c1d0d6dfd950cea886",
+          "baseState": {
+            "name": "wielded-inhand-left",
+            "directions": 4
+          },
+          "sha256": "e25523ef9ca58e612a96427a848b36005d2ae9cd4210033044c27bf739e8bef7"
+        },
+        {
+          "name": "wielded-inhand-right",
+          "baseSha256": "b7bfabf57644aeef56d555824cf5b25a718313dec90bad8e14626c75600bd3fa",
+          "baseState": {
+            "name": "wielded-inhand-right",
+            "directions": 4
+          },
+          "sha256": "c948cbde8f64a5aa6f52ad77032295b1765fc0320f1c6dfa2fae6283cb60a284"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Weapons/Guns/Launchers/china_lake.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Objects/Weapons/Guns/Launchers/china_lake.rsi",
+      "license": "CC-BY-SA-4.0",
+      "copyright": "Taken/modified from cev-eris at https://github.com/discordia-space/CEV-Eris/pull/6042/commits/64916c98f4847acc4adf3a2416bf78c005fd7dd7, https://github.com/discordia-space/CEV-Eris/blob/master/icons/obj/guns/launcher/grenadelauncher.dmi, backpack sprite by Peptide, backpack sling sprite edited by Boaz1111, wield sprites by RiceMar1244, resprite by semkagamez (discord) for Space Station 14 server Мёртвый Космос",
+      "consumers": [
+        "BaseWeaponLauncher",
+        "UplinkGrenadeLauncher",
+        "UplinkGrenadeLauncherBundle",
+        "WeaponLauncherChinaLake"
+      ],
+      "baseMetaSha256": "5861bd11bd2103034c9ca93b06b6fd5b472627caa07699ea1b465e690d2561b5",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "bolt-open",
+          "baseSha256": "133f47e50b175f7cb392d43b01e9caa86d5ee8783b2fea39ee26f11a3520319d",
+          "baseState": {
+            "name": "bolt-open"
+          },
+          "sha256": "e55d45d37d5cf093fb17b11b0f3c8da965216a760cc9b5aa8feb9bd7714ee030"
+        },
+        {
+          "name": "equipped-BACKPACK",
+          "baseSha256": "7a4cc74ccfd2f02232c71462687e54a299ceb6d20a29ada4e3d92119f79cc23d",
+          "baseState": {
+            "name": "equipped-BACKPACK",
+            "directions": 4
+          },
+          "sha256": "007105e6e902782d081ce259d0e72984ca9f03d90a31597cc164fc9186f54975"
+        },
+        {
+          "name": "equipped-SUITSTORAGE",
+          "baseSha256": "7a4cc74ccfd2f02232c71462687e54a299ceb6d20a29ada4e3d92119f79cc23d",
+          "baseState": {
+            "name": "equipped-SUITSTORAGE",
+            "directions": 4
+          },
+          "sha256": "22c322335a697e43e5fcb16b4eb7c36d4db886655dc746dbef34f82ae9bdb792"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "763656f39fd0e234c3b21dffe41fbabeddbb58f9442f1b524889c663a0fde136",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "2bcd0e787df6bb2acaa750bb7776f69ce3c239b8a4d48ed20a76876439edfecf"
+        },
+        {
+          "name": "inhand-left",
+          "baseSha256": "75b475b107d8c3ab9e260ea00d10cab6428587e61297dd158b18f2cbbe61918a",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "sha256": "9147d5f4c7a05d3c835fd91acd4136a7bfb3c6477d9d4c9eff902be920a205c3"
+        },
+        {
+          "name": "inhand-right",
+          "baseSha256": "5b67f053a390704328d3233c7a7427c4c45de5b9faf766634023dec350ca1a90",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "sha256": "18d3886573f0d2d232abdc5edc523a9c6aa8359caabc44a492efdec8ef86325f"
+        },
+        {
+          "name": "wielded-inhand-left",
+          "baseSha256": "de8cc883e481ee9834a081acaba1654e5e2ae178e4ba743b051d3f66571ead30",
+          "baseState": {
+            "name": "wielded-inhand-left",
+            "directions": 4
+          },
+          "sha256": "279f6d2966a57675555a40927af42af4bcca295eb5189a10caa81332a461e18c"
+        },
+        {
+          "name": "wielded-inhand-right",
+          "baseSha256": "a1f999e42d11eb867f68e1013ae27689b45399f1e7cda99233b2df999b6524e9",
+          "baseState": {
+            "name": "wielded-inhand-right",
+            "directions": 4
+          },
+          "sha256": "aeba90c493dbbda713ca64a04f151111d2bc5273c513da590b49454a43043170"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Weapons/Guns/Launchers/rocket.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Objects/Weapons/Guns/Launchers/rocket.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken/modified from tgstation at https://github.com/tgstation/tgstation/pull/21818/commits/8959238828600d01ee7c8165a0dd29007570a454, backpack sprite by Peptide, backpack sling sprite edited by Boaz1111",
+      "consumers": [
+        "WeaponLauncherMultipleRocket",
+        "WeaponLauncherRocket"
+      ],
+      "baseMetaSha256": "526547c497f822a0f5f7b1e2df7973a50d8938542a3ba50673f5f9c141368422",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-BACKPACK",
+          "baseSha256": "25e7835c1d3992b7b2ed35853ca5b7e1bb1aba0064ba255fac030415e1393ee3",
+          "baseState": {
+            "name": "equipped-BACKPACK",
+            "directions": 4
+          },
+          "sha256": "fa56c87ec071e862e0e219cb088ca91fdd9b7575468e05c26c11058c1f62f19e"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Weapons/Guns/Pistols/N1984.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Objects/Weapons/Guns/Pistols/N1984.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Created by IProduceWidgets (github) to make the style of desertrose at https://github.com/DesertRose2/desertrose/commit/120961e254d7f83a6e00a02c76e734f9e5019345, https://github.com/DesertRose2/desertrose/blob/master/icons/obj/guns/projectile.dmi, resprite by semkagamez (discord) for Space Station 14 server Мёртвый Космос",
+      "consumers": [
+        "WeaponPistolN1984"
+      ],
+      "baseMetaSha256": "144f4d306ad532548129804aafda279e397412f0071e2ab221d48e9a04bfc609",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "base",
+          "baseSha256": "654f7db4602fe8262382f83969bfb7aa61bc30fe7d50496ebeffeb8dee6a56dc",
+          "baseState": {
+            "name": "base"
+          },
+          "sha256": "fb2d40b7a4a9400592a6ffc03430bcc00cfad677f5356f99daef3cc49ed5a280"
+        },
+        {
+          "name": "bolt-open",
+          "baseSha256": "984518b9bcdc7d5bf8c45b091dc6b6485d34aa9b436ed8428147d06f3ef31fd2",
+          "baseState": {
+            "name": "bolt-open"
+          },
+          "sha256": "605f2723cc82c9c607a8f5916cbc65652a7c9927c3c4df39460786d527821ac9"
+        },
+        {
+          "name": "equipped-BELT",
+          "baseSha256": "42973d22fb15d42f54e55af6291207c784d2d878ac7053e6cf676cb4ecca4421",
+          "baseState": {
+            "name": "equipped-BELT",
+            "directions": 4
+          },
+          "sha256": "9e466dbf8232af41d8a91e4ce4b5eddc35286076bd58f9b02ff82b2638af3621"
+        },
+        {
+          "name": "equipped-SUITSTORAGE",
+          "baseSha256": "42973d22fb15d42f54e55af6291207c784d2d878ac7053e6cf676cb4ecca4421",
+          "baseState": {
+            "name": "equipped-SUITSTORAGE",
+            "directions": 4
+          },
+          "sha256": "9e466dbf8232af41d8a91e4ce4b5eddc35286076bd58f9b02ff82b2638af3621"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "89c1adaf2bd40b00fa9e6d8d6c3821e0653221aec5295d517ac67e0bf2f5f2ce",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "23d3a63371e93485c04e3dd13f31d2d0dc502988969ee5b4445eabdc79a5c3d1"
+        },
+        {
+          "name": "inhand-left",
+          "baseSha256": "e2a8332fa84af4ccb712a3b415145d98f9636596b2ad4ac73ff7400c661ab3e9",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "sha256": "eb423a93602891b1d12742dfa427db71ceba35106768552c244c7fb521991b8e"
+        },
+        {
+          "name": "inhand-right",
+          "baseSha256": "a3a770a62c223df0fdba1e9312d006cb460e3577eaeb9745b8c07d943d6d4041",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "sha256": "679220a167bb30a53abbed293a676a72113d1d99b3a13b1804f630fe26102f6f"
+        },
+        {
+          "name": "mag-0",
+          "baseSha256": "01ed9924bb636f03b350936801a842d27209a64d8307b543991d721f5555a87e",
+          "baseState": {
+            "name": "mag-0"
+          },
+          "sha256": "bb43dce5e21f8fde82e415c61ff4390949255c0d9fe3c6f0e0410a881dd160e9"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Weapons/Guns/Pistols/cobra.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Objects/Weapons/Guns/Pistols/cobra.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken/modified from pireamaineach at https://github.com/tgstation/tgstation/pull/43407/commits/b92e11e94466be5bcb465b781decf83764401ac1, resprite by semkagamez (discord) for Space Station 14 server Мёртвый Космос",
+      "consumers": [
+        "WeaponPistolCobra"
+      ],
+      "baseMetaSha256": "8a9e39d62e1e36a5299d76d29b1e97acc94b399d4cbce379ecc7eb37297b5738",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "base",
+          "baseSha256": "d9074c1367201bb507089b7ac6ffedb47d644c96589e2eacfe868ff142b7dcc2",
+          "baseState": {
+            "name": "base"
+          },
+          "sha256": "d82859c7aac621cdeed34b14e26c313e23f310e27c6c6c804bfc757b5962e3f4"
+        },
+        {
+          "name": "equipped-BELT",
+          "baseSha256": "30beb627af1cf4e8c4a12dd0467babd86b05a2993afb1e69d83b738274daade1",
+          "baseState": {
+            "name": "equipped-BELT",
+            "directions": 4
+          },
+          "sha256": "b66feddda9e160e9dda0bde959efc3a813e0bb3e003a56f6f43fdcb4afe9d488"
+        },
+        {
+          "name": "equipped-SUITSTORAGE",
+          "baseSha256": "30beb627af1cf4e8c4a12dd0467babd86b05a2993afb1e69d83b738274daade1",
+          "baseState": {
+            "name": "equipped-SUITSTORAGE",
+            "directions": 4
+          },
+          "sha256": "b66feddda9e160e9dda0bde959efc3a813e0bb3e003a56f6f43fdcb4afe9d488"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "cae431262a5a9a8247929f8cec03a85b7b5eb9770c3ad47bb16d40af9991b9a7",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "90b8ece5e47c4e709ffe52f68cbaf1cda5324bed2b6a3b843165ec90abd24192"
+        },
+        {
+          "name": "inhand-left",
+          "baseSha256": "a40824a764bb2b76370846c5724fb13eea2507e902d203909326093eb34ee7c1",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "sha256": "c5cc273950a186b8227ed28ca1a2b1c4d90bf94378d1d48e908a423a976d2ee2"
+        },
+        {
+          "name": "inhand-right",
+          "baseSha256": "ae70e28e21a19e9f928a6687c53f7c18b62e54ce7eac15db11d0f1192a4f83b9",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "sha256": "9f6b1a456f7c9c43eecf2b07accf7507ca568930393ae4dbe6f610c68a895bf7"
+        },
+        {
+          "name": "mag-0",
+          "baseSha256": "7479d6dfa1b1a875b8e60126e781a0a2b02e1e61db29160ee2a3d79feb61600c",
+          "baseState": {
+            "name": "mag-0"
+          },
+          "sha256": "58c7371c63e9e74a075144a5c9e0afbead2d14281155bdafbe7a59ef49ef3565"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Weapons/Guns/Pistols/mk58.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Objects/Weapons/Guns/Pistols/mk58.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from desertrose at https://github.com/DesertRose2/desertrose/commit/120961e254d7f83a6e00a02c76e734f9e5019345, https://github.com/DesertRose2/desertrose/blob/master/icons/obj/guns/projectile.dmi, resprite by semkagamez (discord) for Space Station 14 server Мёртвый Космос",
+      "consumers": [
+        "ArmoryPistol",
+        "OfficerHandgun",
+        "WeaponPistolMk58"
+      ],
+      "baseMetaSha256": "72bc83fe643be952820726328d3385242a014226c8c17b6855980413be788ff2",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "base",
+          "baseSha256": "7e625ffdafb7fcfc62516846588204d10989ed4b9652a16d8645323e84a119b9",
+          "baseState": {
+            "name": "base"
+          },
+          "sha256": "07aa1fc7e0dff776f648e7bcf34ab94a0480fbbfdd6d1f9d01ccd3df1163e281"
+        },
+        {
+          "name": "bolt-open",
+          "baseSha256": "97724115168eaad519af190fa75b6283e01aae07aa0bf5f7e62d1ea84169f180",
+          "baseState": {
+            "name": "bolt-open"
+          },
+          "sha256": "d8a4eca46bc6a82d4b89b44b1f2abf16293deb17916f6fec6385e5aa92e81c20"
+        },
+        {
+          "name": "equipped-BELT",
+          "baseSha256": "e254d056a1cf86fdd692cfea64466ea32da2a78b5fafa373c25a1fd16dd87c9b",
+          "baseState": {
+            "name": "equipped-BELT",
+            "directions": 4
+          },
+          "sha256": "7667fdb780891bfd321dfc6df6a7d9ee914f0861cf28c8e959289eaf0b20ac4a"
+        },
+        {
+          "name": "equipped-SUITSTORAGE",
+          "baseSha256": "e254d056a1cf86fdd692cfea64466ea32da2a78b5fafa373c25a1fd16dd87c9b",
+          "baseState": {
+            "name": "equipped-SUITSTORAGE",
+            "directions": 4
+          },
+          "sha256": "7667fdb780891bfd321dfc6df6a7d9ee914f0861cf28c8e959289eaf0b20ac4a"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "5ae36c40917d5ac3ce7576404ee7d2ec496ba4ffdfae66ee3542900098332b8e",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "b3e2cd9125e82030964df0193ca0252a93da73c1a59ef16ab0172e1ee9dde36e"
+        },
+        {
+          "name": "inhand-left",
+          "baseSha256": "0b96deacf6774989f15c5bcae4b8b6887b71058240ca0fc05390cd6cafa5e643",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "sha256": "005a035ec5c3d8676d7a3ccc510bad42616668b2a0248e6ae26685690565a878"
+        },
+        {
+          "name": "inhand-right",
+          "baseSha256": "510db9b3f416e9e06ceeb1e28bcc4c44d7a53f797aa1b349d75fd4fad2d595c0",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "sha256": "10e3d5a588b1929d6fb0d3e30b314c596b88e8bc799e4190d3659317ba262211"
+        },
+        {
+          "name": "mag-0",
+          "baseSha256": "62faf1fcae9ab42a7cb1089bfcdfcc0b03b8cdd8a7dfeab42bba589f6575d2cc",
+          "baseState": {
+            "name": "mag-0"
+          },
+          "sha256": "ccd62c03dae40619aa86a4deef4a6827c3acdb77cfae88150229a62f2ab02fc5"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Weapons/Guns/Pistols/viper.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Objects/Weapons/Guns/Pistols/viper.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken/modified from tgstation at https://github.com/tgstation/tgstation/pull/41804/commits/1baf679a544505960cebd071425f1df60669cdf3, resprite by semkagamez (discord) for Space Station 14 server Мёртвый Космос",
+      "consumers": [
+        "BaseKillObjective",
+        "BaseWeaponPistol",
+        "WeaponPistolEchis",
+        "WeaponPistolViper"
+      ],
+      "baseMetaSha256": "f80c5bbfcc90f69250027e2a214e9e375d452f57ea4b4dae57de5893c414f973",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "base",
+          "baseSha256": "cc8d29a4f28baaf40c79e4346622e3a73cb192436b91d5d4f1d41fae8b23e4c2",
+          "baseState": {
+            "name": "base"
+          },
+          "sha256": "3dccbedbfa2bea2b25b4257079e972f1b7f4b0f0bc69a78a881024ec339c69e7"
+        },
+        {
+          "name": "bolt-open",
+          "baseSha256": "8bcc35f03a7e3786c5fea201de10d2bbf7d8e07112845c027264ad92820bfaf1",
+          "baseState": {
+            "name": "bolt-open"
+          },
+          "sha256": "a0b94ca2d4597a46ae6e2a1f4f6e941e4d6622dfd678ec757e5a33e37d75daa1"
+        },
+        {
+          "name": "equipped-BELT",
+          "baseSha256": "30beb627af1cf4e8c4a12dd0467babd86b05a2993afb1e69d83b738274daade1",
+          "baseState": {
+            "name": "equipped-BELT",
+            "directions": 4
+          },
+          "sha256": "c2a4329ac46326dbd992ad5a4760b538d71ffebe64d02c2d878689dc871690e3"
+        },
+        {
+          "name": "equipped-SUITSTORAGE",
+          "baseSha256": "30beb627af1cf4e8c4a12dd0467babd86b05a2993afb1e69d83b738274daade1",
+          "baseState": {
+            "name": "equipped-SUITSTORAGE",
+            "directions": 4
+          },
+          "sha256": "c2a4329ac46326dbd992ad5a4760b538d71ffebe64d02c2d878689dc871690e3"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "78147e9bf0098aa7082255e3c09175eee4da7e2a42e346189e50ef16ebc7b523",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "9ff001dcccf9ebc25025913599096cbb5af7968753d1299d177c0478ebc5e44c"
+        },
+        {
+          "name": "inhand-left",
+          "baseSha256": "975123ec7bf02d4bd7cfd4b5da4cae8a739c6b622bd7c8e08a023765b7834ec9",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "sha256": "742c2add7a4a5a152c889b94f1dd91c6152ba6d794967fb2ac71a332ddc76fe4"
+        },
+        {
+          "name": "inhand-right",
+          "baseSha256": "315ec7168494bf4887f2b16ba9674a42da78dcb747198d41e20878b1573b5f8d",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "sha256": "c0f222125ba2016a4e97bf58d6d7b5ad495fe073aa9fd92034ac0c025159a331"
+        },
+        {
+          "name": "mag-0",
+          "baseSha256": "f8967f7f2bb642981683de6fa59fdd6b8f04a898dcf6fc7453af2b8219a1ff37",
+          "baseState": {
+            "name": "mag-0"
+          },
+          "sha256": "3c27456cd682c34cdbed8f5589f00b9af2268768adcbb93cb2537daad3adf35e"
+        },
+        {
+          "name": "suppressor",
+          "baseSha256": "ca823a739060aa38f6ec61aacaa47fea46ac2cfcb4c09fc73876cf0a21ec75eb",
+          "baseState": {
+            "name": "suppressor"
+          },
+          "sha256": "aeeed05fbf772f5b0328fedb9f9d58d2994f620052c763e3d6ee5219f60b9feb"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Weapons/Guns/Projectiles/projectiles2.rsi",
+      "source": "SS14_CorvaxGoob@ac1a461b21d69e213a1fc11e7c89cef514677333:Resources/Textures/Objects/Weapons/Guns/Projectiles/projectiles2.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from cev-eris at https://github.com/discordia-space/CEV-Eris/raw/56cbafd6ad8c013ccd5472d6c4a0db790f7f872a, ball made by brainfood1183 (Github) for ss14, the uranium sprite is a modified version of the buckshot pellet by Boaz1111, cleanade made by Southbridge_fur (github), crossbowbolt made by Entvari(github), buster sprite modified from frag by Spessmann",
+      "consumers": [
+        "BaseBullet",
+        "BaseBulletAP",
+        "BaseBulletPractice",
+        "BaseBulletUranium",
+        "BulletCannonBall",
+        "BulletGrenadeBaton",
+        "BulletGrenadeBlast",
+        "BulletGrenadeCleanade",
+        "BulletGrenadeEMP",
+        "BulletGrenadeFlash",
+        "BulletGrenadeFrag",
+        "BulletRocket",
+        "BulletTaser",
+        "BulletWeakRocket",
+        "BulletXenoborgMechadermisRocket",
+        "EnergyCrossbowBolt",
+        "PelletGlass",
+        "PelletGrapeshot",
+        "PelletShotgunBeanbag",
+        "PelletShotgunFlare",
+        "PelletShotgunImprovised",
+        "PelletShotgunSlug"
+      ],
+      "baseMetaSha256": "c3293cea94662370528f858d1aa5673f05f800548c5c82ab9d8ca5351bf9dfb0",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "rubber",
+          "baseSha256": "86cf401fab03cebc635e16eae9ead30dbf35e74b62b5f154085b4ed0c208fa15",
+          "baseState": {
+            "name": "rubber",
+            "delays": [
+              [
+                0.05,
+                0.05
+              ]
+            ]
+          },
+          "sha256": "7e7ee05b54464bff39b0a67f8afeb167eb9d4c56237aa8c81540317c38e21bec"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Weapons/Guns/Revolvers/deckard.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Objects/Weapons/Guns/Revolvers/deckard.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from cev-eris at https://github.com/discordia-space/CEV-Eris/raw/e1a3cbe9ba2e6e29b7f1cad1bb456b390aac936d/icons/obj/guns/projectile.dmi, resprite by semkagamez (discord) for Space Station 14 server Мёртвый Космос",
+      "consumers": [
+        "BaseWeaponRevolver",
+        "WeaponRevolverDeckard"
+      ],
+      "baseMetaSha256": "b7081fa6077e684aa4f3ab92b3fcac9fed62bf01e14bd8fb276b5aa84326cfc2",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "base",
+          "baseSha256": "0b8194a1594d8f8f701e14cd993cead6f87eaf55c9b35cd973b92730c8608025",
+          "baseState": {
+            "name": "base"
+          },
+          "sha256": "63c7bf26325032f51c4a045b3ea939229351c96091d17a56984195f277d893ff"
+        },
+        {
+          "name": "equipped-BELT",
+          "baseSha256": "cd1fdd9a23668035e1503a967fa222ec6438c950b4bd6c62005d811d472d4f10",
+          "baseState": {
+            "name": "equipped-BELT",
+            "directions": 4
+          },
+          "sha256": "27956b421db9b4d64ffb76c15829ead3fa1784774e1ef7cb4ea533386b2fdb3f"
+        },
+        {
+          "name": "equipped-SUITSTORAGE",
+          "baseSha256": "cd1fdd9a23668035e1503a967fa222ec6438c950b4bd6c62005d811d472d4f10",
+          "baseState": {
+            "name": "equipped-SUITSTORAGE",
+            "directions": 4
+          },
+          "sha256": "27956b421db9b4d64ffb76c15829ead3fa1784774e1ef7cb4ea533386b2fdb3f"
+        },
+        {
+          "name": "inhand-left",
+          "baseSha256": "712687fb474d856fb58e192e6abebf49c2ee4909c2808c8e86715f6ad2575134",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "sha256": "ac1214befbf8dbb030aba995fedb76512787dde6c960fe6cfde6a616a8c83421"
+        },
+        {
+          "name": "inhand-right",
+          "baseSha256": "674dc2521f0601b18e942a86b055111b9c1e99b852e9a8d6cf4d4c1fccfc2714",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "sha256": "940f40ad7b5f055a126c62d2cf08989656ab5248c29a66e30f7889f72c4b137b"
+        },
+        {
+          "name": "mag-unshaded-0",
+          "baseSha256": "c3ef63c9154fa0d6667c829777183e26a2811e90ce630ef0d49a790b5d77e3d2",
+          "baseState": {
+            "name": "mag-unshaded-0"
+          },
+          "sha256": "edacd15a21b537fcbd581090c7a19a28b17d634cd395811f3fe8bbe2d779255b"
+        },
+        {
+          "name": "mag-unshaded-1",
+          "baseSha256": "14f00e1a572f43c4ce9763967c40376b54286962bb1aafc9f6a4197a97f92b0f",
+          "baseState": {
+            "name": "mag-unshaded-1"
+          },
+          "sha256": "a375fd0fe6b20f3ef2e2ad6eaf7413eb2f46dc13674f28fdf5242f20f20a4018"
+        },
+        {
+          "name": "mag-unshaded-2",
+          "baseSha256": "74a498272ffe6fb96de2eda20cbf2a34a48f1cae5d393575994d9aa23fc1bafc",
+          "baseState": {
+            "name": "mag-unshaded-2"
+          },
+          "sha256": "61c5996d0c2c50d07d671d317a00e9d8a0afef6f56d4997a28e1fb5afeae47bb"
+        },
+        {
+          "name": "mag-unshaded-3",
+          "baseSha256": "0caa5049f9d28be18959f3e7d003c28ef5a590848d2d87a0904683a921d15af7",
+          "baseState": {
+            "name": "mag-unshaded-3"
+          },
+          "sha256": "71f99fdceabf2e697ecdf1e2511915cd6cb69fc1ce530819ab67f07cd396169a"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Weapons/Guns/Revolvers/inspector.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Objects/Weapons/Guns/Revolvers/inspector.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken/modified from desertrose at https://github.com/DesertRose2/desertrose/commit/0b8f7b7694a4a814724ba8ed59f695916ce845ce , https://github.com/DesertRose2/desertrose/blob/master/icons/obj/guns/projectile.dmi, resprite by semkagamez (discord) for Space Station 14 server Мёртвый Космос",
+      "consumers": [
+        "WeaponRevolverInspector"
+      ],
+      "baseMetaSha256": "b9d650566e92fac5ae6f56e98b8be8de84c837c78f9b90e90eb8d79a9b17e313",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "bolt-open",
+          "baseSha256": "bc208f661d25b6ebcbc70cb892f9905dd4d6a4c94fc39055b3f762d7b200abec",
+          "baseState": {
+            "name": "bolt-open"
+          },
+          "sha256": "1831f31c4ee422ce0d8da0641e4367cf04f215890d2593ce3c800015b6ddb41f"
+        },
+        {
+          "name": "equipped-BELT",
+          "baseSha256": "cd1fdd9a23668035e1503a967fa222ec6438c950b4bd6c62005d811d472d4f10",
+          "baseState": {
+            "name": "equipped-BELT",
+            "directions": 4
+          },
+          "sha256": "27956b421db9b4d64ffb76c15829ead3fa1784774e1ef7cb4ea533386b2fdb3f"
+        },
+        {
+          "name": "equipped-SUITSTORAGE",
+          "baseSha256": "cd1fdd9a23668035e1503a967fa222ec6438c950b4bd6c62005d811d472d4f10",
+          "baseState": {
+            "name": "equipped-SUITSTORAGE",
+            "directions": 4
+          },
+          "sha256": "27956b421db9b4d64ffb76c15829ead3fa1784774e1ef7cb4ea533386b2fdb3f"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "f57bdc471d00e99e47b46daf75185d14b2ae251c839089b2992ffeb5f6059aff",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "feee438804d50722bdcdcad9ec7fbd25646067f84b965b7535b0f49f52a2854c"
+        },
+        {
+          "name": "inhand-left",
+          "baseSha256": "c40825a24334f11ee3a115e44c2861168f61dd056cff1ee5a1396c5ac344d2e8",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "sha256": "d85c646153ab00946a0de6c6d7318cb72108e926d83d2c0b86f5a1e837fac8d7"
+        },
+        {
+          "name": "inhand-right",
+          "baseSha256": "1a67627a6e076217d3666521eeaad9ba5edd3bb1147a587975718d16aa6f631b",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "sha256": "b78584ee7de42ffd5fad83d3f8b26f5ce4add5ab37b354748003bccf77982af2"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Weapons/Guns/Revolvers/mateba.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Objects/Weapons/Guns/Revolvers/mateba.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken/modified from desertrose at https://github.com/DesertRose2/desertrose/commit/0b8f7b7694a4a814724ba8ed59f695916ce845ce , https://github.com/DesertRose2/desertrose/blob/master/icons/obj/guns/projectile.dmi, resprite by semkagamez (discord) for Space Station 14 server Мёртвый Космос",
+      "consumers": [
+        "WeaponRevolverMateba"
+      ],
+      "baseMetaSha256": "b9d650566e92fac5ae6f56e98b8be8de84c837c78f9b90e90eb8d79a9b17e313",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "bolt-open",
+          "baseSha256": "8d948b51c7d923e681e51ec3667bd07be844048a9cf967411737ebaeafb4889c",
+          "baseState": {
+            "name": "bolt-open"
+          },
+          "sha256": "e170db9ac459ab3046a7f202808328f45f5abc9e356c107a8fffd927a1b12e9a"
+        },
+        {
+          "name": "equipped-BELT",
+          "baseSha256": "cd1fdd9a23668035e1503a967fa222ec6438c950b4bd6c62005d811d472d4f10",
+          "baseState": {
+            "name": "equipped-BELT",
+            "directions": 4
+          },
+          "sha256": "27956b421db9b4d64ffb76c15829ead3fa1784774e1ef7cb4ea533386b2fdb3f"
+        },
+        {
+          "name": "equipped-SUITSTORAGE",
+          "baseSha256": "cd1fdd9a23668035e1503a967fa222ec6438c950b4bd6c62005d811d472d4f10",
+          "baseState": {
+            "name": "equipped-SUITSTORAGE",
+            "directions": 4
+          },
+          "sha256": "27956b421db9b4d64ffb76c15829ead3fa1784774e1ef7cb4ea533386b2fdb3f"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "5f69c0b3f8829f6057de133dcdde5f882954d15ce1b55e66ed6ac40975ea8195",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "f47b68f594597f647e4587d5537e14f8c0bafea4152698e8489a4cb371c72a1c"
+        },
+        {
+          "name": "inhand-left",
+          "baseSha256": "0f265f029d9e34d385e8f20acd9d3b0c66516c6c784c714f36e1f30858d5e56b",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "sha256": "7e08b540fd3d0671d1ba99cffbb6d5951cdda841f75ced11030190b8d2adb925"
+        },
+        {
+          "name": "inhand-right",
+          "baseSha256": "81704a74faece29a8a1e423d61b5e5625ca7fc3f3acaca483ccf59f45ecdd8c9",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "sha256": "b1c9d8600853e8739206df0ee3a43b2346e16c6a9c87b953b7c08be2d4f9d7a5"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Weapons/Guns/Revolvers/pirate_revolver.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Objects/Weapons/Guns/Revolvers/pirate_revolver.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken/modified from cev-eris at https://github.com/discordia-space/CEV-Eris/raw/b1d5664161441b32f599a986e4fb8393cfd87324/icons/obj/guns/projectile/artwork_revolver.dmi, resprite by semkagamez (discord) for Space Station 14 server Мёртвый Космос",
+      "consumers": [
+        "WeaponRevolverPirate"
+      ],
+      "baseMetaSha256": "f4ffed73302e04198e134e09288d4bf3a7343b15105dc65f48ea60a9597a6999",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "bolt-open",
+          "baseSha256": "2b96cf2b829373fb0a7220d13610e4414248a1f7de499cd74ed6dfbe1694eb30",
+          "baseState": {
+            "name": "bolt-open"
+          },
+          "sha256": "308f68a5979333b9d4a9bd6c1b9c29382da980d086a7d67bf8d0dee85f1c08a9"
+        },
+        {
+          "name": "equipped-BELT",
+          "baseSha256": "cd1fdd9a23668035e1503a967fa222ec6438c950b4bd6c62005d811d472d4f10",
+          "baseState": {
+            "name": "equipped-BELT",
+            "directions": 4
+          },
+          "sha256": "27956b421db9b4d64ffb76c15829ead3fa1784774e1ef7cb4ea533386b2fdb3f"
+        },
+        {
+          "name": "equipped-SUITSTORAGE",
+          "baseSha256": "cd1fdd9a23668035e1503a967fa222ec6438c950b4bd6c62005d811d472d4f10",
+          "baseState": {
+            "name": "equipped-SUITSTORAGE",
+            "directions": 4
+          },
+          "sha256": "27956b421db9b4d64ffb76c15829ead3fa1784774e1ef7cb4ea533386b2fdb3f"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "f8956736480406d94544199fa415340a90fcc32155957dd7903bca0f1106ab41",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "cacac444359f2958ef5cde4f976a12331461065a261644b18ec0275d2e902f98"
+        },
+        {
+          "name": "inhand-left",
+          "baseSha256": "5997cf294e99002131f8bbd75b0532391666d1b4e2ca1de4eecc41362952bf22",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "sha256": "43c46020ae598a96b4d250c5a5319909149ca51dc7378fce287777e196fb0082"
+        },
+        {
+          "name": "inhand-right",
+          "baseSha256": "88a0669f60e3d843778d443e78b86fc4f67765385787a977f3e1491f722cbe43",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "sha256": "c5eab09d36e2064f24cb226f368e60de48eee614d7e0002e3b3a6a55c4e375d3"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Weapons/Guns/Revolvers/python.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Objects/Weapons/Guns/Revolvers/python.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from desertrose at https://github.com/DesertRose2/desertrose/commit/0b8f7b7694a4a814724ba8ed59f695916ce845ce , https://github.com/DesertRose2/desertrose/blob/master/icons/obj/guns/projectile.dmi, resprite by semkagamez (discord) for Space Station 14 server Мёртвый Космос, equipped-SUITSTORAGE modified from equipped-BELT by Prole0 (GitHub)",
+      "consumers": [
+        "NukeOpsWeaponSpawner",
+        "WeaponRevolverPython"
+      ],
+      "baseMetaSha256": "c93605479c2ce5bce5e11c0a9f1c446349ca63572d71780e9255030367bc98c4",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "bolt-open",
+          "baseSha256": "1c0fc50af283225de764a7eeca7a61f6abe5800916ef635d13e540935c22c749",
+          "baseState": {
+            "name": "bolt-open"
+          },
+          "sha256": "a57830c1af4fdb846121ee625cb4058581325b5f1296f25ee02b67c4b91b32cb"
+        },
+        {
+          "name": "equipped-BELT",
+          "baseSha256": "9256933c124e6a7e10e366bdc8fde86a2ea1a7668d6184493e55bc43f9adfbc6",
+          "baseState": {
+            "name": "equipped-BELT",
+            "directions": 4
+          },
+          "sha256": "471401d2d45b75df077c3e3eb327a7efa6a133871cf96d357ba43f7baf87fe8c"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "db8e71ebdaafaa97801021fc8bd602efc7b3d05ab1af3cab5549ad323498fb48",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "1ecba193ec3012b15a3882b811e7301c94aa36e96029a228c58bd835fe50d7eb"
+        },
+        {
+          "name": "inhand-left",
+          "baseSha256": "23b23455c6c25895e605b9d8006fd1f387b9484a656bc58083f60646e7277c89",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "sha256": "7e3b48166d3fb92777bbf3285a341fe2f52226b814dbb0394bb54b81909bed33"
+        },
+        {
+          "name": "inhand-right",
+          "baseSha256": "cd8c75ae2805e9c6ca12a9ecf4bcbef4f5eaa6a25424907847e5bc63bd551b66",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "sha256": "7a3946a11cffac3157c861f52cc3817bc4621d0cb5678857c42ad2d7ebd8807f"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Weapons/Guns/Rifles/ak.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Objects/Weapons/Guns/Rifles/ak.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken/modified from cev-eris at https://github.com/discordia-space/CEV-Eris/pull/6042/commits/64916c98f4847acc4adf3a2416bf78c005fd7dd7, https://github.com/discordia-space/CEV-Eris/raw/e1a3cbe9ba2e6e29b7f1cad1bb456b390aac936d/icons/obj/guns/projectile.dmi, backpack sprite by Peptide, backpack sling sprite edited by Boaz1111, wield sprites by RiceMar1244",
+      "consumers": [
+        "ActionSummonGuns",
+        "BaseWeaponRifle",
+        "WeaponRifleAk"
+      ],
+      "baseMetaSha256": "2394f0f8b52da53ccd7622247c3a45cf08c91b67a2febd4d69787c5c2bcaa060",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-BACKPACK",
+          "baseSha256": "38cb1d70849ac03131a4de0ab61c5080725fe972c4a993e70fa74293856debfd",
+          "baseState": {
+            "name": "equipped-BACKPACK",
+            "directions": 4
+          },
+          "sha256": "fb27f024ca320d44e6cd8991b68b8aa00dc1362458632dabef2f550dcb1360c4"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Weapons/Guns/Rifles/lecter.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Objects/Weapons/Guns/Rifles/lecter.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken/modified from tgstation at https://github.com/tgstation/tgstation/pull/41393/commits/1e56473177d0994d163c9edca3d13d6e5b640cc4, https://github.com/tgstation/tgstation/tree/master/icons/obj/weapons/guns backpack sprite by Peptide (copy of carbine), backpack sling sprite edited by Boaz1111, wield sprites by RiceMar1244",
+      "consumers": [
+        "ArmoryRifle",
+        "WeaponRifleLecter"
+      ],
+      "baseMetaSha256": "66d5cf23ab04caadf9572e9969aca032e6aacbdddbde74d0de0e6e1fd52b044d",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-BACKPACK",
+          "baseSha256": "8cf7079151596e0be58908ee60fc59e1e04220ac212f6b41fc870c0359af782e",
+          "baseState": {
+            "name": "equipped-BACKPACK",
+            "directions": 4
+          },
+          "sha256": "c999dceb5defbf2518828c2c98da855a9baea3634e51a4ef804115d7155db353"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Weapons/Guns/SMGs/atreides.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Objects/Weapons/Guns/SMGs/atreides.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at https://github.com/tgstation/tgstation/commit/58c39351887ee7f3793d96fafa28238ff693756f, equipped-BACKPACK modified by Peptide, backpack sling sprite edited by Boaz1111, resprite by semkagamez (discord) for Space Station 14 server Мёртвый Космос",
+      "consumers": [
+        "BaseWeaponSubMachineGun",
+        "WeaponSubMachineGunAtreides"
+      ],
+      "baseMetaSha256": "0cbd21fe046cdb58efb8397350724b4b8a22b520cf1352641c02c311e230ea4b",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "base",
+          "baseSha256": "edee232e1051bbdc021cef18090284b459f78a81922005d210b5d2aaf0a77136",
+          "baseState": {
+            "name": "base"
+          },
+          "sha256": "1367d8e649ef7984c0e9b6b6e9d27f93394f31ada199223d55bec9f97affd14b"
+        },
+        {
+          "name": "bolt-open",
+          "baseSha256": "3dcf2e0cbd112be84054323bf831d8c916b32c521528d287ab7b3d27eddcef0c",
+          "baseState": {
+            "name": "bolt-open"
+          },
+          "sha256": "a6605c62191c0ca3b22edc8d8ddeceea082466fb9428a494ea95b3c436bd1b61"
+        },
+        {
+          "name": "equipped-BACKPACK",
+          "baseSha256": "7b17dff15bf9eba8cc64c553b241233ad9565a4d3f3a666d7977473cf7aa0a3e",
+          "baseState": {
+            "name": "equipped-BACKPACK",
+            "directions": 4
+          },
+          "sha256": "05579388e18ce29d022cfa07b54f712b66a693937df577c62da6f1b1440054e7"
+        },
+        {
+          "name": "equipped-SUITSTORAGE",
+          "baseSha256": "7b17dff15bf9eba8cc64c553b241233ad9565a4d3f3a666d7977473cf7aa0a3e",
+          "baseState": {
+            "name": "equipped-SUITSTORAGE",
+            "directions": 4
+          },
+          "sha256": "05579388e18ce29d022cfa07b54f712b66a693937df577c62da6f1b1440054e7"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "1754304e04dd0cc8dd05ed250b7fcc69b096e2f7636ee56809088530c344ed10",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "a8e4cf4db84a4438b1d03642130f5bafbbc35c719971049b805aec10ec8d71a0"
+        },
+        {
+          "name": "inhand-left",
+          "baseSha256": "c72777d3c6be986faec4d508c759a4bcd277f3230a43d03a3ce851c7daac149c",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "sha256": "f056a164c19dd7fd7bb5b665778614f671bf9e083ca0fc7b0b328727d853d35e"
+        },
+        {
+          "name": "inhand-right",
+          "baseSha256": "a5568106359f92826878056d749388979dc63b1a7cdf9dc46e74f8742d618cf6",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "sha256": "24eced763bb4e7d348c8d7c8cb1759fe00b3b317be3e5abd5493bd87e3fe0288"
+        },
+        {
+          "name": "mag-0",
+          "baseSha256": "267e3cf6b92eb3fc1a8535366657c5b1cb7ed73695ad716c466fe59bae103398",
+          "baseState": {
+            "name": "mag-0"
+          },
+          "sha256": "c40ca6ecb4e7dd2384935847d53ffb2228933a00c6b2c9399970dca490012f7d"
+        },
+        {
+          "name": "suppressor",
+          "baseSha256": "4f8011e2fdd26f38dc81d3c7d190fc1e878c5db6d9a9831c73aa773e7ede8285",
+          "baseState": {
+            "name": "suppressor"
+          },
+          "sha256": "198d5b1c15141a1b41f6aa3a75cc9b6e937aa97515964f2a632cc5bff49f663b"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Weapons/Guns/SMGs/c20r.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Objects/Weapons/Guns/SMGs/c20r.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken/modified from tgstation at https://github.com/tgstation/tgstation/pull/41804/commits/1baf679a544505960cebd071425f1df60669cdf3, backpack sprite by Peptide, backpack sling sprite edited by Boaz1111, resprite by semkagamez (discord) for Space Station 14 server Мёртвый Космос",
+      "consumers": [
+        "UplinkC20R",
+        "UplinkC20RBundle",
+        "WeaponSubMachineGunC20r",
+        "WeaponSubMachineGunC20rROW"
+      ],
+      "baseMetaSha256": "66737c3409c3174137c2bda6fe362feaa4c54035c8a0981f70b89ab9349be1aa",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "base",
+          "baseSha256": "528223abf2079032a4fe21110f588e7c96329650caf113fc7581463ce6c5910c",
+          "baseState": {
+            "name": "base"
+          },
+          "sha256": "8a814575db172eab9486151f8917e2d7872191e998aa28c0cb6a8cb0b058b1c4"
+        },
+        {
+          "name": "bolt-open",
+          "baseSha256": "1f6c819a2a663b52e1d8f8701cbe8b7c91de276813888e9d44494e0014f85e94",
+          "baseState": {
+            "name": "bolt-open"
+          },
+          "sha256": "ca4e3092928a4991da77fe932dacf0f24626b1349b59ff363c7fc5ec618b6db5"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "7703aad9913c5fd9a1dcb7ade94ca0eed0feb71175e99cd9885d278497693153",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "c2e63df9135aad4bb0d8e8154ee1159fe111d07a6705c35e7989b7a9d09a7e7b"
+        },
+        {
+          "name": "inhand-left",
+          "baseSha256": "bd7b4f31f3fb2521ac3603ddc331a26e75e9dea5cabc6feb058f88b0459054cf",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "sha256": "c9cee859e51e1af01972f9ba26aff81d244a216a699e81566707cda48cd5674c"
+        },
+        {
+          "name": "inhand-right",
+          "baseSha256": "075d6ce0a5f4579df97e9a9bc3076c1b478ee3c084c9526b117e1aaf441263d3",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "sha256": "ab66211750b613e4fff476b100d28e5b2486d618f53fec1730adfb7c4424286f"
+        },
+        {
+          "name": "mag-0",
+          "baseSha256": "c1b95752f03ac0539211cd11d891a58206111dd5e13669d1d06b10dfc639cfb5",
+          "baseState": {
+            "name": "mag-0"
+          },
+          "sha256": "b1c68365d574cc3bffb5ef2d904410460e29c1b66504909422954146e65e2445"
+        },
+        {
+          "name": "mag-1",
+          "baseSha256": "f7bb1b30982cb61caec1ae5b663d0bdcc5b9191f5f46476db9a3551db180b697",
+          "baseState": {
+            "name": "mag-1"
+          },
+          "sha256": "82a5053628f4b541bb450c3d9f65254b93cc7e115011ae824d075f684a21856f"
+        },
+        {
+          "name": "mag-2",
+          "baseSha256": "7b536ab6d4d68faf8ef3c7af8af36407dd55990b4a8100bc89064ed5f0a4c33f",
+          "baseState": {
+            "name": "mag-2"
+          },
+          "sha256": "217f943143ed8b5c717b59de7d688ecd43c398825b7af9147302e8a7ddb5b90b"
+        },
+        {
+          "name": "mag-3",
+          "baseSha256": "8ab964374a032fffc72e45a3b0f6036401afec0267d4b8771c79d59b0a492848",
+          "baseState": {
+            "name": "mag-3"
+          },
+          "sha256": "214c8323cbf361ef8c20331b5278ad6a424192b127ffd54e79bde84558208d4f"
+        },
+        {
+          "name": "mag-4",
+          "baseSha256": "41361b5f22005a947e9997506142f6d6e094a95c7b28f505663d1bd1f9952d58",
+          "baseState": {
+            "name": "mag-4"
+          },
+          "sha256": "c844fbb69b80f2383d477ec7e3ac9192973b1e0c36fed793c1e68fbbf3c7ae76"
+        },
+        {
+          "name": "mag-5",
+          "baseSha256": "a1ed532f1468e3792908213d8bb22f793667fa489a4bd8039fcd9bfea9ffc997",
+          "baseState": {
+            "name": "mag-5"
+          },
+          "sha256": "1ef5fb1510ab56db36a28cbe90a454c7a6c3f01c47da296b08bcf808b00fde43"
+        },
+        {
+          "name": "suppressor",
+          "baseSha256": "b343bbd8fed92ca3cc6174971f4c9c88c1927f5e91ddbec8c7ca338ad1484916",
+          "baseState": {
+            "name": "suppressor"
+          },
+          "sha256": "8a3c77f4a23b99cc02e126876337f8512971f320873b39f1e29875ebf8ae2841"
+        },
+        {
+          "name": "wielded-inhand-left",
+          "baseSha256": "0742b70349f62ca89726462c3643846d3335f63da95efad3d0c2fcf464f96037",
+          "baseState": {
+            "name": "wielded-inhand-left",
+            "directions": 4
+          },
+          "sha256": "f15d9bd4e605653f2b505ce87ab466a09b65e39f99daebb138383c4f805a0740"
+        },
+        {
+          "name": "wielded-inhand-right",
+          "baseSha256": "4444b2b69639a85fbd85ac6729de63c7fea6164cc03e9755a9ce858764bbb9fd",
+          "baseState": {
+            "name": "wielded-inhand-right",
+            "directions": 4
+          },
+          "sha256": "e19bcbec0e88e204727f79165f8d2f03dd14429065112bd5193a571b5494c78b"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Weapons/Guns/SMGs/wt550.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Objects/Weapons/Guns/SMGs/wt550.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from cev-eris at https://github.com/discordia-space/CEV-Eris/raw/e1a3cbe9ba2e6e29b7f1cad1bb456b390aac936d/icons/obj/guns/projectile.dmi, backpack sprite by Peptide (copy of Atreides), and sprite modification by Jaсkal 298, backpack sling sprite edited by Boaz1111, resprite by semkagamez (discord) for Space Station 14 server Мёртвый Космос",
+      "consumers": [
+        "ArmorySmg",
+        "SpawnPointHeadOfSecurityWeapon",
+        "WeaponSubMachineGunWt550"
+      ],
+      "baseMetaSha256": "775b9e4339b9d9fcd7c314d0e3c90c81356807f749493844a3c8ea36d0ef933a",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "base",
+          "baseSha256": "7c7c11e1b9479247883ca7eb4248d40578ed481650211bea77375745a179d727",
+          "baseState": {
+            "name": "base",
+            "delays": [
+              [
+                0.1,
+                0.3
+              ]
+            ]
+          },
+          "sha256": "da2d28b4992fee636a74a0c5f755467f493878502c3cf7af9bcfb7e07ee4618a"
+        },
+        {
+          "name": "base-unshaded",
+          "baseSha256": "38c3891f7a5be3253b5391d525689766fceb729df4d433f1a8b5728d9227f6b8",
+          "baseState": {
+            "name": "base-unshaded",
+            "delays": [
+              [
+                0.1,
+                0.3
+              ]
+            ]
+          },
+          "sha256": "4aa9190a9d27e174eff3baa46048aff6ef76711744562f24b291b66fa669eed1"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "cf2cc8b89e5660a546498b399ba63f6cb6fd0ff74d593dfbdfb3d55c1756a672",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "b3ee67ddb1b5ffd02a6679c55cb87faeaea7924a88ee459aa955123b9de4371f"
+        },
+        {
+          "name": "inhand-left",
+          "baseSha256": "ccc2c377dbec5cd4ea6440fddbc25870004bc40f49d6da4cee1f5910fa8287cf",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "sha256": "22eec3a90aeb9b81f454ead63ea2cca5f13ffeea4eca0342534af483afb1f68b"
+        },
+        {
+          "name": "inhand-right",
+          "baseSha256": "99d9d6bbfe78527e69240d37e29bdd42eedd48380118379c429cd7da1faa500c",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "sha256": "d4dcc25300bda1f4e727a092aa957d30faddecf837fd0bd98c2514dc5c501e1b"
+        },
+        {
+          "name": "mag-0",
+          "baseSha256": "85e0d9a4d8fd8bff1f06c2ccba5c43e8515cafde9ec6a4ff7749ddc8870bdb70",
+          "baseState": {
+            "name": "mag-0",
+            "delays": [
+              [
+                0.1,
+                0.3
+              ]
+            ]
+          },
+          "sha256": "03027f58f0402ae6cf0c984663a9289305bca10d26e8ca712b1f30b4ed419183"
+        },
+        {
+          "name": "mag-1",
+          "baseSha256": "0e6759d6e874eafb01a01b37015c77a29c0357a97929bdab64e768e42191a720",
+          "baseState": {
+            "name": "mag-1",
+            "delays": [
+              [
+                0.1,
+                0.3
+              ]
+            ]
+          },
+          "sha256": "2de49e0b34c37c19ccc15061bc0e958c375b177bc04e80266f71b7e1743f4355"
+        },
+        {
+          "name": "mag-2",
+          "baseSha256": "950ac4e2b3b1809372038becba600409efc60c3e1b31e8754e910a7549dd14ce",
+          "baseState": {
+            "name": "mag-2",
+            "delays": [
+              [
+                0.1,
+                0.3
+              ]
+            ]
+          },
+          "sha256": "65e341b9a494fc4a46e82b4ca1cf0353566b3f7343feb80a2753a0c639accc7f"
+        },
+        {
+          "name": "mag-3",
+          "baseSha256": "984c7adac1354a56dd97a5fc44062f893e533d467bb27c3ce9e159abbb0ac21e",
+          "baseState": {
+            "name": "mag-3",
+            "delays": [
+              [
+                0.1,
+                0.3
+              ]
+            ]
+          },
+          "sha256": "b5e5746fb9f258da4a7053177aa06ce4a9b0779c6d0d89ea2fcc2140eb7da3a9"
+        },
+        {
+          "name": "mag-4",
+          "baseSha256": "3b1a5e592bd4ebf5725e88e880693ff3bf74f04f4107402b2826fa62116be837",
+          "baseState": {
+            "name": "mag-4",
+            "delays": [
+              [
+                0.1,
+                0.3
+              ]
+            ]
+          },
+          "sha256": "584c17af2726bc6245ac0bee53dafa59608153bc26e1233cb15249b9bf6e9db3"
+        },
+        {
+          "name": "mag-5",
+          "baseSha256": "61945f208c2af5ea37cc09894c30af22d57721f0a9e1294ba12b5611ef438caf",
+          "baseState": {
+            "name": "mag-5",
+            "delays": [
+              [
+                0.1,
+                0.3
+              ]
+            ]
+          },
+          "sha256": "31fea0b14bbec3846c48c7155e8e954ad995df281965baa74e99c0c791ab6426"
+        },
+        {
+          "name": "mag-unshaded-0",
+          "baseSha256": "7c5c02fa43a447204b901bd2aedcfdff1eb97c9437f0dbac0dd1e5936970bda4",
+          "baseState": {
+            "name": "mag-unshaded-0",
+            "delays": [
+              [
+                0.1,
+                0.3
+              ]
+            ]
+          },
+          "sha256": "4aa9190a9d27e174eff3baa46048aff6ef76711744562f24b291b66fa669eed1"
+        },
+        {
+          "name": "mag-unshaded-1",
+          "baseSha256": "6ac5306a6a5e91ec21a39ba3bfb537842e67ebee5acc4883688e9e30758f0d1e",
+          "baseState": {
+            "name": "mag-unshaded-1",
+            "delays": [
+              [
+                0.1,
+                0.3
+              ]
+            ]
+          },
+          "sha256": "b5d1cd26845f97dbe3e6845f9f84c91b643335ca13d9acc501553e6c244b71c8"
+        },
+        {
+          "name": "mag-unshaded-2",
+          "baseSha256": "97c810437609b8fc445fa2c581b6ac8f9780d683be1a38eb479ca2adcfbea770",
+          "baseState": {
+            "name": "mag-unshaded-2",
+            "delays": [
+              [
+                0.1,
+                0.3
+              ]
+            ]
+          },
+          "sha256": "f548e512c0f20dd2557c7052adf37735e6c480648fcfc8b1a07da674c1eac7d8"
+        },
+        {
+          "name": "mag-unshaded-3",
+          "baseSha256": "52068405df448aa9295129f90f021d05357235c8ac7aa20e31ba8e9e4df5817f",
+          "baseState": {
+            "name": "mag-unshaded-3",
+            "delays": [
+              [
+                0.1,
+                0.3
+              ]
+            ]
+          },
+          "sha256": "c8c8bdd195e46bdc948cf262df6f015db47b656f6da08a097231ca6b071f35d3"
+        },
+        {
+          "name": "mag-unshaded-4",
+          "baseSha256": "2f2a27fc0fa26a77a312f33126c1c1e51d85b53e4ed745fbf50078e9748dba56",
+          "baseState": {
+            "name": "mag-unshaded-4",
+            "delays": [
+              [
+                0.1,
+                0.3
+              ]
+            ]
+          },
+          "sha256": "23055044a4bbef9c0f3b14a68e7dfdb007921892bc470743f9e0e03e61c274c2"
+        },
+        {
+          "name": "mag-unshaded-5",
+          "baseSha256": "31205c1e18c97a3a782400d9fdab9c78d7d8d2f7f6302f282b8168888e7f03c1",
+          "baseState": {
+            "name": "mag-unshaded-5",
+            "delays": [
+              [
+                0.1,
+                0.3
+              ]
+            ]
+          },
+          "sha256": "f2fb63c475bd2fbe179b81da1b449f35db6130827de3f6ac6a1623d6e0209104"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Weapons/Guns/Shotguns/bulldog.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Objects/Weapons/Guns/Shotguns/bulldog.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at https://github.com/tgstation/tgstation/commit/1b6831dab1e1a74c0d91f2229adb87abbb089d31, backpack sprite by Peptide, backpack sling sprite edited by Boaz1111, wield sprites by RiceMar1244, resprite by semkagamez (discord) for Space Station 14 server Мёртвый Космос",
+      "consumers": [
+        "UplinkBulldog",
+        "UplinkBulldogBundle",
+        "WeaponShotgunBulldog"
+      ],
+      "baseMetaSha256": "3d2a53cbe44b0f120ce3f63dcf34cdfbb148fe310b59c8ab2094b0e0ae3d3ddb",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "base",
+          "baseSha256": "65e75eb882d3018ea97543de7a9bcbb0c9a179691762ed168c7ec5fce64d2220",
+          "baseState": {
+            "name": "base"
+          },
+          "sha256": "a59a683321e0d21438a195d84d5da6f8ed14f394a3d2db7765df763930c274fa"
+        },
+        {
+          "name": "bolt-open",
+          "baseSha256": "690a85f4b657c442f5c8367db9919b3a6509936722a625e32f12b26c44245847",
+          "baseState": {
+            "name": "bolt-open"
+          },
+          "sha256": "e51f66dd5ccda8c1f7f3eb737694e15c45a034d69b7bceb54a86d38bdcac68ec"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "ead70cecf7e3316386a4108b3c742b12b26b69936b67a6282952aee703ad42f4",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "d1ebb1337fc5ee82d71eaf2ed9f5510d6b0b0ba2a25891e1c8e9fab0dca97b04"
+        },
+        {
+          "name": "inhand-left",
+          "baseSha256": "262e5e03518c8b131f72c157ed6f532d597d911ac97e3318afe989d74858ade0",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "sha256": "d8baf0c2c486253623f490fdbe2a1b7f8da8f636c690de7508bcc1fa5200fb2c"
+        },
+        {
+          "name": "inhand-right",
+          "baseSha256": "684b10ce99f0accbd5d4d8b3d6a4b248b85b818bac74992778233b9435ba0363",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "sha256": "4b2e15b6199fb8a97dcd01c16da1c1487087810d9cbb67232e3682173317c4a4"
+        },
+        {
+          "name": "mag-0",
+          "baseSha256": "a628b0aec647080fb90fb849fe8b370410aa176fecdaceb6dc22e1e378b8082b",
+          "baseState": {
+            "name": "mag-0"
+          },
+          "sha256": "8f7a6bb21d4d1594c3b4ace61091369e0c7ce9cf353a23d35e0e5a2683588d78"
+        },
+        {
+          "name": "wielded-inhand-left",
+          "baseSha256": "48fd44b62db30118ed8d142e15a6fe8bfdd4c1b3cac90697139061c10c6c4cd6",
+          "baseState": {
+            "name": "wielded-inhand-left",
+            "directions": 4
+          },
+          "sha256": "9e3999830ac4683419c513216882943b2806d16719c7203794316a21d9dff80d"
+        },
+        {
+          "name": "wielded-inhand-right",
+          "baseSha256": "1ad06cb083c89bb190085417b2b6f265a0de87a8225bb97bd33d72da0232622e",
+          "baseState": {
+            "name": "wielded-inhand-right",
+            "directions": 4
+          },
+          "sha256": "aa8addb821a3c9a7294c251059418a355084f17d71373fb559944aa4a7c43d8a"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Weapons/Guns/Shotguns/enforcer.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Objects/Weapons/Guns/Shotguns/enforcer.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from https://github.com/tgstation/tgstation/ at commit fb2d71495bfe81446159ef528534193d09dd8d34, bolt-open modified from icon.png by Flareguy",
+      "consumers": [
+        "ArmoryShotgun",
+        "WeaponShotgunEnforcer"
+      ],
+      "baseMetaSha256": "61152b584a1ad7540bd54b81e0c99263420a2dc986eb3fe9086f0a479989105b",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-BACKPACK",
+          "baseSha256": "418c3b051e88d391691d7cd83af2f367e8206dc94b0e67bc333044a78c65baf0",
+          "baseState": {
+            "name": "equipped-BACKPACK",
+            "directions": 4
+          },
+          "sha256": "96395a2d187cdfeffac02fc11f4efced3ebaecb74c8c323fb6c67f24ff54f189"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Weapons/Guns/Shotguns/hm_pistol.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Objects/Weapons/Guns/Shotguns/hm_pistol.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from desertrose at https://github.com/DesertRose2/desertrose/commit/2c35951649b1ec59874e9f61822376853ec4c90d, https://github.com/DesertRose2/desertrose/blob/master/icons/obj/guns/projectile.dmi, sprite modification by Jaсkal 298, resprite by semkagamez (discord) for Space Station 14 server Мёртвый Космос",
+      "consumers": [
+        "WeaponShotgunHandmade"
+      ],
+      "baseMetaSha256": "aca5b24e554f0cb9f5b79e434be6c039d54efb5c966111dc6f1199667c9b4915",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "bolt-open",
+          "baseSha256": "fe50fafbdefe7a0b2fb428793e1a5e4c3ad11756d58cf71cbdfbb95d5b076e1b",
+          "baseState": {
+            "name": "bolt-open"
+          },
+          "sha256": "6f9c1636ec9ae019ceed89ccd6be62938c478f5656bfb5e09f1b2fe689e5471a"
+        },
+        {
+          "name": "equipped-BELT",
+          "baseSha256": "e254d056a1cf86fdd692cfea64466ea32da2a78b5fafa373c25a1fd16dd87c9b",
+          "baseState": {
+            "name": "equipped-BELT",
+            "directions": 4
+          },
+          "sha256": "27956b421db9b4d64ffb76c15829ead3fa1784774e1ef7cb4ea533386b2fdb3f"
+        },
+        {
+          "name": "equipped-SUITSTORAGE",
+          "baseSha256": "e254d056a1cf86fdd692cfea64466ea32da2a78b5fafa373c25a1fd16dd87c9b",
+          "baseState": {
+            "name": "equipped-SUITSTORAGE",
+            "directions": 4
+          },
+          "sha256": "27956b421db9b4d64ffb76c15829ead3fa1784774e1ef7cb4ea533386b2fdb3f"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "32f80b643ba5a9edaea23b708026706492fc5eeb5e60571ae23fb935ef1cbf28",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "aaed4a067263a0449a98a70dab6c1779515440f1c95910e45ee83e9ebe29ef55"
+        },
+        {
+          "name": "inhand-left",
+          "baseSha256": "10a49a0a2be826ac2fdf6b2a8f5575475c7bc6c2a19e68cee0e5b4fa41cc27b8",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "sha256": "cf5cb7f9fbc124b56791fc875045ba1f17336352f17f76731cb90beb035a227f"
+        },
+        {
+          "name": "inhand-right",
+          "baseSha256": "a3be46aa4a0acaeffdc47f6e352d6b0ee01e46f9f73d661460d649d31038818c",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "sha256": "89fec5bfa0561b94d4650a74b81966951ede627fe3cb4424035d01c975b1f718"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Weapons/Guns/Snipers/bolt_gun_wood.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Objects/Weapons/Guns/Snipers/bolt_gun_wood.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from InterBay13 at https://github.com/AndySok/InterBay13/commit/84824582fe1381d9ea6282b9da407994ab8ab509, backpack sling sprite edited by Boaz1111, wield sprites by RiceMar1244. Reagent fill sprites by RedBookcase on Github.",
+      "consumers": [
+        "ArmoryMosin",
+        "BaseWeaponSniper",
+        "WeaponSniperMosin"
+      ],
+      "baseMetaSha256": "4634832b34cfe5b09fcd629eff256d2d6d5a4b63f580e30ec9fcf9fba8125c44",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-BACKPACK",
+          "baseSha256": "ea945a82ca624eeb3ca698c1094b3dbafb1dd341565d2ec24c9974c95eee5019",
+          "baseState": {
+            "name": "equipped-BACKPACK",
+            "directions": 4
+          },
+          "sha256": "e0d29c05faac7aafcc364cf5f82511964215890cf5901d4716c3569b1c62ca5c"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Weapons/Guns/Snipers/heavy_sniper.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Objects/Weapons/Guns/Snipers/heavy_sniper.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at https://github.com/tgstation/tgstation/pull/13612/commits/c1cf3c42b0cd00023937e46845a7c32d6beefa0e, backpack sling sprite edited by Boaz1111, wield sprites by RiceMar1244",
+      "consumers": [
+        "UplinkSniperBundle",
+        "WeaponSniperHristov"
+      ],
+      "baseMetaSha256": "cdaa79ce07e3caf47f4d496a2394be58c08a990a1e175f2054a66a9a57b40245",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-BACKPACK",
+          "baseSha256": "bd093819eeafec07128b111ab7a401f5ae95026890ad3dc26cbd2f2b34f979e7",
+          "baseState": {
+            "name": "equipped-BACKPACK",
+            "directions": 4
+          },
+          "sha256": "9f26d421ed2d2ea9fb612f60eb7879b90f936222d8452ca6079b4b78ced37322"
+        }
+      ]
+    }
+  ]
+}

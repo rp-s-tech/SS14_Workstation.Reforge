@@ -2,6 +2,29 @@
 
 В Reforge исходные файлы в `Resources/Textures` совпадают с базой разработки. Изменения хранятся здесь. Сборка не читает соседние репозитории. На клиент уходит только результирующий ресурс по штатному пути.
 
+## Общие спрайты
+
+В [groups](groups/) 20 тематических манифестов `shared-*.json` дополняют восемь ранее перенесённых групп. Этот перенос затронул 1 029 RSI и 72 самостоятельных PNG. Заменены 5 201 изображение состояния, добавлены 155 видовых состояний. Состав выпуска определяется манифестами. Каталог [files](files/) содержит только выбранную графику.
+
+- Для предмета с несколькими источниками допускаются отдельные записи одного пути с разными наборами состояний. Один и тот же PNG не может принадлежать двум записям. Несколько изменений на одном пути остаются в одном тематическом манифесте.
+- В `source` зафиксированы проект, ревизия и путь. В `copyright` сохранены сведения об авторах, в том числе повторявшиеся поля донорских JSON. При сопоставлении разных имён указано, какому исходному состоянию соответствует конечное. Перед переносом на новую базу проверьте также потребителей, перечисленных в `consumers`.
+- Атрибуция RSI включается в метаданные атласа. Для отдельных PNG в клиентском пакете создаётся один файл `Credits/TextureSources.json` с путями, источниками, авторами и лицензиями. Для отключения группы при подготовке выпуска исключите её манифест и соответствующие PNG из входного набора.
+- При изменении слоёв экипировки сверяйте видовые суффиксы, все ракурсы, окраску и видимость накладок. Для индикаторов уровня проверяйте крайние значения и соответствие числа состояний прототипу. Для напольных покрытий и соединяемых конструкций учитывайте стыки, углы и ориентацию.
+- [Проверка слоёв](../Tools/test_sprite_layer.py) сравнивает байты на диске для клиента, сервера и промежуточного дерева. [Интеграционный тест](../Content.IntegrationTests/Tests/Sprite/SpriteOverrideEquipmentTest.cs) проверяет хеши PNG, доступных через кэш клиента, состояния, направления и примеры экипировки. Повторный запуск в новом процессе нужен после изменения слоя.
+
+## Группы первой волны оборудования
+
+| Группа | Изменения | Что сохраняется |
+|---|---|---|
+| [storage-bags](groups/storage-bags.json) | Сумки химика и ботаника, значки, обе руки, пояс | Слоты, фильтры, размеры инвентаря |
+| [operating-table](groups/operating-table.json) | Общее состояние стола и его значка | Логика кровати и положение персонажа |
+| [welders](groups/welders.json) | Корпус и оба кадра пламени четырёх моделей | Исходные задержки, слои рук и пояса. Экспериментальная модель остаётся полностью исходной |
+| [multitool](groups/multitool.json) | Корпус и три индикатора с циклом 0,4 с | Руки, пояс и выбор цвета прототипом |
+| [spray-painter](groups/spray-painter.json) | Корпус краскопульта | Баллон, руки и заряды |
+| [portable-scrubber](groups/portable-scrubber.json) | Ожидание, работа, свечение, заполнение и слив | Цикл работы 0,4 с. Рабочий слой и свет имеют одинаковые интервалы |
+
+В каждом RSI сравнивайте кадры по порядку чтения движком. Например, у сварок один ряд из двух ячеек заменён одним столбцом. При размере ячейки 32×32 оба листа содержат два кадра. Каждый рисунок корпуса проверяется только со своим пламенем.
+
 ## Запуск
 
 Выполняйте команды из корня проекта с инициализированным RobustToolbox и .NET 10. Для обычной разработки используйте `dotnet build Content.Client -c DebugOpt` и `dotnet build Content.Server -c DebugOpt`. Запускайте собранные приложения в стандартной структуре каталогов. После изменения манифеста или рисунка пересоберите обе стороны и перезапустите их. Запуск с `--no-build` использует предыдущий результат.
@@ -31,11 +54,12 @@ $p = 'Content.Packaging/bin/DebugOpt/net10.0/Content.Packaging.dll'
 $stage = Join-Path ([IO.Path]::GetTempPath()) ([guid]::NewGuid().ToString())
 dotnet $p sprites stage $stage
 python -B Tools/test_sprite_overrides.py $p
+python -B Tools/test_sprite_layer.py --stage $stage
 python -B Tools/test_sprite_pilot.py --resources "$stage/Resources"
 python -B RobustToolbox/Schemas/validate_rsis.py "$stage/Resources/"
 $env:SS14_SPRITE_PILOT = '1'
-dotnet test Content.IntegrationTests -c DebugOpt --filter "FullyQualifiedName~SpriteOverridePilotTest" -- NUnit.ConsoleOut=0 NUnit.MapWarningTo=Failed
+dotnet test Content.IntegrationTests -c DebugOpt --filter "FullyQualifiedName~SpriteOverridePilotTest|FullyQualifiedName~SpriteOverrideEquipmentTest" -- NUnit.ConsoleOut=0 NUnit.MapWarningTo=Failed
 dotnet run --project Content.YAMLLinter -c DebugOpt
 ```
 
-[CI](../.github/workflows/sprite-overrides.yml) показывает сравнение с контрольной сборкой из тех же DLL без папки замен. Для упаковки используйте изолированную копию проекта. Обычная команда упаковки очищает `bin` и `release`. [Проверка ZIP](../Tools/check_sprite_package.py) сравнивает путь, хеш, метаданные и с `--all-pixels` каждый кадр. Для проверки выдачи на тестовом сервере используйте `--cvar status.enabled=true --cvar status.bind=localhost:18271 --cvar acz.blob_compress=false` и `python -B Tools/check_sprite_acz.py --client release/SS14.Client.zip`. Для Magic в каталоге сервера не должно быть готового `Content.Client.zip`. Для Hybrid проверьте его наличие. Проверка загрузки шести атласов использует несжатые блоки протокола.
+[CI](../.github/workflows/sprite-overrides.yml) показывает сравнение с контрольной сборкой из тех же DLL без папки замен. Для упаковки используйте изолированную копию проекта. Обычная команда упаковки очищает `bin` и `release`. [Проверка ZIP](../Tools/check_sprite_package.py) сравнивает путь, хеш, метаданные и с `--all-pixels` каждый кадр. Для проверки выдачи на тестовом сервере используйте `--cvar status.enabled=true --cvar status.bind=localhost:18271 --cvar acz.blob_compress=false` и `python -B Tools/check_sprite_acz.py --client release/SS14.Client.zip`. Для Magic в каталоге сервера не должно быть готового `Content.Client.zip`. Для Hybrid проверьте его наличие. Проверка запрашивает все замены из активных JSON по одному разу, используя несжатые блоки протокола. Для проверки конкретного выпуска передайте его каталог манифестов через `--groups`.

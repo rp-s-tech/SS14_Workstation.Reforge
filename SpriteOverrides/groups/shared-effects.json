@@ -1,0 +1,4188 @@
+{
+  "version": 1,
+  "id": "shared-effects",
+  "dependsOn": [],
+  "sprites": [
+    {
+      "path": "Decals/Overlays/greyscale.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Decals/Overlays/greyscale.rsi",
+      "license": "CC-BY-NC-SA-3.0",
+      "copyright": "mirrorcult, texturized by aexxie, slat overlays made by SeaWyrm\nWalterJe",
+      "consumers": [
+        "BrickBoxOverlay",
+        "BrickCornerOverlayNE",
+        "BrickCornerOverlayNW",
+        "BrickCornerOverlaySE",
+        "BrickCornerOverlaySW",
+        "BrickEndOverlayE",
+        "BrickEndOverlayN",
+        "BrickEndOverlayS",
+        "BrickEndOverlayW",
+        "BrickLineOverlayE",
+        "BrickLineOverlayN",
+        "BrickLineOverlayS",
+        "BrickLineOverlayW",
+        "CheckerNESW",
+        "CheckerNWSE",
+        "DiagonalCheckerAOverlay",
+        "DiagonalCheckerBOverlay",
+        "DiagonalOverlay",
+        "FullTileOverlayGreyscale",
+        "HalfTileOverlayGreyscale",
+        "HalfTileOverlayGreyscale180",
+        "HalfTileOverlayGreyscale270",
+        "HalfTileOverlayGreyscale90",
+        "HerringboneOverlay",
+        "HorizontalSlatBorderedFullOverlay",
+        "HorizontalSlatBorderedInnerOverlayN",
+        "HorizontalSlatBorderedInnerOverlayS",
+        "HorizontalSlatBorderedOuterOverlayN",
+        "HorizontalSlatBorderedOuterOverlayS",
+        "HorizontalSlatContinuousFullOverlay",
+        "HorizontalSlatContinuousInnerOverlayN",
+        "HorizontalSlatContinuousInnerOverlayS",
+        "HorizontalSlatContinuousOuterOverlayN",
+        "HorizontalSlatContinuousOuterOverlayS",
+        "MiniTileBoxOverlay",
+        "MiniTileCheckerAOverlay",
+        "MiniTileCheckerBOverlay",
+        "MiniTileCornerOverlayNE",
+        "MiniTileCornerOverlayNW",
+        "MiniTileCornerOverlaySE",
+        "MiniTileCornerOverlaySW",
+        "MiniTileDiagonalCheckerAOverlay",
+        "MiniTileDiagonalCheckerBOverlay",
+        "MiniTileDiagonalOverlay",
+        "MiniTileEndOverlayE",
+        "MiniTileEndOverlayN",
+        "MiniTileEndOverlayS",
+        "MiniTileEndOverlayW",
+        "MiniTileInnerOverlayNE",
+        "MiniTileInnerOverlayNW",
+        "MiniTileInnerOverlaySE",
+        "MiniTileInnerOverlaySW",
+        "MiniTileLineOverlayE",
+        "MiniTileLineOverlayN",
+        "MiniTileLineOverlayS",
+        "MiniTileLineOverlayW",
+        "MiniTileOverlay",
+        "MonoOverlay",
+        "OffsetCheckerAOverlay",
+        "OffsetCheckerBOverlay",
+        "OffsetOverlay",
+        "PavementCheckerAOverlay",
+        "PavementCheckerBOverlay",
+        "PavementOverlay",
+        "PavementVerticalCheckerAOverlay",
+        "PavementVerticalCheckerBOverlay",
+        "PavementVerticalOverlay",
+        "QuarterTileOverlayGreyscale",
+        "QuarterTileOverlayGreyscale180",
+        "QuarterTileOverlayGreyscale270",
+        "QuarterTileOverlayGreyscale90",
+        "ThreeQuarterTileOverlayGreyscale",
+        "ThreeQuarterTileOverlayGreyscale180",
+        "ThreeQuarterTileOverlayGreyscale270",
+        "ThreeQuarterTileOverlayGreyscale90",
+        "VerticalSlatBorderedFullOverlay",
+        "VerticalSlatBorderedInnerOverlayE",
+        "VerticalSlatBorderedInnerOverlayW",
+        "VerticalSlatBorderedOuterOverlayE",
+        "VerticalSlatBorderedOuterOverlayW",
+        "VerticalSlatContinuousFullOverlay",
+        "VerticalSlatContinuousInnerOverlayE",
+        "VerticalSlatContinuousInnerOverlayW",
+        "VerticalSlatContinuousOuterOverlayE",
+        "VerticalSlatContinuousOuterOverlayW"
+      ],
+      "baseMetaSha256": "818db1126c140c628e53ed9a73256fbd572e4f57d5e69c726986df1e4819da6c",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "brick_box",
+          "baseSha256": "06a5588bfd836d12aeb245331aa8f16bed18b72bf33569bb019d377bb424cb40",
+          "baseState": {
+            "name": "brick_box"
+          },
+          "sha256": "669a69a9dfe4006a98ffc1d88c31cce52b8909c76edf40c63131806468536535"
+        },
+        {
+          "name": "brick_corner_ne",
+          "baseSha256": "c87683ec42a38962680cf9a6d6771f6b628fe755ed459ad083200a09b85da634",
+          "baseState": {
+            "name": "brick_corner_ne"
+          },
+          "sha256": "6e616f121d9b1d297bae2364bb93bdd029963ba5cf41ff320eba398d6b248c0d"
+        },
+        {
+          "name": "brick_corner_nw",
+          "baseSha256": "e12d119d57401d5459acc17b70282798b73083188b08d46d290ca11d9ca9dadc",
+          "baseState": {
+            "name": "brick_corner_nw"
+          },
+          "sha256": "31932c269de7ec1f738ea018764b462f25fa3d06fdd84166580176c1891cf4c8"
+        },
+        {
+          "name": "brick_corner_se",
+          "baseSha256": "139d537cae186629a983ae0f21459023f18125a269a043fe9ace42fcd498973a",
+          "baseState": {
+            "name": "brick_corner_se"
+          },
+          "sha256": "d05292b868c09a46c2a6b0cc60942af242315bd586d5667f367e965739522148"
+        },
+        {
+          "name": "brick_corner_sw",
+          "baseSha256": "19c995fc250adbcbaf08b225ceecc301440ee8d2572b121322e525b5fb6847e4",
+          "baseState": {
+            "name": "brick_corner_sw"
+          },
+          "sha256": "4a257920b92a85acce8e740b102716891061c1d22360de801f22e39193933150"
+        },
+        {
+          "name": "brick_end_e",
+          "baseSha256": "a244f20107bff4c3e9ef6865044a6a03bda41446840e45125684d5d68d474869",
+          "baseState": {
+            "name": "brick_end_e"
+          },
+          "sha256": "51bf33cf2c16c280bfc87849ba8aa0fc38ee78ae14749b36bcc50d06ba1140ca"
+        },
+        {
+          "name": "brick_end_n",
+          "baseSha256": "20406f4d16b8140272d5266129bddaf182532296273045a9bba67991e737d0c6",
+          "baseState": {
+            "name": "brick_end_n"
+          },
+          "sha256": "a6a64ffa573cd5ef8c3b4bec4142f517c0ae34562700e452f0d15e64c418ad51"
+        },
+        {
+          "name": "brick_end_s",
+          "baseSha256": "f668f1592dc63b2a13b31629ce45909f9b983e4c1bdf56298f1135f98a1b52ce",
+          "baseState": {
+            "name": "brick_end_s"
+          },
+          "sha256": "47bf6cd69435bc9a53fed25e53afe1e6d1ceda19104af833778d1b811b094552"
+        },
+        {
+          "name": "brick_end_w",
+          "baseSha256": "c82ac237ef8d7f807a0f45645b0071fa8498755005774c6f2f3a09e331ee80ed",
+          "baseState": {
+            "name": "brick_end_w"
+          },
+          "sha256": "3aa87ef81236cd5d58f70533f5c9709cd0f856377b2847fec4541df472e39e08"
+        },
+        {
+          "name": "brick_line_e",
+          "baseSha256": "f5c848e8c7952fc30f552a77c1bb3ac40866d53414faa17c3bf867caa598ab5f",
+          "baseState": {
+            "name": "brick_line_e"
+          },
+          "sha256": "6ef9ca302707c4925a5c4d3fa3bf08d2a5de0005d0b93aafb0678430b267220e"
+        },
+        {
+          "name": "brick_line_n",
+          "baseSha256": "e6d082c9fac1db8f65839025d4e37e5e67f0987c740a4eb7ea9ec801060300c8",
+          "baseState": {
+            "name": "brick_line_n"
+          },
+          "sha256": "8429ad55dfbb9450a17ede12ef2dad7e444b3ed3b7844aad2352d4327a9d1380"
+        },
+        {
+          "name": "brick_line_s",
+          "baseSha256": "c2c277a3af0275ab2576942fdcc808ca2ca3ec3921f60bb3d33a18f0a54316ee",
+          "baseState": {
+            "name": "brick_line_s"
+          },
+          "sha256": "6cce342fc8f46bbd42e1c8b3986ea100cfd7b4353a2fa79141604041e73f09cd"
+        },
+        {
+          "name": "brick_line_w",
+          "baseSha256": "c567db5d815e6b1d344d763b9797e97b6d7e9784a6565673d4e2c44f7b962005",
+          "baseState": {
+            "name": "brick_line_w"
+          },
+          "sha256": "0d09a9fb4fe59179f07c05c137483eb3e66718706e6ca3e1470bbef8cab0dab3"
+        },
+        {
+          "name": "checkerNESW",
+          "baseSha256": "6f37f983d8efbd99c3826d3483526e3c94797bc01f45da1e7d8525cbda3da394",
+          "baseState": {
+            "name": "checkerNESW"
+          },
+          "sha256": "8039f8836f1456050ac8d5491190ec68a702c86c370ec6f29a68cace99ff3a47"
+        },
+        {
+          "name": "checkerNWSE",
+          "baseSha256": "354393dd55c8cc04d3f3ff1ed20d387678e0a107d9260381aadce183385815a7",
+          "baseState": {
+            "name": "checkerNWSE"
+          },
+          "sha256": "d6d783b1c5d1d8b7cb9eb6d57e560db09d228d8047463e88571f68d4408f0cdf"
+        },
+        {
+          "name": "diagonal",
+          "baseSha256": "bd98c98689dc3799ca327164f0acc14128e0d932a63374ddc5141dc4262a7c0f",
+          "baseState": {
+            "name": "diagonal"
+          },
+          "sha256": "bd1c3455c06bf0f9df4a59029358b145bdbce9f389b7a08de48c4851a463a793"
+        },
+        {
+          "name": "diagonal_checker_a",
+          "baseSha256": "37332afff8f9b4b92ce43d496ddb245c6b228d2bd325b4ab452dd4788a3c7acb",
+          "baseState": {
+            "name": "diagonal_checker_a"
+          },
+          "sha256": "9a5810862af03e815ccae6713b6843d8ec10d0c18471b0bc4f075346ae9248eb"
+        },
+        {
+          "name": "diagonal_checker_b",
+          "baseSha256": "0b0c2d0462c910034cab2f99ac7740969677d4b3d72ad4e8ae55cee50389eeb5",
+          "baseState": {
+            "name": "diagonal_checker_b"
+          },
+          "sha256": "1f5c273848f4b2833341f15d94ef2fe00c5f12c7b04d29c7c87686622743be64"
+        },
+        {
+          "name": "fulltile_overlay",
+          "baseSha256": "6e5f3a8391c5d788436030fe39c8c766ff9f67aa375f2e246655e4777e2e754a",
+          "baseState": {
+            "name": "fulltile_overlay"
+          },
+          "sha256": "9bec566c0ef9e3ea471f0b2e5c0d9cea13d6aa576b3fbc49f26c96468d5c27af"
+        },
+        {
+          "name": "halftile_overlay",
+          "baseSha256": "bab012210abb3145765a2311b32a3bed416ef0e0c039742d51d31246946950cc",
+          "baseState": {
+            "name": "halftile_overlay"
+          },
+          "sha256": "0ed22f2e40cff355f34ff87f1a6cffbfe8758e468e90a9160aed0cc5dc87a5ff"
+        },
+        {
+          "name": "halftile_overlay_180",
+          "baseSha256": "0bbde85eb2d5c2f0370250b24c3ba8f538980c2b3ecd14fb878fd2ab78d73ebb",
+          "baseState": {
+            "name": "halftile_overlay_180"
+          },
+          "sha256": "ae0310bf1870d340de3941e616ac26202af17dfaae9d53253c43417c017a87ea"
+        },
+        {
+          "name": "halftile_overlay_270",
+          "baseSha256": "057bf8805cad2672cd61c276e8ea4460e57e67c92b99e347eb37166393fa623e",
+          "baseState": {
+            "name": "halftile_overlay_270"
+          },
+          "sha256": "88222baf41d50f345a0f4985e8aa85cfbfc0ff1da51baf708bba6682ce74c037"
+        },
+        {
+          "name": "halftile_overlay_90",
+          "baseSha256": "3c357315490afa8aa2abfa4a4dfe1e9f9cddacbaf278cc76d2d0e0a146fc7416",
+          "baseState": {
+            "name": "halftile_overlay_90"
+          },
+          "sha256": "0eeb2e98a88c28dbe9e5cfcea856cf36f9384133972ed9cdc1d30db955bbdbb2"
+        },
+        {
+          "name": "herringbone",
+          "baseSha256": "2353071f7883c4b09c092a4f9fdf1bf1a01b8d8e13c8ea0699e9c288917c3770",
+          "baseState": {
+            "name": "herringbone"
+          },
+          "sha256": "0ba045e7fc3684a566fbc6e38b7b593ab91b69c46f0b405b6b012156ede83976"
+        },
+        {
+          "name": "minitile",
+          "baseSha256": "37e4570c178263e344172275fd00118ed94d1f72af36829b71545a37c441654b",
+          "baseState": {
+            "name": "minitile"
+          },
+          "sha256": "a1aab0f1c305a53865dfa3e90a5483216caa528f504004fdfc1e74a9a44fee22"
+        },
+        {
+          "name": "minitile_box",
+          "baseSha256": "228b4df1f6c2a7e7ec426a44b9953d5bda110a9ddf757e355dd26426949798aa",
+          "baseState": {
+            "name": "minitile_box"
+          },
+          "sha256": "b49d907947d22a48f2d4e23ce07665fb02c722107887bc49d991d42e95f30467"
+        },
+        {
+          "name": "minitile_checker_a",
+          "baseSha256": "8500c6e13e8bfa78f4298f6b41e78225a26d632453b77cd675cc01c1100da684",
+          "baseState": {
+            "name": "minitile_checker_a"
+          },
+          "sha256": "7e546c3c4514ee32e7459bfe3787c8f6ae91619e87bfc41131502b7d715c78a2"
+        },
+        {
+          "name": "minitile_checker_b",
+          "baseSha256": "03709aac0b5087ab66d18c81b5339e7fa31c38a57b82aee916e7d0a4755f7dba",
+          "baseState": {
+            "name": "minitile_checker_b"
+          },
+          "sha256": "f6fb81388cd334d2f5302c0d30b954f679a88e00c58d5c4d7a354909fc091c9f"
+        },
+        {
+          "name": "minitile_corner_ne",
+          "baseSha256": "6281d4b16b016f9830caf6105acf676204ff5514400ca073c814879c3928baa6",
+          "baseState": {
+            "name": "minitile_corner_ne"
+          },
+          "sha256": "705c83fc7202558e5d4e0c48445e7c3ddc22d06d70d58f0fc3dccb6033989978"
+        },
+        {
+          "name": "minitile_corner_nw",
+          "baseSha256": "d7b4ebb1f98fc4a7c3931deced8d2172253cac8d32995ba4974a6b76e9bd37d4",
+          "baseState": {
+            "name": "minitile_corner_nw"
+          },
+          "sha256": "37428d63dad62afb73be9a587dfb754948ea20ae8437ec1436cce5825b7edc09"
+        },
+        {
+          "name": "minitile_corner_se",
+          "baseSha256": "7003fdc93b1ea7b9704c6f46bf23a818237b0912b88376535b2ebdcdca0e7847",
+          "baseState": {
+            "name": "minitile_corner_se"
+          },
+          "sha256": "7011bf15a275062b137bbdeee253e65e5d3751af43c194acfd4ca68b85677d6a"
+        },
+        {
+          "name": "minitile_corner_sw",
+          "baseSha256": "daf0457f78906f81ab2e34c9cc852d675136ac184ae2611008cb38baea667ab5",
+          "baseState": {
+            "name": "minitile_corner_sw"
+          },
+          "sha256": "e765a1d66d81a405c77e72c8d956cc07c543f231fad6e25537a57dc40c44d29e"
+        },
+        {
+          "name": "minitile_diagonal",
+          "baseSha256": "63eee1c7a6553764bd5fde85ea345f36077a4bf01739c428cbd8e8c1a4aef6e0",
+          "baseState": {
+            "name": "minitile_diagonal"
+          },
+          "sha256": "89654b1bb6ec76a71e108c5a653896c3c2fef56bb210702de27bbd18e716766d"
+        },
+        {
+          "name": "minitile_diagonal_a",
+          "baseSha256": "c5f82cf33b8f414b298316ecf7a04b237b32315ffa94035c1276d71ab4b371f9",
+          "baseState": {
+            "name": "minitile_diagonal_a"
+          },
+          "sha256": "882b10de368afc6143bdd0ad1fd4c4ba9b78e4df332f16dbab5a494f05f886de"
+        },
+        {
+          "name": "minitile_diagonal_b",
+          "baseSha256": "908523502c1fab4b4057260713581d75b7296ffedf4d883e7f92f3b12e20313c",
+          "baseState": {
+            "name": "minitile_diagonal_b"
+          },
+          "sha256": "b46eb1238b68c01324e6a15c87bed4b69f0d99cdfa986fe2065122b221206fa0"
+        },
+        {
+          "name": "minitile_end_e",
+          "baseSha256": "a6c097c5a644e76ab3979d1ec1844e7065ffd33a8796d40e2fb51df27d339bc5",
+          "baseState": {
+            "name": "minitile_end_e"
+          },
+          "sha256": "8c06520eaf059857780ffb3bb2d9992437c02780523cd22c0dfeb9f48ce75d33"
+        },
+        {
+          "name": "minitile_end_n",
+          "baseSha256": "8101ef17e930e5dbc37277cd53cbc7890a32d0801f5cdd0833eddecdc686cc3f",
+          "baseState": {
+            "name": "minitile_end_n"
+          },
+          "sha256": "d304c3ec7cd0a00d3453b4f337e3b06a3bfef4fd6f770c0553cf8b438d61da5b"
+        },
+        {
+          "name": "minitile_end_s",
+          "baseSha256": "e5ac3e2536949b22009021a9661e83cafce5fa90596b74c05f5cc1dae44fe8cc",
+          "baseState": {
+            "name": "minitile_end_s"
+          },
+          "sha256": "7810a150ba7efb664340fc41e0e72154a6fa4881ebcc85b535349d04745b22a0"
+        },
+        {
+          "name": "minitile_end_w",
+          "baseSha256": "4ec8ac10c9cabef333f915a8fa8b61d433956fa0a261d49e5af01dae4b1442ce",
+          "baseState": {
+            "name": "minitile_end_w"
+          },
+          "sha256": "e500a54b972a4b2c073d7f226ab9a76f568894b7ddbc5c14a8881bbec108697c"
+        },
+        {
+          "name": "minitile_inner_ne",
+          "baseSha256": "a31b2f0a7f04546ae0282ff252da228277d115a65decc4245c811580f8b2e912",
+          "baseState": {
+            "name": "minitile_inner_ne"
+          },
+          "sha256": "4bade77b609d5cb470064d347d6e5b86557942cf0e9e108869d6f115e65b2c73"
+        },
+        {
+          "name": "minitile_inner_nw",
+          "baseSha256": "8fef36594db341d64a61b49035a6ad414a8edae0872bf1a8097067a47ca2985c",
+          "baseState": {
+            "name": "minitile_inner_nw"
+          },
+          "sha256": "75b004e5ab5cf7102f82a194494f8a3bcdf9ffb1f88d4ba7994faf0df1f5348f"
+        },
+        {
+          "name": "minitile_inner_se",
+          "baseSha256": "51db78feb39ce4074c0e7e25d9b6ff8ad54251e651174b368b1fb2c07890324d",
+          "baseState": {
+            "name": "minitile_inner_se"
+          },
+          "sha256": "e39fdc19e8118ad4a59f1923f1dec8bbf5b9f467d88e962b991e8e5adcd5f089"
+        },
+        {
+          "name": "minitile_inner_sw",
+          "baseSha256": "6728a377846233df13212495c2e1a5be0e5dda3da6a2bd39ce56ca28dc4bd4a5",
+          "baseState": {
+            "name": "minitile_inner_sw"
+          },
+          "sha256": "90e68c160903b3aba00f87bd94a443a3405604d6749d4623af4eb8c41649fd8f"
+        },
+        {
+          "name": "minitile_line_e",
+          "baseSha256": "234f8036f1ca27e8d1e4f7da0a053cd06fd1ce9ea65c085321e38f2f260e8557",
+          "baseState": {
+            "name": "minitile_line_e"
+          },
+          "sha256": "20cae119078ecc578ae308fa841ff15a669685ed7af5eff5bfb23cd4e1426579"
+        },
+        {
+          "name": "minitile_line_n",
+          "baseSha256": "1cad012e4d992a4556dd8cd34fb20fe0091e9d8dc7c32931947caa08bb4a418e",
+          "baseState": {
+            "name": "minitile_line_n"
+          },
+          "sha256": "130aaa73f7e8daed2918e5a5b9762faf3f512d486755a3bfa97b7fb30b714177"
+        },
+        {
+          "name": "minitile_line_s",
+          "baseSha256": "a5f3b3c488c074094624efabedcd59754245c1521db9cbfec4631998715a875f",
+          "baseState": {
+            "name": "minitile_line_s"
+          },
+          "sha256": "24dcb31d7954500d5ad21b59340f8805eca3f9e532fb9366d807fc2ba82ea6f6"
+        },
+        {
+          "name": "minitile_line_w",
+          "baseSha256": "5c5f230d13b24a55c78499204a6fac8d537e2b554208d6d72240a1443d07a2fe",
+          "baseState": {
+            "name": "minitile_line_w"
+          },
+          "sha256": "89d6d4a8ccd04e8acbf348f4687432823c314d1127c633abd6acb6f8e8d1f481"
+        },
+        {
+          "name": "mono",
+          "baseSha256": "d6749c40d179520ddc864974ed209410da8fe949fe28fc69c84acc3630901f38",
+          "baseState": {
+            "name": "mono"
+          },
+          "sha256": "db90abd62db41de15ebc1c220171c55ac2f4ccef8f02fc51e54dd00c5aa353eb"
+        },
+        {
+          "name": "offset",
+          "baseSha256": "b628bc9843d7df18b02ca57e4881e42a05a4feccfa7de18bdb4552d519b1aebb",
+          "baseState": {
+            "name": "offset"
+          },
+          "sha256": "9b65d5646590ffa78bf28ddf0cd5fc50bdcb81d17e1dd1cfb271957ca7aa344b"
+        },
+        {
+          "name": "offset_checker_a",
+          "baseSha256": "f670b954a4af4a7c98a9f1676055f5b764b321695b15d3c8c62fe7a25d367714",
+          "baseState": {
+            "name": "offset_checker_a"
+          },
+          "sha256": "72cec34bf232cada0ab94ce312908f76fc14098b7531eab3a1df099d1ff67d17"
+        },
+        {
+          "name": "offset_checker_b",
+          "baseSha256": "887abee3fadcb58a9ef7cf95643b1db4609ec139056dc38e50656b7170db4a5e",
+          "baseState": {
+            "name": "offset_checker_b"
+          },
+          "sha256": "1ee880afa8d252ccd98192d12e59738286cb9e6b5bcff96dbbeb9384f376dde8"
+        },
+        {
+          "name": "pavement",
+          "baseSha256": "301bbfc4cdd668de07add513bd7eec9286f6d693ddac9bdf00e4fa2c8a60a276",
+          "baseState": {
+            "name": "pavement"
+          },
+          "sha256": "9a578ac14f6a9a7f0d99d61ae86b56e742d3143f8e0fbe6edc07f81735213e87"
+        },
+        {
+          "name": "pavement_checker_a",
+          "baseSha256": "b60089578161f1f8da543d9aad0e39cc3d1e4ff0a90b0ab019a1b9cedf4436e1",
+          "baseState": {
+            "name": "pavement_checker_a"
+          },
+          "sha256": "a07cc0ab0a963d7d99da49cc537db6f29280a2ae03f9eb9134825615f0c3a7a5"
+        },
+        {
+          "name": "pavement_checker_b",
+          "baseSha256": "82eab0f2e02f505e54fca9c18e0368889db14bf2739ba9b6fe76b23949ffa07d",
+          "baseState": {
+            "name": "pavement_checker_b"
+          },
+          "sha256": "527e098251c44a9c117613e0251c067966702853dee052b9449cb7560c343f08"
+        },
+        {
+          "name": "pavement_vertical",
+          "baseSha256": "77122c7119e12d800be64a7cbe6b3f836356cb320e5efb6b765e2c428e524a9a",
+          "baseState": {
+            "name": "pavement_vertical"
+          },
+          "sha256": "dcc34af9e52d8228f49df3c599765eb7958e606059bcef0111749e525c8e0933"
+        },
+        {
+          "name": "pavement_vertical_checker_a",
+          "baseSha256": "6c012865ba4069212e1b73d4d6516caebffe75afa7e899695e6a7db2af0085ac",
+          "baseState": {
+            "name": "pavement_vertical_checker_a"
+          },
+          "sha256": "746f0033caa4a9e5f82dba98e3a7d43313aea93a3f9a67cdc51a58d16f2ab762"
+        },
+        {
+          "name": "pavement_vertical_checker_b",
+          "baseSha256": "9e546f35db1277098836a14f58959a77facd9bc1fe273bf1036ea9ce550123a4",
+          "baseState": {
+            "name": "pavement_vertical_checker_b"
+          },
+          "sha256": "5968930ec4902065ee0ab3b5500fe1759b664f91fbafea6e0dc310a7a2ef6341"
+        },
+        {
+          "name": "quartertile_overlay",
+          "baseSha256": "2bef93b9d6f6a4325feec11059afeaf917fdac6480af0a84d00d5ac7945dad4e",
+          "baseState": {
+            "name": "quartertile_overlay"
+          },
+          "sha256": "4a2ea1b98e0d79b13ec783ef58798db4403c0aa6c5cdbc598a53f8dac1a43b42"
+        },
+        {
+          "name": "quartertile_overlay_180",
+          "baseSha256": "4cd33d6f8e1d1a3f781edb3b98f897fe4bb36826fc5452a862ce0c2668ebe411",
+          "baseState": {
+            "name": "quartertile_overlay_180"
+          },
+          "sha256": "a3d2fc4c7d383736f0f3073036e13dcf29230f146668b34b4f720faf6e994e6e"
+        },
+        {
+          "name": "quartertile_overlay_270",
+          "baseSha256": "c5d1efff9d4ffa661b6b0634be2076c0afb81a7af8663881cc94b180ed653f21",
+          "baseState": {
+            "name": "quartertile_overlay_270"
+          },
+          "sha256": "eeb968949b78658b952b7cb8083e874aeb520ccc5c37aceb0a082439f2bcfe34"
+        },
+        {
+          "name": "quartertile_overlay_90",
+          "baseSha256": "5bb363db3f3ff7b1780474770f5e93caf34d4919f5f202e9ebb62815fbc92253",
+          "baseState": {
+            "name": "quartertile_overlay_90"
+          },
+          "sha256": "b96e2b606681b79d33356fbbc6f071c04125484066b6250c0d8358e6a8913c9f"
+        },
+        {
+          "name": "threequartertile_overlay",
+          "baseSha256": "b1d168e2e3809b2d2eeb52b3d0d8b193c1cfd9ca07288a09d5174313d7adb8de",
+          "baseState": {
+            "name": "threequartertile_overlay"
+          },
+          "sha256": "c82de23eecffdd6f2d51609046fcb39c1d6630f34a2153e67ba1dfa2d6dbaa98"
+        },
+        {
+          "name": "threequartertile_overlay_180",
+          "baseSha256": "e1625d05aef15d33fdf29ae3ccf6c5e091b052e82eb1029e2824432fa26a0499",
+          "baseState": {
+            "name": "threequartertile_overlay_180"
+          },
+          "sha256": "0156982d0d34849be585ceac61a1fe42c600f577587c51610e75e16714f75be8"
+        },
+        {
+          "name": "threequartertile_overlay_270",
+          "baseSha256": "78ed496c0da58a5c002e50a7e6bc890a88690260dde6521015eb74211beae19f",
+          "baseState": {
+            "name": "threequartertile_overlay_270"
+          },
+          "sha256": "2c00862f4ef6453ed2c51fcf12c64fea27ef9895b5dcd51954c530893e1d70b1"
+        },
+        {
+          "name": "threequartertile_overlay_90",
+          "baseSha256": "91860085f3ad024a575713b972bb6e44cbf70577c2e3b25d89d7ca3118895e85",
+          "baseState": {
+            "name": "threequartertile_overlay_90"
+          },
+          "sha256": "f6eef1cea544cc813d823ff4035ad2119d319a2c55280b0496de4d08e80fa57c"
+        }
+      ]
+    },
+    {
+      "path": "Decals/bricktile.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Decals/bricktile.rsi",
+      "license": "CC0-1.0",
+      "copyright": "Made by github user @Morb0. Modified v2 by ko4erga (discord)",
+      "consumers": [
+        "BrickTileDarkBox",
+        "BrickTileDarkCornerNe",
+        "BrickTileDarkCornerNw",
+        "BrickTileDarkCornerSe",
+        "BrickTileDarkCornerSw",
+        "BrickTileDarkEndE",
+        "BrickTileDarkEndN",
+        "BrickTileDarkEndS",
+        "BrickTileDarkEndW",
+        "BrickTileDarkInnerNe",
+        "BrickTileDarkInnerNw",
+        "BrickTileDarkInnerSe",
+        "BrickTileDarkInnerSw",
+        "BrickTileDarkLineE",
+        "BrickTileDarkLineN",
+        "BrickTileDarkLineS",
+        "BrickTileDarkLineW",
+        "BrickTileSteelBox",
+        "BrickTileSteelCornerNe",
+        "BrickTileSteelCornerNw",
+        "BrickTileSteelCornerSe",
+        "BrickTileSteelCornerSw",
+        "BrickTileSteelEndE",
+        "BrickTileSteelEndN",
+        "BrickTileSteelEndS",
+        "BrickTileSteelEndW",
+        "BrickTileSteelInnerNe",
+        "BrickTileSteelInnerNw",
+        "BrickTileSteelInnerSe",
+        "BrickTileSteelInnerSw",
+        "BrickTileSteelLineE",
+        "BrickTileSteelLineN",
+        "BrickTileSteelLineS",
+        "BrickTileSteelLineW",
+        "BrickTileWhiteBox",
+        "BrickTileWhiteCornerNe",
+        "BrickTileWhiteCornerNw",
+        "BrickTileWhiteCornerSe",
+        "BrickTileWhiteCornerSw",
+        "BrickTileWhiteEndE",
+        "BrickTileWhiteEndN",
+        "BrickTileWhiteEndS",
+        "BrickTileWhiteEndW",
+        "BrickTileWhiteInnerNe",
+        "BrickTileWhiteInnerNw",
+        "BrickTileWhiteInnerSe",
+        "BrickTileWhiteInnerSw",
+        "BrickTileWhiteLineE",
+        "BrickTileWhiteLineN",
+        "BrickTileWhiteLineS",
+        "BrickTileWhiteLineW"
+      ],
+      "baseMetaSha256": "1e67a8d4cb0c570b9f55780279414588dd3d93bbfb9a80e47972e28f290fd9f4",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "dark_box",
+          "baseSha256": "735aee770ba10ae8283c9502e01ad0d3bfd4374369f0fd95355a03fa54377493",
+          "baseState": {
+            "name": "dark_box"
+          },
+          "sha256": "6d446f22abde89e423b97a0cffc7d262b4f290d82a8571460337ef62e6ff5175"
+        },
+        {
+          "name": "dark_corner_ne",
+          "baseSha256": "625a454a9ef14a5ca5734d1d3cf021d49bb1e3902885be9e27bee787949b4883",
+          "baseState": {
+            "name": "dark_corner_ne"
+          },
+          "sha256": "605b498f20f015ba0a0167450e0892718518c41b79b0c31727d237c3070b869f"
+        },
+        {
+          "name": "dark_corner_nw",
+          "baseSha256": "2d707a7e4aa6aab02c27cd9e3c72804ce7b20f177b0c62059ae74bac79bfb059",
+          "baseState": {
+            "name": "dark_corner_nw"
+          },
+          "sha256": "c7a832c38850afe604b1a8d46a5d79bbb2b415ca9b55f64e9f6d02cdef9830ac"
+        },
+        {
+          "name": "dark_corner_se",
+          "baseSha256": "a4e5a0e08e969ac0e39714df35705734b56c65f41e227384e0e75a2c6b3f1551",
+          "baseState": {
+            "name": "dark_corner_se"
+          },
+          "sha256": "af9dc594c82f1864f877a489bbee4e848c4dd84d32a518670893028817007ff1"
+        },
+        {
+          "name": "dark_corner_sw",
+          "baseSha256": "f11eabdb3ef40dda9cea3f25fd4231bd9602d32aabb98bf725a7883511e53431",
+          "baseState": {
+            "name": "dark_corner_sw"
+          },
+          "sha256": "ca61106a4011455e6fc9878a0c7651e6547b223675c47b3066318d5952d2d288"
+        },
+        {
+          "name": "dark_end_e",
+          "baseSha256": "00320d0a2502dc5650b1ea738c802c9cb7bbca0d0e4dfe32717205d233d20f0c",
+          "baseState": {
+            "name": "dark_end_e"
+          },
+          "sha256": "79a6ed285f260dc69a349764c6b305d4be731c735488b0e44e0a1c821e32f0ce"
+        },
+        {
+          "name": "dark_end_n",
+          "baseSha256": "85cdd4cf32554422104208c4cfab6e1756e94465050e118a16c38ac2440484b1",
+          "baseState": {
+            "name": "dark_end_n"
+          },
+          "sha256": "4ef83ecd60db73aa540ebf6f3022a6d4d38573f134ef92530e4f004c76a59c14"
+        },
+        {
+          "name": "dark_end_s",
+          "baseSha256": "a1e9dbd8a6c2d322d66104b70300020ac15ea5bf26e8ce9c73aab5173c669600",
+          "baseState": {
+            "name": "dark_end_s"
+          },
+          "sha256": "6a3391606f955131735c6a513ba8c9bd676acb16af4322fdd43de820ae36ec6f"
+        },
+        {
+          "name": "dark_end_w",
+          "baseSha256": "041b0ed1493bd2cddede75dc46887c331d5ac2ec39f0c6d82a35605b6c4bcfe6",
+          "baseState": {
+            "name": "dark_end_w"
+          },
+          "sha256": "7c8b0694dc212ce0e16786123e0272dee50d0418487d0c816f8d6b6db85b93fe"
+        },
+        {
+          "name": "dark_inner_ne",
+          "baseSha256": "91645e15df8b494fd016e0f94435292f8254a0e2b6adefbcf3d2674f1bc97555",
+          "baseState": {
+            "name": "dark_inner_ne"
+          },
+          "sha256": "70801c5004f4599b67c1a55c0a5e5714d0d25862bc97b298d1a4a484ea885aa0"
+        },
+        {
+          "name": "dark_inner_nw",
+          "baseSha256": "927111c7bfa75f823e7b055bea4f944f51ce1fded38c41b3a278ae71ea73363d",
+          "baseState": {
+            "name": "dark_inner_nw"
+          },
+          "sha256": "dfa8d4c9ff0c8b8eb1933427673500a786b9f3181558b62be6e88823d7d9ecc4"
+        },
+        {
+          "name": "dark_inner_se",
+          "baseSha256": "446d80cb6d4570eeba5c2159fc97577119c95029560c67af698bab7621aa08f6",
+          "baseState": {
+            "name": "dark_inner_se"
+          },
+          "sha256": "f6c8a65ec68e088fc8ae11777a60fd417e341184f39ff854b93220b95e009726"
+        },
+        {
+          "name": "dark_inner_sw",
+          "baseSha256": "298cd97cd759583f753bfa979734a67ac7f40393eeb70512f0fa90ec3832012b",
+          "baseState": {
+            "name": "dark_inner_sw"
+          },
+          "sha256": "12a14c18e50c702f47680bb385a8d74066bffa4719581b6e933f375576db5048"
+        },
+        {
+          "name": "dark_line_e",
+          "baseSha256": "fc81fb9fda8e9ef4013e8827ca7891780f73b8ab3e1eb631212d84a20c76a216",
+          "baseState": {
+            "name": "dark_line_e"
+          },
+          "sha256": "51b0d1a1858fa1b946785d83c7fc4c9b3a8c11c210af994c58c7be6fd79d0038"
+        },
+        {
+          "name": "dark_line_n",
+          "baseSha256": "7cc79703916013815a16d41573e4e776ca3f6512537cc0393418b00ff0fa9d34",
+          "baseState": {
+            "name": "dark_line_n"
+          },
+          "sha256": "213c71ff5dbfc35bc80892906a65af30ffab1fd5d652da651520a199db97f57d"
+        },
+        {
+          "name": "dark_line_s",
+          "baseSha256": "2691ba8c00eff17fa17faf81e5ed71ca58193b6c5c69ec68e093c3a45ce08119",
+          "baseState": {
+            "name": "dark_line_s"
+          },
+          "sha256": "c4049aca6fb5b5f20c1c1bc51322de50b4ffcc4bd47df6b5cdd600d809e90d2b"
+        },
+        {
+          "name": "dark_line_w",
+          "baseSha256": "f26d8a1146b73a3a85fdc2d43288f24dc952d608dbcbd8ce40a5f26fcd59b447",
+          "baseState": {
+            "name": "dark_line_w"
+          },
+          "sha256": "ab1f3544cb8117accdfc61b01aadc259c71a1f1dab05d3c0d4b7deb70df5c06f"
+        },
+        {
+          "name": "steel_box",
+          "baseSha256": "cd0424f385943068ed4626bbdd180a00a65758a79a0c4964b99528d6194f52d6",
+          "baseState": {
+            "name": "steel_box"
+          },
+          "sha256": "e3c07e79c364396f3a3e98e491c45902d92c363b64a158bfa6cd64c62928d6af"
+        },
+        {
+          "name": "steel_corner_ne",
+          "baseSha256": "314c9bf01afde2f40fd99683f6e6489fc6cfc78bc8590a9f0222c052df614dcd",
+          "baseState": {
+            "name": "steel_corner_ne"
+          },
+          "sha256": "1ad2ff799f3ef51f05190b967e877af85eeadcd0d969a6f938be135809f5723c"
+        },
+        {
+          "name": "steel_corner_nw",
+          "baseSha256": "8670533c99cabe861467bb20864f214346c6387b5950c935438ef8f87c5331a8",
+          "baseState": {
+            "name": "steel_corner_nw"
+          },
+          "sha256": "e2810e08b86979b76d354e823db98f84f81bd4c2a5fb98e92efda3908f913eb9"
+        },
+        {
+          "name": "steel_corner_se",
+          "baseSha256": "7ff76d6cef8e0c9e0613e7f72e023fdfd7edf65ffb6f1e9b47072c02c48359e6",
+          "baseState": {
+            "name": "steel_corner_se"
+          },
+          "sha256": "39310e4f40c4327616f8a9fc64d6ca465cd17cfb9ad2713b76f97719590a7b01"
+        },
+        {
+          "name": "steel_corner_sw",
+          "baseSha256": "091cfee2d9c7eea04608c28810aaca033eb19a2e16d25687020090757f90e271",
+          "baseState": {
+            "name": "steel_corner_sw"
+          },
+          "sha256": "9aa46fda72e3103ff831340ed82eee751543e8af455903ec270aeeac5d549cca"
+        },
+        {
+          "name": "steel_end_e",
+          "baseSha256": "1366037dc34ebab0ce4e8e409a99f369b67a49a41880c9991e266c9e15fe321c",
+          "baseState": {
+            "name": "steel_end_e"
+          },
+          "sha256": "a828c653bee0f2fd075126730332ed7e1a1818d9817cd127f5c8f7fe9f541b29"
+        },
+        {
+          "name": "steel_end_n",
+          "baseSha256": "fe42cacde708ce220b14d11b9e5abe4642c598817124d1b4a1095a4a3ed27231",
+          "baseState": {
+            "name": "steel_end_n"
+          },
+          "sha256": "135abb4aeac66c35e2815497f45f713bd44e7f975959cdf188f19d939f03fb2d"
+        },
+        {
+          "name": "steel_end_s",
+          "baseSha256": "24daebe73bba2f68daaf40b5bae034f7365d9fa75afa86b7fb49b68e4f4aade6",
+          "baseState": {
+            "name": "steel_end_s"
+          },
+          "sha256": "484d2b2428ef228305b8fb085533f67b04215c4a4e7a2fd7fee3b1550e2bdfcc"
+        },
+        {
+          "name": "steel_end_w",
+          "baseSha256": "e86e184bd2dea246760fcbb21729e62ff73f603c02af203c1a5e23c960e4cdd4",
+          "baseState": {
+            "name": "steel_end_w"
+          },
+          "sha256": "1d65563fb5cc02763b475a97b5bf34776c59ffbbe2b2a84aa49fc00e99c8652c"
+        },
+        {
+          "name": "steel_inner_ne",
+          "baseSha256": "f395f82514f1e53b7da20bea807b0be854b992a213c70778404145725eaced05",
+          "baseState": {
+            "name": "steel_inner_ne"
+          },
+          "sha256": "0e1c8086ddacfb07b8c7b0205e936606e203849beaed4c7534372f3ab670301e"
+        },
+        {
+          "name": "steel_inner_nw",
+          "baseSha256": "87dde78ca5fd6e817ecf563e525dfc28f4dd743bd06724ae5ee4a235c4befca2",
+          "baseState": {
+            "name": "steel_inner_nw"
+          },
+          "sha256": "1f80d0b9e62d09ff342a627f1b588570a23ecd7b309254dbdae1a62fdad33cf3"
+        },
+        {
+          "name": "steel_inner_se",
+          "baseSha256": "74be0928a1ff264b46fda1ef7bae7f6560b5eb75742cc0b9709f575878ee89f7",
+          "baseState": {
+            "name": "steel_inner_se"
+          },
+          "sha256": "4ac33e1b9211c1494b42bc52950b067b1b74cc6b328d76902fcaf2b47f247661"
+        },
+        {
+          "name": "steel_inner_sw",
+          "baseSha256": "f0bc5d70612d89baa37df4e4dcaf1ae0c2e41a985f860da3e1cee549db245b71",
+          "baseState": {
+            "name": "steel_inner_sw"
+          },
+          "sha256": "2cd7b12c51d61809cd248405313469cf220e83504e4ba86031a39f73dc6e91d9"
+        },
+        {
+          "name": "steel_line_e",
+          "baseSha256": "b7e82f069bbe00bd14297fb3246e9532777465a4d4682726364ee7c500e32ebb",
+          "baseState": {
+            "name": "steel_line_e"
+          },
+          "sha256": "5046c9a89234943b54ba88c1229734349bf70475b3423146ac73e94df3c6ce1c"
+        },
+        {
+          "name": "steel_line_n",
+          "baseSha256": "103bddbd1195c72bb0bd45aa81dbf26ec7c3951bdb091c0c4d1ee185c271a4d4",
+          "baseState": {
+            "name": "steel_line_n"
+          },
+          "sha256": "37e5f9ae59a4b8487b3d189cfd57091fd68bd2168580ee3982eb273a634ce281"
+        },
+        {
+          "name": "steel_line_s",
+          "baseSha256": "1f7709923035c8c0cb19fcecfd8b067fd6dedd153e122682aead8f2d0deae28e",
+          "baseState": {
+            "name": "steel_line_s"
+          },
+          "sha256": "d35fe22d4c336f8caad131d4d2d437b92fc884af3aad2cd3c18b21af05e17274"
+        },
+        {
+          "name": "steel_line_w",
+          "baseSha256": "1d67cb1d1308ee5d26256b95d892c2948baa0ec232b3db3a19ffbfc3f75c1574",
+          "baseState": {
+            "name": "steel_line_w"
+          },
+          "sha256": "4479305a96f33634a9ecbc3df34249988193996c046146b3ca346a42c5e19458"
+        },
+        {
+          "name": "white_box",
+          "baseSha256": "06c1d9da2c03410b7ade2d841193e1bad46c2031827a6c6a8cfd8d388c4b578b",
+          "baseState": {
+            "name": "white_box"
+          },
+          "sha256": "31cc71a746862adebd7c50588c6734720d4b332b4c2566b3ddd20abe7aec1e0e"
+        },
+        {
+          "name": "white_corner_ne",
+          "baseSha256": "aa3e503ccf86946836430a0535750dfbc90f6a85235b0012d318f26d000818e2",
+          "baseState": {
+            "name": "white_corner_ne"
+          },
+          "sha256": "f7ba797ae5bc67607edf6697af98ef5888066031b1a075b877d5403b0a6918e2"
+        },
+        {
+          "name": "white_corner_nw",
+          "baseSha256": "07d35e1d49b8ae82887d6b717bdf4169b1b24f14d6678f4d2dbbfd804442d2f7",
+          "baseState": {
+            "name": "white_corner_nw"
+          },
+          "sha256": "1f59fef821d8721bda81195b0467a794bd5cadb254d119680e3455e1ae093657"
+        },
+        {
+          "name": "white_corner_se",
+          "baseSha256": "b03c328f11090c53fbf8bd431eb96e30dc9c68082995ba2e710dfdb1453c95a8",
+          "baseState": {
+            "name": "white_corner_se"
+          },
+          "sha256": "dffdb9a7a6b57d04716d226135eaa12180fb527aec100643a86813200730961f"
+        },
+        {
+          "name": "white_corner_sw",
+          "baseSha256": "a3b5b04109e16cf81404c69e9c7059f90ad914ad38c77bc584eb421f183afdb9",
+          "baseState": {
+            "name": "white_corner_sw"
+          },
+          "sha256": "1b66ca0f5cd6e98b2c1a9817be7b773ab00c604c9f96e54204346ea12b4d2c40"
+        },
+        {
+          "name": "white_end_e",
+          "baseSha256": "11c66b1fe99a38d115233e7f9b3ef1aac406e365c2945aebe045a387888fb40e",
+          "baseState": {
+            "name": "white_end_e"
+          },
+          "sha256": "c7694ed9b4693cd47380c24106ee41ad0fe7a50c5e94799773e3f7dfee9355c1"
+        },
+        {
+          "name": "white_end_n",
+          "baseSha256": "f512cbf28e53c90d2948648a650202c6756e0f7f0fc8ddb1f62b3f1dd03a278e",
+          "baseState": {
+            "name": "white_end_n"
+          },
+          "sha256": "f68753d0f989a90045d52e8de83d7f9dde42532e38a8888459749261eeb6967a"
+        },
+        {
+          "name": "white_end_s",
+          "baseSha256": "741a76fc704264e30b2c14e66c799917bfdf85ecf32791c85569d55616079333",
+          "baseState": {
+            "name": "white_end_s"
+          },
+          "sha256": "ae1ca1dd795af248c1101ac50ee6aa045d6316b024b6ad9278123bf87604f693"
+        },
+        {
+          "name": "white_end_w",
+          "baseSha256": "e1c8628edbdbf560e236950620d2a2261631e79d7decb8b86c10b86c0a1d2012",
+          "baseState": {
+            "name": "white_end_w"
+          },
+          "sha256": "5c33b8086065f2d66ae7f8ad9cb87b64bcbc860b5319f9d8d4a837323ca8e527"
+        },
+        {
+          "name": "white_inner_ne",
+          "baseSha256": "b7163892a89752a8e8e4926ba86b600050f94ad310ef68c524b44976f4ef611f",
+          "baseState": {
+            "name": "white_inner_ne"
+          },
+          "sha256": "8f56752aa195ce7375eb0569970faf7ecf3efa682fd33c2aa155c7fd33af30a2"
+        },
+        {
+          "name": "white_inner_nw",
+          "baseSha256": "6f23a438d4499f1cbc62a2485cdd0100fd575e9626de2f868b08aea66e445f51",
+          "baseState": {
+            "name": "white_inner_nw"
+          },
+          "sha256": "b042917cc0346787931ea01812208db382db6bc4ab61701856aa7fca06751bac"
+        },
+        {
+          "name": "white_inner_se",
+          "baseSha256": "719484fe75af76fdf427c8175764a3a5d4410ab771d56da16aa9e5d1b70eeab5",
+          "baseState": {
+            "name": "white_inner_se"
+          },
+          "sha256": "699ff2a689516673f7660cfec415c69ee64d6f9b5e138b2d5867fd155caf97e6"
+        },
+        {
+          "name": "white_inner_sw",
+          "baseSha256": "ecfcc910f5654353f748a2e1d3eb62e4338213ade3ed91c72dbd5827eaec22b7",
+          "baseState": {
+            "name": "white_inner_sw"
+          },
+          "sha256": "ad9010aeb3edb2e37fbe122c1e281248639d76ae257b277ebef04392bb7ec096"
+        },
+        {
+          "name": "white_line_e",
+          "baseSha256": "8fca22417874c0bd5551f79df65a828297742e0e6917c2641347a00ee89dcca3",
+          "baseState": {
+            "name": "white_line_e"
+          },
+          "sha256": "e9144e9dea2b20e82c44b83810ad9650b409e0c727f0247d510f7226b78794b0"
+        },
+        {
+          "name": "white_line_n",
+          "baseSha256": "bd338bebbd29fc3a15b28a4ead5b5ca1f7bef4dcaa07842a325892fd491d9f79",
+          "baseState": {
+            "name": "white_line_n"
+          },
+          "sha256": "92da98b84cde6cdab015520e08d305c5c544ccc031a0c74f7b27442fefd8cb22"
+        },
+        {
+          "name": "white_line_s",
+          "baseSha256": "039e25126ae9d2fc5df976a458b1301ecf70e0a57c4917c9c00b914187d1862a",
+          "baseState": {
+            "name": "white_line_s"
+          },
+          "sha256": "821e3b246215d34892a7557a797b3943f5234525a9a64d4e0536f15020eca535"
+        },
+        {
+          "name": "white_line_w",
+          "baseSha256": "88541228f007ede9ee20843eccc5193d3f818f19fb52197eb2dbef0589326b25",
+          "baseState": {
+            "name": "white_line_w"
+          },
+          "sha256": "4cfe6389c599dceedf1fef07c0165eab610940d2565c84afad721ed0e06757ce"
+        }
+      ]
+    },
+    {
+      "path": "Decals/minitile.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Decals/minitile.rsi",
+      "license": "CC0-1.0",
+      "copyright": "Made by github user @Morb0",
+      "consumers": [
+        "MiniTileDarkBox",
+        "MiniTileDarkCornerNe",
+        "MiniTileDarkCornerNw",
+        "MiniTileDarkCornerSe",
+        "MiniTileDarkCornerSw",
+        "MiniTileDarkEndE",
+        "MiniTileDarkEndN",
+        "MiniTileDarkEndS",
+        "MiniTileDarkEndW",
+        "MiniTileDarkInnerNe",
+        "MiniTileDarkInnerNw",
+        "MiniTileDarkInnerSe",
+        "MiniTileDarkInnerSw",
+        "MiniTileDarkLineE",
+        "MiniTileDarkLineN",
+        "MiniTileDarkLineS",
+        "MiniTileDarkLineW",
+        "MiniTileSteelBox",
+        "MiniTileSteelCornerNe",
+        "MiniTileSteelCornerNw",
+        "MiniTileSteelCornerSe",
+        "MiniTileSteelCornerSw",
+        "MiniTileSteelEndE",
+        "MiniTileSteelEndN",
+        "MiniTileSteelEndS",
+        "MiniTileSteelEndW",
+        "MiniTileSteelInnerNe",
+        "MiniTileSteelInnerNw",
+        "MiniTileSteelInnerSe",
+        "MiniTileSteelInnerSw",
+        "MiniTileSteelLineE",
+        "MiniTileSteelLineN",
+        "MiniTileSteelLineS",
+        "MiniTileSteelLineW",
+        "MiniTileWhiteBox",
+        "MiniTileWhiteCornerNe",
+        "MiniTileWhiteCornerNw",
+        "MiniTileWhiteCornerSe",
+        "MiniTileWhiteCornerSw",
+        "MiniTileWhiteEndE",
+        "MiniTileWhiteEndN",
+        "MiniTileWhiteEndS",
+        "MiniTileWhiteEndW",
+        "MiniTileWhiteInnerNe",
+        "MiniTileWhiteInnerNw",
+        "MiniTileWhiteInnerSe",
+        "MiniTileWhiteInnerSw",
+        "MiniTileWhiteLineE",
+        "MiniTileWhiteLineN",
+        "MiniTileWhiteLineS",
+        "MiniTileWhiteLineW"
+      ],
+      "baseMetaSha256": "1e67a8d4cb0c570b9f55780279414588dd3d93bbfb9a80e47972e28f290fd9f4",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "dark_box",
+          "baseSha256": "3f696c4950ed7402a14b95c4763455f9152b49e436cfd5d99d6f645d061ac1e7",
+          "baseState": {
+            "name": "dark_box"
+          },
+          "sha256": "ea3bfbe7eba8851cc35cc2798e251b3963a083dca3e72694e668f4156107277c"
+        },
+        {
+          "name": "dark_corner_ne",
+          "baseSha256": "5a77145f03248b8b173a8dacacff57fd10180f116b28822064fdacc880bffdbb",
+          "baseState": {
+            "name": "dark_corner_ne"
+          },
+          "sha256": "cadc2d14cf0c7010bfb9a0f04007535fb6efe14f8e75e8f8f68ba391a200067c"
+        },
+        {
+          "name": "dark_corner_nw",
+          "baseSha256": "87319fbebd2ec1fbfdfb98460d7b062eade65f453b2608b92c505bdbcf9a5304",
+          "baseState": {
+            "name": "dark_corner_nw"
+          },
+          "sha256": "3e0d4081e721d133104fec33d7af310024d85678f9e23d692613335eece67ea7"
+        },
+        {
+          "name": "dark_corner_se",
+          "baseSha256": "e2214c539497bd355da9ea685cf5873de62d95789c24fa861f02c42918632f36",
+          "baseState": {
+            "name": "dark_corner_se"
+          },
+          "sha256": "6d2871c7572268217e58c6942ed3a3d542c65c341fc823433c6ffebb8235e76f"
+        },
+        {
+          "name": "dark_corner_sw",
+          "baseSha256": "15815bdbb6f6d5ddc29d8088bfa503a87aad4624ecc08acca6a9eb1f7f0f44f0",
+          "baseState": {
+            "name": "dark_corner_sw"
+          },
+          "sha256": "630b398058fbdb21c68d690eec8eb5a4d58a198ff7e22cc861f7116e9cff63b7"
+        },
+        {
+          "name": "dark_end_e",
+          "baseSha256": "b0d7fffe571c4d8ccabb9e1599b3b85d29fa1310b7c084017a228c0cb436df53",
+          "baseState": {
+            "name": "dark_end_e"
+          },
+          "sha256": "2b57c8f724085489aad77554225af5a8b26357ae089cea0809e5929a89e4ae16"
+        },
+        {
+          "name": "dark_end_n",
+          "baseSha256": "8db55fa43ee3b66ddc93c67625e188d7d30be873a82fba74160cbbb173d98b51",
+          "baseState": {
+            "name": "dark_end_n"
+          },
+          "sha256": "076b96b8a2cbaab9b002366f0b4f2ef96dcdddd6f094fcc22fd6035dbb816132"
+        },
+        {
+          "name": "dark_end_s",
+          "baseSha256": "9a4bdc8e98247868336bd5f5fbca061bf750d0226b1def4d340fcb9d6126c7be",
+          "baseState": {
+            "name": "dark_end_s"
+          },
+          "sha256": "f49b5397216dc8a212f2e77175465ce93ad36e408415d8ce51f18e4449253ca4"
+        },
+        {
+          "name": "dark_end_w",
+          "baseSha256": "7037f0e0d3e6c62902fc8ece198e0249ab7a77b02d83d7ef8d1b9531710f0545",
+          "baseState": {
+            "name": "dark_end_w"
+          },
+          "sha256": "75334b5a3836a66df4a0f137c022099b259f1b39f5c61985f7951e96a29b530d"
+        },
+        {
+          "name": "dark_inner_ne",
+          "baseSha256": "7612c3c7e95a28e4d00e44bf849b2d88f92257b8b8fc4d8ae260d5fbef2dc861",
+          "baseState": {
+            "name": "dark_inner_ne"
+          },
+          "sha256": "92471aede28dd9bde8f623aeb450d28573456afcd8a1bb2bd2f99c61aa639daa"
+        },
+        {
+          "name": "dark_inner_nw",
+          "baseSha256": "43d2fc51e49e8bb7af253c99f3ea511d2800f6287550f7017e1e4fa80dfaf4f6",
+          "baseState": {
+            "name": "dark_inner_nw"
+          },
+          "sha256": "7ab64a739a0f30afdf0fd6a0720a3f9effebcb6d70856502c326910f169c5b8a"
+        },
+        {
+          "name": "dark_inner_se",
+          "baseSha256": "83fb5958b2ff93cbc21ad2f62d54b415ad749122bb95a25832e9c5cb189ec3d2",
+          "baseState": {
+            "name": "dark_inner_se"
+          },
+          "sha256": "44ccdfbe761f1a1a1cd326f67ab58f08cad82c38c416b943b92323fde5e662af"
+        },
+        {
+          "name": "dark_inner_sw",
+          "baseSha256": "9f6d167ad063cac319f2d55e8a6599a0d9536108a1e02c2fbccce9cffd22e2dc",
+          "baseState": {
+            "name": "dark_inner_sw"
+          },
+          "sha256": "21176efdb2d65b86d273c0dec3f2a3aa1266d33d33b62fdcf41931c80f804211"
+        },
+        {
+          "name": "dark_line_e",
+          "baseSha256": "207127748677296867160b97f2ae913a9b2758347cf8c7aa6b76098ef3008c13",
+          "baseState": {
+            "name": "dark_line_e"
+          },
+          "sha256": "fbe24b4337e3fa2726e29be3ccdeb43deac4f99a68dc9d74bba7f77072f5c67a"
+        },
+        {
+          "name": "dark_line_n",
+          "baseSha256": "13efa15539813bf88b68bd83e49822d8feeee5c58c0a62ee63a082f544ef8d5f",
+          "baseState": {
+            "name": "dark_line_n"
+          },
+          "sha256": "acf5ecbabf177bd562c21591c232d4f52d6d348a77aa1e9dce1115f941031fcb"
+        },
+        {
+          "name": "dark_line_s",
+          "baseSha256": "a8f7a810505352dec46d24cd452df5ecf46e1f69a1d22fc231c2fafa51fcb57b",
+          "baseState": {
+            "name": "dark_line_s"
+          },
+          "sha256": "fd32f7328f8238788fc8c1bd9fe197a39f8e19cbb415bf607465af9b801f8361"
+        },
+        {
+          "name": "dark_line_w",
+          "baseSha256": "d903cd5338c4c4140a6f98182ddc5647058cf6b7cb8611204b045ee2304080a6",
+          "baseState": {
+            "name": "dark_line_w"
+          },
+          "sha256": "2db438dba36b40ddd658eaa34f71000185039d53a9af59a21e03bbb84a25d67a"
+        },
+        {
+          "name": "steel_box",
+          "baseSha256": "4ac956f0ccc3892e6354d96ce1d42a2f10671a4d56d8e6c86b392c7ffc535ad1",
+          "baseState": {
+            "name": "steel_box"
+          },
+          "sha256": "8b92dc21db3ca0c7868cf92bf86cf203e4c4bbbb8ee5789e8af9d46ed1df5bf0"
+        },
+        {
+          "name": "steel_corner_ne",
+          "baseSha256": "11d8580009c7b5da9809221b679eaefb4b852e2d0ec215ec4d8fcbd293600400",
+          "baseState": {
+            "name": "steel_corner_ne"
+          },
+          "sha256": "f649bfa70c84fd547bbae70d5eb6f2d5587300d8463136bf301c9d27a17a1248"
+        },
+        {
+          "name": "steel_corner_nw",
+          "baseSha256": "13810e30464a5e4d934fb35a6cd36db85c6c9ebd68514a829a3a6beb8121215d",
+          "baseState": {
+            "name": "steel_corner_nw"
+          },
+          "sha256": "1dfbeed92ea2d21ba5c089b29ec32b0ae7a20dabb02719dc0dfd7f075989f984"
+        },
+        {
+          "name": "steel_corner_se",
+          "baseSha256": "370597558820c7bfe147997110baaccb4515650d7a2fc8659b761f50bef1382a",
+          "baseState": {
+            "name": "steel_corner_se"
+          },
+          "sha256": "8bf59ffeaa239ec5532ddfc607d123f78c19ee94505bed80a9e12ed9e2e7b6cb"
+        },
+        {
+          "name": "steel_corner_sw",
+          "baseSha256": "a58d627f6762d1942d6d4670095db3f46b74753be679b57cc2917145a5ac65ea",
+          "baseState": {
+            "name": "steel_corner_sw"
+          },
+          "sha256": "cba8598c12870d72b29c5c83148e0969febbcd706332775477c32ccbdeaabe3d"
+        },
+        {
+          "name": "steel_end_e",
+          "baseSha256": "97c45d19e385a3fe3a6f5629216a54bfcb2ac17d59637984cc28dfd952d90732",
+          "baseState": {
+            "name": "steel_end_e"
+          },
+          "sha256": "6f301f2d7dc0470f164cebf7bc26d2deb640eb4ed198bd5d965fa1495cff665f"
+        },
+        {
+          "name": "steel_end_n",
+          "baseSha256": "ba4f1cf9a67c39f22416376e13c07ab55fa13bf6c2aee2d9411ecd3b31d7d7ce",
+          "baseState": {
+            "name": "steel_end_n"
+          },
+          "sha256": "5d0f6f1f74656edbfd45e52d509c1a53f1c2c19ad94742035a590170917516cb"
+        },
+        {
+          "name": "steel_end_s",
+          "baseSha256": "83f41dab628381e07253f8d78dc42d27e0d86e4fd592fec4fe8c39b17d7d4330",
+          "baseState": {
+            "name": "steel_end_s"
+          },
+          "sha256": "b57f299d141fcb351338ff4caac1d1495afc7c39dd11b699d7e8e0ce12d1f007"
+        },
+        {
+          "name": "steel_end_w",
+          "baseSha256": "7a689798724ed1375a033c329503f54a57a648c50a51ecd0ef7ef03e98276ae5",
+          "baseState": {
+            "name": "steel_end_w"
+          },
+          "sha256": "122e6b64287bd784714aa83d787b60b0014f8dc09c5ab2276cbb04e1a91a11ab"
+        },
+        {
+          "name": "steel_inner_ne",
+          "baseSha256": "f395f82514f1e53b7da20bea807b0be854b992a213c70778404145725eaced05",
+          "baseState": {
+            "name": "steel_inner_ne"
+          },
+          "sha256": "3d9587fc35e34754662efd4f793ecafd87d1d819d62a17b7a03de8d68f2aa908"
+        },
+        {
+          "name": "steel_inner_nw",
+          "baseSha256": "87dde78ca5fd6e817ecf563e525dfc28f4dd743bd06724ae5ee4a235c4befca2",
+          "baseState": {
+            "name": "steel_inner_nw"
+          },
+          "sha256": "2f11e044ecd299d966fc218b1bae8a5a3cbcf75718af43f42a73f2d20b44b8c0"
+        },
+        {
+          "name": "steel_inner_se",
+          "baseSha256": "74be0928a1ff264b46fda1ef7bae7f6560b5eb75742cc0b9709f575878ee89f7",
+          "baseState": {
+            "name": "steel_inner_se"
+          },
+          "sha256": "a653c4530112ca40eaa1552776755e7d686e0c352f48e564f940abe7e7180d3c"
+        },
+        {
+          "name": "steel_inner_sw",
+          "baseSha256": "f0bc5d70612d89baa37df4e4dcaf1ae0c2e41a985f860da3e1cee549db245b71",
+          "baseState": {
+            "name": "steel_inner_sw"
+          },
+          "sha256": "ddb7c88dc656a4a09a28e0eeb02b7be7343d0f152396b7d80b5c3ab9c5670631"
+        },
+        {
+          "name": "steel_line_e",
+          "baseSha256": "f635ee0993cc4b86e10b0fec969504a415c17020108ae5e4283ed449453fac9b",
+          "baseState": {
+            "name": "steel_line_e"
+          },
+          "sha256": "f5a3dddd0f342ec7288ec2a665d0a289711eaf57438aee865be55e16fd8dfdff"
+        },
+        {
+          "name": "steel_line_n",
+          "baseSha256": "203c718c6f102354bf86b49e44cd80df932860401a7bc916b28da69bab216c7d",
+          "baseState": {
+            "name": "steel_line_n"
+          },
+          "sha256": "06ca7d7bd50540fa7a34b2dbdeeec1469f02797e4ce78fa45b6a21383fe151c3"
+        },
+        {
+          "name": "steel_line_s",
+          "baseSha256": "be8ac71590f8026eee105e86a5020ccf612bdd235b21ac4d060e8f28beced439",
+          "baseState": {
+            "name": "steel_line_s"
+          },
+          "sha256": "11ee0ccf189a8aca32c8f17158ce4338cfc35886c6aa695d2cece582db0e08eb"
+        },
+        {
+          "name": "steel_line_w",
+          "baseSha256": "ef4b8e9608777d783763495ae93d48fe4a8c900f481d9e83f94fa84238801e8a",
+          "baseState": {
+            "name": "steel_line_w"
+          },
+          "sha256": "92807c97d84ecd0a7a38824c0818df815a2459601f36d8ccae692b3abc3ffe59"
+        },
+        {
+          "name": "white_box",
+          "baseSha256": "7af596ae640f801264953fdf9f8aa0848dbb3ad127fb6b11f13143ffa3a08c38",
+          "baseState": {
+            "name": "white_box"
+          },
+          "sha256": "cbab67861d453cd077d0d7a00a6027124e1980985ed04b6944e107af7f88952c"
+        },
+        {
+          "name": "white_corner_ne",
+          "baseSha256": "aa43b0170534b5a80755691fbfd81034b1e3bc0b10850bae0eb450552aef6a65",
+          "baseState": {
+            "name": "white_corner_ne"
+          },
+          "sha256": "e51474c30d1b24f73c1b2836ddb26b0ae0399d81cdfc3209e8a91d9a45e95d06"
+        },
+        {
+          "name": "white_corner_nw",
+          "baseSha256": "9343f067ff4dd38094ec754d55af7a44a3f3e55a0de8eeefdfaad3d85886826a",
+          "baseState": {
+            "name": "white_corner_nw"
+          },
+          "sha256": "73498a6c3bfaddfcd2c983eed6ad28289320d74a641757a0fdfb42dbf8b6d19a"
+        },
+        {
+          "name": "white_corner_se",
+          "baseSha256": "b5983fd7951c0d3052500df73f145ac6076f52f672dd5383c286949478ce7fbe",
+          "baseState": {
+            "name": "white_corner_se"
+          },
+          "sha256": "16c489aa5f4b3aa67c139103ef8f3a62d61be735006bc3233a6b39eafe176ed8"
+        },
+        {
+          "name": "white_corner_sw",
+          "baseSha256": "fa9e7664e85ca6b669496e9f4716111ca48c8206043ed2dc1cb45b4cd7def609",
+          "baseState": {
+            "name": "white_corner_sw"
+          },
+          "sha256": "7ae117487299c60f5595399b11978f0bd85ca1caff5edef8fdbe2fe92c53d85c"
+        },
+        {
+          "name": "white_end_e",
+          "baseSha256": "1944c5cf10527eee61749c22bd5c1ea4e48d7969dab20fefc481835ac1c1cbea",
+          "baseState": {
+            "name": "white_end_e"
+          },
+          "sha256": "5670516713f09624a11c2f1f7fa98604a273e78e3c5a8939981095d52078bced"
+        },
+        {
+          "name": "white_end_n",
+          "baseSha256": "23d3d1443de486cdcbf725b214858d7439f74a8f4155f4d0fd6f834808141cc0",
+          "baseState": {
+            "name": "white_end_n"
+          },
+          "sha256": "d29506f83d0af85ef238ad5c3e4f639beb14d901391580b577b22aa29c18745a"
+        },
+        {
+          "name": "white_end_s",
+          "baseSha256": "211e53b3fb477d62e441cb3e0fb88f111f2f200cc8403c99676afd2766a45286",
+          "baseState": {
+            "name": "white_end_s"
+          },
+          "sha256": "1842462705205038bd6946390096d98e560b96c99040726aa5940e20d634e98f"
+        },
+        {
+          "name": "white_end_w",
+          "baseSha256": "13de90a20cc396020a2737494a85c8d9d72eba6bb81d11f166104bb6b2257c51",
+          "baseState": {
+            "name": "white_end_w"
+          },
+          "sha256": "c7c105f55f78fba73d3a85556c18e185c5078f36121341cd1f57e135e816d051"
+        },
+        {
+          "name": "white_inner_ne",
+          "baseSha256": "68cb8df7daab9a26d1231b7dd8a0bcec732c98fa0da4e86416b749f21c869bed",
+          "baseState": {
+            "name": "white_inner_ne"
+          },
+          "sha256": "d34d2dbf4923e67004ec130442dbb1f07ad367e309ca5618f4728aaa982cd9e8"
+        },
+        {
+          "name": "white_inner_nw",
+          "baseSha256": "6f23a438d4499f1cbc62a2485cdd0100fd575e9626de2f868b08aea66e445f51",
+          "baseState": {
+            "name": "white_inner_nw"
+          },
+          "sha256": "bc7cab76b50ec972f8fe83ecbbb2c2b1929a43464d2e13ac19ac9548eeb6399d"
+        },
+        {
+          "name": "white_inner_se",
+          "baseSha256": "719484fe75af76fdf427c8175764a3a5d4410ab771d56da16aa9e5d1b70eeab5",
+          "baseState": {
+            "name": "white_inner_se"
+          },
+          "sha256": "a8a43741f3ed080509bd4f15ca971d21bd6fbbf906ca202641a3320ac35692a9"
+        },
+        {
+          "name": "white_inner_sw",
+          "baseSha256": "499b0c3fabde9bf613aa0fee0239021ce7db004472e8d12493baee5d7a525721",
+          "baseState": {
+            "name": "white_inner_sw"
+          },
+          "sha256": "af1355494a43ffbd9977ebb4348fc58cfadf381a167de25700557a87e14151fe"
+        },
+        {
+          "name": "white_line_e",
+          "baseSha256": "818eb41e3aa0d7374b91359c47a2191b0ffdc0cb2a818bcaa2e1e1b538e5176b",
+          "baseState": {
+            "name": "white_line_e"
+          },
+          "sha256": "cb494bd99b3b14759c6b544f66c2fce2b8a848781df881dd034dd18568f35b38"
+        },
+        {
+          "name": "white_line_n",
+          "baseSha256": "56df6debba19147aff35a2fe03d57557b9c8591f736b7fb0e8829ffa79fdf960",
+          "baseState": {
+            "name": "white_line_n"
+          },
+          "sha256": "55ef740b7668e6c5e994b200ff11db6b074e2886c1e4569f00f5408e02ecf878"
+        },
+        {
+          "name": "white_line_s",
+          "baseSha256": "a1a8b264b3c473d3fa93d66c0febc0139fbb455c796daef3c5095ac51c2319f8",
+          "baseState": {
+            "name": "white_line_s"
+          },
+          "sha256": "9b9708c21a1cca7e272cf4c3211999aae514f9b414d3ba3f2609da4ec6d43b7a"
+        },
+        {
+          "name": "white_line_w",
+          "baseSha256": "39ef45ec12f22aa7776280b1d9b19d39eac249839e24482574af18ebffe815b5",
+          "baseState": {
+            "name": "white_line_w"
+          },
+          "sha256": "1abe6449b2ed93cdf6d99e3395ef2b4f7d30ba04ec8fffa28743ce77326a03fb"
+        }
+      ]
+    },
+    {
+      "path": "Decals/wood_trim.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Decals/wood_trim.rsi",
+      "license": "CC0-1.0",
+      "copyright": "Made by github user @moonheart08, modified by Ko4erga (discord)",
+      "consumers": [
+        "WoodTrimThinBox",
+        "WoodTrimThinCornerNe",
+        "WoodTrimThinCornerNw",
+        "WoodTrimThinCornerSe",
+        "WoodTrimThinCornerSw",
+        "WoodTrimThinEndE",
+        "WoodTrimThinEndN",
+        "WoodTrimThinEndS",
+        "WoodTrimThinEndW",
+        "WoodTrimThinInnerNe",
+        "WoodTrimThinInnerNw",
+        "WoodTrimThinInnerSe",
+        "WoodTrimThinInnerSw",
+        "WoodTrimThinLineE",
+        "WoodTrimThinLineN",
+        "WoodTrimThinLineS",
+        "WoodTrimThinLineW"
+      ],
+      "baseMetaSha256": "da96c3d304d44e51d186df5de0ec186ab68f9c60c2aded44ddbd4db96c51ba35",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "thin_box",
+          "baseSha256": "6c0a806801025da740343fcfd47fe0f341d8fd365ba9f0bc0af74df683325562",
+          "baseState": {
+            "name": "thin_box"
+          },
+          "sha256": "66b045fc0d4413029b92c087458ab4d1effb76c9dbb34365420bfa56cc94e68e"
+        },
+        {
+          "name": "thin_corner_ne",
+          "baseSha256": "fc7ad4a2abd58ff5bb972af8307a8c1a18d052a83833f6acf7e560b355cbc873",
+          "baseState": {
+            "name": "thin_corner_ne"
+          },
+          "sha256": "4039d79ecaef273baafb1ef60cb54509d2da63369ab9226fcbddf9f0e5ea260b"
+        },
+        {
+          "name": "thin_corner_nw",
+          "baseSha256": "99be3e347e96fd9f88269d133f6dcfa660f1a5169763ed2a21b58213a158aeb1",
+          "baseState": {
+            "name": "thin_corner_nw"
+          },
+          "sha256": "112a2e67183ce2131adf2625c6f446a4dd6727eb8d3412bbf05efc17e8f2dc9f"
+        },
+        {
+          "name": "thin_corner_se",
+          "baseSha256": "aa09d69c2f59ff00099e795e36029b572c45e2c229d1ab7028082a9fd7d64795",
+          "baseState": {
+            "name": "thin_corner_se"
+          },
+          "sha256": "d63a3f999d1823fd9872ff986af3b4c138ec2c9afd3deae6560be829fca78d4b"
+        },
+        {
+          "name": "thin_corner_sw",
+          "baseSha256": "b342c168571bfb8b6ff9b462a305af835c131e9296021cad63685c82091d96c9",
+          "baseState": {
+            "name": "thin_corner_sw"
+          },
+          "sha256": "1f25813e5467b85a6e66354217c1c47b075da2593dc09d1677b5cd0ee7bd2706"
+        },
+        {
+          "name": "thin_end_e",
+          "baseSha256": "86e5d6804860ac58d0faa5949e3587c3456712cb52e5e6b57d68389892d17922",
+          "baseState": {
+            "name": "thin_end_e"
+          },
+          "sha256": "a0ffb1b069167826bfead160431c90302bfaae9e56079653545507d01ad15830"
+        },
+        {
+          "name": "thin_end_n",
+          "baseSha256": "c9fd49a42cfd2713389de856afca08536fe8126da09e8e4fc0e76da0b4dac576",
+          "baseState": {
+            "name": "thin_end_n"
+          },
+          "sha256": "8a74e839fe5d5c18fe00550f7bce0abe2f8f4e201ac58852a02fd563ed9655b5"
+        },
+        {
+          "name": "thin_end_s",
+          "baseSha256": "abfb615f1e0c11b3ab4ad2674cfef595c3f34e0707104aa3239b4845fcd15657",
+          "baseState": {
+            "name": "thin_end_s"
+          },
+          "sha256": "570b78797cba615da77e6904ee7a19393ae1875416e4312dedcd9c54a11f350a"
+        },
+        {
+          "name": "thin_end_w",
+          "baseSha256": "403191384e3acb243bb858f8ae91fd73fc5caf11738129a08627847e7217d4b5",
+          "baseState": {
+            "name": "thin_end_w"
+          },
+          "sha256": "383ae25d35d6052f91ee69282743a1d383905142d21e965b4854b2f5903e5761"
+        },
+        {
+          "name": "thin_inner_ne",
+          "baseSha256": "e822921108b73b16423a08f1b233ff7a9dc96cb34aef69bcd37a38cafd9d96ff",
+          "baseState": {
+            "name": "thin_inner_ne"
+          },
+          "sha256": "62d0f70e6f15966e0ad1e17c318afafef4fcf2c99d556f485529ac868c0b86f0"
+        },
+        {
+          "name": "thin_inner_nw",
+          "baseSha256": "5c74c624bd0b2feb460360aab5263b2a3ea554b89a4a934b6620fed4ff44f509",
+          "baseState": {
+            "name": "thin_inner_nw"
+          },
+          "sha256": "dce95e190d642c0c1aa357d72b293430ec14ff24c291fad2a6a8c3fadd782ea8"
+        },
+        {
+          "name": "thin_inner_se",
+          "baseSha256": "61a18e901d175234b80b3da796a0dafdab6b181de6108cb4ebf3fcf56fa212bb",
+          "baseState": {
+            "name": "thin_inner_se"
+          },
+          "sha256": "8264fb6b0a71591d0b7d693663a78e9215a3804371af9df9442c2b968cc56012"
+        },
+        {
+          "name": "thin_inner_sw",
+          "baseSha256": "c2eeb318402f149e58939d25f4787429f823bbb5c031354e285951ac217a9452",
+          "baseState": {
+            "name": "thin_inner_sw"
+          },
+          "sha256": "68e85daf8282358ce25acce2f53bbd16dedca43408ef0f078acb4e2f3fd72f71"
+        },
+        {
+          "name": "thin_line_e",
+          "baseSha256": "950b2c0dc2bc5c5578e247e11a6d527d844dea850990e2790c21ae84c3417d15",
+          "baseState": {
+            "name": "thin_line_e"
+          },
+          "sha256": "5da1a6f5bb4498f0199e555f8a495be28d34b25c64900dca5c0466e1d1c15a7f"
+        },
+        {
+          "name": "thin_line_n",
+          "baseSha256": "d4de142876a89c1a7eeba55b024d0aed86faa866094fc00f225fd18215f6ce1f",
+          "baseState": {
+            "name": "thin_line_n"
+          },
+          "sha256": "cd6dce1ae481b8399e942212a41ccb79e6bca950945b168552cb83e39501ebe6"
+        },
+        {
+          "name": "thin_line_s",
+          "baseSha256": "35a892791297179498b5bfcd1761736bb1553e16faab7f0bde1fc8eb5b4a2930",
+          "baseState": {
+            "name": "thin_line_s"
+          },
+          "sha256": "53b4321c63ca451a3d035ed3f05f0da02cf92abac65c5a17d37c04c7f59baec1"
+        },
+        {
+          "name": "thin_line_w",
+          "baseSha256": "aa29f2a30851d0acac1fd4ee4704c05291b83753cbbc004ce5158719ec5e3f06",
+          "baseState": {
+            "name": "thin_line_w"
+          },
+          "sha256": "09c1211ac6cf3147e83c2dda38b94c3ac1a6f20c0667cab489e44ad203e3e4c6"
+        }
+      ]
+    },
+    {
+      "path": "Effects/speech.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Effects/speech.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/c6e3401f2e7e1e55c57060cdf956a98ef1fefc24 | Moth sprites made by PuroSlavKing (Github) | Spider sprites made by PixelTheKermit (Github) | Lizard sprites made by AmalgoMyte (Github) | Diona, Gingerbread, and Regalsprites made by YoungThugSS14 (Github) | Xenoborg sprites by Samuka-c (Github) | Vulpkanin sprites by Cabin_keeper (Github)\nTaken from tgstation at commit https://github.com/tgstation/tgstation/commit/c6e3401f2e7e1e55c57060cdf956a98ef1fefc24 | Moth sprites made by PuroSlavKing (Github) | Spider sprites made by PixelTheKermit (Github) | Lizard, Clock and Diona sprites made by SonicHDC (Github) | Gingerbread and Regalsprites made by YoungThugSS14 (Github) | Xenoborg sprites by Samuka-c (Github)",
+      "consumers": [
+        "Content.Shared/Chat/TypingIndicator/TypingIndicatorPrototype.cs#L17"
+      ],
+      "baseMetaSha256": "6812e2e295e45f504b3bf4d3487e1ac4e15d3fbc3ac337c82f784698bdf31e23",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "alien0",
+          "baseSha256": "69c8bc08d40a7df53656656ccaffabc757412c584e6b97ccf80b8f3e4b51bfb2",
+          "baseState": {
+            "name": "alien0",
+            "delays": [
+              [
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.4
+              ]
+            ]
+          },
+          "state": {
+            "name": "alien0",
+            "delays": [
+              [
+                0.1,
+                0.1,
+                0.2,
+                0.1,
+                0.1,
+                0.2,
+                0.1,
+                0.1,
+                0.1,
+                1,
+                0.1,
+                0.5
+              ]
+            ]
+          },
+          "sha256": "33876d392c6b5014659df5516a97bd2320ee3c892e7706d9ebcaa794c8a2f36b"
+        },
+        {
+          "name": "alien1",
+          "baseSha256": "ca2650def1a48d870c0182a25035ca6820536e5fafff8eb69470d170512d56ff",
+          "baseState": {
+            "name": "alien1"
+          },
+          "sha256": "8acf2ba78da5876b300cfa9a841da082c2128c01c9c9bc72523c314b0292ec61"
+        },
+        {
+          "name": "alien2",
+          "baseSha256": "ef2bf59e66452a5a7c16ea6f7496a02774f8a55b4f5b9dcbfe22cbee43aca207",
+          "baseState": {
+            "name": "alien2"
+          },
+          "sha256": "100930c8182af9b77178114d90b1f5b730ba42d7f4b5e061239b35529829a6cc"
+        },
+        {
+          "name": "alien3",
+          "baseSha256": "c4b6d59eafd437d0852f7209f71b1d73f2069fb38951d36f11dfd024a0ab0101",
+          "baseState": {
+            "name": "alien3",
+            "delays": [
+              [
+                0.2,
+                0.3,
+                0.3,
+                0.5,
+                0.5
+              ]
+            ]
+          },
+          "state": {
+            "name": "alien3",
+            "delays": [
+              [
+                0.1,
+                0.05,
+                0.05,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.6
+              ]
+            ]
+          },
+          "sha256": "2cb0681d80308ab4b3297413595ad318d7e94735a550961623ba4277d1a85e2e"
+        },
+        {
+          "name": "alienroyal0",
+          "baseSha256": "3755b62acecb31831b208cb3b7127b4dc7bf928b82264e49778cac469bfdfaaa",
+          "baseState": {
+            "name": "alienroyal0",
+            "delays": [
+              [
+                0.2,
+                0.3,
+                0.3,
+                0.3,
+                0.3,
+                0.5
+              ]
+            ]
+          },
+          "state": {
+            "name": "alienroyal0",
+            "delays": [
+              [
+                0.05,
+                0.05,
+                0.1,
+                0.1,
+                0.1,
+                0.075,
+                0.05,
+                0.2,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.075,
+                0.05,
+                0.2,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.05,
+                0.1,
+                1,
+                0.1,
+                1
+              ]
+            ]
+          },
+          "sha256": "f6df7d002c5c6f49e1e1b4a575382ed7fd1d87d8cbeb41d36192bb415b277771"
+        },
+        {
+          "name": "alienroyal1",
+          "baseSha256": "010de52976059f062e64190730978aa10f7438958d1b83c628af388d3897dbba",
+          "baseState": {
+            "name": "alienroyal1"
+          },
+          "sha256": "a1524dbbc903294c21c000779632ab7e15b7d55b38ec90e4494c61015ecc10dc"
+        },
+        {
+          "name": "alienroyal2",
+          "baseSha256": "7042dd7327ac277d592b64cb01a8a3dcbf5f2b47b0dfe0820ea1a14446f48ff2",
+          "baseState": {
+            "name": "alienroyal2"
+          },
+          "sha256": "6842ada6dd30b4f2ba628904394f7f4fc84c188a2c5cbfe590d2d00efca386bc"
+        },
+        {
+          "name": "alienroyal3",
+          "baseSha256": "7c06e127f4ed1dcd7f7f1a9ba6f675a71b9e813407053d941e3f6dfbe36c2f60",
+          "baseState": {
+            "name": "alienroyal3",
+            "delays": [
+              [
+                0.2,
+                0.3,
+                0.3,
+                0.3,
+                0.3,
+                0.5
+              ]
+            ]
+          },
+          "state": {
+            "name": "alienroyal3",
+            "delays": [
+              [
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                1,
+                0.1,
+                0.1
+              ]
+            ]
+          },
+          "sha256": "c6aaa095436c4e2b7edc246965095013c1028d8f548f3100543305c4200194ea"
+        },
+        {
+          "name": "blob0",
+          "baseSha256": "147d6e253e45fc3e4477a06ca48e5e6574a9972d899bed53b30a4e78bf84559e",
+          "baseState": {
+            "name": "blob0",
+            "delays": [
+              [
+                0.2,
+                0.4,
+                0.4,
+                0.4,
+                0.4,
+                0.4
+              ]
+            ]
+          },
+          "state": {
+            "name": "blob0",
+            "delays": [
+              [
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1
+              ]
+            ]
+          },
+          "sha256": "e178484be98b8c78c55c0cce9a5b9eab506a8af30d8f3a7b68e34acda0693e1c"
+        },
+        {
+          "name": "blob1",
+          "baseSha256": "78c2b897d681c96a2e4760cf3f654a26b80ff1836374df2be83e62b9d8e6001c",
+          "baseState": {
+            "name": "blob1"
+          },
+          "state": {
+            "name": "blob1",
+            "delays": [
+              [
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1
+              ]
+            ]
+          },
+          "sha256": "e66a9aa925b758ac03f9c942aec020d3f1b8bd6e215cae9043ee81aa1d3346f0"
+        },
+        {
+          "name": "blob2",
+          "baseSha256": "ff5ab20b61afd33e5adfd4d6ff0ed4e89236df4ccc0aa7a1f0b43602ff461c01",
+          "baseState": {
+            "name": "blob2"
+          },
+          "state": {
+            "name": "blob2",
+            "delays": [
+              [
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1
+              ]
+            ]
+          },
+          "sha256": "123420d8b0f511d54ddf7e58d3353930e5bfb0ac59d16fb9d4b90e1302616ebf"
+        },
+        {
+          "name": "clock0",
+          "baseSha256": "562e742e54157e1863d91676fba05ee419e3946f394f4e4e4b623775401a33fb",
+          "baseState": {
+            "name": "clock0",
+            "delays": [
+              [
+                0.2,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.3
+              ]
+            ]
+          },
+          "state": {
+            "name": "clock0",
+            "delays": [
+              [
+                0.5,
+                0.2,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.2,
+                0.3
+              ]
+            ]
+          },
+          "sha256": "9ad69cb02d55a5ff907b3f761493b619dd52d351fdc908cf4ef2307c514daaef"
+        },
+        {
+          "name": "clock1",
+          "baseSha256": "d2f51f6e2261c2f9b62c417d1aa1313ecf0ddc3a5fc1403eb7fe0c043b3afc67",
+          "baseState": {
+            "name": "clock1",
+            "delays": [
+              [
+                0.6,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1
+              ]
+            ]
+          },
+          "state": {
+            "name": "clock1",
+            "delays": [
+              [
+                0.3,
+                0.1,
+                0.2,
+                0.3,
+                0.1,
+                0.1,
+                0.5,
+                0.2
+              ]
+            ]
+          },
+          "sha256": "a45771e9d3722b7224554fbcbcd60d03f574b4e3ee626a8151234b13033fa335"
+        },
+        {
+          "name": "clock2",
+          "baseSha256": "740428bc01900e72a3221273aecf737eb651fb75554f23a7067589980e72fe97",
+          "baseState": {
+            "name": "clock2",
+            "delays": [
+              [
+                0.6,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1
+              ]
+            ]
+          },
+          "state": {
+            "name": "clock2",
+            "delays": [
+              [
+                0.1,
+                0.1,
+                0.1
+              ]
+            ]
+          },
+          "sha256": "a0bdbc4f8425e7a86340f0e13dc53d2919e9bb63d0f304ef724e8b7ddc90a88a"
+        },
+        {
+          "name": "default0",
+          "baseSha256": "3f65411f06bad52b510704f8814dfdaaff44023d27f9a9f018cffaa96d14b258",
+          "baseState": {
+            "name": "default0",
+            "delays": [
+              [
+                0.2,
+                0.3,
+                0.3,
+                0.5
+              ]
+            ]
+          },
+          "state": {
+            "name": "default0",
+            "delays": [
+              [
+                0.3,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                1,
+                0.1,
+                0.1
+              ]
+            ]
+          },
+          "sha256": "eba2b46b125b79d95ca62241109c7bf7e1d1a90cf02e98c7dd1dbfff6f99b616"
+        },
+        {
+          "name": "default1",
+          "baseSha256": "6f4ca2f2379aef4c89852420a43aca907558ba864d9d315a77adece90a60157c",
+          "baseState": {
+            "name": "default1"
+          },
+          "sha256": "9a9540a121d4ca10b68e1a38b728b866b44f4160017793e3f44aaa26b00ba0b4"
+        },
+        {
+          "name": "default2",
+          "baseSha256": "c322cdfebbf8a2b30c8f69e9c4d6482dca96fcf883de652edf0033072390d776",
+          "baseState": {
+            "name": "default2"
+          },
+          "sha256": "6e8635161d56dd5d69f499cfc4381c303fafb3ddf2ee8a1fe8695146b0cb963d"
+        },
+        {
+          "name": "default3",
+          "baseSha256": "f583a5911bb812d4c18b4386daea960d949a229f9325b359aa005e65f8a2b727",
+          "baseState": {
+            "name": "default3",
+            "delays": [
+              [
+                0.2,
+                0.3,
+                0.3,
+                0.5,
+                0.5
+              ]
+            ]
+          },
+          "state": {
+            "name": "default3",
+            "delays": [
+              [
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.05,
+                0.05,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                1,
+                0.1,
+                0.1
+              ]
+            ]
+          },
+          "sha256": "a2a2a3a3d44005334e4de6df135b4e9b4bb0a7776aec48e68064e669dfc4629a"
+        },
+        {
+          "name": "diona0",
+          "baseSha256": "037e1fe5c4124ed5e4c1c10d5465db6d84996ed739fe4b61c0a6d2631ff46cf1",
+          "baseState": {
+            "name": "diona0",
+            "delays": [
+              [
+                0.3,
+                0.3,
+                0.3,
+                0.4
+              ]
+            ]
+          },
+          "state": {
+            "name": "diona0",
+            "delays": [
+              [
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                1,
+                0.1,
+                0.1,
+                0.3
+              ]
+            ]
+          },
+          "sha256": "6b27fe783714be27fef89ae5e24eab7b0a7c8d1d4661f5996525fa24f96ce572"
+        },
+        {
+          "name": "diona1",
+          "baseSha256": "1190321c9162751864030875e3e54623526497bd778f5d8bc43461ea32f204d5",
+          "baseState": {
+            "name": "diona1"
+          },
+          "state": {
+            "name": "diona1",
+            "delays": [
+              [
+                0.3,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1
+              ]
+            ]
+          },
+          "sha256": "5315abe2d987542aaf3e5b8e9b5fde50ca7d524d354a7ec3a05a237c93ea36be"
+        },
+        {
+          "name": "diona2",
+          "baseSha256": "8d225f89ae23e854be529695b2c310562c09aa0f2452535ecb15c6be10bd6492",
+          "baseState": {
+            "name": "diona2"
+          },
+          "sha256": "38df5e2100518c33143a574a0d3f64dbfce53f7c199a9182bbf2c6cbdc97f44f"
+        },
+        {
+          "name": "diona3",
+          "baseSha256": "6399d8e2414bc269d2625f43158212eb91539414c31639a3327250b2b36ffb2f",
+          "baseState": {
+            "name": "diona3",
+            "delays": [
+              [
+                0.2,
+                0.3,
+                0.3,
+                0.5,
+                0.5
+              ]
+            ]
+          },
+          "state": {
+            "name": "diona3",
+            "delays": [
+              [
+                0.3,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                1,
+                0.1
+              ]
+            ]
+          },
+          "sha256": "ca43e677e79ba9164aaaabbe17b96b09cb3851ae7476ac9b49d4a39b91e8948a"
+        },
+        {
+          "name": "guardian0",
+          "baseSha256": "c6b6e338008f24725f1498dcb521f730348971dfe4fab4332f3319fec82eab38",
+          "baseState": {
+            "name": "guardian0",
+            "delays": [
+              [
+                0.4,
+                0.4,
+                0.4,
+                0.6
+              ]
+            ]
+          },
+          "state": {
+            "name": "guardian0",
+            "delays": [
+              [
+                0.12,
+                0.12,
+                0.12,
+                0.12,
+                0.12,
+                0.12,
+                0.12,
+                0.12,
+                0.12,
+                0.12,
+                0.12,
+                0.12
+              ]
+            ]
+          },
+          "sha256": "3792375591a570186b122c491c648dd8f11d75684bd63e49d84e892f83dce7a2"
+        },
+        {
+          "name": "guardian1",
+          "baseSha256": "16d2ed5a3bf0f3d3caba9867d77f82457d66d1af8c41cba626f1ea25eef252b6",
+          "baseState": {
+            "name": "guardian1"
+          },
+          "sha256": "51cd301600eb71fbe46b6993518fabecd08688fe1c0b65c5d157a01db85f3308"
+        },
+        {
+          "name": "guardian2",
+          "baseSha256": "840c01501b6240298421f0d6bc7d84ca28c1e66d7f406ee7fe420026659b9c05",
+          "baseState": {
+            "name": "guardian2"
+          },
+          "sha256": "c9dbac2b1c6de5da0194805ec3dc95b1de749007eda53e311ba2bde40a352e72"
+        },
+        {
+          "name": "guardian3",
+          "baseSha256": "98850d26fa89ba8832b55c1ee6c1947030fe5d2a4e38035adbcaa6b20c03d35f",
+          "baseState": {
+            "name": "guardian3",
+            "delays": [
+              [
+                0.2,
+                0.3,
+                0.3,
+                0.5,
+                0.5
+              ]
+            ]
+          },
+          "state": {
+            "name": "guardian3",
+            "delays": [
+              [
+                0.15,
+                0.15,
+                0.15,
+                0.15,
+                0.15,
+                0.15,
+                0.15,
+                0.15,
+                0.15,
+                0.15,
+                0.15,
+                0.15
+              ]
+            ]
+          },
+          "sha256": "96d15a64ae0a65c4d24fb2fbc0adeab36911aa31d09882e0ae54c56654f52141"
+        },
+        {
+          "name": "holo0",
+          "baseSha256": "f24902100706febbce5f0c8bea9cc802d636401973ba83d80fc1dba6355cb958",
+          "baseState": {
+            "name": "holo0",
+            "delays": [
+              [
+                0.2,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.2
+              ]
+            ]
+          },
+          "state": {
+            "name": "holo0",
+            "delays": [
+              [
+                0.12,
+                0.12,
+                0.12,
+                0.12,
+                0.12,
+                0.12,
+                0.12,
+                0.12,
+                0.12,
+                0.12,
+                0.12,
+                0.12
+              ]
+            ]
+          },
+          "sha256": "041b64014c5ca72f6a622c4c0527d032c3ad8229c15bbcbd8b92fdd70238d707"
+        },
+        {
+          "name": "holo1",
+          "baseSha256": "f8df9ac0a072cf7da01df3f1183435ce1ce1c15c5fda5739501904a52954c954",
+          "baseState": {
+            "name": "holo1"
+          },
+          "sha256": "b2e03dd2fdeffd334b5a15418b82004423a895c9d1207f8ccb7da992454db962"
+        },
+        {
+          "name": "holo3",
+          "baseSha256": "4218c32174e7cffbbc294674ed7091cfae20a6b257a99e85c93865806d7a429f",
+          "baseState": {
+            "name": "holo3",
+            "delays": [
+              [
+                0.2,
+                0.3,
+                0.3,
+                0.5,
+                0.5
+              ]
+            ]
+          },
+          "state": {
+            "name": "holo3",
+            "delays": [
+              [
+                0.15,
+                0.15,
+                0.15,
+                0.15,
+                0.15,
+                0.15,
+                0.15,
+                0.15,
+                0.15,
+                0.15,
+                0.15,
+                0.15
+              ]
+            ]
+          },
+          "sha256": "744ed3ee7e82a2a139f56e34a9d03780c898e15ccd9d6d5dc5c33c85a551fa08"
+        },
+        {
+          "name": "lawyer0",
+          "baseSha256": "889390ee902e02bf074d934e3764091d5f4e45b34d41b697efaad6cf52b7034d",
+          "baseState": {
+            "name": "lawyer0",
+            "delays": [
+              [
+                0.3,
+                0.3,
+                0.3,
+                0.4
+              ]
+            ]
+          },
+          "state": {
+            "name": "lawyer0",
+            "delays": [
+              [
+                1,
+                0.05,
+                0.1,
+                0.05,
+                0.5,
+                0.1,
+                0.1
+              ]
+            ]
+          },
+          "sha256": "bc3d07311caf4ffd3c98b52683663eba95b32f0ef86b2aa0098bd9e37048d125"
+        },
+        {
+          "name": "lawyer1",
+          "baseSha256": "d3f54bc42f7e65bd6a9af973048e85a7458ecdc45ef583748724a0ce78e50769",
+          "baseState": {
+            "name": "lawyer1",
+            "delays": [
+              [
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1
+              ]
+            ]
+          },
+          "sha256": "e1dc67ad793ec634d2a5853e083ebcc09abeef5a0e163bf57c6518e2445fa664"
+        },
+        {
+          "name": "lawyer2",
+          "baseSha256": "8e9cf23dff0b1a6c08ba94d79f83394e41c51b0d01347248df2d6ebb30d21e7f",
+          "baseState": {
+            "name": "lawyer2",
+            "delays": [
+              [
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1
+              ]
+            ]
+          },
+          "sha256": "6c47f42d1773c9eae66b79b863df3068a03cf631db538c9e1527861e02a13747"
+        },
+        {
+          "name": "lawyer3",
+          "baseSha256": "8e5900e1f45d47b92b9b77dfad586898847508853ae6823a7fe7d77aa46945d7",
+          "baseState": {
+            "name": "lawyer3",
+            "delays": [
+              [
+                0.15,
+                0.15,
+                0.15,
+                0.15,
+                0.125,
+                0.1,
+                0.125,
+                0.15
+              ]
+            ]
+          },
+          "sha256": "fcf89e8191f3764fae430df01108ae035e9dcb20719fd0e0975ccbf1030ab4da"
+        },
+        {
+          "name": "lizard0",
+          "baseSha256": "44781bc41db26444a29d9f3282b6d4d9865f30e3238463720065b3072c9ac2e1",
+          "baseState": {
+            "name": "lizard0",
+            "delays": [
+              [
+                0.3,
+                0.3,
+                0.3,
+                0.4
+              ]
+            ]
+          },
+          "state": {
+            "name": "lizard0",
+            "delays": [
+              [
+                0.5,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.3,
+                0.1,
+                0.1,
+                0.1
+              ]
+            ]
+          },
+          "sha256": "00db94f69ee7391f8238f3a3f6103e5384b44d9e85a100c4a274b113114eb800"
+        },
+        {
+          "name": "lizard1",
+          "baseSha256": "1c1fe3d41c01ffa0b5c258e277e7e47880f3fd8ee674c1ebc61bb3648407243b",
+          "baseState": {
+            "name": "lizard1"
+          },
+          "state": {
+            "name": "lizard1",
+            "delays": [
+              [
+                0.5,
+                0.1,
+                0.2,
+                0.3,
+                0.2,
+                0.3,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.5,
+                0.1
+              ]
+            ]
+          },
+          "sha256": "e7db0dcaa7ef508769ed3eb8a8d277c266de89770691a2caad1f24bb68ee4690"
+        },
+        {
+          "name": "lizard2",
+          "baseSha256": "73a2e24725b7c9e82f02577d97be6e1e9b1f8a8a5c48d814bbadba1f21117c6f",
+          "baseState": {
+            "name": "lizard2"
+          },
+          "state": {
+            "name": "lizard2",
+            "delays": [
+              [
+                0.3,
+                0.3
+              ]
+            ]
+          },
+          "sha256": "0c5fdc2472fcb10777aaf241fa1c4269f6ddb81e217fc4b038a89b1fd870818e"
+        },
+        {
+          "name": "lizard3",
+          "baseSha256": "10898cf8250762162ea94aaa363550af31d577a2cd223e3ba7476ba54e8e8b39",
+          "baseState": {
+            "name": "lizard3",
+            "delays": [
+              [
+                0.2,
+                0.3,
+                0.3,
+                0.5,
+                0.5
+              ]
+            ]
+          },
+          "state": {
+            "name": "lizard3",
+            "delays": [
+              [
+                0.5,
+                0.2,
+                0.1,
+                0.1,
+                0.1,
+                0.2,
+                0.3,
+                0.3,
+                0.1,
+                0.2
+              ]
+            ]
+          },
+          "sha256": "3db4499bd0d929fb237d5863f9e56eed4cac9d4e4d12dd0112cc9412f194eac7"
+        },
+        {
+          "name": "machine0",
+          "baseSha256": "e32cbd921f39ddba7e302db224eb5454511497110a66af3543855445add31df3",
+          "baseState": {
+            "name": "machine0",
+            "delays": [
+              [
+                0.4,
+                0.4,
+                0.4,
+                0.4
+              ]
+            ]
+          },
+          "state": {
+            "name": "machine0",
+            "delays": [
+              [
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                1
+              ]
+            ]
+          },
+          "sha256": "a899df56d1665a1b8fe4032fc0f202dd2962b2ad494135fda32e6df201cbba13"
+        },
+        {
+          "name": "machine1",
+          "baseSha256": "fb94a9b10a4bcc55eb914bea6dcaec66e3794ed6268f3b44f64c0c08f90ea2f8",
+          "baseState": {
+            "name": "machine1"
+          },
+          "sha256": "d776244295a2e7e32eeab778fab0167532740559e84f4d16a5bfc768502fe038"
+        },
+        {
+          "name": "machine2",
+          "baseSha256": "b1e5c7328517e443058513db2af2d0660e5276d39540b31bc65688a119a8c983",
+          "baseState": {
+            "name": "machine2"
+          },
+          "sha256": "5b02c42521f0ed85fb3376feea85b3d0eec1e4bc1b0fbe319c8fa51c11103267"
+        },
+        {
+          "name": "moth0",
+          "baseSha256": "4dca43b767ce1bbfc28bb5c6dda2bdf7268013b571b3b7608c1f7c27858c7984",
+          "baseState": {
+            "name": "moth0",
+            "delays": [
+              [
+                0.3,
+                0.3,
+                0.3,
+                0.4
+              ]
+            ]
+          },
+          "sha256": "3f3ba7a4d9242897b884405e4dd7e7ffdd29f0b05273f2bd46c84fff574f6cb8"
+        },
+        {
+          "name": "moth1",
+          "baseSha256": "4d989034cd552340b221fedebc3e02870a9029e3e982182919ba8ed609265a9f",
+          "baseState": {
+            "name": "moth1",
+            "delays": [
+              [
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1
+              ]
+            ]
+          },
+          "sha256": "8a745e6192c9313ff491b9741ffad043c5982740e7840d63c22473f4d891a5d5"
+        },
+        {
+          "name": "moth2",
+          "baseSha256": "b9bb1433098900a705ecb984a1978da19ed4313295fbd8a8d1077811b857de88",
+          "baseState": {
+            "name": "moth2",
+            "delays": [
+              [
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1
+              ]
+            ]
+          },
+          "sha256": "96ab1d3e713c1abfabe2dfaf4e9a58b4bf4e31ff94231efdb1a89e625a6f01ab"
+        },
+        {
+          "name": "moth3",
+          "baseSha256": "04f1e23d1e027a680b446c11774436ef252a44c5e8b659448962eeb30e4ed925",
+          "baseState": {
+            "name": "moth3",
+            "delays": [
+              [
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1
+              ]
+            ]
+          },
+          "sha256": "2c763fa571be840860b4610d517e418ff0719cfd3119ad77cb956784b3a18762"
+        },
+        {
+          "name": "robot0",
+          "baseSha256": "ef3eb54ae306dc287c2768016c5f9347a34eefd23107275a506a9e373c6e7108",
+          "baseState": {
+            "name": "robot0",
+            "delays": [
+              [
+                0.4,
+                0.4,
+                0.4,
+                0.4
+              ]
+            ]
+          },
+          "state": {
+            "name": "robot0",
+            "delays": [
+              [
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                1
+              ]
+            ]
+          },
+          "sha256": "d4d1624549a3238babc70503083971ca9890f91a888f2e7bc4933da297953d61"
+        },
+        {
+          "name": "robot1",
+          "baseSha256": "d42b8877c5fc2e6a655fba26f75aab296c739332a40a119a0bd13456567e620d",
+          "baseState": {
+            "name": "robot1"
+          },
+          "sha256": "6b49b0e7c90aef4feca2fbf765e74c39887a708eb89f6e1ce4b592458b754fb7"
+        },
+        {
+          "name": "robot2",
+          "baseSha256": "c5463664390ae742b73d6049d0e11dbbcd2671d2b915a7853a6cb26ee922de35",
+          "baseState": {
+            "name": "robot2"
+          },
+          "sha256": "eda7553d622d807137599bf0e7f9e19eab6738e3c717460e10e4f00394631286"
+        },
+        {
+          "name": "robot3",
+          "baseSha256": "01872a65693bf51b392001f356e9c6a75f583e647c4fa268099ff6665757f949",
+          "baseState": {
+            "name": "robot3",
+            "delays": [
+              [
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2
+              ]
+            ]
+          },
+          "state": {
+            "name": "robot3",
+            "delays": [
+              [
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1
+              ]
+            ]
+          },
+          "sha256": "baee8653cd2fd8786ba6704db5b4da81a6a13f2861531c185a785b6ed1934c4c"
+        },
+        {
+          "name": "slime0",
+          "baseSha256": "891099ac0a3029c41f3ee2f1577cc7662979abf6fd6c00f8b7c9b21ebbaf3701",
+          "baseState": {
+            "name": "slime0",
+            "delays": [
+              [
+                0.1,
+                0.1,
+                0.2,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.5
+              ]
+            ]
+          },
+          "state": {
+            "name": "slime0",
+            "delays": [
+              [
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1
+              ]
+            ]
+          },
+          "sha256": "8ed80e6a00f19521671775d88a41b1cf3400840ddec27d1eef5f00269c4d428f"
+        },
+        {
+          "name": "slime1",
+          "baseSha256": "da01abeb5819b879b7f5ae1e2056d262dd8920a93780a4d29d7ca8ad30037b82",
+          "baseState": {
+            "name": "slime1",
+            "delays": [
+              [
+                0.1,
+                0.3,
+                0.1,
+                0.1,
+                0.1,
+                0.6
+              ]
+            ]
+          },
+          "state": {
+            "name": "slime1",
+            "delays": [
+              [
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1
+              ]
+            ]
+          },
+          "sha256": "0d6eb1a48289add8f5f69f84f6d668534409cc376ce393ff626399a5db429d1d"
+        },
+        {
+          "name": "slime2",
+          "baseSha256": "2266d33925ad3102ef1b484207087beb5a1039d3d9eae6dda39630c7b2d45a36",
+          "baseState": {
+            "name": "slime2",
+            "delays": [
+              [
+                0.1,
+                0.3,
+                0.1,
+                0.1,
+                0.1,
+                0.6
+              ]
+            ]
+          },
+          "state": {
+            "name": "slime2",
+            "delays": [
+              [
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1
+              ]
+            ]
+          },
+          "sha256": "0f2e23d0782f36662cd89f81d90e905c89fab24741d84dac30d1e8b2e6a9603c"
+        },
+        {
+          "name": "slime3",
+          "baseSha256": "5f7fc49df4d94766f2c4a1fc6a26262abc583e2210b7499b6bedc46b13a2b5ea",
+          "baseState": {
+            "name": "slime3",
+            "delays": [
+              [
+                0.2,
+                0.3,
+                0.3,
+                0.5,
+                0.5
+              ]
+            ]
+          },
+          "state": {
+            "name": "slime3",
+            "delays": [
+              [
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1
+              ]
+            ]
+          },
+          "sha256": "10f9ddbdffac49dd7fdd1d27356a7fa4cf9022df8e14720f60fa75aad0545b8b"
+        },
+        {
+          "name": "spider0",
+          "baseSha256": "383e49b948bf190d532e16eda40f72e8f4748c75d853a7a9326c55c781f54ffe",
+          "baseState": {
+            "name": "spider0",
+            "delays": [
+              [
+                0.2,
+                0.2,
+                0.2,
+                0.2
+              ]
+            ]
+          },
+          "sha256": "6c95440113d30bbe5def46a643fa4f969347680f87de22ce9ef92ffebf43097f"
+        },
+        {
+          "name": "spider1",
+          "baseSha256": "6776baf80aab91ff499efaa5ed792df9c018ffa3eda311e7df8f974cb48f003d",
+          "baseState": {
+            "name": "spider1"
+          },
+          "sha256": "0bb364a99d5abf7936e994aabd4f1acee12e80dde2c1acb7b00d9751cef9010b"
+        },
+        {
+          "name": "spider2",
+          "baseSha256": "4ea64b8ae5908a49a6d093242d817f69addc6ebe2caf0d6343cfbc5ffc93496d",
+          "baseState": {
+            "name": "spider2"
+          },
+          "sha256": "0c1d3ef8e681fbe40fab774f396eec6d4808a6658e04b7b16aa0dce2c3a8edc2"
+        },
+        {
+          "name": "spider3",
+          "baseSha256": "b6a5b028656fc72a5453946102583143a96745d906caa0541884a52c3e05f9ab",
+          "baseState": {
+            "name": "spider3",
+            "delays": [
+              [
+                0.2,
+                0.3,
+                0.3,
+                0.5,
+                0.5
+              ]
+            ]
+          },
+          "state": {
+            "name": "spider3",
+            "delays": [
+              [
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1
+              ]
+            ]
+          },
+          "sha256": "923bec32c588171f739e8c23e931b2befa2fdc234db525d65f3fdf20c68b333e"
+        },
+        {
+          "name": "syndibot0",
+          "baseSha256": "e94d576bce67774f7ac7db65addc69ba96bf158f90689b0ade9e8274144f475b",
+          "baseState": {
+            "name": "syndibot0",
+            "delays": [
+              [
+                0.2,
+                0.2,
+                0.2,
+                0.2
+              ]
+            ]
+          },
+          "state": {
+            "name": "syndibot0",
+            "delays": [
+              [
+                0.1,
+                0.1,
+                0.05,
+                0.05,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                1
+              ]
+            ]
+          },
+          "sha256": "eace87b57586afebd89f717f4eee892e6a49c1cd8895dc161a93275e08d52119"
+        },
+        {
+          "name": "syndibot1",
+          "baseSha256": "01b55260d02d8087947925c9c5a3063cc90989e608b2a8d1f705dcb08dafeb01",
+          "baseState": {
+            "name": "syndibot1"
+          },
+          "sha256": "6813bf4093e7c230e967e5ac11e2e6898dc113bb9c83336bc6a87d610217f259"
+        },
+        {
+          "name": "syndibot2",
+          "baseSha256": "848f87d4d4543b08440132df5925887079b0230dc5f581b2e0e51bb021b22791",
+          "baseState": {
+            "name": "syndibot2"
+          },
+          "sha256": "9df3449c5fe4cd316b5a91ed409c1ff7a5f110954f1744a1c9c0acfb7ac3fbc5"
+        },
+        {
+          "name": "syndibot3",
+          "baseSha256": "527e9d0dd1e08121fa9fd6f89129cd6d7dc0eaae0b0985e5b0480516bfc89427",
+          "baseState": {
+            "name": "syndibot3",
+            "delays": [
+              [
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2
+              ]
+            ]
+          },
+          "state": {
+            "name": "syndibot3",
+            "delays": [
+              [
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1
+              ]
+            ]
+          },
+          "sha256": "d8c330fc9e9284a916517a28fa15ec5c5a3b3c807564d7d2cb625388715be74e"
+        }
+      ]
+    },
+    {
+      "path": "Effects/weather.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Effects/weather.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "https://github.com/Citadel-Station-13/Citadel-Station-13-RP/tree/5781addfa1193c2811408f64d15176139395d670, [snowfall_light, snowfall_med, rain] modified by Ko4erga (discord)",
+      "consumers": [
+        "WeatherAshfall",
+        "WeatherAshfallHeavy",
+        "WeatherAshfallLight",
+        "WeatherFallout",
+        "WeatherHail",
+        "WeatherRain",
+        "WeatherSandstorm",
+        "WeatherSandstormHeavy",
+        "WeatherSnowfallHeavy",
+        "WeatherSnowfallLight",
+        "WeatherSnowfallMedium",
+        "WeatherStorm"
+      ],
+      "baseMetaSha256": "2c23122992dfc4c766f6e6243802f2d719920d9aa59e285957b51f0879f80c38",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "rain",
+          "baseSha256": "93dd167a12e8f6e64f7568ffe3a0543268cf8fd5e48874a9670715714484756b",
+          "baseState": {
+            "name": "rain",
+            "delays": [
+              [
+                0.02,
+                0.02,
+                0.02,
+                0.02,
+                0.02,
+                0.02,
+                0.02,
+                0.02,
+                0.02,
+                0.02,
+                0.02,
+                0.02,
+                0.02,
+                0.02,
+                0.02,
+                0.02
+              ]
+            ]
+          },
+          "sha256": "856dbbb7029b47b732e60187fbbfa46323afec164048f48099a8bc98a69ed4da"
+        },
+        {
+          "name": "snowfall_light",
+          "baseSha256": "4b5fcdbae242347b138ed8a8f240fb24eccedba49ae625f5150f91a71d411891",
+          "baseState": {
+            "name": "snowfall_light",
+            "delays": [
+              [
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2
+              ]
+            ]
+          },
+          "state": {
+            "name": "snowfall_light",
+            "delays": [
+              [
+                0.05,
+                0.05,
+                0.05,
+                0.05,
+                0.05,
+                0.05,
+                0.05,
+                0.05,
+                0.05,
+                0.05,
+                0.05,
+                0.05,
+                0.05,
+                0.05,
+                0.05,
+                0.05,
+                0.05,
+                0.05,
+                0.05,
+                0.05,
+                0.05,
+                0.05,
+                0.05,
+                0.05,
+                0.05,
+                0.05,
+                0.05,
+                0.05,
+                0.05,
+                0.05,
+                0.05,
+                0.05
+              ]
+            ]
+          },
+          "sha256": "b25fffc456357489ee25e56a8f00c72dea705c8ec984695da70a3b00a5ba12cf"
+        },
+        {
+          "name": "snowfall_med",
+          "baseSha256": "49eb7111808e3d7cb540d7695bd2e288229182f27ff6444920baaa9f25e281c9",
+          "baseState": {
+            "name": "snowfall_med",
+            "delays": [
+              [
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2
+              ]
+            ]
+          },
+          "state": {
+            "name": "snowfall_med",
+            "delays": [
+              [
+                0.05,
+                0.05,
+                0.05,
+                0.05,
+                0.05,
+                0.05,
+                0.05,
+                0.05,
+                0.05,
+                0.05,
+                0.05,
+                0.05,
+                0.05,
+                0.05,
+                0.05,
+                0.05,
+                0.05,
+                0.05,
+                0.05,
+                0.05,
+                0.05,
+                0.05,
+                0.05,
+                0.05,
+                0.05,
+                0.05,
+                0.05,
+                0.05,
+                0.05,
+                0.05,
+                0.05,
+                0.05
+              ]
+            ]
+          },
+          "sha256": "e315ac5a7f732a0ebc07d4c1cc5ad296b07f39c009b687b04278d7099b32fc50"
+        }
+      ]
+    },
+    {
+      "path": "Interface/Emotes/clap.png",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Interface/Emotes/clap.png",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Created by hackslua (discord) https://github.com/HacksLua",
+      "consumers": [
+        "Clap",
+        "ClapSingle"
+      ],
+      "baseSha256": "52ee289b34678afc4bd63e3b0cdff9bba95cd8060948b43944207db74d0127b9",
+      "sha256": "153122f13434027a0181f372d33ac784a5d8e65413a7fb82cd9975b5b338b118"
+    },
+    {
+      "path": "Interface/Emotes/cough.png",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Interface/Emotes/cough.png",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Created by hackslua (discord) https://github.com/HacksLua",
+      "consumers": [
+        "Cough"
+      ],
+      "baseSha256": "7f8673b6ab59e8dea1fd4d8144f28c9d4d68c7be2b42e3eba473f3ff9a4e204f",
+      "sha256": "aaac84204167ea6d62eac9c29ae1b3d8b1cbe36e00c0e77177e77944f7e9c219"
+    },
+    {
+      "path": "Interface/Emotes/laugh.png",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Interface/Emotes/laugh.png",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Created by Sarahon https://github.com/Sarahon",
+      "consumers": [
+        "Laugh"
+      ],
+      "baseSha256": "58744adcfd837c364b1f36d2b002097b2a8d0d5ec1a9001f165dc9e7a2ba3c3a",
+      "sha256": "f0a7f5002469ba765434ea97733ca1658395f21b0e1e136bae2d69d784c04bd9"
+    },
+    {
+      "path": "Interface/Emotes/salute.png",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Interface/Emotes/salute.png",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Created by Sarahon https://github.com/Sarahon",
+      "consumers": [
+        "Salute"
+      ],
+      "baseSha256": "7d4cf2600a14444244066975cd673f2374e038d33a6ea84b67f2fba3d721f9ca",
+      "sha256": "d716f744b01a8d71008ca235c4f6c838bf1e7631c7f326466b0ecd6c7605180f"
+    },
+    {
+      "path": "Interface/Emotes/scream.png",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Interface/Emotes/scream.png",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Created by lzk228(discord 455630609641897984), based on sprite by Sarahon https://github.com/lzk228",
+      "consumers": [
+        "Scream"
+      ],
+      "baseSha256": "211229cc13691941fb91388b1725bc247f5d77744f65b6aefa7eafb8ce794489",
+      "sha256": "e309dd2db677c7c2c409b13505af823062d0fadee78bc53d3b8f78b7ac180a74"
+    },
+    {
+      "path": "Interface/Emotes/sigh.png",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Interface/Emotes/sigh.png",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Created by hackslua (discord) https://github.com/HacksLua",
+      "consumers": [
+        "Sigh"
+      ],
+      "baseSha256": "ee7bccc30d435219a0448927759188145225e8071188b5fd019d79643559df52",
+      "sha256": "bce41886426d7936ac3bb6ea040017210b81040226bb0e0032a4139ead48fd1a"
+    },
+    {
+      "path": "Interface/Emotes/squish.png",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Interface/Emotes/squish.png",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from itch.io and recolored by andrew_fenriz (discord) for Space Station 14 server Мёртвый Космос https://github.com/AndrewFenriz",
+      "consumers": [
+        "Squish"
+      ],
+      "baseSha256": "e02e0addaef8e7d20c3b827b45acce05ce0751eb4c74bb1b47f7bcc9fa1315c2",
+      "sha256": "9dc3f330ac99f87539f0b26d56e668fd93778c517e15f1f3c4b57353853b062c"
+    },
+    {
+      "path": "Interface/Misc/job_icons.rsi",
+      "source": "SS14_CorvaxGoob@ac1a461b21d69e213a1fc11e7c89cef514677333:Resources/Textures/Interface/Misc/job_icons.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from https://github.com/vgstation-coders/vgstation13/blob/e71d6c4fba5a51f99b81c295dcaec4fc2f58fb19/icons/mob/screen1.dmi | Brigmedic icon made by PuroSlavKing (Github) | Zombie icon made by RamZ | Zookeper by netwy (discort) | Rev and Head Rev icon taken from https://tgstation13.org/wiki/HUD and edited by coolmankid12345 (Discord) | Mindshield icon taken from https://github.com/tgstation/tgstation/blob/ce6beb8a4d61235d9a597a7126c407160ed674ea/icons/mob/huds/hud.dmi | Admin recolored from MedicalIntern by TsjipTsjip | StationAi resprite to 8x8 size by lunarcomets | Service Worker resprite by anno_midi (Discord) and spanky-spanky (Github) | service icons darkened by frobnic8 (Discord and Github) | paradoxClone taken from tg station at commit https://github.com/tgstation/tgstation/commit/d0db1ff267557017ae7bde68e6490e70cbb6e42f and modifed by slarticodefast (Github) | Boxer, Chaplain, Janitor, Lawyer, Librarian recoloured by K-Dynamic (github) | Cluwne icon by Professor Renderer (Discord) | QuarterMaster modified by K-Dynamic (github) | PartyMaker SecurityClown CommandMaid by lzk228 (github), Nanotrasen recolor by Jvne, Mindshield by Rouge2t7 | Mime and Musician recolor by DinnerCalzone (github) at https://github.com/impstation/imp-station-14/commit/233161f02bab7f9f9c03f09f39638ea7c200ee24\nTaken from https://github.com/vgstation-coders/vgstation13/blob/e71d6c4fba5a51f99b81c295dcaec4fc2f58fb19/icons/mob/screen1.dmi | Brigmedic icon made by PuroSlavKing (Github) | Zombie icon made by RamZ | Zookeper by netwy (discort) | Rev and Head Rev icon taken from https://tgstation13.org/wiki/HUD and edited by coolmankid12345 (Discord) | Mindshield icon taken from https://github.com/tgstation/tgstation/blob/ce6beb8a4d61235d9a597a7126c407160ed674ea/icons/mob/huds/hud.dmi | Admin recolored from MedicalIntern by TsjipTsjip | StationAi resprite to 8x8 size by lunarcomets | Service Worker resprite by anno_midi (Discord) and spanky-spanky (Github) | service icons darkened by frobnic8 (Discord and Github) | paradoxClone taken from tg station at commit https://github.com/tgstation/tgstation/commit/d0db1ff267557017ae7bde68e6490e70cbb6e42f and modifed by slarticodefast (Github) | Boxer, Chaplain, Janitor, Lawyer, Librarian recoloured by K-Dynamic (github) | Cluwne icon by Professor Renderer (Discord) | QuarterMaster modified by K-Dynamic (github) | PartyMaker SecurityClown CommandMaid by lzk228 (github), Nanotrasen recolor by Jvne, Mindshield by Rouge2t7, Engineering icons and Revolutionary icons and Syndicate and Changeling resprited by @mishutka09(discord:1152277579206774854)",
+      "consumers": [
+        "AdminIconGroup",
+        "AntagonistIconGroup",
+        "BlankIconGroup",
+        "CargoIconGroup",
+        "CentCommIconGroup",
+        "CivilianIconGroup",
+        "CommandIconGroup",
+        "Content.Client/CriminalRecords/CriminalRecordsConsoleWindow.xaml.cs#L225",
+        "Content.Server/Administration/Systems/AdminVerbSystem.Antags.cs#L100",
+        "Content.Server/Administration/Systems/AdminVerbSystem.Antags.cs#L146",
+        "Content.Server/Administration/Systems/AdminVerbSystem.Antags.cs#L194",
+        "Content.Server/Administration/Systems/AdminVerbSystem.Antags.cs#L219",
+        "Content.Server/Administration/Systems/AdminVerbSystem.Antags.cs#L70",
+        "Content.Server/Administration/Systems/AdminVerbSystem.Antags.cs#L85",
+        "Content.Shared/StatusIcon/JobIconGroupPrototype.cs#L32",
+        "EngineeringIconGroup",
+        "HeadRevolutionaryFaction",
+        "InitialInfectedFaction",
+        "MedicalIconGroup",
+        "MindShieldIcon",
+        "MiscIconGroup",
+        "PassengerIDCard",
+        "RevolutionaryFaction",
+        "ScienceIconGroup",
+        "SecurityIconGroup",
+        "ServiceIconGroup",
+        "SiliconIconGroup",
+        "SyndicateFaction",
+        "TaskForceIconGroup",
+        "TheatreIconGroup",
+        "ZombieFaction"
+      ],
+      "baseMetaSha256": "596cb77b94fd893fa2a9891b1fc0a1d4635991ffac4e01b4d3bf4a5f3dffe5c8",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 8,
+          "y": 8
+        }
+      },
+      "states": [
+        {
+          "name": "AtmosphericTechnician",
+          "baseSha256": "2b9b351b94d15687a4d193bd6e6acb68a4d4c10390e08831977ae0e19cbb2bc6",
+          "baseState": {
+            "name": "AtmosphericTechnician"
+          },
+          "sha256": "73423907497fb3a2d7e664a71f8795ef93e12f1556caa73d8517281c8dfb8bb4"
+        },
+        {
+          "name": "HeadRevolutionary",
+          "baseSha256": "89f51d9d19e3913c23fcf561b572bd8257635c5e627fcba670742ede8766daf9",
+          "baseState": {
+            "name": "HeadRevolutionary"
+          },
+          "sha256": "97294cce68a2b430eae5a75658552d8c3b9aaed1582ef64849569038fb175678"
+        },
+        {
+          "name": "Nanotrasen",
+          "baseSha256": "f43b170eb09fecacebd990541da2b179841294411e18dff19492f49618355c43",
+          "baseState": {
+            "name": "Nanotrasen"
+          },
+          "sha256": "98f4972cf6f807a4cbb41b7203fb6a09927b9f22934eafa2a323dfb5c96b4ab6"
+        },
+        {
+          "name": "Revolutionary",
+          "baseSha256": "1b5833199afd504685229648d9eee2887333683ac89a6d02bb7a48c3976cffa9",
+          "baseState": {
+            "name": "Revolutionary"
+          },
+          "sha256": "cd2ec53f1177edb0e8f9e69c78a5f29104f40c80f3aa0d55d60f4200aea99ecf"
+        },
+        {
+          "name": "StationEngineer",
+          "baseSha256": "3f9309b655e144c70ffe1947c1721eb3c8fb8541722a085e84e18fda6d607391",
+          "baseState": {
+            "name": "StationEngineer"
+          },
+          "sha256": "f7f527cf5d9f5fe0f41078d227072532ee49d199fd368ff232c3f1ec9ac3ddaa"
+        },
+        {
+          "name": "TechnicalAssistant",
+          "baseSha256": "878394414c4d47b66a5e7693b55cc9257a410d9567b217cf70b8463d573e5232",
+          "baseState": {
+            "name": "TechnicalAssistant"
+          },
+          "sha256": "c7e41486956c5ac076fbefc9fce48f648ccc90ed9f92611bd79a365fe1e0134d"
+        }
+      ]
+    },
+    {
+      "path": "Interface/Misc/job_icons.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Interface/Misc/job_icons.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from https://github.com/vgstation-coders/vgstation13/blob/e71d6c4fba5a51f99b81c295dcaec4fc2f58fb19/icons/mob/screen1.dmi | BlueShieldOfficer, ADTInvestigator and Magistrat taken from https://github.com/AdventureTimeSS14/space_station/tree/master/Resources/Textures/Interface/Misc/job_icons.rsi | Brigmedic icon made by PuroSlavKing (Github) | Zombie icon made by RamZ | Zookeper by netwy (discort) | Rev and Head Rev icon taken from https://tgstation13.org/wiki/HUD and edited by coolmankid12345 (Discord) | Mindshield icon made by Psychpsyo (Github), security resprite by inspector_jeleshka (discord) for Space Station 14 server Мёртвый Космос | Admin recolored from MedicalIntern by TsjipTsjip | StationAi resprite to 8x8 size by lunarcomets  | Service Worker resprite by anno_midi (Discord) and spanky-spanky (Github) | service icons darkened by frobnic8 (Discord and Github) | paradoxClone taken from tg station at commit https://github.com/tgstation/tgstation/commit/d0db1ff267557017ae7bde68e6490e70cbb6e42f and modifed by slarticodefast (Github) | Boxer, Chaplain, Janitor, Lawyer, Librarian recoloured by K-Dynamic (github) | Cluwne icon by Professor Renderer (Discord) | QuarterMaster modified by K-Dynamic (github) | Mime and Musician recolor by DinnerCalzone (github) at https://github.com/impstation/imp-station-14/commit/233161f02bab7f9f9c03f09f39638ea7c200ee24 | ERT icons made by annsanla (discord) for Space Station 14 server Мёртвый Космос| MindShield, ERTMedical, ERTEngineer, ERTJanitor icon made by sastr. (discord) for Space Station 14 server Мёртвый Космос, ninja icon by ThatGuyUSA (github), IAA officer icon made by golubok_epta for Space Station 14 server Мёртвый Космос",
+      "consumers": [
+        "AdminIconGroup",
+        "AntagonistIconGroup",
+        "BlankIconGroup",
+        "CargoIconGroup",
+        "CentCommIconGroup",
+        "CivilianIconGroup",
+        "CommandIconGroup",
+        "Content.Client/CriminalRecords/CriminalRecordsConsoleWindow.xaml.cs#L225",
+        "Content.Server/Administration/Systems/AdminVerbSystem.Antags.cs#L100",
+        "Content.Server/Administration/Systems/AdminVerbSystem.Antags.cs#L146",
+        "Content.Server/Administration/Systems/AdminVerbSystem.Antags.cs#L194",
+        "Content.Server/Administration/Systems/AdminVerbSystem.Antags.cs#L219",
+        "Content.Server/Administration/Systems/AdminVerbSystem.Antags.cs#L70",
+        "Content.Server/Administration/Systems/AdminVerbSystem.Antags.cs#L85",
+        "Content.Shared/StatusIcon/JobIconGroupPrototype.cs#L32",
+        "EngineeringIconGroup",
+        "HeadRevolutionaryFaction",
+        "InitialInfectedFaction",
+        "MedicalIconGroup",
+        "MindShieldIcon",
+        "MiscIconGroup",
+        "PassengerIDCard",
+        "RevolutionaryFaction",
+        "ScienceIconGroup",
+        "SecurityIconGroup",
+        "ServiceIconGroup",
+        "SiliconIconGroup",
+        "SyndicateFaction",
+        "TaskForceIconGroup",
+        "TheatreIconGroup",
+        "ZombieFaction"
+      ],
+      "baseMetaSha256": "596cb77b94fd893fa2a9891b1fc0a1d4635991ffac4e01b4d3bf4a5f3dffe5c8",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 8,
+          "y": 8
+        }
+      },
+      "states": [
+        {
+          "name": "Brigmedic",
+          "baseSha256": "1be5c8e23551d7e8a85a11b7afba3ff0afbcdc26957de8208be7b5d0e4527a08",
+          "baseState": {
+            "name": "Brigmedic"
+          },
+          "sha256": "77ae4ef649f0f12a47871a517a05b8308ddfac358f3569273096bdb60e07c2a3"
+        },
+        {
+          "name": "Detective",
+          "baseSha256": "090b33fa1a41cd2b3be31c6cbc49cbdd9e41a08ffa75af2ee6d97998e64d3a2f",
+          "baseState": {
+            "name": "Detective"
+          },
+          "sha256": "931091ce45a08d796f82cf085bd2fb88d2ba1834c0bb1e695ab843cf1c79e7af"
+        },
+        {
+          "name": "ERTEngineer",
+          "baseSha256": "c20a61c8fce35405938092338fa94c95a4390b4f318188ebff047464295c6701",
+          "baseState": {
+            "name": "ERTEngineer"
+          },
+          "sha256": "a2cf5c475829cfb9d5509980d9e68acc5ea24b9c3cd8f6b18c2f7989e3f0cef2"
+        },
+        {
+          "name": "ERTJanitor",
+          "baseSha256": "d04379372e4f2273d67759e08321525c8d7675b8084f5ceee133b196595e7be8",
+          "baseState": {
+            "name": "ERTJanitor"
+          },
+          "sha256": "ab2c5d82dbeae8c1a3bdca7f3767125bd8f589dce8600e0754e3c72e87c6bb68"
+        },
+        {
+          "name": "ERTLeader",
+          "baseSha256": "1dfee59d30543138566c00db79cba18946ee5de89f9954b8ca307073981470de",
+          "baseState": {
+            "name": "ERTLeader"
+          },
+          "sha256": "99574fec3566e51ca70d81eb57f029a0e455ea4a55642d5f6357da874de39ab4"
+        },
+        {
+          "name": "ERTMedical",
+          "baseSha256": "9a51dee8b238f15c8e47a625bfb1d99860c9f849d1b8ab37a731a3c9e90bf1e6",
+          "baseState": {
+            "name": "ERTMedical"
+          },
+          "sha256": "5d1e970585e3638db9078be97c7ea7713a423eca3f36d27c23ec1752b7ad76eb"
+        },
+        {
+          "name": "Lawyer",
+          "baseSha256": "755e3a06dff91dc5ebc632bfcac014fd3f5a52766ca397fa4b729891077a9638",
+          "baseState": {
+            "name": "Lawyer"
+          },
+          "sha256": "da2ed0c694cd19565f983a25a8e5faa912b54c7e2c9c8d10c844e71a96d2adee"
+        },
+        {
+          "name": "Passenger",
+          "baseSha256": "44f248cc60fa66057692d18860619fd3f757bd58c55de7a8ece0ac0e84763adc",
+          "baseState": {
+            "name": "Passenger"
+          },
+          "sha256": "f2d838c045155a33a88ea29bd34056ef0e5e9a21960d087d207051b9c7750a73"
+        },
+        {
+          "name": "SecurityCadet",
+          "baseSha256": "3015f109fc335a3068012b9d0fee6df84cb4b0d35bb2028d824eb20b1f85bb05",
+          "baseState": {
+            "name": "SecurityCadet"
+          },
+          "sha256": "aa7d0f363cc9f8a2c24cf465c78a81b37de8ccdf0e41fe6f50ee3332f6ca2109"
+        },
+        {
+          "name": "SecurityOfficer",
+          "baseSha256": "7588a12ec836fd95a4e2fb89b2928b1cb6b6488a98d42965202f1702745a4000",
+          "baseState": {
+            "name": "SecurityOfficer"
+          },
+          "sha256": "3ec20b03d8e1e35dd3e03329b6c97b179dfac37d91efbf64bb943bd5bbbfd881"
+        },
+        {
+          "name": "SeniorOfficer",
+          "baseSha256": "9f2bc6ef2bafebf8b6f2a82fe6a3120ba028239d4a536196b1621fbceecc5d7a",
+          "baseState": {
+            "name": "SeniorOfficer"
+          },
+          "sha256": "431ab68e9deddd2aaae56f8ff8af932c98f094e327da2018ade7e4007b968d51"
+        },
+        {
+          "name": "Warden",
+          "baseSha256": "b1e437726a54717c93759270000341d8f264e2b167a8d8f03b6d5e0e4ab13d14",
+          "baseState": {
+            "name": "Warden"
+          },
+          "sha256": "6d9fb3a53ad659af943dbb4bc2904a5026ad58ee78b059465d717f4f8c9f401a"
+        }
+      ]
+    },
+    {
+      "path": "Interface/Misc/job_icons.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Interface/Misc/job_icons.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken and modified from /tg/station113 from https://github.com/tgstation/tgstation/blob/ce6beb8a4d61235d9a597a7126c407160ed674ea/icons/mob/huds/hud.dmi | Brigmedic icon made by PuroSlavKing (Github) | Zombie icon made by RamZ | Zookeper by netwy (discort) | Rev and Head Rev icon taken from https://tgstation13.org/wiki/HUD and edited by coolmankid12345 (Discord) | Admin recolored from MedicalIntern by TsjipTsjip | StationAi resprite to 8x8 size by lunarcomets | Service Worker resprite by anno_midi (Discord) and spanky-spanky (Github) | service icons darkened by frobnic8 (Discord and Github) | paradoxClone taken from tg station at commit https://github.com/tgstation/tgstation/commit/d0db1ff267557017ae7bde68e6490e70cbb6e42f and modifed by slarticodefast (Github) | Boxer, Chaplain, Janitor, Lawyer, Librarian recoloured by K-Dynamic (github) | Cluwne icon by Professor Renderer (Discord) | QuarterMaster modified by K-Dynamic (github) | Mime and Musician recolor by DinnerCalzone (github) at https://github.com/impstation/imp-station-14/commit/233161f02bab7f9f9c03f09f39638ea7c200ee24 | Wizard originally by ScarKy0 (github) at https://github.com/space-wizards/space-station-14/commit/7c6028bc8037306536dca68f3c2cdd5edec56d14, edited by DinnerCalzone (github) | SyndicateCommander/Corpsman/Operative originally by Archeel1 (github) at https://github.com/space-wizards/space-station-14/commit/1a92ada, edited by DinnerCalzone (github), ninja icon by ThatGuyUSA (github), sus icon by YoungThugSS14 (github), TramDriver based on ServiceWorker and made by ketufaispikinut (github)\nTaken from https://github.com/vgstation-coders/vgstation13/blob/e71d6c4fba5a51f99b81c295dcaec4fc2f58fb19/icons/mob/screen1.dmi | Brigmedic icon made by PuroSlavKing (Github) | Zombie icon made by RamZ | Zookeper by netwy (discort) | Rev and Head Rev icon taken from https://tgstation13.org/wiki/HUD and edited by coolmankid12345 (Discord) | Mindshield icon taken from https://github.com/tgstation/tgstation/blob/master/icons/mob/huds/hud.dmi | Admin recolored from MedicalIntern by TsjipTsjip | StationAi resprite to 8x8 size by lunarcomets  | service icons darkened by frobnic8 (Discord and Github) | paradoxClone taken from tg station at commit https://github.com/tgstation/tgstation/commit/d0db1ff267557017ae7bde68e6490e70cbb6e42f and modifed by slarticodefast (Github)",
+      "consumers": [
+        "AdminIconGroup",
+        "AntagonistIconGroup",
+        "BlankIconGroup",
+        "CargoIconGroup",
+        "CentCommIconGroup",
+        "CivilianIconGroup",
+        "CommandIconGroup",
+        "Content.Client/CriminalRecords/CriminalRecordsConsoleWindow.xaml.cs#L225",
+        "Content.Server/Administration/Systems/AdminVerbSystem.Antags.cs#L100",
+        "Content.Server/Administration/Systems/AdminVerbSystem.Antags.cs#L146",
+        "Content.Server/Administration/Systems/AdminVerbSystem.Antags.cs#L194",
+        "Content.Server/Administration/Systems/AdminVerbSystem.Antags.cs#L219",
+        "Content.Server/Administration/Systems/AdminVerbSystem.Antags.cs#L70",
+        "Content.Server/Administration/Systems/AdminVerbSystem.Antags.cs#L85",
+        "Content.Shared/StatusIcon/JobIconGroupPrototype.cs#L32",
+        "EngineeringIconGroup",
+        "HeadRevolutionaryFaction",
+        "InitialInfectedFaction",
+        "MedicalIconGroup",
+        "MindShieldIcon",
+        "MiscIconGroup",
+        "PassengerIDCard",
+        "RevolutionaryFaction",
+        "ScienceIconGroup",
+        "SecurityIconGroup",
+        "ServiceIconGroup",
+        "SiliconIconGroup",
+        "SyndicateFaction",
+        "TaskForceIconGroup",
+        "TheatreIconGroup",
+        "ZombieFaction"
+      ],
+      "baseMetaSha256": "596cb77b94fd893fa2a9891b1fc0a1d4635991ffac4e01b4d3bf4a5f3dffe5c8",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 8,
+          "y": 8
+        }
+      },
+      "states": [
+        {
+          "name": "Syndicate",
+          "baseSha256": "f4d86542c5edd7bed7ecdee225cd969647acd64569c8dbf5912923733c9c128a",
+          "baseState": {
+            "name": "Syndicate"
+          },
+          "sha256": "77793797aeaf8a2f92b5bdd401814849599c08fa9ae45f54d760262239a1c401"
+        },
+        {
+          "name": "SyndicateCommander",
+          "baseSha256": "be9f6f5acbe06aeb3b7a3f6d2d3ea3d3ed4937004a3b98bba24e618aca2b2dc8",
+          "baseState": {
+            "name": "SyndicateCommander"
+          },
+          "sha256": "a4b73882bce15c528041ae4b6dc8d8320255c5b756dec805839749e0a76d5bbc"
+        },
+        {
+          "name": "SyndicateCorpsman",
+          "baseSha256": "72a4e364606eef841a1465c4bdf734e33ed2b204a3e03fe8939a77303b191a54",
+          "baseState": {
+            "name": "SyndicateCorpsman"
+          },
+          "sha256": "03c2645821d14e9ed42018eda7d57850db71a64e2506df2b55ea780e7ae7cdba"
+        },
+        {
+          "name": "SyndicateOperative",
+          "baseSha256": "91e05c3aba2dfbcda1760478e8689339145f711c1930ef8a45ce215d1159ab4c",
+          "baseState": {
+            "name": "SyndicateOperative"
+          },
+          "sha256": "9c6aa41386e6015904a848fe2f19d6839a5f8349e2aa0e1549e79309ede9501d"
+        }
+      ]
+    },
+    {
+      "path": "Interface/Misc/program_icons.rsi",
+      "source": "SS14_CorvaxGoob@ac1a461b21d69e213a1fc11e7c89cef514677333:Resources/Textures/Interface/Misc/program_icons.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "news_read by Misha_Unity, crew_manifest by Phill101, nano_task by Janet Blackquill <uhhadd@gmail.com>, all re-sprited by Ko4erga (discord)",
+      "consumers": [
+        "CrewManifestCartridge",
+        "NanoTaskCartridge",
+        "NewsReaderCartridge"
+      ],
+      "baseMetaSha256": "f78a98912f4474d7fc64515c5cee4b75455747c7385fb8b27c64cb8299c7f60f",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "crew_manifest",
+          "baseSha256": "1026dfb8cf87990f916310033e5ca1ec5434483b2f9ae3689a128b5d238cc85f",
+          "baseState": {
+            "name": "crew_manifest"
+          },
+          "sha256": "da7dfc9b2ec3575f0a8967c8e1abf1131f2036ff111ed8cc05c3fb2363f437e8"
+        },
+        {
+          "name": "nano_task",
+          "baseSha256": "8fc028456f9ca9cf5868521d3e3e76fe8fc3ed0b5a2a88bcae8f503bd1e680f5",
+          "baseState": {
+            "name": "nano_task"
+          },
+          "sha256": "4f76b525f8a86011bc8a17c5bb6507da8f06da87ca66740f85bdacd73306aaae"
+        },
+        {
+          "name": "news_read",
+          "baseSha256": "c861688cb63b6ca9bc31e120cc677cf85cc493575658b80afbd5c8b9f112dc7c",
+          "baseState": {
+            "name": "news_read"
+          },
+          "sha256": "54169836c24ef793ca1c228544308adac7d88a11f93249805c987865143daf2d"
+        }
+      ]
+    },
+    {
+      "path": "Interface/Radial/RCD/airlock.png",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Interface/Radial/RCD/airlock.png",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "SonicHDC (69118ce85bc0c1003674c88d2ebcc5726eb0ec1c), based on chromiumboy (02273ca0e7)",
+      "consumers": [
+        "Airlock"
+      ],
+      "baseSha256": "5fd92816a3dab132aefc58d5db75fcf47d8ceb97137388caf87c4c6ade4de412",
+      "sha256": "59c840dc2de21e30fc6f90896cfed81aec658238ab3ae5a989e8cc6711f4742f"
+    },
+    {
+      "path": "Interface/Radial/RCD/airlocks.png",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Interface/Radial/RCD/airlocks.png",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "SonicHDC (69118ce85bc0c1003674c88d2ebcc5726eb0ec1c), based on chromiumboy (02273ca0e7)",
+      "consumers": [
+        "Content.Client/RCD/RCDMenuBoundUserInterface.cs#L30"
+      ],
+      "baseSha256": "e568d11e3f22f857ac9727e3fb1248ecaf94ec15558677d22029a450ac1e696a",
+      "sha256": "4e1e8c15fe65bdaf1b719874732053a2bf87c6ae5a8f9f9232615ab1256b8817"
+    },
+    {
+      "path": "Interface/Radial/RCD/bulb_light.png",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Interface/Radial/RCD/bulb_light.png",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "SonicHDC (69118ce85bc0c1003674c88d2ebcc5726eb0ec1c), based on chromiumboy (02273ca0e7)",
+      "consumers": [
+        "BulbLight"
+      ],
+      "baseSha256": "e4530c2d372bf9d1273762f2f9d5a5d2e4f2625f7f2bfb7d26f89c7ff489d21f",
+      "sha256": "796bb60af70fdc0d3c6560064c2eea08dee1862dbe43bdbab49ed26f5ce1bc04"
+    },
+    {
+      "path": "Interface/Radial/RCD/deconstruct.png",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Interface/Radial/RCD/deconstruct.png",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "SonicHDC (69118ce85bc0c1003674c88d2ebcc5726eb0ec1c), based on chromiumboy (02273ca0e7)",
+      "consumers": [
+        "Deconstruct"
+      ],
+      "baseSha256": "e05bbac38e0feba2adf392a3e665ffd6580aef0f55ee01ae5a4fdd8419f7f92e",
+      "sha256": "a87d389a1d0e02ef1a9883f8c6c447bafe72d500e48623931fba4b2a5682dacc"
+    },
+    {
+      "path": "Interface/Radial/RCD/directional.png",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Interface/Radial/RCD/directional.png",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "SonicHDC (69118ce85bc0c1003674c88d2ebcc5726eb0ec1c), based on chromiumboy (02273ca0e7)",
+      "consumers": [
+        "WindowDirectional"
+      ],
+      "baseSha256": "4ddf7802e504b81508725a2377437d0b1cb96e02c206201d5e1d40b3c9e76cc4",
+      "sha256": "53bb612ad8ed4ca5a766c662064e416b52ea349b75ff9cf2393597a4f5599478"
+    },
+    {
+      "path": "Interface/Radial/RCD/directional_reinforced.png",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Interface/Radial/RCD/directional_reinforced.png",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "SonicHDC (69118ce85bc0c1003674c88d2ebcc5726eb0ec1c), based on chromiumboy (02273ca0e7)",
+      "consumers": [
+        "WindowReinforcedDirectional"
+      ],
+      "baseSha256": "6a56164a801376c955492069f5c91ddf4b1e2c202656b3e17821f29b8d059d79",
+      "sha256": "c0cc7998779869a252efde6952579f1c087b404a60d14814031dff95f2f5decf"
+    },
+    {
+      "path": "Interface/Radial/RCD/firelock.png",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Interface/Radial/RCD/firelock.png",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "SonicHDC (69118ce85bc0c1003674c88d2ebcc5726eb0ec1c), based on chromiumboy (02273ca0e7)",
+      "consumers": [
+        "Firelock"
+      ],
+      "baseSha256": "5837160d46cb5b3cd203a00501e7e4108ebcab2f18c3e00b02d906292e91af70",
+      "sha256": "3447fe97abb4f7041905cd09567b709fa31042efa7d53581894ac375f1f0d5c8"
+    },
+    {
+      "path": "Interface/Radial/RCD/glass_airlock.png",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Interface/Radial/RCD/glass_airlock.png",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "SonicHDC (69118ce85bc0c1003674c88d2ebcc5726eb0ec1c), based on chromiumboy (02273ca0e7)",
+      "consumers": [
+        "AirlockGlass"
+      ],
+      "baseSha256": "00b06c7acbaf02cf89e07c2b0279895c3b60b95bfa9bfa8421d0eb7788ac62e3",
+      "sha256": "d79520bc4d7c69d40cdc4cfcc3c0f389395f5909c4a9f06aa39388f2a499233e"
+    },
+    {
+      "path": "Interface/Radial/RCD/lighting.png",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Interface/Radial/RCD/lighting.png",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "SonicHDC (69118ce85bc0c1003674c88d2ebcc5726eb0ec1c), based on chromiumboy (02273ca0e7)",
+      "consumers": [
+        "Content.Client/RCD/RCDMenuBoundUserInterface.cs#L32"
+      ],
+      "baseSha256": "d720278b4eb5e22fdb1a01c6ab1e909e6fdfa144bde02e307db5c6cebc2a67d8",
+      "sha256": "d3a8eff27b6217112bfa72b5c847398c378795ccd6befc89da9181cb2c538396"
+    },
+    {
+      "path": "Interface/Radial/RCD/metal_tile.png",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Interface/Radial/RCD/metal_tile.png",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "SonicHDC (69118ce85bc0c1003674c88d2ebcc5726eb0ec1c), based on chromiumboy (02273ca0e7)",
+      "consumers": [
+        "FloorSteel"
+      ],
+      "baseSha256": "b112d7b6163ccaeab8205befc44b3455edf012def7833c6cbd19125d3bd07d6a",
+      "sha256": "33c52c2d52023bee1567327b01a8bb6581bc9cb6e56e0e5cd64aea875a4b38d8"
+    },
+    {
+      "path": "Interface/Radial/RCD/plating.png",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Interface/Radial/RCD/plating.png",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "SonicHDC (69118ce85bc0c1003674c88d2ebcc5726eb0ec1c), based on chromiumboy (02273ca0e7)",
+      "consumers": [
+        "Plating"
+      ],
+      "baseSha256": "33412f16050984202445eb0d5a275aecea49c87596797ac0a04da9617ee21868",
+      "sha256": "c12b465f83c50e7aa10be2af53bcac6ed45f4afb9a84cc0a04abedbec862be34"
+    },
+    {
+      "path": "Interface/Radial/RCD/solid_wall.png",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Interface/Radial/RCD/solid_wall.png",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "SonicHDC (69118ce85bc0c1003674c88d2ebcc5726eb0ec1c), based on chromiumboy (02273ca0e7), Dmitry (56c0d6fad0230bbc70d5560fceeb2f918bf47f51)",
+      "consumers": [
+        "WallSolid"
+      ],
+      "baseSha256": "436184708130133e1cc2739b6ffdd76971db230d8304536a875a377346df9e06",
+      "sha256": "76a6821d10d4a5d4339bb92891333d5c39a72cd3fce97aafe178b8a65ebbf30e"
+    },
+    {
+      "path": "Interface/Radial/RCD/tube_light.png",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Interface/Radial/RCD/tube_light.png",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "SonicHDC (69118ce85bc0c1003674c88d2ebcc5726eb0ec1c), based on chromiumboy (02273ca0e7)",
+      "consumers": [
+        "TubeLight"
+      ],
+      "baseSha256": "ae66dddfb8b0902fcf99efb877d2df2b7064f9e7993d01654050f12316a40787",
+      "sha256": "10da9402417df0f35bdab485d8d60cae4338cc4e17a985bf3a66065381af3ea6"
+    },
+    {
+      "path": "Interface/Radial/RCD/walls_and_flooring.png",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Interface/Radial/RCD/walls_and_flooring.png",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "SonicHDC (69118ce85bc0c1003674c88d2ebcc5726eb0ec1c), based on chromiumboy (02273ca0e7)",
+      "consumers": [
+        "Content.Client/RCD/RCDMenuBoundUserInterface.cs#L28"
+      ],
+      "baseSha256": "867cbe78f77f85a41166d4f1fc7c8f78e5593e6d8b3941c3cb24f81c32c5142e",
+      "sha256": "9544108e0a02710a5ddd84a9a8ff28c2a634dc1ec1039baad6da367642124acb"
+    },
+    {
+      "path": "Interface/Radial/RCD/window.png",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Interface/Radial/RCD/window.png",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "SonicHDC (69118ce85bc0c1003674c88d2ebcc5726eb0ec1c), based on chromiumboy (02273ca0e7), Dmitry (56c0d6fad0230bbc70d5560fceeb2f918bf47f51)",
+      "consumers": [
+        "Window"
+      ],
+      "baseSha256": "92b369016ba8d2a9215e69dd43b4a1f9b80f8c1c32fec2755d3471fb83c6dc6d",
+      "sha256": "d36055004509878da4a5dbe73acbe8259636ff04a18e173bdda020ae2e5844c1"
+    },
+    {
+      "path": "Interface/Radial/RCD/window_reinforced.png",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Interface/Radial/RCD/window_reinforced.png",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "SonicHDC (69118ce85bc0c1003674c88d2ebcc5726eb0ec1c), based on chromiumboy (02273ca0e7), Dmitry (56c0d6fad0230bbc70d5560fceeb2f918bf47f51)",
+      "consumers": [
+        "ReinforcedWindow"
+      ],
+      "baseSha256": "4f956307784e8daa34c1d5cb29d4b11bef1849e99563bb4b8404e0a17380b5ae",
+      "sha256": "81ed45e74dcef63590f53172eb4076647cc39685926d6c2e34437bec82c7b0ee"
+    },
+    {
+      "path": "Interface/Radial/RCD/windows_and_grilles.png",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Interface/Radial/RCD/windows_and_grilles.png",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "SonicHDC (69118ce85bc0c1003674c88d2ebcc5726eb0ec1c), based on chromiumboy (02273ca0e7)",
+      "consumers": [
+        "Content.Client/RCD/RCDMenuBoundUserInterface.cs#L29"
+      ],
+      "baseSha256": "c50be6a82ac75a6c9b06ae4ba95921c36a9568f081e891cd4e9c9f1e2c94aedf",
+      "sha256": "b63fb795c779db74639f056e9d16942e820c73a1499c5e34772a02da53427c3c"
+    },
+    {
+      "path": "Markers/jobs.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Markers/jobs.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from https://github.com/vgstation-coders/vgstation13/blob/e71d6c4fba5a51f99b81c295dcaec4fc2f58fb19/icons/mob/screen1.dmi, librarian by Peptide. cburn and cluwne made by brainfood1183 (github). brigmed made by PuroSlavKing (Github) Taken from https://github.com/vgstation-coders/vgstation13/blob/e71d6c4fba5a51f99b81c295dcaec4fc2f58fb19/icons/mob/screen1.dmi | cburn and cluwne made by brainfood1183 (github). brigmed made by PuroSlavKing (Github). field_officer, redsword, green beret, soo and centcom by DeadSpace",
+      "consumers": [
+        "ImmovableRodClown",
+        "RandomHumanoidSpawnerCBURNUnit",
+        "RandomHumanoidSpawnerCentcomOfficial",
+        "RandomHumanoidSpawnerCluwne",
+        "RandomHumanoidSpawnerERTChaplain",
+        "RandomHumanoidSpawnerERTChaplainEVA",
+        "RandomHumanoidSpawnerERTEngineer",
+        "RandomHumanoidSpawnerERTEngineerEVA",
+        "RandomHumanoidSpawnerERTJanitor",
+        "RandomHumanoidSpawnerERTJanitorEVA",
+        "RandomHumanoidSpawnerERTLeader",
+        "RandomHumanoidSpawnerERTLeaderEVA",
+        "RandomHumanoidSpawnerERTMedical",
+        "RandomHumanoidSpawnerERTMedicalEVA",
+        "RandomHumanoidSpawnerERTSecurity",
+        "RandomHumanoidSpawnerERTSecurityEVA",
+        "RandomHumanoidVisitorAtmosTech",
+        "RandomHumanoidVisitorBartender",
+        "RandomHumanoidVisitorBotanist",
+        "RandomHumanoidVisitorBoxer",
+        "RandomHumanoidVisitorCE",
+        "RandomHumanoidVisitorCMO",
+        "RandomHumanoidVisitorCaptain",
+        "RandomHumanoidVisitorCargoTechnician",
+        "RandomHumanoidVisitorChaplain",
+        "RandomHumanoidVisitorChef",
+        "RandomHumanoidVisitorChemist",
+        "RandomHumanoidVisitorClown",
+        "RandomHumanoidVisitorDentist",
+        "RandomHumanoidVisitorDetective",
+        "RandomHumanoidVisitorEngineer",
+        "RandomHumanoidVisitorGeneticist",
+        "RandomHumanoidVisitorHOP",
+        "RandomHumanoidVisitorHOS",
+        "RandomHumanoidVisitorJanitor",
+        "RandomHumanoidVisitorLawyer",
+        "RandomHumanoidVisitorLawyerCentcom",
+        "RandomHumanoidVisitorLibrarian",
+        "RandomHumanoidVisitorMedicalDoctor",
+        "RandomHumanoidVisitorMedicalIntern",
+        "RandomHumanoidVisitorMime",
+        "RandomHumanoidVisitorMusician",
+        "RandomHumanoidVisitorMusicianFancy",
+        "RandomHumanoidVisitorMusicianRelaxed",
+        "RandomHumanoidVisitorParamedic",
+        "RandomHumanoidVisitorPsychologist",
+        "RandomHumanoidVisitorQM",
+        "RandomHumanoidVisitorRD",
+        "RandomHumanoidVisitorReporter",
+        "RandomHumanoidVisitorResearchAssistant",
+        "RandomHumanoidVisitorSalvageSpecialist",
+        "RandomHumanoidVisitorScientist",
+        "RandomHumanoidVisitorSecurityCadet",
+        "RandomHumanoidVisitorSecurityOfficer",
+        "RandomHumanoidVisitorServiceWorker",
+        "RandomHumanoidVisitorTechnicalAssistant",
+        "RandomHumanoidVisitorVirologist",
+        "RandomHumanoidVisitorWarden",
+        "RandomHumanoidVisitorZookeeper",
+        "SalvageHumanCorpseSpawner",
+        "SpawnPointGhostCerberus",
+        "SpawnPointGhostDerelictCyborg",
+        "SpawnPointGhostNukeOperative",
+        "SpawnPointGhostParadoxClone",
+        "SpawnPointGhostRatKing",
+        "SpawnPointGhostRemilia",
+        "SpawnPointGhostRoleMothershipCore",
+        "SpawnPointGhostRoleXenoborg",
+        "SpawnPointGhostSpaceChangeling",
+        "SpawnPointGhostSpaceNinja",
+        "SpawnPointGhostWizard",
+        "SpawnPointHeadOfSecurityWeapon",
+        "SpawnPointJobBase",
+        "SpawnPointLoneNukeOperative",
+        "SpawnPointObserver",
+        "SpawnPointWardenWeapon"
+      ],
+      "baseMetaSha256": "9ee00810e8219de1b65c1c3ab58f03b21c866ccc20cd0201c64d9dacdadeceac",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "brigmedic",
+          "baseSha256": "f760d0910b66818bed1e5dbefbb8a2723e7129fb59db210aad5064a9b822463d",
+          "baseState": {
+            "name": "brigmedic"
+          },
+          "sha256": "8156e287c37d708e46009e2402a93b3bfabcb76273f293b84c273db19de72f7f"
+        },
+        {
+          "name": "centcom",
+          "baseSha256": "bf4bcd7a71be3b09e605d0b9cf5062f3a804db8697e80b5c3dd9df14c8b5d86d",
+          "baseState": {
+            "name": "centcom"
+          },
+          "sha256": "bb3efee286fa2db67dab9af51ac72752d4bea3837a76d601017242a9893ced7b"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Weapons/Effects/shield2.png",
+      "source": "SS14_SS220@56ff814176b0b3a81f7600ad68e3df804f01ebd1:Resources/Textures/Objects/Weapons/Effects/shield2.png",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "https://github.com/tgstation/tgstation/blob/192e2ce0821c8ed347f3b4164e7d76fe344f4bbf/icons/effects/effects.dmi, edited by n0bodies (discord) for SS220",
+      "consumers": [
+        "DamageMarkerComponent"
+      ],
+      "baseSha256": "2b8022bf14d95d69f4ed73528f77a2e710fdcae74a1682b69c954d253a2cf994",
+      "sha256": "c7530b7d496fa68a817f95e625ab6cff054595bceaea1ae23cf78df37eeb4508"
+    }
+  ]
+}

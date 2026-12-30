@@ -81,19 +81,34 @@ public sealed partial class TestPair : RobustIntegrationTest.TestPair
         });
     }
 
+    // One immutable build snapshot per side. Test pairs own separate mounts, but reading
+    // thousands of PNGs from disk for every fresh pair would dominate test startup.
+    private static readonly Lazy<Dictionary<string, byte[]>> ClientSprites = new(() => ReadLayer("Content.Client"));
+    private static readonly Lazy<Dictionary<string, byte[]>> ServerSprites = new(() => ReadLayer("Content.Server"));
+
+    private static Dictionary<string, byte[]> ReadLayer(string project)
+    {
+        var files = new Dictionary<string, byte[]>();
+        var path = System.IO.Path.GetFullPath($"../../{project}/obj/SpriteMount/Layer", AppContext.BaseDirectory);
+        if (System.IO.Directory.Exists(path))
+        {
+            foreach (var file in System.IO.Directory.EnumerateFiles(path, "*", System.IO.SearchOption.AllDirectories))
+                files.Add(System.IO.Path.GetRelativePath(path, file).Replace('\\', '/'), System.IO.File.ReadAllBytes(file));
+        }
+
+        return files;
+    }
+
     // TestPair and the YAML linter bypass Program.Main. Mount the same generated layer first.
     private static void MountSpriteLayer(string project)
     {
-        var path = System.IO.Path.GetFullPath($"../../{project}/obj/SpriteMount/Layer", AppContext.BaseDirectory);
-        if (!System.IO.Directory.Exists(path))
+        var files = project == "Content.Client" ? ClientSprites.Value : ServerSprites.Value;
+        if (files.Count == 0)
             return;
 
         var layer = new MemoryContentRoot();
-        foreach (var file in System.IO.Directory.EnumerateFiles(path, "*", System.IO.SearchOption.AllDirectories))
-        {
-            var name = System.IO.Path.GetRelativePath(path, file).Replace('\\', '/');
-            layer.AddOrUpdateFile(new Robust.Shared.Utility.ResPath(name), System.IO.File.ReadAllBytes(file));
-        }
+        foreach (var (name, data) in files)
+            layer.AddOrUpdateFile(new Robust.Shared.Utility.ResPath(name), data);
         IoCManager.Resolve<IResourceManager>().AddRoot(Robust.Shared.Utility.ResPath.Root, layer);
     }
 

@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "id": "operating-table",
+  "dependsOn": [],
+  "sprites": [
+    {
+      "path": "Structures/Furniture/Tables/optable.rsi",
+      "source": "SS14_SS220@56ff814176b0b3a81f7600ad68e3df804f01ebd1:Resources/Textures/Structures/Furniture/Tables/optable.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from TauCetiStation at https://github.com/TauCetiStation/TauCetiClassic/commit/2456d1ba6ff2a506d0a5073c882ed89b7b67695b",
+      "consumers": [
+        "OperatingTable"
+      ],
+      "baseMetaSha256": "2c75113735feb4cdb793ac07bb61d7973aaa46604b54d5a5910e8ff67ec0e549",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "operating_table",
+          "baseSha256": "c08292d19266ad903f29848bbfd07fc27947ed9922fca4528e33d33a4eb90c33",
+          "sha256": "b411a3b1bab60b8f4790eabd0878d42fba42c7eebe9577aafe8418407c17e86f",
+          "baseState": {
+            "name": "operating_table"
+          }
+        }
+      ]
+    }
+  ]
+}

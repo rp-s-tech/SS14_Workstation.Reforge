@@ -1,0 +1,174 @@
+{
+  "version": 1,
+  "id": "welders",
+  "dependsOn": [],
+  "sprites": [
+    {
+      "path": "Objects/Tools/welder.rsi",
+      "source": "SS14_SS220@56ff814176b0b3a81f7600ad68e3df804f01ebd1:Resources/Textures/Objects/Tools/welder.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from skyrat-tg at https://github.com/Skyrat-SS13/Skyrat-tg/commit/31156a1fcd48d67a717e7b63c11513172b28eeb1",
+      "consumers": [
+        "Welder",
+        "RefuelingWelder",
+        "Welding",
+        "LootSpawnerIndustrial"
+      ],
+      "baseMetaSha256": "d00d9044c28160dd696dfb432f1caaa394b9172322554a63197dfb8034569ea6",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "icon",
+          "baseSha256": "52598b89cd1b71482ca234126e2e02991648b388959723532761531c6298b27b",
+          "sha256": "08aca39f6b3417b19bc03e29e4b28a7427619220df12d57e36efa1eba458a093",
+          "baseState": {
+            "name": "icon"
+          }
+        },
+        {
+          "name": "welder_flame",
+          "baseSha256": "ff93e4564c5a23fd3bcd0f88f8151af4e66dfd872e574921e4640bb9e33f4b3e",
+          "sha256": "bcfafcc61320256d27a5db137851e8b4ff8cb8432d20e440339a21cd52cbaacc",
+          "baseState": {
+            "name": "welder_flame",
+            "delays": [
+              [
+                0.2,
+                0.1
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "path": "Objects/Tools/welder_industrial.rsi",
+      "source": "SS14_SS220@56ff814176b0b3a81f7600ad68e3df804f01ebd1:Resources/Textures/Objects/Tools/welder_industrial.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from skyrat-tg at https://github.com/Skyrat-SS13/Skyrat-tg/commit/31156a1fcd48d67a717e7b63c11513172b28eeb1",
+      "consumers": [
+        "WelderIndustrial"
+      ],
+      "baseMetaSha256": "43ad33cb983a056421206f53fb319dd2a90ab46193a115268a16e76da913e6b2",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "icon",
+          "baseSha256": "6f0863043345d127477c62958bc231e39dded9931b02b8ce5f19add1ce8c7a84",
+          "sha256": "07ff1f3b1c3fa5b5c7a53a102d45d8b23597d462f1ee75ae6e268b26e7e07dce",
+          "baseState": {
+            "name": "icon"
+          }
+        },
+        {
+          "name": "welder_flame",
+          "baseSha256": "4a7394f167ff8f6459d608a34fa7b4be287ca60adafb5b5111b11cf4fcf98de4",
+          "sha256": "1538f54783d83b6fea4607e9639c15e34f58830f626ba1dc951202dd02988502",
+          "baseState": {
+            "name": "welder_flame",
+            "delays": [
+              [
+                0.2,
+                0.1
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "path": "Objects/Tools/welder_industrialadv.rsi",
+      "source": "SS14_SS220@56ff814176b0b3a81f7600ad68e3df804f01ebd1:Resources/Textures/Objects/Tools/welder_industrialadv.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from skyrat-tg at https://github.com/Skyrat-SS13/Skyrat-tg/commit/31156a1fcd48d67a717e7b63c11513172b28eeb1",
+      "consumers": [
+        "WelderIndustrialAdvanced"
+      ],
+      "baseMetaSha256": "43ad33cb983a056421206f53fb319dd2a90ab46193a115268a16e76da913e6b2",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "icon",
+          "baseSha256": "5e11b177305cabbc17ec73a5120266c518f00b34126328c26bc29a44aef4de6d",
+          "sha256": "c856a4c62c54085154a9dc08acb863a79dd70701c52a043be7f7cb76bafe044a",
+          "baseState": {
+            "name": "icon"
+          }
+        },
+        {
+          "name": "welder_flame",
+          "baseSha256": "26c00bdd3c02f6ddc6427bc070e29612a2afe13c94a52a7ee067e41cda25fe09",
+          "sha256": "62c72016e630eca87e47bf1c8d8c6706cf8ce2450276bee58640735cb7627aa4",
+          "baseState": {
+            "name": "welder_flame",
+            "delays": [
+              [
+                0.2,
+                0.1
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "path": "Objects/Tools/welder_mini.rsi",
+      "source": "SS14_SS220@56ff814176b0b3a81f7600ad68e3df804f01ebd1:Resources/Textures/Objects/Tools/welder_mini.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from skyrat-tg at https://github.com/Skyrat-SS13/Skyrat-tg/commit/31156a1fcd48d67a717e7b63c11513172b28eeb1",
+      "consumers": [
+        "WelderMini"
+      ],
+      "baseMetaSha256": "d00d9044c28160dd696dfb432f1caaa394b9172322554a63197dfb8034569ea6",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "icon",
+          "baseSha256": "555c1ce465add2fdf7de6c20ca9518fc088bb815fa3ff79e04f9582bb5c2b75c",
+          "sha256": "4019ce623618925b27e0e4eece0423806e47170ce74451c93ea17c7b549762ce",
+          "baseState": {
+            "name": "icon"
+          }
+        },
+        {
+          "name": "welder_flame",
+          "baseSha256": "5caf664aa410cf57f53e2e7a2603a4339a903496bdd86bd676e8caa3706af156",
+          "sha256": "b79c3e7c4987dc0c283b43d78590e0860d6b15e7cd6766e88b4e6f32018b51d8",
+          "baseState": {
+            "name": "welder_flame",
+            "delays": [
+              [
+                0.2,
+                0.1
+              ]
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

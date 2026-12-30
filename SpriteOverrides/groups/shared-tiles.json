@@ -1,0 +1,524 @@
+{
+  "version": 1,
+  "id": "shared-tiles",
+  "dependsOn": [],
+  "sprites": [
+    {
+      "path": "Tiles/Asteroid/asteroid-plating.png",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Tiles/Asteroid/asteroid-plating.png",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Modified from plating.png by github user SonicHDC https://github.com/space-wizards/space-station-14/",
+      "consumers": [
+        "PlatingAsteroid"
+      ],
+      "baseSha256": "9730440a5a72915728eb1c41d703338f16edc202fc9b27d65d1f9d12b999933e",
+      "sha256": "23f0680e42ae831bd6f81c497cbf581d30c6817f2ad7f1e51fb3240abef04965"
+    },
+    {
+      "path": "Tiles/Basic/Dark/dark-herringbone.png",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Tiles/Basic/Dark/dark-herringbone.png",
+      "license": "CC0-1.0",
+      "copyright": "Morb0 commit https://github.com/space-syndicate/space-station-14/pull/528 https://github.com/space-syndicate/space-station-14/pull/528",
+      "consumers": [
+        "FloorDarkHerringbone"
+      ],
+      "baseSha256": "00a8c177bd3c48b90d1c97f3fe4ea0d7edcd5d466deae63360d90f83c39099e3",
+      "sha256": "2a7f35b4fc9745972254b9839631e55e07e9eb579fc4359e774e55a37fd1e86b"
+    },
+    {
+      "path": "Tiles/Basic/Dark/dark-horizontal-slats.png",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Tiles/Basic/Dark/dark-horizontal-slats.png",
+      "license": "CC0-1.0",
+      "copyright": "created by SeaWyrm (github Aearo-Deepwater) https://github.com/space-wizards/space-station-14/pull/37832",
+      "consumers": [
+        "FloorDarkHorizontalSlatsBordered"
+      ],
+      "baseSha256": "5f803767aada46e145be6b84272748cff0b40445773981460e38e734484bfe8e",
+      "sha256": "abcc280c13f016670268355dac295abcacc58127584b9dce8a31bc37bf3c51c6"
+    },
+    {
+      "path": "Tiles/Basic/Dark/dark-mini.png",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Tiles/Basic/Dark/dark-mini.png",
+      "license": "CC0-1.0",
+      "copyright": "Created by github user @morb0 https://github.com/space-syndicate/space-station-14/pull/489",
+      "consumers": [
+        "FloorDarkMini"
+      ],
+      "baseSha256": "bcdfa6e3ad8eadbdd10720387744c348e61b962fa82d106b44cc343c92a38c1c",
+      "sha256": "b7f817a11f2bce4140b5a119bb285da917ec146212a9a5c6812cc397cd8e13bf"
+    },
+    {
+      "path": "Tiles/Basic/Dark/dark-pavement.png",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Tiles/Basic/Dark/dark-pavement.png",
+      "license": "CC0-1.0",
+      "copyright": "Created by github user @morb0 https://github.com/space-syndicate/space-station-14/pull/489",
+      "consumers": [
+        "FloorDarkPavement"
+      ],
+      "baseSha256": "a7c872b64fa12041c9751b9ec85db31eb15db48c4e33bf48bda2a0c90c9ae45d",
+      "sha256": "2c64f39ed2a0d5847ac618ba6a7955869059b57c95fd41b3cd4dcaafe295a98e"
+    },
+    {
+      "path": "Tiles/Basic/Dark/dark-plastic.png",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Tiles/Basic/Dark/dark-plastic.png",
+      "license": "CC0-1.0",
+      "copyright": "Created by github user @morb0 https://github.com/space-syndicate/space-station-14/pull/489",
+      "consumers": [
+        "FloorDarkPlastic"
+      ],
+      "baseSha256": "4152cf53a923aeedd1287c351392a205b60779d4a65045dad03ea82e29c62af3",
+      "sha256": "8e276dd7aa7763835b8014f9f8bdb9bcfb87853995f7608fd1754644c4e8f197"
+    },
+    {
+      "path": "Tiles/Basic/Dark/dark-vertical-slats.png",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Tiles/Basic/Dark/dark-vertical-slats.png",
+      "license": "CC0-1.0",
+      "copyright": "Created by github user @morb0 https://github.com/space-syndicate/space-station-14/pull/489",
+      "consumers": [
+        "FloorDarkVerticalSlatsBordered"
+      ],
+      "baseSha256": "5db7620dc118d727c921c23b10033d14abb68246569b98b9c9569d601f045d54",
+      "sha256": "8e2d45b04ff88fd684a60cdfbc7f7c27401a54d131fd0ff2e447dc628551952f"
+    },
+    {
+      "path": "Tiles/Basic/Dark/dark.png",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Tiles/Basic/Dark/dark.png",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "TauCetiStation commit 4cd533cf0a4243050364023af9a4fcaca209dce7 https://github.com/TauCetiStation/TauCetiClassic/",
+      "consumers": [
+        "FloorDark"
+      ],
+      "baseSha256": "0c3baf915334bff887b128f42fc78c955b87d39fb54e53de887ac15e821a943d",
+      "sha256": "a6d927c8290b3f0ed87a3c657d2c30b53f480ae68831858dabb797c9541fda24"
+    },
+    {
+      "path": "Tiles/Basic/Gray/gray-damaged.png",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Tiles/Basic/Gray/gray-damaged.png",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Damage overlays by WJohn (GitHub). Gray tile by AftrLite (GitHub). https://github.com/wall-nerds/wallening/blob/9428d97a4fadf8a486b0c6fbe2ee345a2780e687/icons/turf/damaged.dmi",
+      "consumers": [
+        "FloorSteelDamaged"
+      ],
+      "baseSha256": "63ea89644da532275efc99cebb0dc59cc417e4212db1bfa1a332516664e360d1",
+      "sha256": "979cda3b173d11af80c5a88259a7f5b5cd020d28d9d2ba213d77573a82d82dd1"
+    },
+    {
+      "path": "Tiles/Basic/Gray/gray-horizontal-slats.png",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Tiles/Basic/Gray/gray-horizontal-slats.png",
+      "license": "CC0-1.0",
+      "copyright": "Created by github user @DIMMoon1 https://github.com/space-syndicate/space-station-14",
+      "consumers": [
+        "FloorSteelHorizontalSlatsBordered"
+      ],
+      "baseSha256": "46ffb668f0bd12ffec59f8258f0e3dfa975cc5c763cd3101dc229c5ed7453c4e",
+      "sha256": "dbcac619ada3a786342bb9253f7082c5d0e4077ab17f625579daa466d1810e1c"
+    },
+    {
+      "path": "Tiles/Basic/Gray/gray-maint.png",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Tiles/Basic/Gray/gray-maint.png",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "by brainfood for space-station-14; wood tile resprited by Dezzzix and modified by Ko4erga (discord) https://github.com/space-wizards/space-station-14/pull/12193",
+      "consumers": [
+        "FloorTechMaint2"
+      ],
+      "baseSha256": "634ae4101ff5d741c7a94c0597b05480e9b88eb0cbef793216db6e735252246d",
+      "sha256": "2e00f899b877edb23d35d39fc38abe29d80fa12c9967ebdf1c7a0a3e77b68e9a"
+    },
+    {
+      "path": "Tiles/Basic/Gray/gray-mini.png",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Tiles/Basic/Gray/gray-mini.png",
+      "license": "CC0-1.0",
+      "copyright": "Created by github user @morb0 https://github.com/space-syndicate/space-station-14/pull/489",
+      "consumers": [
+        "FloorSteelMini"
+      ],
+      "baseSha256": "247bd811f4fb9b6bf1007f296ac9969ac6b62ce4d52044ed54b85146a28c6653",
+      "sha256": "4ef0dc5cd2dee797d06d1df65e5aec5c7754c2e65753700bf544e781628327a7"
+    },
+    {
+      "path": "Tiles/Basic/Gray/gray-mono.png",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Tiles/Basic/Gray/gray-mono.png",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "vgstation13 at roughly commit e4d3ea7f69d21c3667be12b114fa935c4640cb05, asteroid_red and asteroid_tile taken from commit /vg/station at commit 02b9f6894af4419c9f7e699a22c402b086d8067, mono resprited by @mishutka09 (discord:1152277579206774854), freezer resprited by Ko4erga (discord), showroom by sentryprimies (discord) https://github.com/vgstation-coders/vgstation13",
+      "consumers": [
+        "FloorSteelMono"
+      ],
+      "baseSha256": "2322d8ec08433bdf2b1e58a21d67334bc73e204cc39ed0ca2d1c1995602bd67f",
+      "sha256": "daaa87da5040beaa3c6dc5cba5fc40cd3e800482ed10310e6ed9ed635ac37659"
+    },
+    {
+      "path": "Tiles/Basic/Gray/gray-pavement.png",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Tiles/Basic/Gray/gray-pavement.png",
+      "license": "CC0-1.0",
+      "copyright": "Created by github user @morb0 https://github.com/space-syndicate/space-station-14/pull/489",
+      "consumers": [
+        "FloorSteelPavement"
+      ],
+      "baseSha256": "a526027177c95497aed08cd6ad95deff49ef0c7f4091ed02a82e3270e010f1f9",
+      "sha256": "04d1a7901a1849176797038492d47ae276b011f335a80a6f45128ec6feed0dac"
+    },
+    {
+      "path": "Tiles/Basic/Gray/gray-plastic.png",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Tiles/Basic/Gray/gray-plastic.png",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Created by github user @Flareguy, original, unedited base tiles modified from /tg/station at commit 6665eec76c98a4f3f89bebcd10b34b47dcc0b8ae and github user @moonheart08 https://github.com/space-wizards/space-station-14/",
+      "consumers": [
+        "FloorPlastic"
+      ],
+      "baseSha256": "6e922665ce4c6f9152bc1a7c9848884ea5316ace918fec6e5c5d9bb8ad2c1e98",
+      "sha256": "df6502ddf106059014851c72ed2a63720843a5862ff04dac72a384b4679a560e"
+    },
+    {
+      "path": "Tiles/Basic/Gray/gray-vertical-slats.png",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Tiles/Basic/Gray/gray-vertical-slats.png",
+      "license": "CC0-1.0",
+      "copyright": "Created by github user @DIMMoon1 https://github.com/space-syndicate/space-station-14",
+      "consumers": [
+        "FloorSteelVerticalSlatsBordered"
+      ],
+      "baseSha256": "f977552a4e74bf94d4770bfdac579e022e0d95dcf1747120e1e55598369651c6",
+      "sha256": "17380a7f1e7f3c83b7ca617ce61a93df7c3faa9df77a12a705a972de9fa983e2"
+    },
+    {
+      "path": "Tiles/Basic/Gray/gray.png",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Tiles/Basic/Gray/gray.png",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "TauCetiStation commit 4cd533cf0a4243050364023af9a4fcaca209dce7 https://github.com/TauCetiStation/TauCetiClassic/",
+      "consumers": [
+        "FloorSteel"
+      ],
+      "baseSha256": "3ce1a836d03b20f25894aeab29424a75b31af5143aeb618eca7bff0ff977b018",
+      "sha256": "ed2ea0e55689d177608102e3c071be003ed62a1cec3fd494c140bb28c445d7fc"
+    },
+    {
+      "path": "Tiles/Basic/White/white-horizontal-slats.png",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Tiles/Basic/White/white-horizontal-slats.png",
+      "license": "CC0-1.0",
+      "copyright": "Created by github user @DIMMoon1 https://github.com/space-syndicate/space-station-14/",
+      "consumers": [
+        "FloorWhiteHorizontalSlatsBordered"
+      ],
+      "baseSha256": "29f09ed0de30f2c0c7f29ca8d21b6b32b114b13e44eaf9ed36808ca0ed36d07d",
+      "sha256": "b42899f2555127809adf17b3031afe7905af303469922fbecef94c6535df869c"
+    },
+    {
+      "path": "Tiles/Basic/White/white-mini.png",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Tiles/Basic/White/white-mini.png",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Created by github user @Flareguy, original, unedited base tiles modified from /tg/station at commit 6665eec76c98a4f3f89bebcd10b34b47dcc0b8ae and github user @moonheart08 https://github.com/space-wizards/space-station-14/",
+      "consumers": [
+        "FloorWhiteMini"
+      ],
+      "baseSha256": "eb23f9f753486acb98821e44a8667b46ebd7bbb09cc54561ae33bd6bdcd2d489",
+      "sha256": "7f09d6bae81941aee8c2f832d96a32a54270dabb2f4966cbae90178d4c1780b7"
+    },
+    {
+      "path": "Tiles/Basic/White/white-pavement.png",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Tiles/Basic/White/white-pavement.png",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Created by github user @Flareguy, original, unedited base tiles modified from /tg/station at commit 6665eec76c98a4f3f89bebcd10b34b47dcc0b8ae and github user @moonheart08 https://github.com/space-wizards/space-station-14/",
+      "consumers": [
+        "FloorWhitePavement"
+      ],
+      "baseSha256": "76919218992f41d72ee4345d7a49b4b59a2e64c3e291a20f4f2e5a29a98b5cd8",
+      "sha256": "465eadbbbb9d94c42921ef5ca4ca0b9e05adcf924a51336dbf9937d5c4ff16e7"
+    },
+    {
+      "path": "Tiles/Basic/White/white-vertical-slats.png",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Tiles/Basic/White/white-vertical-slats.png",
+      "license": "CC0-1.0",
+      "copyright": "Created by github user @DIMMoon1 https://github.com/space-syndicate/space-station-14/",
+      "consumers": [
+        "FloorWhiteVerticalSlatsBordered"
+      ],
+      "baseSha256": "9fee19b68e9ff0b0f283cebb9634c081fe54deccf0a78080b4ad88aa05137984",
+      "sha256": "7f0919d2e326ac5cc7de909edaa70e4e5b139888cb723d7a1651c015380e9ffc"
+    },
+    {
+      "path": "Tiles/Basic/White/white.png",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Tiles/Basic/White/white.png",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Created by github user @Flareguy, original, unedited base tiles modified from /tg/station at commit 6665eec76c98a4f3f89bebcd10b34b47dcc0b8ae and github user @moonheart08 https://github.com/space-wizards/space-station-14/",
+      "consumers": [
+        "FloorWhite"
+      ],
+      "baseSha256": "5a1061447d82ee23a7cb61d7d8ad6b2dfa8cc8e8ceaa0a88c6f9311f4c214cef",
+      "sha256": "6be9fea851cd731b6b1e1659e99ea8d8c41243fd57e0627c4a9db0f11fca9ecf"
+    },
+    {
+      "path": "Tiles/Checker/checker-bar.png",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Tiles/Checker/checker-bar.png",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Created by github user @Flareguy, original, unedited base tiles modified from /tg/station at commit 6665eec76c98a4f3f89bebcd10b34b47dcc0b8ae and github user @moonheart08 https://github.com/space-wizards/space-station-14/\nTauCetiStation commit 4cd533cf0a4243050364023af9a4fcaca209dce7 https://github.com/TauCetiStation/TauCetiClassic/",
+      "consumers": [
+        "FloorBar"
+      ],
+      "baseSha256": "de54ab4215e7449f2e6c86d65c75a4e0d52973ee79b7f16534c212bc7ac380a4",
+      "sha256": "bbddc00c52a982281d963a463a347f0b187ef9e8a6fb9ece62b340a50259e968"
+    },
+    {
+      "path": "Tiles/Checker/checker-clown.png",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Tiles/Checker/checker-clown.png",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Created by github user @Flareguy, original, unedited base tiles modified from /tg/station at commit 6665eec76c98a4f3f89bebcd10b34b47dcc0b8ae and github user @moonheart08 https://github.com/space-wizards/space-station-14/\nTauCetiStation commit 4cd533cf0a4243050364023af9a4fcaca209dce7 https://github.com/TauCetiStation/TauCetiClassic/",
+      "consumers": [
+        "FloorClown"
+      ],
+      "baseSha256": "93c91ca8d67a8740a418954a4d680623cb766c109d32f1ab161b46ae1a49609d",
+      "sha256": "44daeebcb14fd24e0c2db19c841cf204aa8139b3a3931889ff07d78dcd5b5423"
+    },
+    {
+      "path": "Tiles/Checker/checker-dark.png",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Tiles/Checker/checker-dark.png",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Created by github user @Flareguy, original, unedited base tiles modified from /tg/station at commit 6665eec76c98a4f3f89bebcd10b34b47dcc0b8ae and github user @moonheart08 https://github.com/space-wizards/space-station-14/\nTauCetiStation commit 4cd533cf0a4243050364023af9a4fcaca209dce7 https://github.com/TauCetiStation/TauCetiClassic/",
+      "consumers": [
+        "FloorSteelCheckerDark"
+      ],
+      "baseSha256": "063b207238e72223293b25b09860d940ee26a2b327fc082aa2125fa825e25e41",
+      "sha256": "ad5ddd5d3e63fe7f1a4eec05117d2cb03065d722059467d5b216d352b82a85af"
+    },
+    {
+      "path": "Tiles/Checker/checker-kitchen.png",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Tiles/Checker/checker-kitchen.png",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "TauCetiStation commit 4cd533cf0a4243050364023af9a4fcaca209dce7 https://github.com/TauCetiStation/TauCetiClassic/\nCreated by github user @Flareguy, original, unedited base tiles modified from /tg/station at commit 6665eec76c98a4f3f89bebcd10b34b47dcc0b8ae and github user @moonheart08 https://github.com/space-wizards/space-station-14/",
+      "consumers": [
+        "FloorKitchen"
+      ],
+      "baseSha256": "953a18f20dc5cb19828f51408eec15820859a773c7fdb7bbe0cb3b2abfd31bbe",
+      "sha256": "aa92624991bced815c3894c834c6d43c9ee9f89f9b5e6594bdc1f64005322760"
+    },
+    {
+      "path": "Tiles/Checker/checker-laundry.png",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Tiles/Checker/checker-laundry.png",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "TauCetiStation commit 4cd533cf0a4243050364023af9a4fcaca209dce7 https://github.com/TauCetiStation/TauCetiClassic/\nCreated by github user @Flareguy, original, unedited base tiles modified from /tg/station at commit 6665eec76c98a4f3f89bebcd10b34b47dcc0b8ae and github user @moonheart08 https://github.com/space-wizards/space-station-14/",
+      "consumers": [
+        "FloorLaundry"
+      ],
+      "baseSha256": "b5708c168f9ba30b18fce116ee91fcb92abade44d75cadc100759d16ed27708e",
+      "sha256": "15af497ae4468e1778a8c89abacc83abf5cfbc5cd4cd0fb57eb51b75cadafffa"
+    },
+    {
+      "path": "Tiles/Checker/checker-mime.png",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Tiles/Checker/checker-mime.png",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Created by github user @Flareguy, original, unedited base tiles modified from /tg/station at commit 6665eec76c98a4f3f89bebcd10b34b47dcc0b8ae and github user @moonheart08 https://github.com/space-wizards/space-station-14/\nTauCetiStation commit 4cd533cf0a4243050364023af9a4fcaca209dce7 https://github.com/TauCetiStation/TauCetiClassic/",
+      "consumers": [
+        "FloorMime"
+      ],
+      "baseSha256": "5b8e465f5017759ef75eee2cb0ac71f81a9fa7e073ac7a93bb9fdf4f5efde3cc",
+      "sha256": "713161a48e2e336b450732e60d40fa440279e17d1b4342620cf89a3411009bc4"
+    },
+    {
+      "path": "Tiles/Shuttle/shuttle-black.png",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Tiles/Shuttle/shuttle-black.png",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Modified by Flareguy for Space Station 14, resprited by @mishutka09 (discord:1152277579206774854) https://github.com/ParadiseSS13/Paradise",
+      "consumers": [
+        "FloorShuttleBlack"
+      ],
+      "baseSha256": "baa97888c434f745d5d9f70717a0e68c469ba1eb235d7dc40c4cccf73f48ed1a",
+      "sha256": "ab8426afc08d569d633bf1b446c2c72cf7e3af7f44782e19966dbb5cba42bfc6"
+    },
+    {
+      "path": "Tiles/Shuttle/shuttle-blue.png",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Tiles/Shuttle/shuttle-blue.png",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Modified by Flareguy for Space Station 14, resprited by @mishutka09 (discord:1152277579206774854) https://github.com/ParadiseSS13/Paradise",
+      "consumers": [
+        "FloorShuttleBlue"
+      ],
+      "baseSha256": "503663a63aa0e757900cd3fcb6bf0288a030faaa962e9f2db16494bfa6cc11af",
+      "sha256": "b838cc417604292a79e6f1a7a0f6c87ae58ed7a4af6f06114bbdc60a8a6851f9"
+    },
+    {
+      "path": "Tiles/Shuttle/shuttle-gray.png",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Tiles/Shuttle/shuttle-gray.png",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Modified by Flareguy for Space Station 14, resprited by @mishutka09 (discord:1152277579206774854) https://github.com/ParadiseSS13/Paradise",
+      "consumers": [
+        "FloorShuttleGrey"
+      ],
+      "baseSha256": "ef8bb3d308982995886fc70705b429821260d425f5a70a4fbe0055b8e744f717",
+      "sha256": "bb9d4275edccac0e15298103488c652666504ca3e1b7526f17e7f4617117af2e"
+    },
+    {
+      "path": "Tiles/Shuttle/shuttle-orange.png",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Tiles/Shuttle/shuttle-orange.png",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Modified by Flareguy for Space Station 14, resprited by @mishutka09 (discord:1152277579206774854) https://github.com/ParadiseSS13/Paradise",
+      "consumers": [
+        "FloorShuttleOrange"
+      ],
+      "baseSha256": "6a92d2e3eb2f1d25b2c48734b5e4dc8175e4284e8748620f52ad6ffcd561f015",
+      "sha256": "891ed5cd8870880e7e08d6998ee646ff82c4ea89a31d39609e5bef86220fc7ea"
+    },
+    {
+      "path": "Tiles/Shuttle/shuttle-purple.png",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Tiles/Shuttle/shuttle-purple.png",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Modified by Flareguy for Space Station 14, resprited by @mishutka09 (discord:1152277579206774854) https://github.com/ParadiseSS13/Paradise",
+      "consumers": [
+        "FloorShuttlePurple"
+      ],
+      "baseSha256": "1aa61a9415be48649e637178e5277a40053ee9f9507519210e2e3d963c6a8871",
+      "sha256": "b1c56e6517e6720c30fc3d7568d8e4273b09d767e4902ee7b1779d96510aa22a"
+    },
+    {
+      "path": "Tiles/Shuttle/shuttle-red.png",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Tiles/Shuttle/shuttle-red.png",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Modified by Flareguy for Space Station 14, resprited by @mishutka09 (discord:1152277579206774854) https://github.com/ParadiseSS13/Paradise",
+      "consumers": [
+        "FloorShuttleRed"
+      ],
+      "baseSha256": "b314ae060713fc3d3ad3378a68e30f8e7f66059b4a14955a7756b4ceaec53547",
+      "sha256": "80a8157fe6b8b16c3b1514b73a57ee3b132b05450b3f6a10dea3f5da9717f417"
+    },
+    {
+      "path": "Tiles/Shuttle/shuttle-white.png",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Tiles/Shuttle/shuttle-white.png",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Modified by Flareguy for Space Station 14, resprited by @mishutka09 (discord:1152277579206774854) https://github.com/ParadiseSS13/Paradise",
+      "consumers": [
+        "FloorShuttleWhite"
+      ],
+      "baseSha256": "171f5601e4a985531ca3d8f646107afb31b35f2dc83af5e63a9b7087b6cab37f",
+      "sha256": "3befbdfbd0bc30ad984a4a75e481e397f41b8c78e5dd17d0cf16a3c5a8d7fefd"
+    },
+    {
+      "path": "Tiles/Wood/wood-broken.png",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Tiles/Wood/wood-broken.png",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "taken at https://github.com/ParadiseSS13/Paradise/blob/8b7f4c8b69c74c6de5a755272eb8d3520f3d87c7/icons/turf/floors.dmi; resprited by Meowstushka and modified by Ko4erga (discord) https://github.com/ParadiseSS13/Paradise",
+      "consumers": [
+        "FloorBrokenWood"
+      ],
+      "baseSha256": "6ce4e8d4eb0e98e6e56fe327db3c18c5f10a295739e94d6fdf18e7169a6fb3af",
+      "sha256": "54cbe126432bd480825453e791d8fbd9aa31067169c51d8d066b573f9a46f1c4"
+    },
+    {
+      "path": "Tiles/Wood/wood-large.png",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Tiles/Wood/wood-large.png",
+      "license": "CC0-1.0",
+      "copyright": "Created by ps3moira (github) for space-station-14; resprited by Meowstushka and modified by Ko4erga (discord) https://github.com/space-wizards/space-station-14/",
+      "consumers": [
+        "FloorWoodLarge"
+      ],
+      "baseSha256": "4838765d3a2492a804d4b661d0e4e3a9efeab89bc429644a78a1a8dc4dc8a216",
+      "sha256": "376437fbc69954aa063f070f6bc59162e85a5c9b6634e351251bfedfb9107ed9"
+    },
+    {
+      "path": "Tiles/Wood/wood-tile.png",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Tiles/Wood/wood-tile.png",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "by brainfood for space-station-14; wood tile resprited by Dezzzix and modified by Ko4erga (discord) https://github.com/space-wizards/space-station-14/pull/12193",
+      "consumers": [
+        "FloorWoodTile"
+      ],
+      "baseSha256": "93fce8296804b5af781b71f693c940c86ba151cbd4865caab520d68747a21ee8",
+      "sha256": "5f06be90dfa5fecde98c2c72c70e3a29bab6283a1f43921914d48324aed599ef"
+    },
+    {
+      "path": "Tiles/Wood/wood.png",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Tiles/Wood/wood.png",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "tgstation commit 8abb19545828230d92ba18827feeb42a67a55d49, cropped_parallax modified from parallax, [reinforced, snow] modified by Ko4erga (discord), wood resprited by Meowstushka and modified by Ko4erga (discord) https://github.com/tgstation/tgstation/",
+      "consumers": [
+        "FloorWood"
+      ],
+      "baseSha256": "aaaba9c4a67a3729139b3cefea16e32e0ab0b664986c541ae57264f3623c675a",
+      "sha256": "f2746da43748c14a1d89045e82ad4446ed63294b0882369ccc7308ec7f5e13b2"
+    },
+    {
+      "path": "Tiles/blue.png",
+      "source": "SS14_CorvaxGoob@ac1a461b21d69e213a1fc11e7c89cef514677333:Resources/Textures/Tiles/blue.png",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Created by github user @Flareguy, original, unedited base tiles modified from /tg/station at commit 6665eec76c98a4f3f89bebcd10b34b47dcc0b8ae and github user @moonheart08 https://github.com/space-wizards/space-station-14/",
+      "consumers": [
+        "FloorBlue"
+      ],
+      "baseSha256": "739af63460e3a9b6e88fa010db7de1283580b114a3a843296dc8a3091c699fc6",
+      "sha256": "2a6ad8a70bc5398f1b08d7fb580721455d58f09c41919d42dd5db1fd5031565f"
+    },
+    {
+      "path": "Tiles/freezer.png",
+      "source": "SS14_CorvaxGoob@ac1a461b21d69e213a1fc11e7c89cef514677333:Resources/Textures/Tiles/freezer.png",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "vgstation13 at roughly commit e4d3ea7f69d21c3667be12b114fa935c4640cb05, asteroid_red and asteroid_tile taken from commit /vg/station at commit 02b9f6894af4419c9f7e699a22c402b086d8067, mono resprited by @mishutka09 (discord:1152277579206774854), freezer resprited by Ko4erga (discord), showroom by sentryprimies (discord) https://github.com/vgstation-coders/vgstation13",
+      "consumers": [
+        "FloorFreezer"
+      ],
+      "baseSha256": "e527beeb47966d7dbac1ed119668609d8473b8cdf59f7282fd8ccbc83ae469a7",
+      "sha256": "952e6edc0c91af4cc2a78368a9736c4dba143e1aad14e6e795a80b33591407b7"
+    },
+    {
+      "path": "Tiles/lime.png",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Tiles/lime.png",
+      "license": "CC0-1.0",
+      "copyright": "By AftrLite (GitHub). https://github.com/space-wizards/space-station-14",
+      "consumers": [
+        "FloorSteelLime"
+      ],
+      "baseSha256": "b810c6bdadfa040223ae7abde3c977db6c78156a58dec4fbf06fd7f765b98198",
+      "sha256": "3ea55f3897128167bba3af98456418c8ee65fec3c994d5e5add8c7a054086ce9"
+    },
+    {
+      "path": "Tiles/plating-damaged.png",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Tiles/plating-damaged.png",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Damage overlays by WJohn (GitHub). Plating tile by AftrLite (GitHub). https://github.com/wall-nerds/wallening/blob/9428d97a4fadf8a486b0c6fbe2ee345a2780e687/icons/turf/damaged.dmi",
+      "consumers": [
+        "PlatingDamaged"
+      ],
+      "baseSha256": "24d487e3ead6d399422ae1fe501939fe7569aa184b51bed5512669c8f5482329",
+      "sha256": "9ec98adcdde5ffadc3598e4017f2b3263931502df7730ea142404a4b8b6f2d08"
+    },
+    {
+      "path": "Tiles/plating.png",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Tiles/plating.png",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from CEV-Eris commit 8e74e4370f4d5885f15c3f834973b1223ddb8b1b, modified by github user @Flareguy https://github.com/discordia-space/CEV-Eris/\nTauCetiStation commit 4cd533cf0a4243050364023af9a4fcaca209dce7 https://github.com/TauCetiStation/TauCetiClassic/\ntgstation commit 8abb19545828230d92ba18827feeb42a67a55d49, cropped_parallax modified from parallax, [reinforced, snow] modified by Ko4erga (discord), wood resprited by Meowstushka and modified by Ko4erga (discord) https://github.com/tgstation/tgstation/",
+      "consumers": [
+        "Plating"
+      ],
+      "baseSha256": "8e70648d790302de457581b4f11f148782fcff5dde0d73426c497ef9008393ff",
+      "sha256": "834ada15a92f01dade8931f47d063defa8c832b96901493ae293f9d667fc719b"
+    },
+    {
+      "path": "Tiles/reinforced.png",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Tiles/reinforced.png",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "tgstation commit 8abb19545828230d92ba18827feeb42a67a55d49, cropped_parallax modified from parallax, [reinforced, snow] modified by Ko4erga (discord), wood resprited by Meowstushka and modified by Ko4erga (discord) https://github.com/tgstation/tgstation/\nTauCetiStation commit 4cd533cf0a4243050364023af9a4fcaca209dce7 https://github.com/TauCetiStation/TauCetiClassic/",
+      "consumers": [
+        "FloorReinforced"
+      ],
+      "baseSha256": "0b1a1bc6fc901e30abdee2988b97e1f1385f4b312ac7170ab9a321414eb1c593",
+      "sha256": "52db06035ce40be8aec1c66e49ff07eacd2ccf71001888c88f4fec3a70929c38"
+    },
+    {
+      "path": "Tiles/super_reinforced.png",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Tiles/super_reinforced.png",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Modified from reinforced.png by github user @Flareguy, modified by Ko4erga (discord) https://github.com/space-wizards/space-station-14/pull/18676",
+      "consumers": [
+        "FloorReinforcedHardened"
+      ],
+      "baseSha256": "34567a51224f6dd42fb43f45f4b0510bc7b4e1caea8629ada7b4d49fdbc7e977",
+      "sha256": "463e5a0d38267e68ad8e8035436085cfe34bb0436ec38831f4ce33b95d5a098c"
+    },
+    {
+      "path": "Tiles/web.png",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Tiles/web.png",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Made by PixelTheKermit (github) for ss14 https://github.com/space-wizards/space-station-14",
+      "consumers": [
+        "FloorWebTile"
+      ],
+      "baseSha256": "b74d5da528cbad8481c0aee0e039149145963e3d50f9bead61ce5b80b7d2da1f",
+      "sha256": "6746c0e073f5a3fe45e801269b24c91763e4151019e8dc0681fef3d6b820da4c"
+    }
+  ]
+}

@@ -1,0 +1,2505 @@
+{
+  "version": 1,
+  "id": "shared-machines",
+  "dependsOn": [],
+  "sprites": [
+    {
+      "path": "Structures/Decoration/banner.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Structures/Decoration/banner.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/pull/94997/commits/ffa07f506823033fe3f35f45defb6f16380527df, NT, Cargo, Syndicate, blue, green and yellow banners modified by _Svist_. (Discord) ",
+      "consumers": [
+        "BannerBase",
+        "BannerBlue",
+        "BannerCargo",
+        "BannerEngineering",
+        "BannerGreen",
+        "BannerMedical",
+        "BannerNanotrasen",
+        "BannerRed",
+        "BannerRevolution",
+        "BannerScience",
+        "BannerSecurity",
+        "BannerSyndicate",
+        "BannerYellow",
+        "ChallengeCargoTechnicianSpawner",
+        "ChallengeVictimSpawner",
+        "CommandVisitorSpawner",
+        "CossackSpawner",
+        "EngineeringVisitorSpawner",
+        "NTVisitorSpawner",
+        "NTVisitorSpawner50",
+        "PirateCaptainScoonerSpawner",
+        "PirateScoonerSpawner",
+        "PlayerBorgSyndicateInvasionGhostRoleSpawner",
+        "RandomHumanoidCossack",
+        "RandomHumanoidPirateCaptainScooner",
+        "RandomHumanoidPirateScooner",
+        "RandomHumanoidSyndieSoldier",
+        "RandomHumanoidSyndieSoldierTeamLeader",
+        "RandomHumanoidSyndieVisitor",
+        "RandomHumanoidVisitorBlackmarketeer",
+        "SecurityVisitorSpawner",
+        "SyndieSoldierSpawner",
+        "SyndieSoldierTeamLeaderSpawner",
+        "SyndieVisitorSpawner",
+        "VisitingCargonianSpawner",
+        "VisitingCivilianSpawner",
+        "VisitingMedicalSpawner",
+        "VisitingScientistSpawner",
+        "VisitorAtmosTechSpawner",
+        "VisitorBartenderSpawner",
+        "VisitorBlackmarketeerSpawner",
+        "VisitorBotanistSpawner",
+        "VisitorBoxerSpawner",
+        "VisitorCESpawner",
+        "VisitorCMOSpawner",
+        "VisitorCaptainSpawner",
+        "VisitorCargoTechnicianSpawner",
+        "VisitorChaplainSpawner",
+        "VisitorChefSpawner",
+        "VisitorChemistSpawner",
+        "VisitorClownSpawner",
+        "VisitorDentistSpawner",
+        "VisitorDetective",
+        "VisitorEngineerSpawner",
+        "VisitorGeneticistSpawner",
+        "VisitorHOPSpawner",
+        "VisitorHOSSpawner",
+        "VisitorJanitorSpawner",
+        "VisitorLawyerCentcomSpawner",
+        "VisitorLawyerSpawner",
+        "VisitorLibrarianSpawner",
+        "VisitorMedicalDoctorSpawner",
+        "VisitorMedicalInternSpawner",
+        "VisitorMimeSpawner",
+        "VisitorMusicianFancySpawner",
+        "VisitorMusicianRelaxedSpawner",
+        "VisitorMusicianSpawner",
+        "VisitorParamedicSpawner",
+        "VisitorPsychologistSpawner",
+        "VisitorQMSpawner",
+        "VisitorRDSpawner",
+        "VisitorReporterSpawner",
+        "VisitorResearchAssistantSpawner",
+        "VisitorSalvageSpecialistSpawner",
+        "VisitorScientistSpawner",
+        "VisitorSecurityCadetSpawner",
+        "VisitorSecurityOfficerSpawner",
+        "VisitorServiceWorkerSpawner",
+        "VisitorTechnicalAssistantSpawner",
+        "VisitorVirologistSpawner",
+        "VisitorWarden",
+        "VisitorZookeeperSpawner"
+      ],
+      "baseMetaSha256": "499cdfcc2da70facce9fbaa6d2137ec2e80c3b0326d73822d06a737e6adcc116",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "banner",
+          "baseSha256": "e413787a903de92544251dda3e4bb376bd87cc24137b224cd75063c31300c4b8",
+          "baseState": {
+            "name": "banner"
+          },
+          "sha256": "716f94df66c5de5b3826c7424c99a86e419890a22fc5ea43727e7652141de1e8"
+        },
+        {
+          "name": "banner_cargo",
+          "baseSha256": "3ff4fe53ebba15b723a74ffc8dc98a895ff08400712c616bcd832545b4b5b9c0",
+          "baseState": {
+            "name": "banner_cargo"
+          },
+          "sha256": "8a30dc3c5aaa5301e2508b565c9e50d9d3d271969bb54aa470f09f7aa54e9065"
+        },
+        {
+          "name": "banner_engineering",
+          "baseSha256": "cdfffd944ff5ae4e3980dd36e3b12b8db2c86b8483ff3de492b3ba0255788a94",
+          "baseState": {
+            "name": "banner_engineering"
+          },
+          "sha256": "ef30aa380a34a81bbd678c3f6d7ebf51e8d9e4a83236ad595858b42fae383791"
+        },
+        {
+          "name": "banner_medical",
+          "baseSha256": "20bdcfeddbd098a784fe3ee6e442c6131fedcb778a403abba39698a87a65d9d3",
+          "baseState": {
+            "name": "banner_medical"
+          },
+          "sha256": "9de9ba7228000525a98d3c58c35683813b758d9fb2fa379995ddb00bba8e7255"
+        },
+        {
+          "name": "banner_revolution",
+          "baseSha256": "d5b0f1b080c48f0549c2a6d0ff907c6674f767aaf78fa4e00e66f21960977310",
+          "baseState": {
+            "name": "banner_revolution"
+          },
+          "sha256": "3638a3120e2e19fa93b008dd252495caa0465f7fbfe05b78415a114f56480af6"
+        },
+        {
+          "name": "banner_science",
+          "baseSha256": "728d56549cfbff4897db336edb7adf67bc0982cb7eda7a27bcb02f8194238187",
+          "baseState": {
+            "name": "banner_science"
+          },
+          "sha256": "f1016bd7e200351964049d5dc7f0e0cac4f21d5023fa4ce5d304e76d930c3cdb"
+        },
+        {
+          "name": "banner_security",
+          "baseSha256": "5c857c1a86be828e672847fd9048193055b67d6b6abde4a69082727a0ff02e94",
+          "baseState": {
+            "name": "banner_security"
+          },
+          "sha256": "f6e91b71248f9af99c936fff5a134cc0037e93a6b17c9b59ccf39c573c937ef4"
+        },
+        {
+          "name": "banner_syndicate",
+          "baseSha256": "e111d8e30c461c71d280243b8e234fb417af542a21bb1d19ffee8f24f3ce135e",
+          "baseState": {
+            "name": "banner_syndicate"
+          },
+          "sha256": "5d3a97d69657c38c26bf45e03501ecdaf3dc9a29c4dbfa906e43437bbd6045a8"
+        }
+      ]
+    },
+    {
+      "path": "Structures/Machines/VendingMachines/boozeomat.rsi",
+      "source": "SS14_SS220@56ff814176b0b3a81f7600ad68e3df804f01ebd1:Resources/Textures/Structures/Machines/VendingMachines/boozeomat.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from BlueMoon at https://github.com/BlueMoon-Labs/MOLOT-BlueMoon-Station/blob/d5c5b13eb15294de804dbcfc418d8f2c1fac1af7/icons/obj/vending.dmi",
+      "consumers": [
+        "VendingMachineBooze"
+      ],
+      "baseMetaSha256": "6d01d0307fe48aa93da230131a3be72c5e921b46f1069faa405cc76261837e13",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "broken",
+          "baseSha256": "e532a9b6948d74f8a7288c48f2ad3df5b8a259893db28b291bc7ab23efb76bac",
+          "baseState": {
+            "name": "broken"
+          },
+          "sha256": "13ef3dc702ae527f9f0a6169925978dfaa8a3f5e5d899f4752436c09a877bbfb"
+        },
+        {
+          "name": "deny-unshaded",
+          "baseSha256": "8a09c6a87a265fe95506990135d91d584012e127d57355dd7a7977eb400e1c2e",
+          "baseState": {
+            "name": "deny-unshaded",
+            "delays": [
+              [
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2
+              ]
+            ]
+          },
+          "sha256": "c3839effcc15a1943c8c8c7de0d70db238ad8c40e1ecfede017a1831a2c1e645"
+        },
+        {
+          "name": "normal-unshaded",
+          "baseSha256": "dcd2f5f76930e1fa8c5cd1f6c22ccf72850bb96256046610151f8de6ed8c17ad",
+          "baseState": {
+            "name": "normal-unshaded",
+            "delays": [
+              [
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2
+              ]
+            ]
+          },
+          "state": {
+            "name": "normal-unshaded",
+            "delays": [
+              [
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2
+              ]
+            ]
+          },
+          "sha256": "1eaea60871d8c3f3ae082e4338796ab4ac4b94777287343c471a7fabd6b0de3c"
+        },
+        {
+          "name": "off",
+          "baseSha256": "903be837931a6be1ba3bd80ed2f9d38dcf4d958df6f96f513cc90247fa332e74",
+          "baseState": {
+            "name": "off"
+          },
+          "sha256": "26c7ffb731683697da6c98f3b23634014af2c6d943a0c570ea21d61f00b0d37a"
+        },
+        {
+          "name": "panel",
+          "baseSha256": "09a3d6eb9275ccc0a33e281b5dc5f22a0f2b7beff09fde81eaf4478b62444dae",
+          "baseState": {
+            "name": "panel"
+          },
+          "sha256": "78a2507f30cffdee7b26f05966baf9972b3e01f1bfd01d5696321f72c8ab2ff8"
+        }
+      ]
+    },
+    {
+      "path": "Structures/Machines/VendingMachines/bruiseomat.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Structures/Machines/VendingMachines/bruiseomat.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at https://github.com/tgstation/tgstation/commit/1516a728931b4985c1e86f0c5995a5aa1554a1ad and modified by Swept, further modification by ArtisticRoomba, edited by mutemaid (discord) for SS14 server Мёртвый Космос",
+      "consumers": [
+        "VendingMachineBoozeSyndicate"
+      ],
+      "baseMetaSha256": "f4c42ab7eee81c4396245727418fd67831ccb27b70bb03ac5f0ff95f712ccdf3",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "broken",
+          "baseSha256": "d124609af5f1452b45aca94f7c2f73025fe387f83be0e2edee4298bb92f798c5",
+          "baseState": {
+            "name": "broken"
+          },
+          "sha256": "e3601535514e4e29ad05c2e265bce0d822ddf68abf7839c9f8c0e899a6731797"
+        },
+        {
+          "name": "deny-unshaded",
+          "baseSha256": "8a09c6a87a265fe95506990135d91d584012e127d57355dd7a7977eb400e1c2e",
+          "baseState": {
+            "name": "deny-unshaded",
+            "delays": [
+              [
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2
+              ]
+            ]
+          },
+          "sha256": "11afe76afdeedea06808aa8b288f7dd8d55a661f3e230b3b5991574a515baa28"
+        },
+        {
+          "name": "normal-unshaded",
+          "baseSha256": "46970ef1f769f451b4ffb79ba102121cd5f27f60f76a5755d79b9f04bc7504ab",
+          "baseState": {
+            "name": "normal-unshaded",
+            "delays": [
+              [
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2
+              ]
+            ]
+          },
+          "state": {
+            "name": "normal-unshaded",
+            "delays": [
+              [
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2
+              ]
+            ]
+          },
+          "sha256": "0caa79f86acc1e70bde78e48c118a73c859afe26f36348658f9a73a0a09b8962"
+        },
+        {
+          "name": "off",
+          "baseSha256": "1f6e69507cfabfc3ff14494a9e7166fb0a4fd32628821cae5248e2cf998ee605",
+          "baseState": {
+            "name": "off"
+          },
+          "sha256": "32b7de47d406be8ab4ce4832fe960ea282cdeb3ced25d4bcdd7cf99cd3d1fe20"
+        },
+        {
+          "name": "panel",
+          "baseSha256": "09a3d6eb9275ccc0a33e281b5dc5f22a0f2b7beff09fde81eaf4478b62444dae",
+          "baseState": {
+            "name": "panel"
+          },
+          "sha256": "94101771d925108742053f750bd1a539dab4d081df9cee950a7f60203a64cce1"
+        }
+      ]
+    },
+    {
+      "path": "Structures/Machines/VendingMachines/cigs.rsi",
+      "source": "SS14_SS220@56ff814176b0b3a81f7600ad68e3df804f01ebd1:Resources/Textures/Structures/Machines/VendingMachines/cigs.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from baystation at https://github.com/Baystation12/Baystation12/commit/f200ae08d71ecbc91412ee650a334981892f5177 and modified by potato1234x",
+      "consumers": [
+        "VendingMachineCigs"
+      ],
+      "baseMetaSha256": "33d9a06a8ebeb77f48b85e111b8fb9c9ba9ab8b84b6dba0f38f8ae9275284222",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "off",
+          "baseSha256": "a07dcf2613cca9645d1cef8d55f2944a00ac24672cde29914a3f489b19fbd295",
+          "baseState": {
+            "name": "off"
+          },
+          "sha256": "5a3eadcfac964c6884aec59b032593d2265353cb9dd0dec99c80f383aa3d622c"
+        }
+      ]
+    },
+    {
+      "path": "Structures/Machines/VendingMachines/discount.rsi",
+      "source": "SS14_SS220@56ff814176b0b3a81f7600ad68e3df804f01ebd1:Resources/Textures/Structures/Machines/VendingMachines/discount.rsi",
+      "license": "CC-BY-SA-4.0",
+      "copyright": "Taken from tgstation at https://github.com/tgstation/tgstation/commit/1516a728931b4985c1e86f0c5995a5aa1554a1ad and modified by potato1234x",
+      "consumers": [
+        "VendingMachineDiscount"
+      ],
+      "baseMetaSha256": "27f45aa1f354164e1cb785eead11d357d9ce4d00c1a3ce7ad589a7781a7b658f",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "broken",
+          "baseSha256": "d5a3da5db515202cd0724666d42e228f1559581facc1172327f542ba2ec233ab",
+          "baseState": {
+            "name": "broken"
+          },
+          "sha256": "abf8d2df944e7aedcb65a0d0022b3b3395bc38acdaa902d0c3dde4694e6b17ac"
+        },
+        {
+          "name": "normal-unshaded",
+          "baseSha256": "d1bfe181cfaaf7db5ccacb426cf6cc6cdcb1237087de9c9814e82d13649f37bf",
+          "baseState": {
+            "name": "normal-unshaded",
+            "delays": [
+              [
+                4,
+                0.1,
+                0.6
+              ]
+            ]
+          },
+          "sha256": "f8951ac624b2867ded81a811a3f6abf6cff204f89ba8ff83a52ae96a15fd0baf"
+        },
+        {
+          "name": "off",
+          "baseSha256": "63a144c8a563868b2356837ade80a56bbf9196d48286a1a06ffe6aeb3af776c3",
+          "baseState": {
+            "name": "off"
+          },
+          "sha256": "ef6b70a35ad9d529292e29af4b7daccc3d9aa5db28a53bb0098f7c8d9e7c2d8f"
+        }
+      ]
+    },
+    {
+      "path": "Structures/Machines/VendingMachines/pride.rsi",
+      "source": "SS14_CorvaxGoob@ac1a461b21d69e213a1fc11e7c89cef514677333:Resources/Textures/Structures/Machines/VendingMachines/pride.rsi",
+      "license": "CC-BY-SA-4.0",
+      "copyright": "by Ko4erga (discord)",
+      "consumers": [
+        "VendingMachinePride"
+      ],
+      "baseMetaSha256": "88310431d5ea9d666aa10f0169f83bde532db1cf44b5a3c5a509edee298b35ad",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "broken",
+          "baseSha256": "bd8c852873194227279c3a969b8646f04a108bce01f876485961944e158c0d80",
+          "baseState": {
+            "name": "broken"
+          },
+          "sha256": "fa2a51836cf405aa16fc6172f64b5621e90f7f20b6055420d0df932fcb3e228f"
+        },
+        {
+          "name": "normal-unshaded",
+          "baseSha256": "679f41c456e6b84c286b9b34b220f85e6255dfb3005b2fb0599c11ff300be423",
+          "baseState": {
+            "name": "normal-unshaded",
+            "delays": [
+              [
+                1.5,
+                0.1,
+                1.5,
+                0.1
+              ]
+            ]
+          },
+          "sha256": "169ba5f66bff231ed2e33b7937aacc0099b60178798be79cde82cddacc8bee4d"
+        },
+        {
+          "name": "off",
+          "baseSha256": "1b1831bc644dcca4f945c2b03ac4307548bdcb28ba150a3c86b568b155a1f1d6",
+          "baseState": {
+            "name": "off"
+          },
+          "sha256": "fb4ff3eed046699c72f3056bb39296e0ead4b9fdcae874971b13f5e849950e89"
+        }
+      ]
+    },
+    {
+      "path": "Structures/Machines/VendingMachines/random.rsi",
+      "source": "SS14_CorvaxGoob@ac1a461b21d69e213a1fc11e7c89cef514677333:Resources/Textures/Structures/Machines/VendingMachines/random.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at https://github.com/tgstation/tgstation/commit/a879151ef04192ae2a791278ee882c1bce7c5062, cola and any sprite modified by potato1234x (github) for ss14, clothing by Southbridge_fur (github) for SS14, 'snack' modified by Ko4erga",
+      "consumers": [
+        "RandomVending",
+        "RandomVendingClothing",
+        "RandomVendingDrinks",
+        "RandomVendingSnacks"
+      ],
+      "baseMetaSha256": "80745f42beb59597c689db439c54c1aec999b8deecb01b7128a4fadbe0965a63",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "snack",
+          "baseSha256": "0f3712dc6b8cd5274cd33c9d403c8f360c39b07b6e84d8752da188b7596e20ea",
+          "baseState": {
+            "name": "snack"
+          },
+          "sha256": "5e2baee2e0022116bd042e9e9bf2405c7425a6a9baf3d53be6282aa4b44b07ba"
+        }
+      ]
+    },
+    {
+      "path": "Structures/Machines/VendingMachines/wallmed.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Structures/Machines/VendingMachines/wallmed.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from /tg/station at commit 6665eec76c98a4f3f89bebcd10b34b47dcc0b8ae, off.png taken from /tg/station commit ede31369cfa5ea1bed9262b5ef4bbef85f60fe26 and edited by @Flareguy & IProduceWidgets (github)\nTaken from https://github.com/tgstation/tgstation/pull/71788/commits/2f94363d12aae96e757cb052d0f7846d7e11d1066",
+      "consumers": [
+        "VendingMachineWallMedicalCivilian"
+      ],
+      "baseMetaSha256": "1113fda2da668b6f5ca1f47044bfbe2190cd37f71937825125102d394abe88af",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "broken",
+          "baseSha256": "f327d7e52fa92ed52841f6229e0dd4618f52c34db4cc5b9d66864040eb938251",
+          "baseState": {
+            "name": "broken"
+          },
+          "sha256": "0155a600e407bdb8ad0abccc12466825b4c5190f2f8a73652277102a53c9229d"
+        },
+        {
+          "name": "deny-unshaded",
+          "baseSha256": "57523ce7e6fe34750822291f361144d5084dde6129577692c045288a7e377012",
+          "baseState": {
+            "name": "deny-unshaded",
+            "delays": [
+              [
+                0.1,
+                0.1
+              ]
+            ]
+          },
+          "state": {
+            "name": "deny-unshaded",
+            "delays": [
+              [
+                0.2,
+                0.2,
+                0.2,
+                0.2
+              ]
+            ]
+          },
+          "sha256": "a92e6ccd068e9b88ec98a78fe4171d6b6b7d2fc122bf4b014bacc61c33e6c574"
+        },
+        {
+          "name": "normal-unshaded",
+          "baseSha256": "0536739d546dc4cee1c716449923ea9803d15e8bf6e8b45e1dfbabbd7a76b657",
+          "baseState": {
+            "name": "normal-unshaded",
+            "delays": [
+              [
+                0.1,
+                0.1
+              ]
+            ]
+          },
+          "state": {
+            "name": "normal-unshaded",
+            "delays": [
+              [
+                0.2,
+                0.2,
+                0.2,
+                0.2
+              ]
+            ]
+          },
+          "sha256": "657181a1f7d6c58ece199b7c5873198d97d72be43678f1f7bd9dec4ccbcca106"
+        },
+        {
+          "name": "off",
+          "baseSha256": "93918ef2d55f87b0fbfb4197fef549bf5cb6b7af00e3b58d927e8d4058d1fd3b",
+          "baseState": {
+            "name": "off"
+          },
+          "sha256": "09819f52d4cd54e7deb457b762ea2191d0e8e8ca5550e1faf841cb50e3f1ac48"
+        }
+      ]
+    },
+    {
+      "path": "Structures/Machines/cloning.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Structures/Machines/cloning.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Sprite from tgstation at commit https://github.com/tgstation/tgstation/commit/1da0b5547e02db0db48d0bc93926c26bd8888347, resprite by amaliz(discord) for space station 14 server Мёртвый космос",
+      "consumers": [
+        "CloningPod"
+      ],
+      "baseMetaSha256": "632c3d16a0e70a3a8ade5c4ab84274269ab4e3f2235379fa46445ba4b3aa1d1d",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "pod_0",
+          "baseSha256": "954dcae718570dbfcf5a64c456561b12874439c30921f7a5e41c2268dada263a",
+          "baseState": {
+            "name": "pod_0"
+          },
+          "sha256": "49aeef2f8c9e4c17a6507e0e2f8cd5f08bd169831b29a01d7a6001466cd0ef9f"
+        },
+        {
+          "name": "pod_1",
+          "baseSha256": "2550132978a2446ffe1e7bcfc84ca9fac36805632bc94a1929630885ec738675",
+          "baseState": {
+            "name": "pod_1",
+            "delays": [
+              [
+                0.1,
+                0.1,
+                0.1,
+                0.1
+              ]
+            ]
+          },
+          "sha256": "c2b0939869d598a930dc70768d802c708b530f1bdfc3eeb14aae1966296966af"
+        },
+        {
+          "name": "pod_e",
+          "baseSha256": "571736fc1a71ab10393e0e62ed53f454be2aeb43e4a35026768d1dbbed75537d",
+          "baseState": {
+            "name": "pod_e",
+            "delays": [
+              [
+                0.1,
+                0.1,
+                0.1,
+                0.1
+              ]
+            ]
+          },
+          "sha256": "21ef2a7ba4558f72c310121291341cb36d282ed2fd8d7c9bfa80407d6536df27"
+        },
+        {
+          "name": "pod_g",
+          "baseSha256": "7af9492126017962d33d4a6a98321bcc744310ac434ae22ddfc3c4c4d2148551",
+          "baseState": {
+            "name": "pod_g",
+            "delays": [
+              [
+                0.1,
+                0.1,
+                0.1,
+                0.1
+              ]
+            ]
+          },
+          "sha256": "a0774d932a37e8895457e6e14de0d5a83d796622e57d38413ffe955c81636ec9"
+        }
+      ]
+    },
+    {
+      "path": "Structures/Machines/diagnoser.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Structures/Machines/diagnoser.rsi",
+      "license": "CC0-1.0",
+      "copyright": "Created by EmoGarbage",
+      "consumers": [
+        "DiseaseDiagnoser"
+      ],
+      "baseMetaSha256": "37c1f8bdf7a47222704f891be18633034ef1debe8fd88ba7cac1a4fcf7a0a390",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "unlit",
+          "baseSha256": "f480469ee27d033a5598415431568a68be97af86b44814e59497f47f086179ef",
+          "baseState": {
+            "name": "unlit"
+          },
+          "sha256": "d7337d5e4d2ffd68c3ffbb631964435136f67a58d0a2d19109c60524b136e078"
+        }
+      ]
+    },
+    {
+      "path": "Structures/Machines/electric_grill.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Structures/Machines/electric_grill.rsi",
+      "license": "CC0-1.0",
+      "copyright": "Original base by deltanedas (github) for SS14. Resprited by (DISCORD)@ps3moira#9488. Resprited by KREKS",
+      "consumers": [
+        "KitchenElectricGrill"
+      ],
+      "baseMetaSha256": "51cf88268e9bd8d9c7b9daaf007beac9f9eb67083a6402c3547ce67e1587ad8d",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "high",
+          "baseSha256": "96f15e7de0b4759c0d33362a3faab600a7ae98b9d83f19f1b23c17cd69fba48a",
+          "baseState": {
+            "name": "high"
+          },
+          "sha256": "baf0e18eeada7c63d3fc53d1263ca0c6b23b9bea7456bd978a2dc110939a9c12"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "89331012e4565711724c35b21a6f337ac537746fc5a17cedfa7bd701d4f311dd",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "6c80db90925ae3cc10e3c2ef12776ba3679443ba781f4ea75659fb1faf747dce"
+        },
+        {
+          "name": "low",
+          "baseSha256": "6ff0a55662f5f2658ae7575ad2cc963585cdc2653ce48bf8cf704c3caddcab42",
+          "baseState": {
+            "name": "low"
+          },
+          "sha256": "63c189d94959b22e00992e5f01259aafb764559538549797957dbe969805eb1d"
+        },
+        {
+          "name": "medium",
+          "baseSha256": "9cb8787774aff9e18a790b967b247069cd95ef4650b64b07217dacf8b6613bf7",
+          "baseState": {
+            "name": "medium"
+          },
+          "sha256": "f76c320d83371b0392cf822e377fe01e8e1762d12dded81978d33abeb335e863"
+        }
+      ]
+    },
+    {
+      "path": "Structures/Machines/grinder.rsi",
+      "source": "SS14_SS220@56ff814176b0b3a81f7600ad68e3df804f01ebd1:Resources/Textures/Structures/Machines/grinder.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "https://github.com/tgstation/tgstation/commit/59f2a4e10e5ba36033c9734ddebfbbdc6157472d",
+      "consumers": [
+        "DummyGrind",
+        "DummyJuice",
+        "KitchenReagentGrinder"
+      ],
+      "baseMetaSha256": "c166618471a6d0debc1519f59fdb038d1a2533b9d7681ba768be96152226a252",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "grinder_beaker_attached",
+          "baseSha256": "1c1cc037de6c7a870a672e14d189fabe5c4869589ae3f740d754c08e5e299787",
+          "baseState": {
+            "name": "grinder_beaker_attached"
+          },
+          "sha256": "b210905d5246af00a19e301eaa2c16cce11c9cc4219a1ff19bb8a2f08abfd8df"
+        },
+        {
+          "name": "grinder_empty",
+          "baseSha256": "a04ac5448bd2e7657d9ec34123d7b60a5ec203bc4ad7f94ba9776e5d3adb9173",
+          "baseState": {
+            "name": "grinder_empty"
+          },
+          "sha256": "0adba9e210e8945171b654945cba4562a8c14c629dae12bc4492822e63d261b6"
+        }
+      ]
+    },
+    {
+      "path": "Structures/Machines/microwave.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Structures/Machines/microwave.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from Skyrat-tg at commit https://github.com/Skyrat-SS13/Skyrat-tg/commit/ed4fbf117973dafea6e654bee7efdc2316bc2d8d, inhand resprite by @mishutka09",
+      "consumers": [
+        "KitchenMicrowave"
+      ],
+      "baseMetaSha256": "40b5e47c0a2484c86a27e92d2097a17c297bf8d9a41fe4e5a3946af816834a9a",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "inhand-left",
+          "baseSha256": "76399bbae26f91f5c7ed7dde851092b9784c445d0dc3a801bb034d4203b783ea",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "sha256": "ce50d914444259de04c39a9a1e41858a20deb0a6c77c1ec24245015ad594c4d4"
+        },
+        {
+          "name": "inhand-right",
+          "baseSha256": "76399bbae26f91f5c7ed7dde851092b9784c445d0dc3a801bb034d4203b783ea",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "sha256": "865db4e431b72ba1f6d151e0b5c540c5b0a9abf0b4cbeec9bff1f705c63a2856"
+        },
+        {
+          "name": "mw",
+          "baseSha256": "1aeb5daeebff0fe24bae73c9ca3182c7b535341fbecfce07d68717a0d56eb4f2",
+          "baseState": {
+            "name": "mw"
+          },
+          "sha256": "50163c42a8390608a75fd9b68de3318e41f330cfbe1bd8df38e19182e7742484"
+        },
+        {
+          "name": "mw0",
+          "baseSha256": "a39a35e8bd4e7a5ddf4e89018286c2868324f271f6675abe2ae9cb0ef82eb55b",
+          "baseState": {
+            "name": "mw0"
+          },
+          "sha256": "dcaa39dba13156ff1d7f598d66efcbf7cdf71b97898ed40ecc4b06093eb0fdff"
+        },
+        {
+          "name": "mw_running_unlit",
+          "baseSha256": "716c64d024697495945ce30579671282615ec1e3ccf47b659772d215f71c7476",
+          "baseState": {
+            "name": "mw_running_unlit"
+          },
+          "state": {
+            "name": "mw_running_unlit",
+            "delays": [
+              [
+                1.0,
+                1.0,
+                1.0,
+                1.0,
+                1.0,
+                1.0
+              ]
+            ]
+          },
+          "sha256": "a9acc909dfc86a784d0e82f9683a23df4ff490b8f025121ad33e4bcaeed697f7"
+        },
+        {
+          "name": "mw_unlit",
+          "baseSha256": "f114116657f20b869d3ab04174b45336ba6749891208b11c419ce5e054070dd9",
+          "baseState": {
+            "name": "mw_unlit"
+          },
+          "sha256": "d07a23e2792abc8ed310f4b86e48601b0fa308b11b49c2588d4b2ea787913323"
+        },
+        {
+          "name": "mwb",
+          "baseSha256": "d0193e2a2e101003714c6e1edd29bb69aea7231054f910d422ab67e1a96cb737",
+          "baseState": {
+            "name": "mwb"
+          },
+          "sha256": "c364cce15f40bf1a46a21e4833d53424dc7381ea738433fc027921471c93451a"
+        },
+        {
+          "name": "mwbloody",
+          "baseSha256": "421571f609333095a8dbdae5b7a04871f46b7fa17497ba5be0e9eec06b8d977f",
+          "baseState": {
+            "name": "mwbloody"
+          },
+          "sha256": "f15e8118e240e789760cf31734b21da04ebf94a77a3cb94440465ac0f521799c"
+        },
+        {
+          "name": "mwbloody0",
+          "baseSha256": "4f04c25580231d1d434cb9c95f6bcd9db27adb859b1c5322bdd9ba46337cbe0e",
+          "baseState": {
+            "name": "mwbloody0"
+          },
+          "sha256": "c8d1be8f644789c1b3c6ffbb4d3b576c3fa23a54dec3155faf043d74f4c60931"
+        },
+        {
+          "name": "mwbloody1",
+          "baseSha256": "289b05c12fa379f7670061c2114ac183c0448722d7842bd964d195ed4e954ed8",
+          "baseState": {
+            "name": "mwbloody1"
+          },
+          "state": {
+            "name": "mwbloody1",
+            "delays": [
+              [
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1
+              ]
+            ]
+          },
+          "sha256": "ca7ab039411d5c06485e2ce78a752b6bf367c1e35790b8542f03f11be1ccc436"
+        },
+        {
+          "name": "mwbloodyo",
+          "baseSha256": "b0c28d714e9a1f9093632b6e279ae9b1eb1c9bee7bd5af2f13ada35fcc57225a",
+          "baseState": {
+            "name": "mwbloodyo"
+          },
+          "state": {
+            "name": "mwbloodyo",
+            "delays": [
+              [
+                0.1,
+                0.1
+              ]
+            ]
+          },
+          "sha256": "24beee7711cbb67b31a985bc7b131752a8647ce59bffb6f28e12fa417f98ef18"
+        },
+        {
+          "name": "mwo",
+          "baseSha256": "63287516b18664f8ce1eacb43c334048f531135a1bba299b57526d3cc1afd517",
+          "baseState": {
+            "name": "mwo"
+          },
+          "state": {
+            "name": "mwo",
+            "delays": [
+              [
+                0.1,
+                0.1
+              ]
+            ]
+          },
+          "sha256": "3a32ac201e60f0e99eeebeb654ca667cc0c6ca449fff00e9e994e4d3a72c8d4d"
+        }
+      ]
+    },
+    {
+      "path": "Structures/Machines/microwave_syndie.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Structures/Machines/microwave_syndie.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from /tg/station at commit 9065b811726ae52be5d1889f436c01a24efbf47a, edited by github user @Flareguy for Space Station 14, modified by Vermidia, resprited by @mishutka09, inhand by @mishutka09",
+      "consumers": [
+        "SyndicateMicrowave"
+      ],
+      "baseMetaSha256": "6b7f71f4fad7b0766ca78cdc9493e61ddf9ba214af4e76f1a85516143a08306e",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "inhand-left",
+          "baseSha256": "d15b275d847780449e652281114be55df75d71f669b04e79e1c385f154909be6",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "sha256": "f342b09041dab12d6ace4d9a2dc005ee2d32e366d970ad63b0e36a2cc866cafb"
+        },
+        {
+          "name": "inhand-right",
+          "baseSha256": "d15b275d847780449e652281114be55df75d71f669b04e79e1c385f154909be6",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "sha256": "e2f428131d58371609e3401c52d1e6cf21bd24656c207b4979af6bdbfc4329f6"
+        },
+        {
+          "name": "mw",
+          "baseSha256": "f9495854b628ca4191b9d5d7317e7405634b4649ca00779fdcf40e5c6250279b",
+          "baseState": {
+            "name": "mw"
+          },
+          "sha256": "b9d091e3401dbe2e59c5116f9605e19a85238b88f795a863b6d9c70b3653aefd"
+        },
+        {
+          "name": "mw0",
+          "baseSha256": "dce5d16c4a0b44a4a36300126cf83730bb5ba17b6ff654002956a8639b83ed26",
+          "baseState": {
+            "name": "mw0"
+          },
+          "sha256": "67e69404b82a372bbd4b306e5e9303c1e9671b9ab90b0be3efc8a4f105c181d0"
+        },
+        {
+          "name": "mw_running_unlit",
+          "baseSha256": "8f3799145131afa4b5e9624409b3e87b46f2117b3c6336e22acd414464a6bb59",
+          "baseState": {
+            "name": "mw_running_unlit"
+          },
+          "state": {
+            "name": "mw_running_unlit",
+            "delays": [
+              [
+                1.0,
+                1.0,
+                1.0,
+                1.0,
+                1.0,
+                1.0
+              ]
+            ]
+          },
+          "sha256": "22bf9527c8cf242a09bbacfd9257d650247aed66d9c2a64f8f5d1fef6b01d95f"
+        },
+        {
+          "name": "mw_unlit",
+          "baseSha256": "f114116657f20b869d3ab04174b45336ba6749891208b11c419ce5e054070dd9",
+          "baseState": {
+            "name": "mw_unlit"
+          },
+          "sha256": "04917343e7716ca15c0b431afc62aee930fb26ddc8f4121d97442035fcf19c83"
+        },
+        {
+          "name": "mwb",
+          "baseSha256": "1bda856005c632c0803e5c2df2143e699841c1d98576531435d0105fb78fb6c5",
+          "baseState": {
+            "name": "mwb"
+          },
+          "sha256": "3b54af3c6233ef95113128c714dee121f1fd0e63069a93ad03901ca6a4a71246"
+        },
+        {
+          "name": "mwo",
+          "baseSha256": "689928b561d41595af226e5d17d544b23749e99a82899d63d3d38a23d31210bd",
+          "baseState": {
+            "name": "mwo"
+          },
+          "state": {
+            "name": "mwo",
+            "delays": [
+              [
+                0.1,
+                0.1
+              ]
+            ]
+          },
+          "sha256": "3732a90e8d61494ad7fda92778cd9c4e361bad1e584f2edda90c99e3e06c3084"
+        }
+      ]
+    },
+    {
+      "path": "Structures/Machines/scanner.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Structures/Machines/scanner.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/1da0b5547e02db0db48d0bc93926c26bd8888347, resprite by amaliz(discord) for space station 14 server Мёртвый космос",
+      "consumers": [
+        "MedicalScanner"
+      ],
+      "baseMetaSha256": "86473ab1ac1bc396632ee0de04d65738d2590e70771cdba5d5bbe368990de447",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "closed",
+          "baseSha256": "1d883d562c2fc56bf7accbb7f00f5d3a9fb378b7c96a1beb32d4c8d260e2a0e5",
+          "baseState": {
+            "name": "closed"
+          },
+          "sha256": "8f7d718397c3601e903d27aaef6703451175d497f18e455cb169a3b5ca622480"
+        },
+        {
+          "name": "closed_unpowered",
+          "baseSha256": "757464cdfe6e3ecd5887578329eb25d45bed84ce5c2705b8e3d1b21ea8dd2411",
+          "baseState": {
+            "name": "closed_unpowered"
+          },
+          "sha256": "030ea1606dec9d2783ee647fc84af2e9b53e68e3e9884d7f580c25d5b85cf215"
+        },
+        {
+          "name": "occupied",
+          "baseSha256": "08f21285aeba9712c45d2a44a38fb2a26e37776bb61e34605e2ac1d5b32d80fa",
+          "baseState": {
+            "name": "occupied",
+            "delays": [
+              [
+                0.1,
+                0.1,
+                0.1,
+                0.1
+              ]
+            ]
+          },
+          "sha256": "7d8e6d4fb2a82cfcba957ec908373b71459f0a94484a9b374c56cc6f8bfa366a"
+        },
+        {
+          "name": "open",
+          "baseSha256": "b0632e139b17bbd74fb16bb76ebe6670c895bd2b9073f90fe560f66eb49d4366",
+          "baseState": {
+            "name": "open"
+          },
+          "sha256": "86bd894928a21817bb6c802eb1ce40546c3725463c5dbd0d90b354603994bd24"
+        },
+        {
+          "name": "open_unpowered",
+          "baseSha256": "d66b5270cd6fd561999da74ccad74a12abf5076b1d18c6751c72a53d12406b3a",
+          "baseState": {
+            "name": "open_unpowered"
+          },
+          "sha256": "e09a5f7718248aa2309a2c1bd56b1e7565e8e222c2d6105bb38d6625afb85b08"
+        }
+      ]
+    },
+    {
+      "path": "Structures/Machines/smartfridge.rsi",
+      "source": "SS14_SS220@56ff814176b0b3a81f7600ad68e3df804f01ebd1:Resources/Textures/Structures/Machines/smartfridge.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from BlueMoon at https://github.com/BlueMoon-Labs/MOLOT-BlueMoon-Station/blob/d5c5b13eb15294de804dbcfc418d8f2c1fac1af7/icons/obj/vending.dmi",
+      "consumers": [
+        "SmartFridge"
+      ],
+      "baseMetaSha256": "9f1690f93be79d18bcb26f076744c33ef682d3e61a5d52b83637ddf56423ede2",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "broken",
+          "baseSha256": "77c91a241c4891838d4f8c3b736d993cadecaf7051a8243a56eb9d1ab660a7f6",
+          "baseState": {
+            "name": "broken"
+          },
+          "sha256": "9acb64c5d2c9edbe5aec1cc6f6d339d472493e91d381854ac7a67d83f4b632ab"
+        },
+        {
+          "name": "off",
+          "baseSha256": "27d70c3b03fc25ed888d9fa13919290a5506b44f28a0bb44b693b2a9338cf8da",
+          "baseState": {
+            "name": "off"
+          },
+          "sha256": "3e0839592bbaa251d1ae80aa31b50e53a30d529abc621933a7578fa0d5d395bc"
+        },
+        {
+          "name": "smartfridge",
+          "baseSha256": "843cabc14bbb6c44d047548581e542fabba40296f18f03cb8baca6e000aae091",
+          "baseState": {
+            "name": "smartfridge"
+          },
+          "sha256": "ecf706c38e61973469741eb4c65a2556db0e22a35ffbc9cb391c55a94f745dfe"
+        },
+        {
+          "name": "smartfridge_door",
+          "baseSha256": "60ab95480df9cdbb87c1c8be64a3be68f540db683d07aaeb9aa0926f9234dbdc",
+          "baseState": {
+            "name": "smartfridge_door"
+          },
+          "sha256": "76792209dd0ec2a3c83e0f4caae5c160ef7b0db528041bfee2c2b24680746e25"
+        },
+        {
+          "name": "smartfridge_open",
+          "baseSha256": "9b6c6a405a234648326128ea0861332157923ac63f2c7d218ff1d705690890af",
+          "baseState": {
+            "name": "smartfridge_open"
+          },
+          "sha256": "e3579a89c3b6fe39c2c8d6b8b39db118bd8314558cb846ce4563ab9add26a42d"
+        }
+      ]
+    },
+    {
+      "path": "Structures/Power/Generation/Singularity/collector.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Structures/Power/Generation/Singularity/collector.rsi",
+      "license": "CC-BY-NC-SA-3.0",
+      "copyright": "Taken from goonstation at https://github.com/goonstation/goonstation/commit/cbe076402ed43b1cd861295bbcb95608c453de7a. Edited by chromiumboy\nTaken from TauCetiStation at https://github.com/TauCetiStation/TauCetiClassic/commit/ed880fc5f1c41623906f39bf8b74e3db9911cc56. Edited by github:Morb0",
+      "consumers": [
+        "EngineSingularityCollector",
+        "RadiationCollector"
+      ],
+      "baseMetaSha256": "a71137cafdf62eec975c10715a8aadddfd58a14c965bb77d89fec6a741ccbe33",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "ca-o0",
+          "baseSha256": "957807ac0be43eb696babafde0360494e7697d64dd1fd616cf7e684713b4279e",
+          "baseState": {
+            "name": "ca-o0",
+            "delays": [
+              [
+                0.2,
+                0.2
+              ]
+            ]
+          },
+          "sha256": "54e8a1e2a448ba2394d6de63a9777c2e862488bc3bc2972d9a8fbe68e497f142"
+        },
+        {
+          "name": "ca-o1",
+          "baseSha256": "f92eb0ac815acccd205a892145f89a3b8a782f2fb52186b8f01e92c2fa455b9f",
+          "baseState": {
+            "name": "ca-o1"
+          },
+          "sha256": "528137b1df78e0f9d02273e80abf7e90ca04dcd1f955bc9f3d8f43279767ebb8"
+        },
+        {
+          "name": "ca-o2",
+          "baseSha256": "ac3984fbb4ce6a36f08732c4f5ded75716dea13913c80ac9986bc93ca9c928f1",
+          "baseState": {
+            "name": "ca-o2"
+          },
+          "sha256": "5e421615214f7f556e9c8267af022ca8260c4a10f36f4b18388a33b89a510cc1"
+        },
+        {
+          "name": "ca-o3",
+          "baseSha256": "361705388e5d24299a51b75923710ce0e187cc7ef18bbd836704d96b1ef35e35",
+          "baseState": {
+            "name": "ca-o3"
+          },
+          "sha256": "b7e194fac9296e89e59d855953907fc7cf9b3d816fd698d0de30edd765325939"
+        },
+        {
+          "name": "ca-tank",
+          "baseSha256": "b16ae20cff2f5dc04cc502bb6e2707dcd9324d0f9069abf193e701678308ae7f",
+          "baseState": {
+            "name": "ca-tank"
+          },
+          "sha256": "b8479ed79def1e0df2bdf4b73df481d180cdb00f183e553c86dac1bfa0c63e1f"
+        },
+        {
+          "name": "ca_active",
+          "baseSha256": "1b21e80df5e261cb9edd706790a277344dc71371fe736d84199eee58c8f1bb3b",
+          "baseState": {
+            "name": "ca_active",
+            "delays": [
+              [
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1
+              ]
+            ]
+          },
+          "sha256": "f777b6f3d7330849d7062cf18e52f2c0bfabe9df2109fd77d14b8b17951d07ec"
+        },
+        {
+          "name": "ca_deactive",
+          "baseSha256": "de5799c06962735aed64c7b9b6ead4d3f64ff706d10764305f5f60230239d157",
+          "baseState": {
+            "name": "ca_deactive",
+            "delays": [
+              [
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1
+              ]
+            ]
+          },
+          "sha256": "e18f39d58b66b5d37b3df71d516421ae9dbe51051dd73041a693bf70d7788da4"
+        },
+        {
+          "name": "ca_off",
+          "baseSha256": "433201785cf7c57b8d0a47ab41741da2ed8cc64b8ce542b06cc3625d786f88c1",
+          "baseState": {
+            "name": "ca_off"
+          },
+          "sha256": "d5c7596ea27b44d39683257e0e8bae4ed9346c01acf6f223f4312295112ba55a"
+        },
+        {
+          "name": "ca_on",
+          "baseSha256": "941d73a57652fc2406e32677ac4fcf3d1182648abd087cf756676fc1c0a9cfb3",
+          "baseState": {
+            "name": "ca_on"
+          },
+          "sha256": "3ffe317eab76be982502c6171ecd913f95940e2f8f893feb9c6ab83688c20342"
+        },
+        {
+          "name": "cu",
+          "baseSha256": "6074d4c83727665d733fd6a265edb22a596644c5b93d68745cf20bac12917291",
+          "baseState": {
+            "name": "cu"
+          },
+          "sha256": "78c7db3bf73e3d628ea2084877fec99e412db6b3bf45638ea0f09d9c235b84ea"
+        }
+      ]
+    },
+    {
+      "path": "Structures/Power/Generation/Singularity/containment.rsi",
+      "source": "SS14_SS220@56ff814176b0b3a81f7600ad68e3df804f01ebd1:Resources/Textures/Structures/Power/Generation/Singularity/containment.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from TauCetiStation at https://github.com/TauCetiStation/TauCetiClassic/commit/ed880fc5f1c41623906f39bf8b74e3db9911cc56",
+      "consumers": [
+        "ContainmentFieldGenerator",
+        "EngineSingularityContainment"
+      ],
+      "baseMetaSha256": "80edfa6acf360cda2eb07604b38c0b62be8b3c6519a40ddd864bc64122a8a851",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "icon",
+          "baseSha256": "c97412bd25b4ca804ba6d56a2cf2baa4ae2f8f8aafa51430e50fe374670db79d",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "f6608f5fd0db8f95f9321ca8994c27f1b7b92e06dcc9449b38ba1d880a2f93cd"
+        },
+        {
+          "name": "on",
+          "baseSha256": "b1671c4394d36b0a0264340a066cca64ce71a0d3181c6cb418efad9522214bcc",
+          "baseState": {
+            "name": "on"
+          },
+          "state": {
+            "name": "on",
+            "delays": [
+              [
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1
+              ]
+            ]
+          },
+          "sha256": "063d3759edb14be60a94fea5b8503a7789195bf588ea809ee276537b1f4b3a9f"
+        }
+      ]
+    },
+    {
+      "path": "Structures/Power/Generation/Singularity/containment_field.rsi",
+      "source": "SS14_SS220@56ff814176b0b3a81f7600ad68e3df804f01ebd1:Resources/Textures/Structures/Power/Generation/Singularity/containment_field.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from TauCetiStation at https://github.com/TauCetiStation/TauCetiClassic/commit/ed880fc5f1c41623906f39bf8b74e3db9911cc56",
+      "consumers": [
+        "ContainmentField"
+      ],
+      "baseMetaSha256": "8bbcfcc4e80f2b6dabb783c38d371aa63a05024a9fe6dca55a48a4e9a1d920e5",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "field",
+          "baseSha256": "12fff0e7e7d1d397e1f657a6e659695d96cc16915347e7685321a2bb9163b7b1",
+          "baseState": {
+            "name": "field",
+            "directions": 4,
+            "delays": [
+              [
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1
+              ],
+              [
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1
+              ],
+              [
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1
+              ],
+              [
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1
+              ]
+            ]
+          },
+          "state": {
+            "name": "field",
+            "directions": 4,
+            "delays": [
+              [
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1
+              ],
+              [
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1
+              ],
+              [
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1
+              ],
+              [
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1
+              ]
+            ]
+          },
+          "sha256": "5650b69fd1c2d1b6cb0ccb09197f38bdaf6b6657d27c95c1a57ed963e9e572ec"
+        }
+      ]
+    },
+    {
+      "path": "Structures/Power/Generation/Singularity/emitter.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Structures/Power/Generation/Singularity/emitter.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from Skyrat-tg at https://github.com/Skyrat-SS13/Skyrat-tg/commit/f9e3b58ecd64fa061f83420689bd90bfa3a4c185 & modified by github:Morb0",
+      "consumers": [
+        "Emitter",
+        "EmitterBolt",
+        "EngineSingularityEmitter"
+      ],
+      "baseMetaSha256": "4e9cf4461d07b40ec4a0b502532c7c241a95c71ada9838664776fff378c0b991",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "projectile",
+          "baseSha256": "331944e61a3078b2c0ff67f3735e6512362e6fe04b0af5ffeeeee8ab25089169",
+          "baseState": {
+            "name": "projectile"
+          },
+          "sha256": "02f2c097e374548290145b1a5c96c78d0b19d9437815f655656a03b637728f2b"
+        }
+      ]
+    },
+    {
+      "path": "Structures/Power/Generation/Singularity/singularity_1.rsi",
+      "source": "SS14_SS220@56ff814176b0b3a81f7600ad68e3df804f01ebd1:Resources/Textures/Structures/Power/Generation/Singularity/singularity_1.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from TauCetiStation at https://github.com/TauCetiStation/TauCetiClassic/commit/ed880fc5f1c41623906f39bf8b74e3db9911cc56",
+      "consumers": [
+        "Singularity"
+      ],
+      "baseMetaSha256": "75f03bb0bd329b1ebe4d7bd534dd51dca7bf63f6c162ac273da26310b400f375",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        },
+        "metaAtlas": false
+      },
+      "states": [
+        {
+          "name": "singularity_1",
+          "baseSha256": "e8d553299237926794684db842424e8606c816c33c5f303c20b6fc12d6628dae",
+          "baseState": {
+            "name": "singularity_1",
+            "directions": 1,
+            "delays": [
+              [
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1
+              ]
+            ]
+          },
+          "state": {
+            "name": "singularity_1",
+            "directions": 1,
+            "delays": [
+              [
+                0.08,
+                0.08,
+                0.08,
+                0.08,
+                0.08,
+                0.08,
+                0.08,
+                0.08,
+                0.08,
+                0.08,
+                0.08,
+                0.08,
+                0.08,
+                0.08,
+                0.08,
+                0.08,
+                0.08,
+                0.08,
+                0.08,
+                0.08
+              ]
+            ]
+          },
+          "sha256": "995b6b4100867dca40d2ba2ab5e0a514565476ded362a0580fa98b59f7976a28"
+        }
+      ]
+    },
+    {
+      "path": "Structures/Power/Generation/Singularity/singularity_2.rsi",
+      "source": "SS14_SS220@56ff814176b0b3a81f7600ad68e3df804f01ebd1:Resources/Textures/Structures/Power/Generation/Singularity/singularity_2.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from TauCetiStation at https://github.com/TauCetiStation/TauCetiClassic/commit/39bf2edc0b9aab3db8f4b088cab38e492e439f61",
+      "consumers": [
+        "Singularity"
+      ],
+      "baseMetaSha256": "a2b23897b7d46d902d13671fede2f5a0ce5e1158172cb5a05a69f8a23859d39c",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 96,
+          "y": 96
+        },
+        "metaAtlas": false
+      },
+      "states": [
+        {
+          "name": "singularity_2",
+          "baseSha256": "7c802f8ad45ac7f643b6e239637a0aea526f183b07fa94f60a2e12b05b12afe1",
+          "baseState": {
+            "name": "singularity_2",
+            "directions": 1,
+            "delays": [
+              [
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1
+              ]
+            ]
+          },
+          "state": {
+            "name": "singularity_2",
+            "directions": 1,
+            "delays": [
+              [
+                0.08,
+                0.08,
+                0.08,
+                0.08,
+                0.08,
+                0.08,
+                0.08,
+                0.08,
+                0.08,
+                0.08,
+                0.08,
+                0.08,
+                0.08,
+                0.08,
+                0.08,
+                0.08,
+                0.08,
+                0.08,
+                0.08,
+                0.08
+              ]
+            ]
+          },
+          "sha256": "45e79b6aea82ae8179c9d1428c2836a27506e25d8c89ad9adfd75ac2920f4cda"
+        }
+      ]
+    },
+    {
+      "path": "Structures/Power/Generation/Singularity/singularity_3.rsi",
+      "source": "SS14_SS220@56ff814176b0b3a81f7600ad68e3df804f01ebd1:Resources/Textures/Structures/Power/Generation/Singularity/singularity_3.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from TauCetiStation at https://github.com/TauCetiStation/TauCetiClassic/commit/39bf2edc0b9aab3db8f4b088cab38e492e439f61",
+      "consumers": [
+        "Singularity"
+      ],
+      "baseMetaSha256": "7f3c083399ec1d88ba7ae2b585b7e203463860235b25b56cdaf3f3a5d0a4d00a",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 160,
+          "y": 160
+        },
+        "metaAtlas": false
+      },
+      "states": [
+        {
+          "name": "singularity_3",
+          "baseSha256": "8ddea34770e266a586456f0d4cd9f4b112b37871208e515a6f38d097d0c42662",
+          "baseState": {
+            "name": "singularity_3",
+            "directions": 1,
+            "delays": [
+              [
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1
+              ]
+            ]
+          },
+          "state": {
+            "name": "singularity_3",
+            "directions": 1,
+            "delays": [
+              [
+                0.08,
+                0.08,
+                0.08,
+                0.08,
+                0.08,
+                0.08,
+                0.08,
+                0.08,
+                0.08,
+                0.08,
+                0.08,
+                0.08,
+                0.08,
+                0.08,
+                0.08,
+                0.08,
+                0.08,
+                0.08,
+                0.08,
+                0.08
+              ]
+            ]
+          },
+          "sha256": "6b23f6f2a8c213b5f5c3a8ab98351c33c901e0e5029be35ae9bf5f6b98a4d617"
+        }
+      ]
+    },
+    {
+      "path": "Structures/Power/Generation/Singularity/singularity_4.rsi",
+      "source": "SS14_SS220@56ff814176b0b3a81f7600ad68e3df804f01ebd1:Resources/Textures/Structures/Power/Generation/Singularity/singularity_4.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from TauCetiStation at https://github.com/TauCetiStation/TauCetiClassic/commit/39bf2edc0b9aab3db8f4b088cab38e492e439f61",
+      "consumers": [
+        "Singularity"
+      ],
+      "baseMetaSha256": "ad23d50ebf0208161a6cfb3623e7c251709d179e0f6e35f8ab197f9cc0e10c5e",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 224,
+          "y": 224
+        },
+        "metaAtlas": false
+      },
+      "states": [
+        {
+          "name": "singularity_4",
+          "baseSha256": "c13e2d423d51a6bc9fd5835bbe6c3702c4ad7367b55d3b694e0d610c262eb842",
+          "baseState": {
+            "name": "singularity_4",
+            "directions": 1,
+            "delays": [
+              [
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1
+              ]
+            ]
+          },
+          "state": {
+            "name": "singularity_4",
+            "directions": 1,
+            "delays": [
+              [
+                0.08,
+                0.08,
+                0.08,
+                0.08,
+                0.08,
+                0.08,
+                0.08,
+                0.08,
+                0.08,
+                0.08,
+                0.08,
+                0.08,
+                0.08,
+                0.08,
+                0.08,
+                0.08,
+                0.08,
+                0.08,
+                0.08,
+                0.08
+              ]
+            ]
+          },
+          "sha256": "aa549e788444028f8879c9aeaf687bde5935871a9f524b06a946f98a51a6f651"
+        }
+      ]
+    },
+    {
+      "path": "Structures/Power/Generation/Singularity/singularity_5.rsi",
+      "source": "SS14_SS220@56ff814176b0b3a81f7600ad68e3df804f01ebd1:Resources/Textures/Structures/Power/Generation/Singularity/singularity_5.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from TauCetiStation at https://github.com/TauCetiStation/TauCetiClassic/commit/39bf2edc0b9aab3db8f4b088cab38e492e439f61",
+      "consumers": [
+        "Singularity"
+      ],
+      "baseMetaSha256": "385df01938d488cd5743404c14f519af5ca7cf7990f153d01060eabc7e5ed4a5",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 288,
+          "y": 288
+        },
+        "metaAtlas": false
+      },
+      "states": [
+        {
+          "name": "singularity_5",
+          "baseSha256": "24bab7eacecbf0b8516022df04be47de63aecdfdece681b5198228929421ee99",
+          "baseState": {
+            "name": "singularity_5",
+            "directions": 1,
+            "delays": [
+              [
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1
+              ]
+            ]
+          },
+          "state": {
+            "name": "singularity_5",
+            "directions": 1,
+            "delays": [
+              [
+                0.08,
+                0.08,
+                0.08,
+                0.08,
+                0.08,
+                0.08,
+                0.08,
+                0.08,
+                0.08,
+                0.08,
+                0.08,
+                0.08,
+                0.08,
+                0.08,
+                0.08,
+                0.08,
+                0.08,
+                0.08,
+                0.08,
+                0.08
+              ]
+            ]
+          },
+          "sha256": "64df4e280565ada9486596d84f4c11a3393c74c0c8f3a1c0fbf53d99a6160266"
+        }
+      ]
+    },
+    {
+      "path": "Structures/Power/Generation/Singularity/singularity_6.rsi",
+      "source": "SS14_SS220@56ff814176b0b3a81f7600ad68e3df804f01ebd1:Resources/Textures/Structures/Power/Generation/Singularity/singularity_6.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Created by github:UDaV73rus",
+      "consumers": [
+        "Singularity"
+      ],
+      "baseMetaSha256": "4da751dc602a31de5f70a96789b43dce91a1e7cdfad100d8b6f9507b34fa5974",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 352,
+          "y": 352
+        },
+        "metaAtlas": false
+      },
+      "states": [
+        {
+          "name": "singularity_6",
+          "baseSha256": "f21cd75dc25de3299380505007f4d5d55ecd76e343151761844dfc0aee55f7b5",
+          "baseState": {
+            "name": "singularity_6",
+            "directions": 1,
+            "delays": [
+              [
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1
+              ]
+            ]
+          },
+          "state": {
+            "name": "singularity_6",
+            "directions": 1,
+            "delays": [
+              [
+                0.08,
+                0.08,
+                0.08,
+                0.08,
+                0.08,
+                0.08,
+                0.08,
+                0.08,
+                0.08,
+                0.08,
+                0.08,
+                0.08,
+                0.08,
+                0.08,
+                0.08,
+                0.08,
+                0.08,
+                0.08,
+                0.08,
+                0.08
+              ]
+            ]
+          },
+          "sha256": "7c7b169b8a230d96661329ac75164fd40ba321d4250a9426e96240c8219516c9"
+        }
+      ]
+    },
+    {
+      "path": "Structures/Power/Generation/wallmount_generator.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Structures/Power/Generation/wallmount_generator.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "By Peptide90 for SS14, Resprited by MureixloL",
+      "consumers": [
+        "BaseGeneratorWallmount",
+        "BaseGeneratorWallmountFrame"
+      ],
+      "baseMetaSha256": "925a00666c9ee54d02918c94e22360d36344057375816cfbc4e223e67472e6e1",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "on",
+          "baseSha256": "56608979ada6dc93fafd5231de5d2592a079c9e72e178d2827a65ffaa6ea9846",
+          "baseState": {
+            "name": "on",
+            "delays": [
+              [
+                1,
+                2
+              ]
+            ]
+          },
+          "sha256": "be5d01e69fdb535b3c50ce0681ae09b5068d2536852acb4b2434b81872924c8e"
+        },
+        {
+          "name": "panel",
+          "baseSha256": "4649407efc6ab79fced8da8e353005b77111c9fbbfbeb961e2140b5e73353251",
+          "baseState": {
+            "name": "panel"
+          },
+          "sha256": "fe8c3d472e10d73355b622bd8dd244906b4d25fac4349125ea727b58e5015723"
+        },
+        {
+          "name": "static",
+          "baseSha256": "68ea45664aa5a2762224bc08a764194e83b9ab1f5002afcebd245c39ee84c1a6",
+          "baseState": {
+            "name": "static"
+          },
+          "sha256": "89fdea22c45a1418cd31a895642591cead677f1795394e45d408d9348a75a0e5"
+        },
+        {
+          "name": "warning",
+          "baseSha256": "e58f021e6ea58dbcf810103cdaf6cae29b3f0deeca11581fed6c294b96867737",
+          "baseState": {
+            "name": "warning",
+            "delays": [
+              [
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1
+              ]
+            ]
+          },
+          "sha256": "4d5b6108a49f653a41a17b844b5d21a41841aa296878b129739e1645f8f53e21"
+        }
+      ]
+    },
+    {
+      "path": "Structures/Power/substation.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Structures/Power/substation.rsi",
+      "license": "CC0-1.0",
+      "copyright": "Taken from cev-eris at commit https://github.com/discordia-space/CEV-Eris/commit/b63634bc17efe2f09cf06ef0e9a90d24d37f6203 and remade by SonicHDC (github)",
+      "consumers": [
+        "BaseSubstation",
+        "BaseSubstationWall",
+        "BaseSubstationWallFrame"
+      ],
+      "baseMetaSha256": "519bd00cbeffe0fdfa443dbf5e5559525a0968d22ca81678a8ac50258eef88d0",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "charging",
+          "baseSha256": "d0832e48e7e317a251aa9c5f3ddb2c05864932d11b7956467621605e816de5ef",
+          "baseState": {
+            "name": "charging",
+            "delays": [
+              [
+                0.1,
+                0.1
+              ]
+            ]
+          },
+          "state": {
+            "name": "charging",
+            "delays": [
+              [
+                0.5,
+                0.5
+              ]
+            ]
+          },
+          "sha256": "68462ab94b60c60b500354a4552d34dc533c707c194f6e5d32f2122cb8cee6c5"
+        },
+        {
+          "name": "dead",
+          "baseSha256": "2089f4e557203d0f9093d033c2f74d8ec21d886a7acffbc3872edb3a68bb075f",
+          "baseState": {
+            "name": "dead",
+            "delays": [
+              [
+                0.3,
+                0.1
+              ]
+            ]
+          },
+          "state": {
+            "name": "dead",
+            "delays": [
+              [
+                0.2,
+                0.2
+              ]
+            ]
+          },
+          "sha256": "9f87fac8ff5aa7bf60476535e6da7881092e9f1c49364a0e5824ee272500ee7f"
+        },
+        {
+          "name": "full",
+          "baseSha256": "2e4e77ede27fc512e14af2499657407434afcdfdbcab7db33cb4c75229cd6cbe",
+          "baseState": {
+            "name": "full"
+          },
+          "sha256": "90576365c6c7a84685dffe970d1cd3dfe2613ba2ff761bbe849c3c63c8ba2c99"
+        },
+        {
+          "name": "screen",
+          "baseSha256": "321f296afe139e31962ae9b0f8267bab9a06376c496edc8a27de0b6e54b07066",
+          "baseState": {
+            "name": "screen",
+            "delays": [
+              [
+                5.0,
+                0.5,
+                0.5,
+                0.5
+              ]
+            ]
+          },
+          "state": {
+            "name": "screen",
+            "delays": [
+              [
+                0.15,
+                0.15,
+                0.15,
+                0.15,
+                0.15,
+                0.15
+              ]
+            ]
+          },
+          "sha256": "d0e3a6fd97139e5a457716d3026f2569870ad0b6326451fc616613bf5f3c3a3a"
+        },
+        {
+          "name": "substation",
+          "baseSha256": "21cdedb6fedd6b6fae7c720e3101c241e42ff0d13ef6bfe90ab9ef6a09554a13",
+          "baseState": {
+            "name": "substation"
+          },
+          "sha256": "d2bbd2f39674974c919eb3f64f6bdf15366dbcf502f1f481c698c510aad60f43"
+        },
+        {
+          "name": "substation_static",
+          "baseSha256": "43cc088f9a585baf4ea56b34f0898bd57e447727c225cf84affdfc46dc6ba8ce",
+          "baseState": {
+            "name": "substation_static"
+          },
+          "sha256": "ccae59963c7024e0f253d64cf4606cd3010db40dbc06d5824f0c844f60f4c0fe"
+        }
+      ]
+    },
+    {
+      "path": "Structures/catwalk.rsi",
+      "source": "SS14_SS220@56ff814176b0b3a81f7600ad68e3df804f01ebd1:Resources/Textures/Structures/catwalk.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tau ceti at https://github.com/TauCetiStation/TauCetiClassic/blob/87e4ec91dcaecdde013674827b8b8df7b26e3d4e/icons/turf/catwalks.dmi and modified by Kit0vras (Github)\ncatwalk_1 <- catwalk_4\ncatwalk_3 <- catwalk_6\ncatwalk_4 <- catwalk_1\ncatwalk_6 <- catwalk_3",
+      "consumers": [
+        "BaseCargoPallet",
+        "Catwalk"
+      ],
+      "baseMetaSha256": "14d324d620b10d02f4ceab5b16e657b5d536765e95a528c4023b89b5a10d0ef4",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "catwalk_0",
+          "baseSha256": "6e26a58d2e43644b238a676935f0b25ed2243d752d3a6917228c944b6f859d03",
+          "baseState": {
+            "name": "catwalk_0",
+            "directions": 4
+          },
+          "sha256": "99fb2920978506d6cda6e5b825960d5a8af4a033d5f39b39fbc5f62170ea34b5"
+        },
+        {
+          "name": "catwalk_1",
+          "baseSha256": "a4b86e1d611d4f6311cf59a50da2daca420a6fe028284b8a2747f9e66160fba5",
+          "baseState": {
+            "name": "catwalk_1",
+            "directions": 4
+          },
+          "sha256": "7e0816d87f4acfe147084f757c866ceb04d55036635846b765b86ca8f7c7ba39"
+        },
+        {
+          "name": "catwalk_2",
+          "baseSha256": "6e26a58d2e43644b238a676935f0b25ed2243d752d3a6917228c944b6f859d03",
+          "baseState": {
+            "name": "catwalk_2",
+            "directions": 4
+          },
+          "sha256": "99fb2920978506d6cda6e5b825960d5a8af4a033d5f39b39fbc5f62170ea34b5"
+        },
+        {
+          "name": "catwalk_3",
+          "baseSha256": "a4b86e1d611d4f6311cf59a50da2daca420a6fe028284b8a2747f9e66160fba5",
+          "baseState": {
+            "name": "catwalk_3",
+            "directions": 4
+          },
+          "sha256": "7e0816d87f4acfe147084f757c866ceb04d55036635846b765b86ca8f7c7ba39"
+        },
+        {
+          "name": "catwalk_4",
+          "baseSha256": "59419bdb6bda7a881948c06e8bad1146e420a409ca19d154f8fe324d4954f032",
+          "baseState": {
+            "name": "catwalk_4",
+            "directions": 4
+          },
+          "sha256": "98a43900390a7fc389979afdec837299db5c196aa5e8842bfa0dfce0138d595b"
+        },
+        {
+          "name": "catwalk_5",
+          "baseSha256": "c09049dc930f52fa5ea90ace9c55f9385c7fd2bd8edb13ae3d762b41666a037d",
+          "baseState": {
+            "name": "catwalk_5",
+            "directions": 4
+          },
+          "sha256": "40835b6421262743f298ec41ca45dd8a444337d6081d1cc7e2a198639fef6e8b"
+        },
+        {
+          "name": "catwalk_6",
+          "baseSha256": "59419bdb6bda7a881948c06e8bad1146e420a409ca19d154f8fe324d4954f032",
+          "baseState": {
+            "name": "catwalk_6",
+            "directions": 4
+          },
+          "sha256": "98a43900390a7fc389979afdec837299db5c196aa5e8842bfa0dfce0138d595b"
+        },
+        {
+          "name": "catwalk_7",
+          "baseSha256": "f871dde39e63002348784d8130fb40dcf2eaf1f4e950d0cd3f7b61483cc00fe8",
+          "baseState": {
+            "name": "catwalk_7",
+            "directions": 4
+          },
+          "sha256": "2ebcae78aaf6444febfe233908aeb8bffff4b40bb3e01d4e736a6c89bfdf4120"
+        },
+        {
+          "name": "catwalk_preview",
+          "baseSha256": "366f003281928918eb184635e3ce13063d9e0206567c0ca0a2ecfbc7bca4d4b5",
+          "baseState": {
+            "name": "catwalk_preview"
+          },
+          "sha256": "6817e6938e7bc6c34792a8c3ba98d45adf9b0bd0b28707f5fa2f0a7c1fdfd7c8"
+        }
+      ]
+    },
+    {
+      "path": "Structures/cryostorage.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Structures/cryostorage.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from vg at commit https://github.com/vgstation-coders/vgstation13/commit/a16e41020a93479e9a7e2af343b1b74f7f2a61bd, resprite by nano56jump (Discord) for Space station 14 server Мёртвый космос",
+      "consumers": [
+        "CryogenicSleepUnit"
+      ],
+      "baseMetaSha256": "c854704f7c1e5b4d6cd3ae7e52f8586d996dd29421cea37cc8b25754262197c1",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "sleeper_0",
+          "baseSha256": "aba28e3d7e056d9371567fba8293714806dacefbaf2ff7264900d19a415e060b",
+          "baseState": {
+            "name": "sleeper_0",
+            "directions": 4
+          },
+          "sha256": "0b0b806ac4cac1ee8605877ab07604db08b3250b3b897e48677ff72903030195"
+        },
+        {
+          "name": "sleeper_1",
+          "baseSha256": "e0657ab2be205e072607df91a5e4cd56d4ff2eaa344354891b3ec6270df3c619",
+          "baseState": {
+            "name": "sleeper_1",
+            "directions": 4,
+            "delays": [
+              [
+                0.2,
+                0.2,
+                0.2,
+                0.2
+              ],
+              [
+                0.2,
+                0.2,
+                0.2,
+                0.2
+              ],
+              [
+                0.2,
+                0.2,
+                0.2,
+                0.2
+              ],
+              [
+                0.2,
+                0.2,
+                0.2,
+                0.2
+              ]
+            ]
+          },
+          "state": {
+            "name": "sleeper_1",
+            "directions": 4,
+            "delays": [
+              [
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2
+              ],
+              [
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2
+              ],
+              [
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2
+              ],
+              [
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2
+              ]
+            ]
+          },
+          "sha256": "cccecf81b404c654bf164838ecb32538c5fcee4087427f35430fae67e1b16b4a"
+        }
+      ]
+    },
+    {
+      "path": "Structures/meat_spike.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Structures/meat_spike.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from Skyrat-tg at commit https://github.com/Skyrat-SS13/Skyrat-tg/commit/ed4fbf117973dafea6e654bee7efdc2316bc2d8d",
+      "consumers": [
+        "KitchenSpike"
+      ],
+      "baseMetaSha256": "4386230559e05082cc2d750b1244a80696661ffa78266a49b989a89cb80dffc1",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "spike",
+          "baseSha256": "c106ff24cbf9ce73ed7afb7f86ae08d0c9325a48e1efd2f9420a50d2d59932fe",
+          "baseState": {
+            "name": "spike",
+            "directions": 1,
+            "delays": [
+              [
+                1.0
+              ]
+            ]
+          },
+          "sha256": "62ffcf2bb1d63473aa385fe699f6cbdbf9f397de8b41be6508f05fd04cde2fc3"
+        },
+        {
+          "name": "spikebloody",
+          "baseSha256": "89f4df8f732b807a26ce8d44dc12f9ff6105ffa37604d5e0e69a7df426159000",
+          "baseState": {
+            "name": "spikebloody",
+            "directions": 1,
+            "delays": [
+              [
+                1.0
+              ]
+            ]
+          },
+          "sha256": "59f33c795a2ccc905cb0f1274a7357ec28befcc2e19fd880252083a16c419e0c"
+        },
+        {
+          "name": "spikebloodygreen",
+          "baseSha256": "f2cbfbfe7c17460805f9ae124976a488575841aa8709d8e80e9d3632e8c5bf7e",
+          "baseState": {
+            "name": "spikebloodygreen",
+            "directions": 1,
+            "delays": [
+              [
+                1.0
+              ]
+            ]
+          },
+          "sha256": "a27e9a2f370334076dff40a1acbebf606dea3315dc343fa4c455116f8c03fc7e"
+        }
+      ]
+    },
+    {
+      "path": "Structures/stairs.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Structures/stairs.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from https://github.com/tgstation/tgstation/blob/2ddbdca1b7fb5cb85cbdcd566a489cbc4794edcf/icons/obj/stairs.dmi and https://github.com/tgstation/tgstation/blob/b2dda940c5abb74d1a53d21c371788edffd0db5b/icons/turf/floors.dmi. Modified by jaraten(discord/GitHub)",
+      "consumers": [
+        "StairDark",
+        "StairStage",
+        "StairStageDark",
+        "StairStageWhite",
+        "StairStageWood",
+        "StairWhite",
+        "StairWood",
+        "Stairs"
+      ],
+      "baseMetaSha256": "6910cf2271f968ea6cebf3bd871bb9742d37aef84bb21cd79e61ee4d923dc19a",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "stairs_stage_dark",
+          "baseSha256": "a492876d5c381b5d400e5b826005624495d985d1e94ea7a601a8f6260673db11",
+          "baseState": {
+            "name": "stairs_stage_dark"
+          },
+          "sha256": "bbc834aa80835323c5e5a90c23ffa990d44de192f01a2103913fbe129e8cc8f1"
+        },
+        {
+          "name": "stairs_stage_steel",
+          "baseSha256": "8a5698e95538587c1915ca255b0060e6cf45e5b21d2bba73a31425014533b577",
+          "baseState": {
+            "name": "stairs_stage_steel"
+          },
+          "sha256": "741e9c4c519f271ca7ec395061d3aa12d106a304a5a2328b2f6e81cb574bc325"
+        },
+        {
+          "name": "stairs_stage_white",
+          "baseSha256": "88d069bbfde176f3c208d3b32993d1c2b1eba3de69c731fff298ddac2d9a1733",
+          "baseState": {
+            "name": "stairs_stage_white"
+          },
+          "sha256": "bd8e69d304309ed15824812ce16de733c75c465c83c80dceadc73b39c92f2419"
+        }
+      ]
+    }
+  ]
+}

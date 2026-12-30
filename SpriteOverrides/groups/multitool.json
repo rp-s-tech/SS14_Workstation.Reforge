@@ -1,0 +1,92 @@
+{
+  "version": 1,
+  "id": "multitool",
+  "dependsOn": [],
+  "sprites": [
+    {
+      "path": "Objects/Tools/multitool.rsi",
+      "source": "SS14_SS220@56ff814176b0b3a81f7600ad68e3df804f01ebd1:Resources/Textures/Objects/Tools/multitool.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from skyrat-tg at https://github.com/Skyrat-SS13/Skyrat-tg/commit/31156a1fcd48d67a717e7b63c11513172b28eeb1",
+      "consumers": [
+        "Multitool",
+        "Pulsing",
+        "ActionClearNetworkLinkOverlays",
+        "LogicGate"
+      ],
+      "baseMetaSha256": "d7ac28c8f98856782681951c00ba229575110e39fc71d503c4020eda5a7c9e42",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "icon",
+          "baseSha256": "2494e1072feec705f1ef96b6d20b69bbe7ee12014101368ed24249d9d6cac2bd",
+          "sha256": "11dc063f49948248711639ed5e6738c124a92ea1c9f7bb708d4e9376a163cc3d",
+          "baseState": {
+            "name": "icon"
+          }
+        },
+        {
+          "name": "green-unlit",
+          "baseSha256": "7bc8c165b133c5d479a2d43ba65dff209439c02e18541ad717a206647a13bb24",
+          "sha256": "6566081a5ffb9e9994fd113ef41163052e45b8cb98a03951193d52fbcf60004e",
+          "baseState": {
+            "name": "green-unlit"
+          },
+          "state": {
+            "name": "green-unlit",
+            "delays": [
+              [
+                0.1,
+                0.1,
+                0.1,
+                0.1
+              ]
+            ]
+          }
+        },
+        {
+          "name": "yellow-unlit",
+          "baseSha256": "6a41bad92f6d961b006aa624938983709a3aebf760ee153bfb36d2867f09f7f2",
+          "sha256": "06696e7ca9b262d1ff406c71597f55b12af7e1df3e23a916dd0f39536f83c11b",
+          "baseState": {
+            "name": "yellow-unlit"
+          },
+          "state": {
+            "name": "yellow-unlit",
+            "delays": [
+              [
+                0.2,
+                0.2
+              ]
+            ]
+          }
+        },
+        {
+          "name": "red-unlit",
+          "baseSha256": "1be34933f342350f87150e67370bff56ef374e7de1dbec94139f070e1aab53d2",
+          "sha256": "219fcae80d62b07522225c0b73cf4b04d5b91ec6c75866bf8e65c4fb8416dca3",
+          "baseState": {
+            "name": "red-unlit"
+          },
+          "state": {
+            "name": "red-unlit",
+            "delays": [
+              [
+                0.1,
+                0.1,
+                0.1,
+                0.1
+              ]
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

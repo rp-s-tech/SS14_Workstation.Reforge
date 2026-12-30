@@ -1,0 +1,3637 @@
+{
+  "version": 1,
+  "id": "shared-tools",
+  "dependsOn": [],
+  "sprites": [
+    {
+      "path": "Objects/Specific/Cargo/mail_bag.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Objects/Specific/Cargo/mail_bag.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Resprited by @mishutka09(discord:1152277579206774854)",
+      "consumers": [
+        "MailBag",
+        "MailFraudObjective"
+      ],
+      "baseMetaSha256": "0766ff674840717db1777c5d7f667cbdc70cb5d2e3d2db882485ed1bb51ad565",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-BELT",
+          "baseSha256": "23ef1ede0a8e726d65912f7834ee75a6d2362baa0e6d9ff1b0f3258ce52f46e0",
+          "baseState": {
+            "name": "equipped-BELT",
+            "directions": 4
+          },
+          "sha256": "3a9a08dbcb33e9ed75b003b52522878b75984e5a82b2d719e4f7a8ecb576b560"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "7f6ea9303a6055870b62a825fe5778049a71e8a24e3a485ae61bcc8ac2af9c4a",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "7fcf06777bd6a8dbd05f2349a17a055d5ca174fcec90e63642398d76925be60f"
+        },
+        {
+          "name": "inhand-left",
+          "baseSha256": "122a8ef7645e042570e516ac78fa9e720411d9205e344f782cb1932a3009ddbc",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "sha256": "b6d7de35ade8ab573dc43512e19987a8a4d690692f5d38b2429bcb5ebc47d384"
+        },
+        {
+          "name": "inhand-right",
+          "baseSha256": "f73eb3f2d26b4d21229f25cd37bbfa84cd070e32cacfdd2c91635730bad0611d",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "sha256": "729932f2f7208161a98281d657a1f52a1d0e700e45623315117a9885ad032e7f"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Specific/Cargo/mail_large.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Objects/Specific/Cargo/mail_large.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Sprites made by mutemaid for Space Station 14 server Мёртвый Космос",
+      "consumers": [
+        "PackageDelivery"
+      ],
+      "baseMetaSha256": "6dfda69e6f939ee03541228eac3dca7b2092283eb9a2ddd74ea6fea775b9e3cb",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "bomb",
+          "baseSha256": "872862c22d0e4ade9e32a0d50b0930350448b1d367a9f9438734f20cf55d259b",
+          "baseState": {
+            "name": "bomb"
+          },
+          "sha256": "b97fe82026ab80ebf6d1846974f1d64b5c8f81f6d82a0dc649b9d73dda121d71"
+        },
+        {
+          "name": "bomb_unshaded",
+          "baseSha256": "1999c0becd14feac4b643b554b86660104b869a17505ee0c5b32447755f80df1",
+          "baseState": {
+            "name": "bomb_unshaded",
+            "delays": [
+              [
+                0.125,
+                0.125,
+                0.125,
+                0.125,
+                0.125,
+                0.125,
+                0.125,
+                0.125
+              ]
+            ]
+          },
+          "state": {
+            "name": "bomb_unshaded",
+            "delays": [
+              [
+                0.125,
+                0.125
+              ]
+            ]
+          },
+          "sha256": "2099e6170963fa5e6f9c70e36aba3d25e91d0073f93f721774b74398a9cea42d"
+        },
+        {
+          "name": "broken",
+          "baseSha256": "8611a7c232504ea543916b768718f8999c75f42af8db9e400d4e38075157fb5d",
+          "baseState": {
+            "name": "broken"
+          },
+          "sha256": "172889f05602c14821f549b5b89a72fbc53aca5bb6d3c58fcfc739616a060d09"
+        },
+        {
+          "name": "fragile",
+          "baseSha256": "0c79f1371319587a617674751d3253b2f93e0c16809d3684add0ca874ab7c1ea",
+          "baseState": {
+            "name": "fragile"
+          },
+          "sha256": "514577946ab13620b8d7697b43d9ba6500c0cce68262b48db4c985496a0665a3"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "b64ad1cf50034b6cd50413cccf20ed2c6f5f06c8a5f94e5c6c13f1c3564ebf55",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "429b94742b7f87aad395f832f53a0206afe3b71c3c2049835eaa22d750ccd973"
+        },
+        {
+          "name": "inhand-left",
+          "baseSha256": "5751d7b13f43ad5daa5519d6d886b21bef2d55ea96c2df671c727e279895088b",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "sha256": "fad3868b86264da54f96fae9113fdcbaf23d099d9a2d22a9e58c4493ab54628b"
+        },
+        {
+          "name": "inhand-right",
+          "baseSha256": "18f5b539ed3b1f27df4daa8e33d76ade9d0759ea15c5a1d7cfeca048a03f0e3b",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "sha256": "fad3868b86264da54f96fae9113fdcbaf23d099d9a2d22a9e58c4493ab54628b"
+        },
+        {
+          "name": "locked",
+          "baseSha256": "e76146ccd1b0c204440db69b40bf2c0634dd6446d908338fb47d5d1f2a8e5ed2",
+          "baseState": {
+            "name": "locked"
+          },
+          "sha256": "5f44e8d42696c22679a918cd1aa02461ab1ce013d92104111bcf4ca5b263790c"
+        },
+        {
+          "name": "postmark",
+          "baseSha256": "c303b65c3c4b84e54d5a248b44693ea8a7bf99bf4e80cfa89fdfbdc25d7acf26",
+          "baseState": {
+            "name": "postmark"
+          },
+          "sha256": "076dda8fd315894a8219abdf3f1cca21472891a7db1e3604bf47a6d64fd3b52f"
+        },
+        {
+          "name": "priority",
+          "baseSha256": "82db74fdfd86276b3d716faf36066247b283361645ccc9075ead16e54925a6f6",
+          "baseState": {
+            "name": "priority"
+          },
+          "state": {
+            "name": "priority",
+            "delays": [
+              [
+                0.125,
+                0.125
+              ]
+            ]
+          },
+          "sha256": "6735ef562f74462779bef6adf272bd58cc8bae1229260bd551ff620eded5ea3f"
+        },
+        {
+          "name": "priority_inactive",
+          "baseSha256": "be579ade1e441100a0e21bc705a4bfce585a11c041b4641492d808eab143f840",
+          "baseState": {
+            "name": "priority_inactive"
+          },
+          "sha256": "aa4eb8994b57c1a85dd689d36b84b3d009b317e31e007003221954c516998dd0"
+        },
+        {
+          "name": "trash",
+          "baseSha256": "81d0fc8fccf6421c5ac31352de081250438f774e26d70eba807cc994add60cf5",
+          "baseState": {
+            "name": "trash"
+          },
+          "sha256": "bca0a4438ba352527558f360badb50b2414a4227483f60dd70eb095321d797c1"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Specific/Chemistry/bottle.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Objects/Specific/Chemistry/bottle.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from cev-eris at https://github.com/discordia-space/CEV-Eris/blob/2b969adc2dfd3e9621bf3597c5cbffeb3ac8c9f0/icons/obj/chemical.dmi. Modified by Ko4erga (discord)",
+      "consumers": [
+        "BaseChemistryEmptyBottle",
+        "BioGenCompostAmmonia",
+        "BioGenEZNutrient",
+        "BioGenLeft4Zed",
+        "BioGenRobustHarvest",
+        "BioGenUnstableMutagen"
+      ],
+      "baseMetaSha256": "2f62c718c25e45545a225e806ea1fbadd394baab0491b877eb4f3af6cd1e47e5",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "bottle",
+          "baseSha256": "9f138a155a043879534334fe7c47578fdd7597006c18bca9509c044bac1053f9",
+          "baseState": {
+            "name": "bottle"
+          },
+          "sha256": "c7aecf9f75c679717963df5860f4194e07fb3768667ff71a1baca58de0c2d489"
+        },
+        {
+          "name": "bottle-1",
+          "baseSha256": "9f138a155a043879534334fe7c47578fdd7597006c18bca9509c044bac1053f9",
+          "baseState": {
+            "name": "bottle-1"
+          },
+          "sha256": "d83196bda3b602ecf21dcab126cda667132b7ea6b67c3b0547b9cbf737e380df"
+        },
+        {
+          "name": "bottle-1-1",
+          "baseSha256": "85408e4b2f402ec0db094b5f6fca52fcdb7a0e53f150b329d143d61eb0ac8ad7",
+          "baseState": {
+            "name": "bottle-1-1"
+          },
+          "sha256": "07e6fdd45bc9fb34ee8d6c0f855b927490ab73f9f0d7f56c2017d5936be8c17d"
+        },
+        {
+          "name": "bottle-1-2",
+          "baseSha256": "fd6fb4ae07f9c2b6ec8008f6afdbf160f04e289bbd37512bbbf75d1858d4e29d",
+          "baseState": {
+            "name": "bottle-1-2"
+          },
+          "sha256": "e3439c19baac0514d3e2def94489c971754fb48b46abbd15b51ff5543a22572a"
+        },
+        {
+          "name": "bottle-1-3",
+          "baseSha256": "25a6354bfe09c83552afb54c8c069cd720b772b1a58f31436d8ee201d099dd49",
+          "baseState": {
+            "name": "bottle-1-3"
+          },
+          "sha256": "56bb4d12abb4253a700378a62ba804bd59d9b5fb4bde9ba09e131386625322ca"
+        },
+        {
+          "name": "bottle-1-4",
+          "baseSha256": "e065270f96ea6d601f64baf5024cbbb4b44dbd278b67d542885fcf8907b0c809",
+          "baseState": {
+            "name": "bottle-1-4"
+          },
+          "sha256": "a3491c471fbbb580d3ca869007e9307eb365f66198514652a37cb61126705c35"
+        },
+        {
+          "name": "bottle-1-5",
+          "baseSha256": "ff3d5dd8ba108b0cb56a0308da5b231063b59f96933415d4eb64bd2fcdf3a750",
+          "baseState": {
+            "name": "bottle-1-5"
+          },
+          "sha256": "e7e86d67a5b16316bd482400d908b4742a8ffa3cae89d0250451da6f9f6dcc7b"
+        },
+        {
+          "name": "bottle-1-6",
+          "baseSha256": "5180eb2013bcecf856307fa825eb93f89e207353427e807e08fa28f992b6b666",
+          "baseState": {
+            "name": "bottle-1-6"
+          },
+          "sha256": "a21dab8c42f33407400d1608a1cc8ce518efdedbfa8dc81fd2e8a0fbe2af9460"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Specific/Chemistry/pills.rsi",
+      "source": "SS14_SS220@56ff814176b0b3a81f7600ad68e3df804f01ebd1:Resources/Textures/Objects/Specific/Chemistry/pills.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at https://github.com/tgstation/tgstation/commit/b65a805c0af7cf3566b6cf4486869023dd231add",
+      "consumers": [
+        "Content.Client/Chemistry/UI/ChemMasterWindow.xaml.cs#L33",
+        "Pill",
+        "StrangePill"
+      ],
+      "baseMetaSha256": "8bf4c724fc7c5b344a80fce62aaa25c224b501fa5229ca05420687b95bc8c0ca",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "pill",
+          "baseSha256": "457edee382204791aa7762b44af944ed81c174e2cf603081e82c32adf7e9acbf",
+          "baseState": {
+            "name": "pill"
+          },
+          "sha256": "ec0005735b05164b48b8854fd12a9c93676edf1f5676624c0fd33828d530f101"
+        },
+        {
+          "name": "pill1",
+          "baseSha256": "457edee382204791aa7762b44af944ed81c174e2cf603081e82c32adf7e9acbf",
+          "baseState": {
+            "name": "pill1"
+          },
+          "sha256": "ec0005735b05164b48b8854fd12a9c93676edf1f5676624c0fd33828d530f101"
+        },
+        {
+          "name": "pill10",
+          "baseSha256": "566ecd9d0f969f7cc70ca99856d4089b72f65a0215b8df380c692e3b830f1bca",
+          "baseState": {
+            "name": "pill10"
+          },
+          "sha256": "8bf9e223c2a4a0e6b74e0da2490cb893559f11b427b7dc727ac2600553b2724e"
+        },
+        {
+          "name": "pill11",
+          "baseSha256": "8750487047a7e15ebcdaed66f225ae9c564769b5fe9141b451cf3379a2ab9d6d",
+          "baseState": {
+            "name": "pill11"
+          },
+          "sha256": "5fc9f8c2822c4a96ce96c1eacd465237e4aa86b9857bddd06210f4a5345c3d92"
+        },
+        {
+          "name": "pill12",
+          "baseSha256": "2840c8b86c9f4f661675d54713a58ad404c7c5dde246739423d4ec9e3e851e94",
+          "baseState": {
+            "name": "pill12"
+          },
+          "sha256": "5e4b845db157f7552b073b90556da1b4e3dacefb10e97198e205ffa0554f3877"
+        },
+        {
+          "name": "pill13",
+          "baseSha256": "569759a6293eb53c2af333690ef0f869b6de728360cb6909a7d1408376d521aa",
+          "baseState": {
+            "name": "pill13"
+          },
+          "sha256": "be71a23bf100095a37961a36c152a324c63dacc50de3be88bf2dc0bab9327719"
+        },
+        {
+          "name": "pill14",
+          "baseSha256": "604dfd677adc8607cf3bf37a454e98d7440d53b67182f653f4d6453a89070fb7",
+          "baseState": {
+            "name": "pill14"
+          },
+          "sha256": "8e92a39f762cb4734082c8813a8a72675ff08084b15313b207bb7e23af6f28c7"
+        },
+        {
+          "name": "pill15",
+          "baseSha256": "8422b2fc7012450e282f82f2904e44df4f81a50645dec8c7f73e4a8f6732a983",
+          "baseState": {
+            "name": "pill15"
+          },
+          "sha256": "d010ef5aaefacb460b8a9041bd16f7524455f7479b4a7d57b3ac0c317007a12d"
+        },
+        {
+          "name": "pill16",
+          "baseSha256": "c1e81923692317a7272a335702f0a1eae40d4f5ba91dd4d3ee5ded68263203a9",
+          "baseState": {
+            "name": "pill16"
+          },
+          "sha256": "40cf7ce288e0c2877d93c811b348ed31b5c57a9f0383ffb481479b276ab319d0"
+        },
+        {
+          "name": "pill17",
+          "baseSha256": "d3dcf32b53cce6cc04db269c2d1bf9c2c6ecb029265b6d663992ce45a33fd4b1",
+          "baseState": {
+            "name": "pill17"
+          },
+          "sha256": "504d66e8f04b40e271097e916282d8902fdca384f572c88c88f82c3c2ece30b9"
+        },
+        {
+          "name": "pill18",
+          "baseSha256": "0bab1578f186448c9232a25014bd4ef2189f0d17776cff6bfcbea4429d1d7180",
+          "baseState": {
+            "name": "pill18"
+          },
+          "sha256": "66b618b48095db329bb7820ebfcb1e9a7db26d17c107567814402e6b2ac93276"
+        },
+        {
+          "name": "pill19",
+          "baseSha256": "4e32809fd5c2db9f9fd83c67a190707d8a94ae01d35cbe88a4cfb8aea927759d",
+          "baseState": {
+            "name": "pill19"
+          },
+          "sha256": "c0f9c9965463f0cc5aee1aa8fd6116dab26632aaa331b4a5a7e02cbfbd13c896"
+        },
+        {
+          "name": "pill2",
+          "baseSha256": "e8e9f95de87f5fd7a4448390ca3522ec252421c636550a1ce6d08a0fe2d08780",
+          "baseState": {
+            "name": "pill2"
+          },
+          "sha256": "d841a6484a09b2c054f863bba812ad299ec1fd65a21dfc2fbdb4e8bf94bd6625"
+        },
+        {
+          "name": "pill20",
+          "baseSha256": "ecb123a1543c0893ceb8deaad79edd0768368dbcfe40405e8ab6d5e143a0084d",
+          "baseState": {
+            "name": "pill20"
+          },
+          "sha256": "dd30d284e838ecff782a3c700f1155218a3a12dfacf26d8802168b833ca2b1e8"
+        },
+        {
+          "name": "pill21",
+          "baseSha256": "729e1f0bff3e18a20349dae4be7d6614a13a29a484914291ae03afe9a4caa530",
+          "baseState": {
+            "name": "pill21"
+          },
+          "sha256": "cf11331c141e97b3e1a79eefc1d1bfe8e5f4b5898ba093719e8ccb5bc0e00296"
+        },
+        {
+          "name": "pill3",
+          "baseSha256": "7f8d6d844a460267437daf7b191f53522ee45640d47183a5f0bc67d2a45ed83e",
+          "baseState": {
+            "name": "pill3"
+          },
+          "sha256": "e0c827c6c9f248ea85052c5c96d5e2ba5cf900cd3d7b73579bc19498d7aebd14"
+        },
+        {
+          "name": "pill4",
+          "baseSha256": "3968584e710c06747dd93d35af30e7bbbcca19c9b76fb8de3df00a01b54da71c",
+          "baseState": {
+            "name": "pill4"
+          },
+          "sha256": "a3de03ba46e4665faff667810574cc2991522bc21cb17976e4da26f5cd04a57d"
+        },
+        {
+          "name": "pill5",
+          "baseSha256": "beb1874d87e3daf8d3fa910f3082efe2f264ec3e34cb2f8786d72887790dfe0c",
+          "baseState": {
+            "name": "pill5"
+          },
+          "sha256": "792a7a53eb89c35e6ef1d186661348a1938aa2814bce2576547db423b0be9407"
+        },
+        {
+          "name": "pill6",
+          "baseSha256": "b788b9ba647da43e103316c7a09d2851f13025f63717128bf2334a44aa818707",
+          "baseState": {
+            "name": "pill6"
+          },
+          "sha256": "39a686d02e6131cf0668857eee1e3cacd0ebc2cbc3045dfa3af0d91e652cd749"
+        },
+        {
+          "name": "pill7",
+          "baseSha256": "a8cb487e65ef06ff47828c0c9deb3f50dcfd0f8908dd057c5c2a617f6b2dc005",
+          "baseState": {
+            "name": "pill7"
+          },
+          "sha256": "f79fe796b2ad7654804e764a5b0dda505312091699bedbaf6dd21f49bcbec9fc"
+        },
+        {
+          "name": "pill8",
+          "baseSha256": "0b1afcece120b0ceb19ebf0c12b08fb99a5b497cfe4b501a38033bada5340d06",
+          "baseState": {
+            "name": "pill8"
+          },
+          "sha256": "3e279826b7bde0b97e6aaf6fc6ee42dff003787b01b83b0b23853fe5a3b52c07"
+        },
+        {
+          "name": "pill9",
+          "baseSha256": "46ab952300a2b32eeaf03f9108378dea64d6f1b46ae037168d85bdebad2cc1fb",
+          "baseState": {
+            "name": "pill9"
+          },
+          "sha256": "08ce20faeb7ec4d3aaad72b3f8f26eaf460b6ffcb5eb8853f3115d7ef9d0e1b8"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Specific/Hydroponics/aloe.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Objects/Specific/Hydroponics/aloe.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from https://github.com/tgstation/tgstation/commit/40d89d11ea4a5cb81d61dc1018b46f4e7d32c62a, inhands by mubururu_ (github), Growth stages, harvest, dead, and produce sprites created by Chaoticaa (GitHub), inhands modified by Prole0 (GitHub)\nTaken from tgstation at commit https://github.com/tgstation/tgstation/commit/696dfcc59c9e65e7bbe3923d1f7e880ea384783f, inhands by mubururu_ (github), Growth stages, harvest, dead, and produce sprites created by Chaoticaa (GitHub), Resprite by KREKS",
+      "consumers": [
+        "Aloe",
+        "AloeCream",
+        "AloePlants",
+        "AloeSeeds",
+        "FoodAloe"
+      ],
+      "baseMetaSha256": "092f67e11dffd697f293a90dd33883ceff6dd2c8b70a94d521fc2f810041b06b",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "produce",
+          "baseSha256": "4dd69dca6cb6dc88978e1019a27227bdf63d02b25404c508d945fc8df30c2549",
+          "baseState": {
+            "name": "produce"
+          },
+          "sha256": "c93979b250fe7cddbb160fe9e525aefd365fbe6591a133a6acbe242238b9e6e2"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Specific/Hydroponics/apple.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Objects/Specific/Hydroponics/apple.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from https://github.com/vgstation-coders/vgstation13/commit/1dbcf389b0ec6b2c51b002df5fef8dd1519f8068, inhands by mubururu_ (github), Growth stages, harvest, dead, and produce sprites created by Chaoticaa (GitHub), inhands modified by Prole0 (GitHub)\nTaken from tgstation at commit https://github.com/tgstation/tgstation/commit/696dfcc59c9e65e7bbe3923d1f7e880ea384783f, inhands by mubururu_ (github)",
+      "consumers": [
+        "Apple",
+        "ApplePlants",
+        "AppleSeeds",
+        "FoodApple",
+        "HydroponicsSeeds"
+      ],
+      "baseMetaSha256": "66e4d728474e339ab8dbf1ffce585adb74e7f313a32a1b36196526a6a1800632",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "produce",
+          "baseSha256": "629ad4aa7e455a23d474226d9be586e5dee1b822b8dfef0c16b4cfaeb6625f91",
+          "baseState": {
+            "name": "produce"
+          },
+          "sha256": "3924a88e7b55d1a54e19d4262b6d7b8d1f2d192a86a79e15857735f80a46f96e"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Specific/Hydroponics/berries.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Objects/Specific/Hydroponics/berries.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation: https://github.com/tgstation/tgstation/commit/696dfcc59c9e65e7bbe3923d1f7e880ea384783f, inhands by mubururu_ (github), Growth, harvest, and dead sprites created by Chaoticaa (GitHub), Resprite by Prazat",
+      "consumers": [
+        "Berries",
+        "BerriesBurger",
+        "BerryPlants",
+        "BerrySeeds",
+        "FoodBerries"
+      ],
+      "baseMetaSha256": "a56aa33202e786782c008831605802b61d8085a1cf09c70ba54c894d758afa28",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "produce",
+          "baseSha256": "b8024629719091414caa043b467890cd778f3e57b833f44d91c621af875e6e6c",
+          "baseState": {
+            "name": "produce"
+          },
+          "sha256": "3645df64152dbb7eace5e6d0a5f646e08db11a5ca3eb8f3aa7cc946bbca98d11"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Specific/Hydroponics/blood_tomato.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Objects/Specific/Hydroponics/blood_tomato.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from https://github.com/vgstation-coders/vgstation13 at 1dbcf389b0ec6b2c51b002df5fef8dd1519f8068, inhands by mubururu_ (github), Growth stages, harvest, dead, and produce sprites created by Chaoticaa (GitHub), inhands modified by Prole0 (GitHub), Resprite by KREKS",
+      "consumers": [
+        "BloodTomato",
+        "BloodTomatoPlants",
+        "BloodTomatoSeeds",
+        "FoodBloodTomato"
+      ],
+      "baseMetaSha256": "dc6e51311972d91622f18c8aa8b2c31b2a959b525aba582eae8701249f580566",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "produce",
+          "baseSha256": "c73713da7254df3309df98d38a9da55411e5f5e8487dd4e9e5554caaa7d63138",
+          "baseState": {
+            "name": "produce"
+          },
+          "sha256": "e4596fe50ebce971f3d6d995387c3980f2a7d8c7e4d4f7175ecae1f1ce7ddb1e"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Specific/Hydroponics/blue_tomato.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Objects/Specific/Hydroponics/blue_tomato.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from https://github.com/vgstation-coders/vgstation13 at 1dbcf389b0ec6b2c51b002df5fef8dd1519f8068, inhands by mubururu_ (github), Growth stages, harvest, dead, and produce sprites created by Chaoticaa (GitHub), inhands modified by Prole0 (GitHub), Resprite by KREKS",
+      "consumers": [
+        "BlueTomato",
+        "BlueTomatoPlants",
+        "BlueTomatoSeeds",
+        "FoodBlueTomato"
+      ],
+      "baseMetaSha256": "dc6e51311972d91622f18c8aa8b2c31b2a959b525aba582eae8701249f580566",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "produce",
+          "baseSha256": "5e7212a790b025db84ee5c4454fec1f65ddc3968ebca6a6cae1bc6b6a35f9fba",
+          "baseState": {
+            "name": "produce"
+          },
+          "sha256": "4187d0569c9b61d57b12f3147216032ed4b603da5b9f0d2e3a9b0c6908c334f4"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Specific/Hydroponics/bungo.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Objects/Specific/Hydroponics/bungo.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation: https://github.com/tgstation/tgstation/commit/b3399ffe39f9ace645123c98323c4832412cc641 Resprite by KREKS",
+      "consumers": [
+        "Bungo",
+        "BungoPlants",
+        "BungoSeeds",
+        "FoodBungo",
+        "FoodBungoPit"
+      ],
+      "baseMetaSha256": "3dadca2e6c16853f7bd2c58424b2539d926ec33aa6cb279076cf6bd10c2875fb",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "produce",
+          "baseSha256": "a2c6e8a766407adda49340efd32f15ae3e3bc5271a57e7e22be690703e3714f8",
+          "baseState": {
+            "name": "produce"
+          },
+          "sha256": "fdacb750fb5971bfd04ba8de3a5abf5f0484776a9f2e8f1592e4be8c5f23fc15"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Specific/Hydroponics/cabbage.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Objects/Specific/Hydroponics/cabbage.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from https://github.com/vgstation-coders/vgstation13/commit/b459ea3fdee965bdc3e93e7983ad7fa610d05c12#diff-3fdb6bdffec70eb17e6315b5cc5447b4cc73d39f583f077f064ad70f286138fa, inhands by mubururu_ (github), Growth stages, harvest, dead, and produce created by Chaoticaa (GitHub), inhands modified by Prole0 (GitHub), Resprite by Prazat",
+      "consumers": [
+        "Cabbage",
+        "CabbagePlants",
+        "CabbageSeeds",
+        "FoodCabbage"
+      ],
+      "baseMetaSha256": "f17f4339d69d08cbe71e69447f519bdd8c3aae7c39914d3c18e6550238c1c72d",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "produce",
+          "baseSha256": "1ff38c52ffedb5f82daa7c4abffaa33c0b9f3db1e31f596e228a94a5c3839a69",
+          "baseState": {
+            "name": "produce"
+          },
+          "sha256": "bc1d65e04589fee58675638d176f8699a9ad584a1cbc73bf98def3dca11f26c0"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Specific/Hydroponics/cannabis.rsi",
+      "source": "SS14_SS220@56ff814176b0b3a81f7600ad68e3df804f01ebd1:Resources/Textures/Objects/Specific/Hydroponics/cannabis.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/696dfcc59c9e65e7bbe3923d1f7e880ea384783f & dried recolored",
+      "consumers": [
+        "CannabisPlants",
+        "CannabisSeeds",
+        "LeavesCannabis"
+      ],
+      "baseMetaSha256": "ba6848e071f619b44b77a3be302ab19e46e6dec331d1637a93fc9d20fb115317",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "dried",
+          "baseSha256": "cc45c0891c4c0de55e6eeeb62ac38593ef71ac91ec94aac837d6c5846c2c52b2",
+          "baseState": {
+            "name": "dried"
+          },
+          "sha256": "adfcdc187c1f025cf344fc629f7fb53a5485dbb07b136d58eb9bda18afa8f35c"
+        },
+        {
+          "name": "produce",
+          "baseSha256": "1670b5aabec09acbdfad23018566da4d563c283c887c15bc5d78dab12800eeb1",
+          "baseState": {
+            "name": "produce"
+          },
+          "sha256": "de3a521177303e3e427bd0e9e09bec04683bacfe0961d49c42b3763003e97f67"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Specific/Hydroponics/carrot.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Objects/Specific/Hydroponics/carrot.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/696dfcc59c9e65e7bbe3923d1f7e880ea384783f, inhands by mubururu_ (github)",
+      "consumers": [
+        "Carrot",
+        "CarrotBurger",
+        "CarrotPlants",
+        "CarrotSeeds",
+        "FoodCarrot"
+      ],
+      "baseMetaSha256": "fde9b05fa05f54451b3333c627418dfef71efb4fe4b37b79e5c1103439cee05e",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "produce",
+          "baseSha256": "c5f0a7d78eec29ddb4b8db0286be7ff77bc1af13eb7adbfc84a3138a608d33b7",
+          "baseState": {
+            "name": "produce"
+          },
+          "sha256": "07c80a077ad100041282ea8e5a5211e1c2e365f0d5c677457031bac1e9ceb011"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Specific/Hydroponics/chanterelle.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Objects/Specific/Hydroponics/chanterelle.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from https://github.com/tgstation/tgstation/commit/696dfcc59c9e65e7bbe3923d1f7e880ea384783f, inhands by mubururu_ (github), Resprite by Prazat",
+      "consumers": [
+        "Chanterelle",
+        "ChanterellePlants",
+        "ChanterelleSeeds",
+        "FoodMushroom"
+      ],
+      "baseMetaSha256": "fde9b05fa05f54451b3333c627418dfef71efb4fe4b37b79e5c1103439cee05e",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "produce",
+          "baseSha256": "90d8f91a3a7127d9bd5f1765f4914ee0b41c3dd8395ceaed921a5b52df682e97",
+          "baseState": {
+            "name": "produce"
+          },
+          "sha256": "e6303804f92da04e7f878bc46feb657a9e99ff3e79b2ae21f3e093ae53242b70"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Specific/Hydroponics/chili.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Objects/Specific/Hydroponics/chili.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from https://github.com/vgstation-coders/vgstation13, inhands by mubururu_ (github), Growth stages, harvest, dead, and produce sprites created by Chaoticaa (GitHub), inhands modified by Prole0 (GitHub)\nTaken from tgstation at commit https://github.com/tgstation/tgstation/commit/696dfcc59c9e65e7bbe3923d1f7e880ea384783f, inhands by mubururu_ (github), Growth stages, harvest, dead, and produce sprites created by Chaoticaa (GitHub), Resprite by Prazat",
+      "consumers": [
+        "ChiliPepper",
+        "ChiliPlants",
+        "ChiliSeeds",
+        "FoodChiliPepper"
+      ],
+      "baseMetaSha256": "3a2256d176f981e20805fd492823dae16c75997635d5cfa2cd3932a5fbd89e5d",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "produce",
+          "baseSha256": "fc408eccf1eea5f09456407443ca048711a836d56638b7e7872d14ba8e3a3aa2",
+          "baseState": {
+            "name": "produce"
+          },
+          "sha256": "3676ddd837daf88130d539345d5310b1da59a003c3476cf3ffa2e4e867fcab55"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Specific/Hydroponics/chilly.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Objects/Specific/Hydroponics/chilly.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from https://github.com/vgstation-coders/vgstation13/commit/b459ea3fdee965bdc3e93e7983ad7fa610d05c12, inhands by mubururu_ (github), Growth stages, harvest, dead, and produce sprites created by Chaoticaa (GitHub), inhands modified by Prole0 (GitHub), Resprite by KREKS and Prazat",
+      "consumers": [
+        "ChillyPepper",
+        "ChillyPlants",
+        "ChillySeeds",
+        "FoodChillyPepper"
+      ],
+      "baseMetaSha256": "0279d7d31c0b5a42a8db0ada51e5e353d0e82eba783f4b25f4cb1c8474c3e240",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "produce",
+          "baseSha256": "18a474fd41820dd3a0800c07a0497b18a54027e056dcbbc0e23e93d385dd2545",
+          "baseState": {
+            "name": "produce"
+          },
+          "sha256": "76d73a39bc5f3267743e4d5c624bbd25a248325ed3ab8c366e349296764e3b00"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Specific/Hydroponics/corn.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Objects/Specific/Hydroponics/corn.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/696dfcc59c9e65e7bbe3923d1f7e880ea384783f",
+      "consumers": [
+        "Corn",
+        "CornPlants",
+        "CornSeeds",
+        "FoodCorn",
+        "FoodCornTrash"
+      ],
+      "baseMetaSha256": "5715076d14da029649569aa48ace786223180a8ef323dbdcd7fd9a986ed30a32",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "cob",
+          "baseSha256": "f7eaa3adf97ae38d31aebb037e3f1a20358df129f8a7c516bba193cac51ac4a7",
+          "baseState": {
+            "name": "cob"
+          },
+          "sha256": "a2c29541d59f9871913e3bfaeec29c3856cb67b2621372bc61f11f5454cc0a21"
+        },
+        {
+          "name": "produce",
+          "baseSha256": "cde39df6500b6d7ca92a4eeef8b4ab14d727dd23c00f8934b85068b5ce9de5dd",
+          "baseState": {
+            "name": "produce"
+          },
+          "sha256": "d8c2c498ae544f5cfb19accf4839fc647e169419029f7d70994c220481bb2b57"
+        },
+        {
+          "name": "produce_big",
+          "baseSha256": "5d157cfb6d6fe754b8ab1eadff48b5f13f4d71566633abe87f332baab428a377",
+          "baseState": {
+            "name": "produce_big"
+          },
+          "sha256": "4acf3c2102cda55d21eab17595fa7b29e79a2571c0d0a79f49336b0a07e65c72"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Specific/Hydroponics/cotton.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Objects/Specific/Hydroponics/cotton.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at https://github.com/tgstation/tgstation/blob/master/icons/obj/service/hydroponics/harvest.dmi, inhands by mubururu_ (github), modified by Prazat",
+      "consumers": [
+        "CottonBol",
+        "CottonPlants",
+        "CottonSeeds"
+      ],
+      "baseMetaSha256": "e5ce2ce42923206915885887ca27abe68a581a37f04b1bf2339e6c67a2566470",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "produce",
+          "baseSha256": "697cb13a07a432a3f13c1119de98ce309efa8576c00962645e7539dd05dfdd35",
+          "baseState": {
+            "name": "produce"
+          },
+          "sha256": "bb218630689cb94e2aa3c4dd2741738a76017dcad55215abf5724209a92c3fcb"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Specific/Hydroponics/eggplant.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Objects/Specific/Hydroponics/eggplant.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from https://github.com/vgstation-coders/vgstation13/commit/1dbcf389b0ec6b2c51b002df5fef8dd1519f8068, inhands by mubururu_ (github), produce modified from https://github.com/space-wizards/space-station-14/commit/484eb0bba44d3e014873e7d7026a99d7ba56f7b9#diff-5b9a7a38ef618b5f482f5baf4bb8db27dc87f9af7602d67cae9133e624aa3f91 by Chaoticaa (GitHub), Growth, harvest, and dead created by Chaoticaa (GitHub), inhands modified by Prole0 (GitHub)\nTaken from tgstation at commit https://github.com/tgstation/tgstation/commit/696dfcc59c9e65e7bbe3923d1f7e880ea384783f, inhands by mubururu_ (github), produce modified from https://github.com/space-wizards/space-station-14/commit/484eb0bba44d3e014873e7d7026a99d7ba56f7b9#diff-5b9a7a38ef618b5f482f5baf4bb8db27dc87f9af7602d67cae9133e624aa3f91 by Chaoticaa (GitHub), Growth, harvest, and dead created by Chaoticaa (GitHub), Resprite by KREKS",
+      "consumers": [
+        "EggplantPlants",
+        "EggplantSeeds",
+        "FoodEggplant"
+      ],
+      "baseMetaSha256": "febfc66b547081437b654f72e9a439ffef417042f784702f0ba9350c63c1cc02",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "produce",
+          "baseSha256": "a929b15c818ea6ac0b84bd2f85ef3e95eebcb24c59602bb7c95943a17e7e24c9",
+          "baseState": {
+            "name": "produce"
+          },
+          "sha256": "96f4be293bc17efb8b994e296c659c3b9bfaa9865b8741a04cbb151273263856"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Specific/Hydroponics/eggy.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Objects/Specific/Hydroponics/eggy.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/696dfcc59c9e65e7bbe3923d1f7e880ea384783f and recolor white, Resprite by KREKS",
+      "consumers": [
+        "EggyPlants",
+        "EggySeeds"
+      ],
+      "baseMetaSha256": "89b252ec2d1f5498b5fda4e0abfde913393936ee005a922ffd535dd79b008dfc",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "produce",
+          "baseSha256": "bb38da24e6e6b7d2ff4c78b19ca1a12e7065915017cc5c198097436577a98786",
+          "baseState": {
+            "name": "produce"
+          },
+          "sha256": "2659fff5469580f1e1b058ce7d9591f0acf4ef2236dec1beb289499753677c7a"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Specific/Hydroponics/fly_amanita.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Objects/Specific/Hydroponics/fly_amanita.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from https://github.com/tgstation/tgstation/commit/40d89d11ea4a5cb81d61dc1018b46f4e7d32c62a, inhands by mubururu_ (github), produce created by Chaoticaa (GitHub), Growth stages, harvest, and dead modified by Chaoticaa (GitHub), inhands modified by Prole0 (GitHub), Resprite by Prazat",
+      "consumers": [
+        "FlyAmanita",
+        "FlyAmanitaPlants",
+        "FlyAmanitaSeeds",
+        "FoodFlyAmanita"
+      ],
+      "baseMetaSha256": "90d2bd7afcbe0646363fed11420397ded64d655a7eed3ebf2e70327985e1b9bd",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "produce",
+          "baseSha256": "6f13542183042b72763b4d7a1e8d600369a2bd19cec76c882ab7a4201b97f7d8",
+          "baseState": {
+            "name": "produce"
+          },
+          "sha256": "a39c6ca3d6be81ea68ce44dc4b97500748d4f15ae82136177781c24c1b8475be"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Specific/Hydroponics/galaxythistle.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Objects/Specific/Hydroponics/galaxythistle.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from https://github.com/tgstation/tgstation/commit/40d89d11ea4a5cb81d61dc1018b46f4e7d32c62a, inhands by mubururu_ (github), modified by KREKS",
+      "consumers": [
+        "FoodGalaxythistle",
+        "Galaxythistle",
+        "GalaxythistleBurger",
+        "GalaxythistlePlants",
+        "GalaxythistleSeeds",
+        "HydroponicsSeedsMedicinal"
+      ],
+      "baseMetaSha256": "fbeb0d834be98eed8ada4d5afb44be2df173c38d92f669a501808c9e7ff214d8",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "produce",
+          "baseSha256": "7b64d132e3f7dad012ede681a010cf0c23121a26afc1cfccac9708876dfa2fac",
+          "baseState": {
+            "name": "produce"
+          },
+          "sha256": "48261d61a11a7919cb8d3443c91659d6e594bab4bcd8337d2efa58a28726ad72"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Specific/Hydroponics/garlic.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Objects/Specific/Hydroponics/garlic.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from https://github.com/tgstation/tgstation/commit/9f2e55e83cb93e7124d06c705d1942dfec63c93a Resprite by KREKS",
+      "consumers": [
+        "FoodGarlic",
+        "Garlic",
+        "GarlicBurger",
+        "GarlicPlants",
+        "GarlicSeeds"
+      ],
+      "baseMetaSha256": "c26c007936f510a92919e5d7477a80f157a76ed653c5d0736b0b2aeb33831a18",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "produce",
+          "baseSha256": "663e0256297123829b11b08d262d79ee68a5c25cd0df8e21b9982c1a63044069",
+          "baseState": {
+            "name": "produce"
+          },
+          "sha256": "2f2e0c0214c1a9d5a3b2ca49602565d599821eeec415acd08fc7f1a35204fedd"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Specific/Hydroponics/gatfruit.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Objects/Specific/Hydroponics/gatfruit.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/696dfcc59c9e65e7bbe3923d1f7e880ea384783f, inhands by mubururu_ (github)",
+      "consumers": [
+        "FoodGatfruit",
+        "Gatfruit",
+        "GatfruitBurger",
+        "GatfruitPlants",
+        "GatfruitSeeds"
+      ],
+      "baseMetaSha256": "7a54f0c692765fb2bd1b538371b5a5206068d4d91d4bc6b9dbdf9624313b8095",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "produce",
+          "baseSha256": "2fb398237998911f7cc80b34b3af98da3ac4f6598656993b79c30a12cdc7a5aa",
+          "baseState": {
+            "name": "produce"
+          },
+          "sha256": "4651bf1276216f8ab9f2caff51a1129520f1815b7251e54360c11ea887ea98aa"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Specific/Hydroponics/glasstle.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Objects/Specific/Hydroponics/glasstle.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from https://github.com/tgstation/tgstation/commit/40d89d11ea4a5cb81d61dc1018b46f4e7d32c62a Resprite by KREKS",
+      "consumers": [
+        "FoodGlasstle",
+        "Glasstle",
+        "GlasstleBurger",
+        "GlasstlePlants",
+        "GlasstleSeeds"
+      ],
+      "baseMetaSha256": "385b7b7ed78c7558528be7e622722c932bb0789daf40896c5bb98e8d8905ae69",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "produce",
+          "baseSha256": "e8976c4b5b584a436461c9f7793ea8bba32fadab53967ad4eb655d21c17561ce",
+          "baseState": {
+            "name": "produce"
+          },
+          "sha256": "e527db7a51328d052d7397cc0af98b8f58587b278cc03e97bf0db13772f054e4"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Specific/Hydroponics/golden_apple.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Objects/Specific/Hydroponics/golden_apple.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from https://github.com/vgstation-coders/vgstation13/commit/1dbcf389b0ec6b2c51b002df5fef8dd1519f8068, inhands by mubururu_ (github), Growth stages, harvest, dead, and produce sprites created by Chaoticaa (GitHub), inhands modified by Prole0 (GitHub), Resprite by KREKS",
+      "consumers": [
+        "FoodGoldenApple",
+        "GoldenApple",
+        "GoldenApplePlants",
+        "GoldenAppleSeeds"
+      ],
+      "baseMetaSha256": "66e4d728474e339ab8dbf1ffce585adb74e7f313a32a1b36196526a6a1800632",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "produce",
+          "baseSha256": "747ca59be6e67f93d3a254626030c0b789bbd72d69e585e33d3b1649d223ea44",
+          "baseState": {
+            "name": "produce"
+          },
+          "sha256": "c313f78d04791bb29752ebab3ea4afa9888dba7e4250526bb8fdff7adb5f9343"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Specific/Hydroponics/grape.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Objects/Specific/Hydroponics/grape.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from https://github.com/vgstation-coders/vgstation13/commit/b459ea3fdee965bdc3e93e7983ad7fa610d05c12, Growth stages, harvest, dead, and produce created by Chaoticaa (GitHub), inhands by mubururu_ (github), inhands modified by Prole0 (GitHub), Resprite by KREKS",
+      "consumers": [
+        "FoodGrape",
+        "GrapePlants",
+        "GrapeSeeds"
+      ],
+      "baseMetaSha256": "897b185426fa7d58fac0bc855e9aeea40716a1d91758bd07a10aa4e7d6db18bd",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "produce",
+          "baseSha256": "2dec20888714d37eba1d1c3eea55f4bc95160fd22f103d6df79acd22f2e70184",
+          "baseState": {
+            "name": "produce"
+          },
+          "sha256": "67525de397d73f33e02a928f8767a48259bc51320d73f082f11357755ccd80d8"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Specific/Hydroponics/lemon.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Objects/Specific/Hydroponics/lemon.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from https://github.com/vgstation-coders/vgstation13/commit/1dbcf389b0ec6b2c51b002df5fef8dd1519f8068, inhands by mubururu_ (github), Growth stages, harvest, dead, and produce created by Chaoticaa (GitHub), inhands modified by Prole0 (GitHub)\nTaken from tgstation at commit https://github.com/tgstation/tgstation/commit/696dfcc59c9e65e7bbe3923d1f7e880ea384783f, inhands by mubururu_ (github), Growth stages, harvest, dead, and produce created by Chaoticaa (GitHub)",
+      "consumers": [
+        "FoodLemon",
+        "Lemon",
+        "LemonPlants",
+        "LemonSeeds"
+      ],
+      "baseMetaSha256": "3a1a536356058bcc4ae98b5a2157dfef3c4614c6441f22f264b63068d08abb68",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "produce",
+          "baseSha256": "c32a1aac327929630c8d572167c130dd1c250f2361d0fdf5569b3d4cc7469081",
+          "baseState": {
+            "name": "produce"
+          },
+          "sha256": "8052fe2b3bc52a5b8d2ffe47c30766643a65388df65734959ffa9bbd5e546676"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Specific/Hydroponics/lemoon.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Objects/Specific/Hydroponics/lemoon.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken and resprite from https://github.com/vgstation-coders/vgstation13/commit/1dbcf389b0ec6b2c51b002df5fef8dd1519f8068 Resprite by KREKS",
+      "consumers": [
+        "FoodLemoon",
+        "Lemoon",
+        "LemoonPlants",
+        "LemoonSeeds"
+      ],
+      "baseMetaSha256": "606feb176180b58031f66f30d1be6dac26668e80da3f93e8188ed271a8a1b3d0",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "produce",
+          "baseSha256": "e7ba0986dd6046d4a9499b4872e03bd02f4311ed352486273e7638c1e2e83d7e",
+          "baseState": {
+            "name": "produce"
+          },
+          "sha256": "a28a24f45bcffe760b4c618633b7aa5790a5b71a45e61faa22136be285a189b0"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Specific/Hydroponics/lily.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Objects/Specific/Hydroponics/lily.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from https://github.com/tgstation/tgstation/commit/40d89d11ea4a5cb81d61dc1018b46f4e7d32c62a seed modified by potato1234_X (github) for ss14, equipped-HELMET taken from tgstation at commit https://github.com/tgstation/tgstation/commit/4f6190e2895e09116663ef282d3ce1d8b35c032e and changed hue, Resprite by KREKS",
+      "consumers": [
+        "FoodLily",
+        "Lily",
+        "LilyPlants",
+        "LilySeeds"
+      ],
+      "baseMetaSha256": "0e2850f762a6d0b0fd1ca172e3c707f385176372dff21eb14b001e922d9ab8d7",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "produce",
+          "baseSha256": "eac271ff20b79e0d786d3c9cd37b422ec12f23899592731e1c1a416b889f3172",
+          "baseState": {
+            "name": "produce"
+          },
+          "sha256": "ae8c1d3aa6e44eda3a71c77265f52e2f49b476a090ac34cc87860f808e785489"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Specific/Hydroponics/lime.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Objects/Specific/Hydroponics/lime.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from https://github.com/vgstation-coders/vgstation13/commit/1dbcf389b0ec6b2c51b002df5fef8dd1519f8068, inhands by mubururu_ (github), Growth stages, harvest, dead, and produce created by Chaoticaa (GitHub), inhands modified by Prole0 (GitHub), Resprite by KREKS",
+      "consumers": [
+        "FoodLime",
+        "Lime",
+        "LimePlants",
+        "LimeSeeds"
+      ],
+      "baseMetaSha256": "3a1a536356058bcc4ae98b5a2157dfef3c4614c6441f22f264b63068d08abb68",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "produce",
+          "baseSha256": "c54dbefb33e16c7530aa8e72e974fc4cbdeadac051e26ff130e2025cda8279db",
+          "baseState": {
+            "name": "produce"
+          },
+          "sha256": "c2cd673528e67e53a058fd1d3b970c517cd29cfe67ef7af2f174155bdf2885be"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Specific/Hydroponics/onion_red.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Objects/Specific/Hydroponics/onion_red.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at https://github.com/tgstation/tgstation/commit/9b0c2e771e9d2442dd7d21c019b970c1299b5cf4, inhands by mubururu_ (github), seed modified from https://github.com/space-wizards/space-station-14/pull/23210/files#diff-6b89a02e399bc4dd9c50c16ad274a353a92c8a0f462083fab0c1e5045d957ad2 by Chaoticaa (GitHub), slice modified from https://github.com/space-wizards/space-station-14/pull/3436/files#diff-65d1e265b787136da82b8e8b56ede11fdb879c31f9d14b4236d33a9a89d6a815 by Chaoticaa (GitHub), Growth, harvest, dead, and produce created by Chaoticaa (GitHub), inhands modified by Prole0 (GitHub), Resprite by KREKS",
+      "consumers": [
+        "FoodOnionRed",
+        "FoodOnionRedSlice",
+        "OnionRedPlants",
+        "OnionRedSeeds",
+        "OnionRedSlice",
+        "OnionRedSliceBurger",
+        "RandomProduce"
+      ],
+      "baseMetaSha256": "4d391da0f600c36a7455c70dd2ad9013fb81f9be7ba39f671d832adafb7d231e",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "produce",
+          "baseSha256": "b6d02b485d0b6c6f0bf64eb616470db4fa591e7e188423436306f28df2e1de9e",
+          "baseState": {
+            "name": "produce"
+          },
+          "sha256": "1a9bcfca2b888793512442e34965b254275d4935c689000e49f9eba741deb829"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Specific/Hydroponics/orange.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Objects/Specific/Hydroponics/orange.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from https://github.com/vgstation-coders/vgstation13/commit/1dbcf389b0ec6b2c51b002df5fef8dd1519f8068, inhands by mubururu_ (github), seed.png modified from https://github.com/space-wizards/space-station-14/pull/23210/files#diff-1ee24e9bb4023f490a3f87c861b65e459bd3fda10e688471cdf72b8a8aab381b by Chaoticaa (github), Growth stages, harvest, dead, and produce created by Chaoticaa (GitHub), inhands modified by Prole0 (GitHub), Resprite by KREKS",
+      "consumers": [
+        "FoodOrange",
+        "Orange",
+        "OrangePlants",
+        "OrangeSeeds"
+      ],
+      "baseMetaSha256": "e502ed907f0363eb95b7c3ba1c600481db3a5cb03e290d0f6be0864bdffb130f",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "produce",
+          "baseSha256": "4e20eb2d47f3ac11a2521e9af12be8b2216d5605d876327905a8a5b5ab4f0ae6",
+          "baseState": {
+            "name": "produce"
+          },
+          "sha256": "001092b3bad4443265fa3b65bd835715734fcc7cb1c29e357ecb03d452125ca9"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Specific/Hydroponics/poppy.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Objects/Specific/Hydroponics/poppy.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from https://github.com/tgstation/tgstation/commit/40d89d11ea4a5cb81d61dc1018b46f4e7d32c62a, equipped-HELMET taken from tgstation at commit https://github.com/tgstation/tgstation/commit/4f6190e2895e09116663ef282d3ce1d8b35c032e Resprite by KREKS",
+      "consumers": [
+        "FoodPoppy",
+        "Poppy",
+        "PoppyPlants",
+        "PoppySeeds",
+        "flowerwreath"
+      ],
+      "baseMetaSha256": "87de4f403a12197b4be3058a6815f9b4ad02d550bfedb1db907de397fe3cc32a",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "produce",
+          "baseSha256": "972de302a1ac37e29bbaa2c4aedcff64f5a242ce5e68f8b3889f12c768978fd5",
+          "baseState": {
+            "name": "produce"
+          },
+          "sha256": "f4ee4216a58d58b344ef2c8de23dbccb069e3627fb1c35220f62625338e2278e"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Specific/Hydroponics/potato.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Objects/Specific/Hydroponics/potato.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from https://github.com/vgstation-coders/vgstation13/commit/1dbcf389b0ec6b2c51b002df5fef8dd1519f8068, inhands by mubururu_ (github), Growth stages, dead, harvest, and produce created by Chaoticaa (GitHub), inhands modified by Prole0 (GitHub), Resprite by KREKS",
+      "consumers": [
+        "FoodPotato",
+        "HotPotato",
+        "Potato",
+        "PotatoPlants",
+        "PotatoSeeds",
+        "PowerCellPotato"
+      ],
+      "baseMetaSha256": "a73addcd64da8a7ff30233f121777f0b98e66b26b544ecbe239e5a3f9410e6cf",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "produce",
+          "baseSha256": "e00d8cf96dc1442eb49eabf61dcc2153b3c6803850df7466958ce4e5ad052e55",
+          "baseState": {
+            "name": "produce"
+          },
+          "sha256": "207b38a76f6a6b4a86717b6b72c3ae31499bff618d6eba9938c1a174aef105dc"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Specific/Hydroponics/pyrotton.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Objects/Specific/Hydroponics/pyrotton.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Drawn by Ubaser, using the cotton sprites as a base. inhands by mubururu_ (github), Resprite by KREKS",
+      "consumers": [
+        "PyrottonBol",
+        "PyrottonPlants",
+        "PyrottonSeeds"
+      ],
+      "baseMetaSha256": "27f296641d0a6b7a4eb4c0f24bcb3bf57f560de7b6958a1a475190a70f4b8792",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "produce",
+          "baseSha256": "06d53817d863f8b0c96da39ca5d50ed65a7a39b2624b278c3cdc9435a4729fd7",
+          "baseState": {
+            "name": "produce"
+          },
+          "sha256": "1a704be646535625679af58090b8de3e81bb9df7f9fcbef817694b874ab7402b"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Specific/Hydroponics/rainbow_cannabis.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Objects/Specific/Hydroponics/rainbow_cannabis.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from https://github.com/vgstation-coders/vgstation13 at 1dbcf389b0ec6b2c51b002df5fef8dd1519f8068 and modified by potato1234_x, Resprite by KREKS",
+      "consumers": [
+        "GroundCannabisRainbow",
+        "LeavesCannabisRainbow",
+        "LeavesCannabisRainbowDried",
+        "RainbowCannabisPlants",
+        "RainbowCannabisSeeds"
+      ],
+      "baseMetaSha256": "72e10f6fae0fc2cc3f3117d0eb695d4740778e79e3291d2ee8e6e7368be11aaf",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "dried",
+          "baseSha256": "68a9f1a40d0390e2449499ba31607c30de1f8b596be8c2c45e39a6ff4361fc4f",
+          "baseState": {
+            "name": "dried"
+          },
+          "sha256": "def8e7812c2b9f52c54df4009bb03ff7f11f18eeddb2841f1a0aa54c80d472bc"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Specific/Hydroponics/soybeans.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Objects/Specific/Hydroponics/soybeans.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from https://github.com/BeeStation/BeeStation-Hornet/commit/bd870d649cc8ac9d8af2fbc046af4a79afb5ab28 modified by KREKS",
+      "consumers": [
+        "FoodSoybeans",
+        "SoybeanPlants",
+        "SoybeanSeeds",
+        "Soybeans",
+        "SoybeansBurger"
+      ],
+      "baseMetaSha256": "6b64a69ac9cefc9ff324a9fd2d6a7a647d078f21c6da7b31e2e5642b10e86752",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "produce",
+          "baseSha256": "2d8f0cb4b52b43a11e6cc623d08a76746e6dafd1ab7075c798eeca0c8b2b18a5",
+          "baseState": {
+            "name": "produce"
+          },
+          "sha256": "e980c99e1231ebf7b05094a891f1178b6a1b82ed2eaa798945411589a5225fc1"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Specific/Hydroponics/steelcap.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Objects/Specific/Hydroponics/steelcap.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from https://github.com/tgstation/tgstation/commit/dccc1e60a3c151e2b7fac26da7b3087757f1e116, inhands by mubururu_ (github), Resprite by KREKS",
+      "consumers": [
+        "SteelLog",
+        "SteelcapPlants",
+        "SteelcapSeeds"
+      ],
+      "baseMetaSha256": "ba0584415cde8ec2c4252630fb0a7ab05ef619649dc1d252d945f76cd360197a",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "produce",
+          "baseSha256": "9ba82ee6bda7f4a39237ab60f79a51ebe93ffb7aac02c6af6a1e97fbb509bf84",
+          "baseState": {
+            "name": "produce"
+          },
+          "sha256": "3894f6de8c22273c397b558fd42c527f92b54b698eea974cecd5f729d87ef35f"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Specific/Hydroponics/sugarcane.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Objects/Specific/Hydroponics/sugarcane.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from https://github.com/vgstation-coders/vgstation13/commit/1dbcf389b0ec6b2c51b002df5fef8dd1519f8068, inhands by mubururu_ (github), Growth stages, harvest, dead, and produce sprites created by Chaoticaa (GitHub), inhands modified by Prole0 (GitHub)",
+      "consumers": [
+        "Sugarcane",
+        "SugarcanePlants",
+        "SugarcaneSeeds"
+      ],
+      "baseMetaSha256": "4290014d66de757bc519edf4fb87a7228f9673378adf559268d3a0b137df4c8a",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "produce",
+          "baseSha256": "4edda4f155646358873afafaf5d27672284097ab7e06a622dc870dbe9ba4d21d",
+          "baseState": {
+            "name": "produce"
+          },
+          "sha256": "d10f142d53c9e6c22626f3ae9d2d30cc2c7ab006c9a5dbdf976387a3e0f02eae"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Specific/Hydroponics/tobacco.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Objects/Specific/Hydroponics/tobacco.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/696dfcc59c9e65e7bbe3923d1f7e880ea384783f",
+      "consumers": [
+        "LeavesCannabisDried",
+        "LeavesTobacco",
+        "LeavesTobaccoDried",
+        "TobaccoPlants",
+        "TobaccoSeeds"
+      ],
+      "baseMetaSha256": "6bf12094097d3a73351bde00621ea1a5a5a91f1bcc1eb3f03d5b38b9003f1f64",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "produce",
+          "baseSha256": "db8e8527144a1eaaf4e4c32596862eca8f4168b067539be7c31ded2df3852557",
+          "baseState": {
+            "name": "produce"
+          },
+          "sha256": "f925f27030501874fdd1377374b5e7f2b7f99eb3fec9afbffd9d790235fe6db2"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Specific/Hydroponics/tomato.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Objects/Specific/Hydroponics/tomato.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/696dfcc59c9e65e7bbe3923d1f7e880ea384783f, inhands by mubururu_ (github), Growth stages, harvest, dead, and produce sprites created by Chaoticaa (GitHub), modified by KREKS",
+      "consumers": [
+        "FoodTomato",
+        "Tomato",
+        "TomatoPlants",
+        "TomatoSeeds"
+      ],
+      "baseMetaSha256": "1ed88a00a1614155d10342a998636ba3d23dfc39981c67ee211bdbd0f497a1c7",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "produce",
+          "baseSha256": "4351d9903189f98f1f8edecdc436095e031d2a9663f7a7bfa3998e4bc3267a03",
+          "baseState": {
+            "name": "produce"
+          },
+          "sha256": "e6d6650101f3262c64707e37493299c7cab887d7acd5baa4152380f394a856f0"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Specific/Hydroponics/watermelon.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Objects/Specific/Hydroponics/watermelon.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from https://github.com/vgstation-coders/vgstation13/commit/b459ea3fdee965bdc3e93e7983ad7fa610d05c12 and https://github.com/tgstation/tgstation/commit/ead6d8d59753ef033efdfad17f337df268038ff3, inhands by mubururu_ (github), slice.png modified from https://github.com/space-wizards/space-station-14/pull/14587/files#diff-3d6e5b157c429de7aa62396e8677d0a2fab073a2d6d6e796af4931cb8d979330 by Chaoticaa (GitHub), Growth stages, harvest, dead, and produce sprites Created by Chaoticaa (GitHub), Resprite by KREKS",
+      "consumers": [
+        "FoodWatermelon",
+        "FoodWatermelonSlice",
+        "WatermelonPlants",
+        "WatermelonSeeds",
+        "WatermelonSlice",
+        "WatermelonSliceBurger"
+      ],
+      "baseMetaSha256": "6a95192e825e4886447ca3741c163b19d307747b8e0a7612723dd64af0104ce3",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "produce",
+          "baseSha256": "041714828631c55ddb200173fd435c9e4022834cbcb9bfa09c756e619a29f63e",
+          "baseState": {
+            "name": "produce"
+          },
+          "sha256": "e1ea1d5a6ac277f6f8fe95862e48a0124221eb9ec68d1a962b6c8220f1f853ae"
+        },
+        {
+          "name": "slice",
+          "baseSha256": "81fd742225ec43b050b517bc879807a6bcd6947b0d585cbde9c6a432220a9b80",
+          "baseState": {
+            "name": "slice"
+          },
+          "sha256": "74639ceba008018716a716ac876c09b58d2e9a80d8741536432323ca095a0974"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Specific/Janitorial/soap.rsi",
+      "source": "SS14_SS220@56ff814176b0b3a81f7600ad68e3df804f01ebd1:Resources/Textures/Objects/Specific/Janitorial/soap.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from TauCeti at https://github.com/TauCetiStation/TauCetiClassic/blob/b002a84896ae8c0aeb4f456429ef84e67f28791a/icons/obj/items.dmi",
+      "consumers": [
+        "ActionSlippery",
+        "AdminSmiteSuperSlip",
+        "BaseSoap",
+        "RandomSoap",
+        "SlipocalypseClusterSoap"
+      ],
+      "baseMetaSha256": "c73f704783cd1a8dd0d1a3b1bd32a13f5706af75e7e31fd4b1d123806b043816",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "deluxe-1",
+          "baseSha256": "04ea2141c1174eb301717f2ed94c0b58c21dcbfe8fb3481c65ea4343640e896b",
+          "baseState": {
+            "name": "deluxe-1"
+          },
+          "sha256": "8609b2e8b1eb401022e38b075d9299bc93e643c9a806d1069859328405eb5509"
+        },
+        {
+          "name": "deluxe-2",
+          "baseSha256": "a2dff704d1f99e8192b31093d1c127a7f2b1ded68208aa17964c5967476e6d35",
+          "baseState": {
+            "name": "deluxe-2"
+          },
+          "sha256": "efcabcff42ac72d80271ea041a6bd904a52acab3aa7f7ca11a95b22e4d5fabc8"
+        },
+        {
+          "name": "deluxe-3",
+          "baseSha256": "27f10b2f548419faa889f89ed9c5f69ea5707e4ca86fec2eb4eedfb44d4b84f9",
+          "baseState": {
+            "name": "deluxe-3"
+          },
+          "sha256": "b939d68d18f15659f8b9d34a8bada0deee4b94545ae5a773cb792421fad4feb0"
+        },
+        {
+          "name": "deluxe-4",
+          "baseSha256": "ec0e75bbf6e995bea07c3d2f133aaedb75e4b19c69c59fd17a89140055aaad55",
+          "baseState": {
+            "name": "deluxe-4"
+          },
+          "sha256": "83cd6d937b149ca223dd1d451e5a21da4d3200e1c4eb38a33978727647866bf4"
+        },
+        {
+          "name": "gibs-1",
+          "baseSha256": "5393bcc1198e9954a47902b6b28b6cc9032adea390a73ac6541b6b219b66aa32",
+          "baseState": {
+            "name": "gibs-1"
+          },
+          "sha256": "692283d025512036b09766150808be1ff595d3d8902b8b2fd40a36027bde3a93"
+        },
+        {
+          "name": "gibs-2",
+          "baseSha256": "08662c52b136239d42d3bbab8f63853b97b67d8c1cd2ef52c8634047b40bc941",
+          "baseState": {
+            "name": "gibs-2"
+          },
+          "sha256": "4ffe6dd8b557c7439f6dbfbe0a050b7d4d38992361ce92e4ae7361d12ee4544f"
+        },
+        {
+          "name": "gibs-3",
+          "baseSha256": "57cbe3993e585bdea650372096f2d6929510c0c5f1a9dd599f932f8db3114809",
+          "baseState": {
+            "name": "gibs-3"
+          },
+          "sha256": "39c857dab6a552e16241b4446dc789d4d8bb6ee1ac3f5adfceb7940d2d24b50b"
+        },
+        {
+          "name": "gibs-4",
+          "baseSha256": "02f4b260abbe378c161d5fa3aad7b06d6d28bcfa38a78c90baba98f567344780",
+          "baseState": {
+            "name": "gibs-4"
+          },
+          "sha256": "aef638934fcdea66f3b309f6406f31f993dfb3af570d8fd3e09185c01a418fbb"
+        },
+        {
+          "name": "nt-1",
+          "baseSha256": "620ded530cf4df1e90c15d27e008f624c637be0977cdce755fd5322f5a0a225c",
+          "baseState": {
+            "name": "nt-1"
+          },
+          "sha256": "8bb37d7f8f6dcc8e048c35228e4abd7ab813af56877ea4e09aad5e7976ed2e61"
+        },
+        {
+          "name": "nt-2",
+          "baseSha256": "e1eeb78e669088d0fe844e4a889c2f7f082aed2c7c79751ff6d977a83cf1cdd8",
+          "baseState": {
+            "name": "nt-2"
+          },
+          "sha256": "ed0b89c5a3b994b3df82c823bd74e8583384d6702400d47683cf91af540f7a70"
+        },
+        {
+          "name": "nt-3",
+          "baseSha256": "a96cbefdcab6c40a6579aa83d93ab3c6c1e54e39e347d63c4e9c1900bde89269",
+          "baseState": {
+            "name": "nt-3"
+          },
+          "sha256": "1f4af2f3c64687d661ce3572c9502902ff850eeeb9f4246fca2d9433fb37517b"
+        },
+        {
+          "name": "nt-4",
+          "baseSha256": "4ed992fb4f5b4a0898640d9d5d853b90f3f5f5b3dbfa851f48a75f9ae94ca840",
+          "baseState": {
+            "name": "nt-4"
+          },
+          "sha256": "dd8b79aceda114ee56e6e8f0dc79ad48dbde7740141c3a4dbcf06c38174066cd"
+        },
+        {
+          "name": "omega-1",
+          "baseSha256": "e71c6a67e02ecbe1c8dc9c48c5ec8fe6886d7234cc2b0ff83ed2a3f9f276b983",
+          "baseState": {
+            "name": "omega-1"
+          },
+          "sha256": "b2af8755dbb375bce847831ed335f34ed4be0ae6d1608de753b05093efe65d32"
+        },
+        {
+          "name": "omega-2",
+          "baseSha256": "89db2b6cca48431480fdf4dbe1a95ce6f8ce5355b3fbfcc3c57bed74940038f3",
+          "baseState": {
+            "name": "omega-2"
+          },
+          "sha256": "99287171e32fbb53aaae932b4686f336faf4df24efa92f6ba712cf8e15837d88"
+        },
+        {
+          "name": "omega-3",
+          "baseSha256": "ec248700919e23cae4148801289a714fff373c4b7549a7c06fbb93dc74dfea62",
+          "baseState": {
+            "name": "omega-3"
+          },
+          "sha256": "9e18021e404f62b484c8f34f79d09ab4afd332e08e2518d81f16f8dc93a0cf66"
+        },
+        {
+          "name": "omega-4",
+          "baseSha256": "fb5b9e283009062f38f73cb8c2e17d45ddd2b977bea9de62ea9b778b25c30026",
+          "baseState": {
+            "name": "omega-4"
+          },
+          "sha256": "1a7a662dcb16f2c5f7545f6fd0fe71bfda43ed54c7b955b60e965baf96d1752b"
+        },
+        {
+          "name": "soap-1",
+          "baseSha256": "1890c8deacda7eb8b7f5a79cf4c9f6b5c1d7ead283286d180cb2492a19cc25c0",
+          "baseState": {
+            "name": "soap-1"
+          },
+          "sha256": "8ed9a1b72a1e8f61861e5f6e325e08a3a330db86d145327eb011004c529859bb"
+        },
+        {
+          "name": "soap-2",
+          "baseSha256": "c4dd3c367531f9d6049c2e8d23a6433eff22679c6a6f6bef7b99e954f28a03be",
+          "baseState": {
+            "name": "soap-2"
+          },
+          "sha256": "76575ca64497bb769698da6fe26f5cde2647876cfa9472d13459f4986f2e0ef4"
+        },
+        {
+          "name": "soap-3",
+          "baseSha256": "d3ccdcf9929e89fd48df05ed31445067657ec3e4fbf3230c7f450e9d0d70ab31",
+          "baseState": {
+            "name": "soap-3"
+          },
+          "sha256": "5960afd61cdadbd9a86b787c4ffd85d9ccb2549dde17be08e7f473ded80fa7cf"
+        },
+        {
+          "name": "soap-4",
+          "baseSha256": "952979ee2f5a617cc7646e7e908ada02fee0d67893711f40acf515ca201161c3",
+          "baseState": {
+            "name": "soap-4"
+          },
+          "sha256": "029c29a46ef4e5291bca1905bc36d70c5607bfc176da4126f486a8dc9ad8d76c"
+        },
+        {
+          "name": "syndie-1",
+          "baseSha256": "504997a1a04894d6442aae3274dd736bbb34469763f7e89522f65262badfbdd0",
+          "baseState": {
+            "name": "syndie-1"
+          },
+          "sha256": "30b29cb043769fc8cd96662908f60e94c644e6ba0927caeb2e46fcea3306387d"
+        },
+        {
+          "name": "syndie-2",
+          "baseSha256": "aa8ddfb9113340522d9850981b7e41dc851fb031628ed91e0dcae94aa2a293e5",
+          "baseState": {
+            "name": "syndie-2"
+          },
+          "sha256": "85cd9617a77d43b930de69615b6977fd2895b77eb292735dc691951265bd36ac"
+        },
+        {
+          "name": "syndie-3",
+          "baseSha256": "78d76c99f5e5289286dddccf83e1d9a59a0fd16a0d21ccb11ffab0d02cb24d13",
+          "baseState": {
+            "name": "syndie-3"
+          },
+          "sha256": "f923b5928e4ae22f09e617c78051a65bfc657fcad07084636cef1093c3e64a46"
+        },
+        {
+          "name": "syndie-4",
+          "baseSha256": "3f77aa132bc9f6f10cb455c13977a3851fa2d9d358f743067b20257435bf2eec",
+          "baseState": {
+            "name": "syndie-4"
+          },
+          "sha256": "016fec51497e9aafdfee6a7698f24c1fc1b3d4f18125b7cd7402210b20b72319"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Specific/Library/Equipment/books_bag.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Objects/Specific/Library/Equipment/books_bag.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Resprited by @mishutka09(discord:1152277579206774854)",
+      "consumers": [
+        "BooksBag"
+      ],
+      "baseMetaSha256": "7880276914f65bc5348a367e87d7f69edc686918bc3204f83a81081421a5a19c",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-BELT",
+          "baseSha256": "a2baa2cedb4fcba0bd13352224002015d451e9b8ecd1510c7981819415ca8ba1",
+          "baseState": {
+            "name": "equipped-BELT",
+            "directions": 4
+          },
+          "sha256": "9de8d9b070f23970729c31585dd7f949255d21300de2bfb92da7a267818e4bda"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "d9bed053dd0333cb1f6dc90bea412bda96899ccd6984fd568b65f7a3eb4e49e5",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "b2a6c631192e75f76bb011bebf883082049327eae4fa9e2bb9dfd86bd88da99c"
+        },
+        {
+          "name": "inhand-left",
+          "baseSha256": "1996f7680ac91176ceadfc9cc9344a55a0efb5b81ef36441e94d1b086d957ea5",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "sha256": "7463f5d2e1a07911e7cea645e10df034eeed693630b7960fc01df498f80479fb"
+        },
+        {
+          "name": "inhand-right",
+          "baseSha256": "bda00e02cc112be82bdbc3d127d1a084cf60a0437ec3834fc2949e4822a926f4",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "sha256": "ee207deb3d33f508612f9f88f782b1db5cf8fe3addbbffb5c543d9d44231b245"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Specific/Medical/firstaidkits.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Objects/Specific/Medical/firstaidkits.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Created by СyberBoich (Discord) for SS14 server Мёртвый Космос 14, resprite by sastr. (discord) for Space Station 14 server Мёртвый Космос",
+      "consumers": [
+        "EmergencyAdvancedKit",
+        "EmergencyBruteKit",
+        "EmergencyBurnKit",
+        "EmergencyO2Kit",
+        "EmergencyRadiationKit",
+        "EmergencyToxinKit",
+        "LootSpawnerMedicalClassy",
+        "MediBot",
+        "MedicalSupplies",
+        "Medkit",
+        "NukeOpsMedkitBruteSpawner",
+        "NukeOpsMedkitSpawner"
+      ],
+      "baseMetaSha256": "ba1c044637c04662a6cf720fe40510699f8bcac1d8cc42fd2d616226c833ddb1",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "advkit",
+          "baseSha256": "7e89b876f9e9c0e5980cb244fddf78fc8d6a480215fe2007401b5a2baad46a06",
+          "baseState": {
+            "name": "advkit"
+          },
+          "sha256": "df1bc23765874d723ab7c9e1104ae69cdbcb7dd410982e2ff39951e7cbd4be69"
+        },
+        {
+          "name": "advkit-inhand-left",
+          "baseSha256": "732f0eca3f08b655bfeda28f34e625eef1f733e83d3d509e6e329b128064b79e",
+          "baseState": {
+            "name": "advkit-inhand-left",
+            "directions": 4
+          },
+          "sha256": "61f0b6aa8108a02723fe0fb954d5f9aed96c4cfda7ae53b80dfa6df676a39297"
+        },
+        {
+          "name": "advkit-inhand-right",
+          "baseSha256": "549fbebf3e19d720e55b4c79b8502deac7831558cc7bfe752f4983f4050c59d4",
+          "baseState": {
+            "name": "advkit-inhand-right",
+            "directions": 4
+          },
+          "sha256": "4ff537099a06c39c8e811e1d9ae841d0b2eb42de835c1bb137f0b0d32c7bdc3c"
+        },
+        {
+          "name": "blackkit",
+          "baseSha256": "f4e5f6368e93fc5925ba15a6afc9c873238b4a8454208ada7445b4ad2fef6220",
+          "baseState": {
+            "name": "blackkit"
+          },
+          "sha256": "8620803e4fc0831e2bcd0ac81332b16faa13ee1fbd72c7c9cf0c4b7e0c794340"
+        },
+        {
+          "name": "blackkit-inhand-left",
+          "baseSha256": "30087047786d73a0746284e275cfd9acedb28ad91528cdbcc5df7ed8fe488e8f",
+          "baseState": {
+            "name": "blackkit-inhand-left",
+            "directions": 4
+          },
+          "sha256": "6cccafd3f85b2f14cd719a642a5de11b5ffd30a22029ffdbd0bfc4b88d3dfcf1"
+        },
+        {
+          "name": "blackkit-inhand-right",
+          "baseSha256": "07376fecf20f95f77809c1ac87a47ea15fa50bd7c6d4817f329a53eac8c2481a",
+          "baseState": {
+            "name": "blackkit-inhand-right",
+            "directions": 4
+          },
+          "sha256": "da55ab494a869bc882aa1036977e08f3cd3f9449f8a4d4e61d70988b2edd6753"
+        },
+        {
+          "name": "brutekit",
+          "baseSha256": "44563267d72c00be5e16855e44b73208f9b4e4cd70750bce29d497134947bc13",
+          "baseState": {
+            "name": "brutekit"
+          },
+          "sha256": "1b05e1a0dbceafa4b4aca9bff7d2de9c5ef4b36d6369139fb2aef83244f28c9b"
+        },
+        {
+          "name": "brutekit-inhand-left",
+          "baseSha256": "1b8dc429e405df391a60f6404670287110b01828162ebc8c97b21e20dc06201e",
+          "baseState": {
+            "name": "brutekit-inhand-left",
+            "directions": 4
+          },
+          "sha256": "9970cd944990d5a6f588d0a24f05a1e7f2136c19f39974acf3770eb76eef7534"
+        },
+        {
+          "name": "brutekit-inhand-right",
+          "baseSha256": "736b9c0988c67f2613194095d87fa7394f9d13fb807ecc52d6b5f5883a99614b",
+          "baseState": {
+            "name": "brutekit-inhand-right",
+            "directions": 4
+          },
+          "sha256": "497e1b41161b69a6c7fbda69110bb36e8b0434ebdb18f02f4504cc4338651441"
+        },
+        {
+          "name": "burnkit",
+          "baseSha256": "8131d1829e492743d6fc992041d098d336f25b6419e87be5e6e401519b8f83c5",
+          "baseState": {
+            "name": "burnkit"
+          },
+          "sha256": "3d5d8ae7ed4f08e86e6c3530ba0b0b7326cef7c913d0bf8971abb275d4ee6ae7"
+        },
+        {
+          "name": "burnkit-inhand-left",
+          "baseSha256": "e00d6f9f1ec9819240498d5ee7cc1cb4def30465505900715c1f6c216b6902b6",
+          "baseState": {
+            "name": "burnkit-inhand-left",
+            "directions": 4
+          },
+          "sha256": "18b93f8a76afaf82e225f713b0b032cecf146299d03704a57d3e27037e70f671"
+        },
+        {
+          "name": "burnkit-inhand-right",
+          "baseSha256": "8a341da336d7b9a4ab19473c00c8c12322d8dd98b341fc71b1e62c2df9428953",
+          "baseState": {
+            "name": "burnkit-inhand-right",
+            "directions": 4
+          },
+          "sha256": "5aec471a128a2ebb084c729029ab497e2408b60cc0e926452ef5e5b9beefa970"
+        },
+        {
+          "name": "firstaid",
+          "baseSha256": "433823bd91aee9fb45d3d00ea6299a122c89296a127d89236f235d1395d6fe26",
+          "baseState": {
+            "name": "firstaid"
+          },
+          "sha256": "b701e5d373ef08dba801f76e35966ba982bb0dc881e4c3a15ae907303edfc198"
+        },
+        {
+          "name": "firstaid-inhand-left",
+          "baseSha256": "36f5f1db111717d9ae5d23be5fc5a3e659eeea1d9a54750614ca6693545c9fbc",
+          "baseState": {
+            "name": "firstaid-inhand-left",
+            "directions": 4
+          },
+          "sha256": "f786c3055548947b9aec4c90d03ca07450f044f32480a1af7554140474772c72"
+        },
+        {
+          "name": "firstaid-inhand-right",
+          "baseSha256": "97ee88bdfe4ccba3f19c6cf3450398787878768661ad9b04ca39d4620417d2a7",
+          "baseState": {
+            "name": "firstaid-inhand-right",
+            "directions": 4
+          },
+          "sha256": "0f3aa17d517ef1e37bafbd3b11d201fc2973bfefcdd97575772a9bead83544ed"
+        },
+        {
+          "name": "o2kit",
+          "baseSha256": "1a59c3c292457bb67b60d053670dadcc4f409c820f5353f2119ff47fa7372566",
+          "baseState": {
+            "name": "o2kit"
+          },
+          "sha256": "faac4aaffb96a2160115df0a93bb9eb6bb9c8905e39a4c16f1d7c72d6586db93"
+        },
+        {
+          "name": "o2kit-inhand-left",
+          "baseSha256": "7d138179d09166c861dc75bb7dbd935aa7ef63aa4ead9fb8319cbec379ad4c37",
+          "baseState": {
+            "name": "o2kit-inhand-left",
+            "directions": 4
+          },
+          "sha256": "ab82b0a085c964c6a2cd0dadfd920f0cbd20d35f247aea85978c8a3266752261"
+        },
+        {
+          "name": "o2kit-inhand-right",
+          "baseSha256": "4360f51e6701e23999a745c52238323e9640b971bee9cd19b8be36559849cb85",
+          "baseState": {
+            "name": "o2kit-inhand-right",
+            "directions": 4
+          },
+          "sha256": "4a45fc07a657eed86e85bec3460746aefb5941d4d9a0ce400fbde67441fb659e"
+        },
+        {
+          "name": "radkit",
+          "baseSha256": "b718d3f9cdde9b0325976b00e3397e97558f985b6469ee82bda0e7c197b955e3",
+          "baseState": {
+            "name": "radkit"
+          },
+          "sha256": "90e07db33a8d8925524cb2173412c5786ca5bd9a3d666cb79b54ec0297d7f5ce"
+        },
+        {
+          "name": "radkit-inhand-left",
+          "baseSha256": "b629f0f42af754663b6b883ebb611a4e81991e62238abf9ea57c76c723cd1a12",
+          "baseState": {
+            "name": "radkit-inhand-left",
+            "directions": 4
+          },
+          "sha256": "df4a7b0b2619d940b6e8aea51931e433c3cf2caad7d2c3b4e8fd63ee8ad57135"
+        },
+        {
+          "name": "radkit-inhand-right",
+          "baseSha256": "f5c15238d011c6b67c79567361857549ad805f6ae89f81312f4d3776322861b8",
+          "baseState": {
+            "name": "radkit-inhand-right",
+            "directions": 4
+          },
+          "sha256": "db6f3241ce9333299f80f7cda83cdefc6ca0dfa71f3b4fde37c71ac2e3b70d76"
+        },
+        {
+          "name": "toxinkit",
+          "baseSha256": "ada3299c7c3116872735df776aea5c648cbbd6bf6000dd74fb9758fe87014c81",
+          "baseState": {
+            "name": "toxinkit"
+          },
+          "sha256": "19939aa98dee66966b7344fdf79c32bd29f074f43bdbca96b673a052cd90d99c"
+        },
+        {
+          "name": "toxinkit-inhand-left",
+          "baseSha256": "b75928a66b7fa061b798bdb3b68a567ff3faebf374168976529def4e354aebc6",
+          "baseState": {
+            "name": "toxinkit-inhand-left",
+            "directions": 4
+          },
+          "sha256": "5fcf57a2edcf2efba96c5b013e3e76f519debd86f7d0e0e6904cc6370eef91bb"
+        },
+        {
+          "name": "toxinkit-inhand-right",
+          "baseSha256": "d92d172e427b61fe23276620b0e7b8f4e07b3ab06da140070dfef19ee413ada1",
+          "baseState": {
+            "name": "toxinkit-inhand-right",
+            "directions": 4
+          },
+          "sha256": "522d01e7a3ae5002d10a2afc91745bda4eb1285c969553ef818fd50fa6bc2f30"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Specific/Medical/hypospray.rsi",
+      "source": "SS14_SS220@56ff814176b0b3a81f7600ad68e3df804f01ebd1:Resources/Textures/Objects/Specific/Medical/hypospray.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from vgstation at commit https://github.com/vgstation-coders/vgstation13/commit/1cdfb0230cc96d0ba751fa002d04f8aa2f25ad7d, modified with fill sprites by SlamBamActionman (github), borghypo  fill sprites by SirWarock (Github)",
+      "consumers": [
+        "BorgHypo",
+        "HoloparasiteInjector",
+        "Hypospray"
+      ],
+      "baseMetaSha256": "2635a271b7d3a814a9356e3df54a857b675a88465ae24b6c3db5d213843a495b",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "combat_hypo",
+          "baseSha256": "ae3f1fd41b6fc09b51ee018a127a339aceb2eefa18943e455442324cce654519",
+          "baseState": {
+            "name": "combat_hypo"
+          },
+          "sha256": "faca3a69441dbd53106dae8557c2b9cf3eb3619af706c771f815da8ff3cf8790"
+        },
+        {
+          "name": "hypo",
+          "baseSha256": "752340eea3425244c0f9157b34902daad0bd4982176b246a94913618366cc9e5",
+          "baseState": {
+            "name": "hypo"
+          },
+          "sha256": "20a1ce3d2b7b9c20a13f1309a31dccc82a45506bb3af315a7b0ddf0fe562b839"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Specific/Medical/medical.rsi",
+      "source": "SS14_SS220@56ff814176b0b3a81f7600ad68e3df804f01ebd1:Resources/Textures/Objects/Specific/Medical/medical.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from cev-eris at https://github.com/discordia-space/CEV-Eris/commit/740ff31a81313086cf16761f3677cf1e2ab46c93 and Taken from tgstation at https://github.com/tgstation/tgstation/blob/623290915c2292b56da11048deb62d758e1e3fb4/icons/obj/bloodpack.dmi, Blood pack redone by Ubaser. Taken from https://github.com/tgstation/tgstation/blob/a3568da5634e756d0849480104afda402c6f1c3c/icons/obj/medical/stack_medical.dmi. Tourniquet Sprite by PoorMansDreams, in-hand sprites of tourniquet, gauze, and bloodpack made by SeamLesss (github). Brutepack, ointment ant gauze resprited by okroshka59 (Discord) for SS220. Ointment Storage by TiniestShark (Github)",
+      "consumers": [
+        "BaseHealingItem",
+        "Bloodpack",
+        "Brutepack",
+        "Gauze",
+        "LootSpawnerMedicalMinor",
+        "MedicatedSuture",
+        "Ointment",
+        "RegenerativeMesh"
+      ],
+      "baseMetaSha256": "7307ca62f059e1aa6e87b394bd15d7f71d32a58562e423e63e1292a2aa508403",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "brutepack",
+          "baseSha256": "b530e5e1d0258acb9c4e562b37fd4da671246f5cdcbe4fda34362abfe3d9db80",
+          "baseState": {
+            "name": "brutepack"
+          },
+          "sha256": "d858a6cf78a0f0c110921963661bbe7b415ade2ba483c0666605dc153ad69eb2"
+        },
+        {
+          "name": "brutepack-inhand-left",
+          "baseSha256": "1d8df1383c00d3fc728ff09d55642662066524cbe7b692825183efd8fc17af8f",
+          "baseState": {
+            "name": "brutepack-inhand-left",
+            "directions": 4
+          },
+          "sha256": "457023248085213c15f59b6e0a5ed31df3cf7fe7c615072ea92c511ebdd73468"
+        },
+        {
+          "name": "brutepack-inhand-right",
+          "baseSha256": "f1357c7b105d9a8de75ddf71af63e2435ed7741402b87f0314a6255c70d9ea9c",
+          "baseState": {
+            "name": "brutepack-inhand-right",
+            "directions": 4
+          },
+          "sha256": "713f6dcb645103f6abd9ce8ca595e0da74c470110427f599eab9b51e94a3d51a"
+        },
+        {
+          "name": "gauze",
+          "baseSha256": "31b6dd28c4647ea852198780d212f3e57470d932048d27ec0aa6991832499e6f",
+          "baseState": {
+            "name": "gauze"
+          },
+          "sha256": "d764510065af1306da3ed758700b62ee629376c5473c713d837c84eb53a1567c"
+        },
+        {
+          "name": "ointment",
+          "baseSha256": "1e2487526f388130ef2cd2dd4564b6a6e7a8f95fc28e4516112edb6b7bee85ce",
+          "baseState": {
+            "name": "ointment"
+          },
+          "sha256": "523bfb9e00cd14b63e10968dea3afd95989fb79d93985a8a256457f17bd8ece9"
+        },
+        {
+          "name": "ointment-inhand-left",
+          "baseSha256": "37d2d1d33a51c668c098578150febafa69c57dac0bfebce9544670fa7f337979",
+          "baseState": {
+            "name": "ointment-inhand-left",
+            "directions": 4
+          },
+          "sha256": "f0ebf7b1fea899d115128f5346f4a19a570a600d2f583210da8e17c44aa3454d"
+        },
+        {
+          "name": "ointment-inhand-right",
+          "baseSha256": "94859e6a058c8c8f3bd13e5bf5a1922899bd8d270395e5fb8f34946e795ba1bb",
+          "baseState": {
+            "name": "ointment-inhand-right",
+            "directions": 4
+          },
+          "sha256": "9d5e66f116210b4c4f684a5d2c752345226bba5cc765d0b0652fa36361cc60b4"
+        },
+        {
+          "name": "ointment-storage",
+          "baseSha256": "5c294757334836846fdc6cb02ac243a8f0f8c4da854bb48cbfb10ab88193ab5a",
+          "baseState": {
+            "name": "ointment-storage"
+          },
+          "sha256": "523bfb9e00cd14b63e10968dea3afd95989fb79d93985a8a256457f17bd8ece9"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Specific/Medical/syndihypo.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Objects/Specific/Medical/syndihypo.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from vgstation at commit https://github.com/vgstation-coders/vgstation13/commit/1cdfb0230cc96d0ba751fa002d04f8aa2f25ad7d and modified by emisse for ss14, further modified with fill sprites by SlamBamActionman (github), resprite by sastr. (discord) for Space Station 14 server Мёртвый Космос",
+      "consumers": [
+        "SyndiHypo"
+      ],
+      "baseMetaSha256": "b419a4a2982f8b90cda669c8281fa89aa68e2ad22a608c313331b7d0a85dbfd0",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "hypo",
+          "baseSha256": "06a689dcbd56ef474d35e77fdb67faad344b4d00df688ab545ee6e8677df20e3",
+          "baseState": {
+            "name": "hypo"
+          },
+          "sha256": "ee3b09c8b3252ec81508e57430bcf27b2c7d4dbd95b2789c6160e627b167a268"
+        },
+        {
+          "name": "inhand-left",
+          "baseSha256": "8db73890f2fc22f673d28b686abe519d3e92c39f2f9d9ff7842bbb13530495e8",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "sha256": "252b959384d9d81c6be41183f174564604a035f6912569247ba88612b3f6231a"
+        },
+        {
+          "name": "inhand-right",
+          "baseSha256": "fa4000afb179a97644b11dc5848e7a47bae6d6ef3ca9022bd4ed8b8acb430ff6",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "sha256": "2b3b1348e91ba4327b52d0e4c059e5374ae869c985fd90a29c1b75edf50aefc7"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Specific/Mining/mineral_scanner.rsi",
+      "source": "SS14_CorvaxGoob@ac1a461b21d69e213a1fc11e7c89cef514677333:Resources/Textures/Objects/Specific/Mining/mineral_scanner.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from /tg/station at commit https://github.com/tgstation/tgstation/commit/9d69f972676bbdcb2087709370b3a354ab25cc5e",
+      "consumers": [
+        "MineralScannerUnpowered"
+      ],
+      "baseMetaSha256": "4f20eb3a418bcb185814c782cc4ebce3eb59ff4be14e513ac7fcb1280ad918ab",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "adv",
+          "baseSha256": "30563c8cd11ca947daf3a376fa326a7789263d9d992cb6e7e4268159572471aa",
+          "baseState": {
+            "name": "adv"
+          },
+          "sha256": "c94f4c4a4cd71eebc13b5a072d1e833eff940bc9cd3a59c56fb56434bb7d7696"
+        },
+        {
+          "name": "adv-o",
+          "baseSha256": "af0cf0a88529c09cd0b51f396900823d0af0bc2ad4cc946196b870e8b23ab1cd",
+          "baseState": {
+            "name": "adv-o"
+          },
+          "sha256": "543b1be7bf42572637e8ba909dffb1f44ebb5691215df0d5bc04c1309a270a7f"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "20cab80fdbd91298b8d94c5c92a8fc65eccc36b54cf89bc0dbe4f1e126bb6f26",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "6e54ef315971b959ffc06d1a33d5a13461c2c5c29350c72c6542c28d58b38d7b"
+        },
+        {
+          "name": "icon-o",
+          "baseSha256": "0d5718ee97f7586f32315c700532de49b8a56f610fe5bb83d0d3159d7ca62cf5",
+          "baseState": {
+            "name": "icon-o"
+          },
+          "sha256": "0da2a81ce235a210b39021f8ac34ea50f3405bcc95b8f10fcb36388b1f297392"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Specific/Mining/ore_bag.rsi",
+      "source": "SS14_SS220@56ff814176b0b3a81f7600ad68e3df804f01ebd1:Resources/Textures/Objects/Specific/Mining/ore_bag.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/782006a07ef7f16f70128489b3e78b210ee4bbbe, inhand sprites by lzk228(discord 455630609641897984)",
+      "consumers": [
+        "MaterialBag",
+        "OreBag"
+      ],
+      "baseMetaSha256": "5ce8cda33e2e557299fa52b3c9cdb15902e47a45a1e199900945cf73a6bb8d58",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-BELT",
+          "baseSha256": "4e6a397bac8bcaf0bd0b1fd4596f4fe1238eb759f5987ebdc7a0aba6478d1b6f",
+          "baseState": {
+            "name": "equipped-BELT",
+            "directions": 4
+          },
+          "sha256": "4a20da1d55c0d38429ce9cd0d7071ff43a5a9ba60c7e18435355e3660f4c263b"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "bccf4bda7ed8b9966def8ef985590e1a1fae993281d8a3bcda0be17cc641a905",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "192a4858d6088378f7693fe82b381226bace5bb8b85522ea6b2c65f9e7d575f0"
+        },
+        {
+          "name": "inhand-left",
+          "baseSha256": "da66014c4b665d8d3f9e60d341dd9904c5f28c4da7d21d6f594b3d583fb3cbb8",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "sha256": "31d58e93f33fdd6f3bd7403264ee0ce0d779fb41ef59e92eb6bc898388fedbf0"
+        },
+        {
+          "name": "inhand-right",
+          "baseSha256": "2a65887935db7c659eb7d17335d2207eb838af9ae46fbf59003d8d494501d75e",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "sha256": "2d651e45ff7d3992ce8e3b0abfb3b567c582bbca7debb46a5af2997adbdbb693"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Specific/Security/barrier.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Objects/Specific/Security/barrier.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from cev-eris at https://github.com/discordia-space/CEV-Eris/commit/476e374cea95ff5e8b1603c48342bf700e2cd7af, resprite by pyfya (discord) for Space Station 14 server Мёртвый Космос",
+      "consumers": [
+        "DeployableBarrier",
+        "SecurityBarrier"
+      ],
+      "baseMetaSha256": "9ca213dcbb5590dcba49b80e4608c5db7ab53e8ac74553637b8e8b89bca2c0a5",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "idle",
+          "baseSha256": "1c4f9982f4b0553f493c874d02b1667555f9cb72cc9821d8c0272ac71617b677",
+          "baseState": {
+            "name": "idle"
+          },
+          "sha256": "988a27f4a07e63686c8a6b5b4338d8c19252f4869412cd5134b33fda49fac859"
+        },
+        {
+          "name": "locked",
+          "baseSha256": "a41874c389bb31001b05afef2148b260c3801190c229a2afaf67d644c858a565",
+          "baseState": {
+            "name": "locked",
+            "delays": [
+              [
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.5
+              ]
+            ]
+          },
+          "sha256": "34445364f541204211bd98114c729dc01dccbbe89ff169040dbe83f9e77b9bd0"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Tools/Decoys/agent_decoy.rsi",
+      "source": "SS14_SS220@56ff814176b0b3a81f7600ad68e3df804f01ebd1:Resources/Textures/Objects/Tools/Decoys/agent_decoy.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Modified from existing sprites.",
+      "consumers": [
+        "BalloonAgent"
+      ],
+      "baseMetaSha256": "afa9c7ea07a744fc1db898d0465b4e6458a00e31127678c9a7b339471f945609",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "aballoon",
+          "baseSha256": "c365a23ccf2d6a1be76e1447db58f528939ea61f63375e9ff5cd776b465b451d",
+          "baseState": {
+            "name": "aballoon",
+            "directions": 4
+          },
+          "sha256": "921263b319f637a2b902398201ce805dc5e7b0aa290c4b6296ec70b71fc02e51"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Tools/Decoys/commander_decoy.rsi",
+      "source": "SS14_SS220@56ff814176b0b3a81f7600ad68e3df804f01ebd1:Resources/Textures/Objects/Tools/Decoys/commander_decoy.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Modified from existing sprites.",
+      "consumers": [
+        "BalloonCommander"
+      ],
+      "baseMetaSha256": "ef31bc315024541dc9034acb1d36ed52db8fc0dbd5ce4c09aa093a9ed3172ede",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "cballoon",
+          "baseSha256": "ae31244c495cb40dcb5a9024d1642cef9c1609382a325672ac88563ff5f3fb87",
+          "baseState": {
+            "name": "cballoon",
+            "directions": 4
+          },
+          "sha256": "116bbfdae90d188e92e870c2a42a6325d8905cedb3094cbec8589e78a75df6e5"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Tools/Decoys/elite_decoy.rsi",
+      "source": "SS14_SS220@56ff814176b0b3a81f7600ad68e3df804f01ebd1:Resources/Textures/Objects/Tools/Decoys/elite_decoy.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Modified from existing sprites.",
+      "consumers": [
+        "BalloonElite"
+      ],
+      "baseMetaSha256": "10d76bedb01e11e3bba92a2fae82750cb30d5bc0169eac0f30fea05c0b2d7aa4",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "eballoon",
+          "baseSha256": "5de85f28920a3c854e83f7a24bd84a163fcb836fe2a52a2adba8ec607102b988",
+          "baseState": {
+            "name": "eballoon",
+            "directions": 4
+          },
+          "sha256": "29a18538a45a66ffcac1602a13f802ce38019eff3e0d215cadc19bab0a74e744"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Tools/Decoys/juggernaut_decoy.rsi",
+      "source": "SS14_SS220@56ff814176b0b3a81f7600ad68e3df804f01ebd1:Resources/Textures/Objects/Tools/Decoys/juggernaut_decoy.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Modified from existing sprites.",
+      "consumers": [
+        "BalloonJuggernaut"
+      ],
+      "baseMetaSha256": "535c1de158e4bc16579381a523dac939e0c05b6575b055490c252ff7f563cdc3",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "jballoon",
+          "baseSha256": "c0b77aea52763cc9833a2ed6b8c4288d0aad3beafc5d9f3e2afa1192475ec924",
+          "baseState": {
+            "name": "jballoon",
+            "directions": 4
+          },
+          "sha256": "90b80be5f9f07324798b3e4a8608517bbfb96104c8d618ac3a832e41e057895d"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Tools/Decoys/operative_decoy.rsi",
+      "source": "SS14_SS220@56ff814176b0b3a81f7600ad68e3df804f01ebd1:Resources/Textures/Objects/Tools/Decoys/operative_decoy.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Modified from existing sprites.",
+      "consumers": [
+        "BalloonOperative",
+        "BaseDecoy",
+        "UplinkDecoyKit"
+      ],
+      "baseMetaSha256": "c50d99fb6d17c776370352d0e64fb3ae5a71375d8581004ee9eaea3affad0884",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "oballoon",
+          "baseSha256": "1931508025a19d6f816e9d97d8466abd222d2e8269084be7ae05cfea6bd46ae3",
+          "baseState": {
+            "name": "oballoon",
+            "directions": 4
+          },
+          "sha256": "c6a0094e7d026d15428f66913128ff0f481e888e356a81d617d6afe344fb3905"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Tools/Hydroponics/clippers.rsi",
+      "source": "SS14_SS220@56ff814176b0b3a81f7600ad68e3df804f01ebd1:Resources/Textures/Objects/Tools/Hydroponics/clippers.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from Aurorastation at commit https://github.com/Aurorastation/Aurora.3/commit/3160508c1a9f367be0ab054cceaf2e36c0b66250, resprited by cana5887 (Discord) for SS220",
+      "consumers": [
+        "HydroponicsToolClippers"
+      ],
+      "baseMetaSha256": "c2e391d4c94f3cfe259adc8300f3214fc0ce9f8add0daaa40f10b1dbaf9f1faf",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "icon",
+          "baseSha256": "5375a50cd12fdbeb73e9b7f1ff0055db3cc209a7b7b97779491f866bdf348db2",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "c730dfd4a5ef03f12da0df8062233cc76e214c759fe3b6688a7ad68f90a1cec1"
+        },
+        {
+          "name": "inhand-left",
+          "baseSha256": "d305a47ffc09864f801743ffd6b1926a15120fe9939b6503e87a3f735fbe1a1c",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "sha256": "3f385402aec4f7bb537886848bd0d4b3e150b5a556dc76b16b6da419c53856a7"
+        },
+        {
+          "name": "inhand-right",
+          "baseSha256": "c74447ee61390ba0ea6efb67bf2b7d4798a4415f7fea19c3d1026b7adaad7cff",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "sha256": "6d3a6e789f5fc4323bc02e204a14825475d6359d22306f95f007726844d2781b"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Tools/Hydroponics/hatchet.rsi",
+      "source": "SS14_SS220@56ff814176b0b3a81f7600ad68e3df804f01ebd1:Resources/Textures/Objects/Tools/Hydroponics/hatchet.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/c6e3401f2e7e1e55c57060cdf956a98ef1fefc24, resprited by cana5887 (Discord) for SS220, storage by TiniestShark (Github)",
+      "consumers": [
+        "HydroponicsToolHatchet"
+      ],
+      "baseMetaSha256": "ea715dfd74f68e2bf77dff65f8adb0bc39f3dee75fbcca5c5563ce61f22937e5",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "icon",
+          "baseSha256": "3050281fbfa87d6643eb02f96ae0586bc1faa02f8d4cade169643746ce93d1f5",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "aa161db1515010da151094d8bda985ce25939a56dfd5940b0f658e9b47bb0b23"
+        },
+        {
+          "name": "inhand-left",
+          "baseSha256": "0b1a39001f8290e6288edefc04960663ccf26b0037f3f1de60001ed12aecba4d",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "sha256": "edfd9f54d18bcc6ab1432c63cd382f7988bd71d370c26aabfd7a86bcbaf4e5ae"
+        },
+        {
+          "name": "inhand-right",
+          "baseSha256": "0376d2b6520659e2a0b088a919736d1b702749acc81a2650527b6fc1c1fbed11",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "sha256": "c476191836668bb96d2ab11b4d9721aca26eaf82a23fbd1e6f21cadab54fad96"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Tools/Hydroponics/hoe.rsi",
+      "source": "SS14_SS220@56ff814176b0b3a81f7600ad68e3df804f01ebd1:Resources/Textures/Objects/Tools/Hydroponics/hoe.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from Aurorastation at commit https://github.com/Aurorastation/Aurora.3/commit/3160508c1a9f367be0ab054cceaf2e36c0b66250, resprited by cana5887 (Discord) for SS220, storage by TiniestShark (Github)",
+      "consumers": [
+        "HydroponicsToolMiniHoe",
+        "HydroponicsTools"
+      ],
+      "baseMetaSha256": "8d515ffb386637350c365e51c9c9c57a0ec9feee8f5c88d3bcf33a62d763714a",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "icon",
+          "baseSha256": "56e1f410b5fc38ab0cea724e9f60ca5955de6090dddaf07138b1caa67ce3300e",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "4ac74ef2277a09909fca12a51c4ea8d35b893ba64640761878ce864dd4c97593"
+        },
+        {
+          "name": "inhand-left",
+          "baseSha256": "47be75e9de002839be6fbebceb181672ccf0c0758f6d4280097ee4f43555addd",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "sha256": "8aec6ef19010479fd3ef843b8004f32723fd92694da83d55f308f505af1b7246"
+        },
+        {
+          "name": "inhand-right",
+          "baseSha256": "cb7da37cce37d6515f2fe72cf2f13c6b6c98248ad9d6dd3cd86dc5b2eddbc949",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "sha256": "6446b9856da699ea9e4fe78012ea091da3721b296c7cb89fa4f32fcec9ebb736"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Tools/Hydroponics/scythe.rsi",
+      "source": "SS14_SS220@56ff814176b0b3a81f7600ad68e3df804f01ebd1:Resources/Textures/Objects/Tools/Hydroponics/scythe.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from Aurorastation at commit https://github.com/Aurorastation/Aurora.3/commit/3160508c1a9f367be0ab054cceaf2e36c0b66250, resprited by cana5887 (Discord) for SS220",
+      "consumers": [
+        "HydroponicsToolScythe"
+      ],
+      "baseMetaSha256": "6bd895470a64d5799562890a9fbbb2c82d076c66757f41c1172b65c45cd6a911",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-BACKPACK",
+          "baseSha256": "a9694b1a7f7ae04cf54286fd96cb64ce79aca022ee2be8c26389354b559e1348",
+          "baseState": {
+            "name": "equipped-BACKPACK",
+            "directions": 4
+          },
+          "sha256": "968439e6a951021c9ac1a835a2ad3a603a48aa86eac525d6f10ed610c5547fdb"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "f883a0999ca14ca5f86538218d0fbf7614d2d48ffaea938d5624e48b2d5b9bba",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "bc2b80426d7a4fc09fdc836ba50d3ad3abf3b506b319dea7624fbbbc30a63292"
+        },
+        {
+          "name": "inhand-left",
+          "baseSha256": "936da6dd95bc3fec30377ee116113689e30c37c70165de02c267e5e4f83155eb",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "sha256": "2020cf08bdc44bb4cfe32dec4c678e96f8e598526bfb8882555c2c73c7147f5c"
+        },
+        {
+          "name": "inhand-right",
+          "baseSha256": "20aaa708ea1da65ffb950f48b7f9841b3ca721ed1d12f5f6403cd9097a636caa",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "sha256": "2c72f46ea9121cfba26c75501ab72a4910cc3654eda8bf55825e30610bf8836b"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Tools/Hydroponics/spade.rsi",
+      "source": "SS14_SS220@56ff814176b0b3a81f7600ad68e3df804f01ebd1:Resources/Textures/Objects/Tools/Hydroponics/spade.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from Aurorastation at commit https://github.com/Aurorastation/Aurora.3/commit/3160508c1a9f367be0ab054cceaf2e36c0b66250, resprited by cana5887 (Discord) for SS220, storage by TiniestShark (Github)",
+      "consumers": [
+        "HydroponicsToolSpade"
+      ],
+      "baseMetaSha256": "bb9390e7f88de6919420a2191c9b459d19882684d80014b5f1301da8ea770c54",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-BELT",
+          "baseSha256": "562aa5b5bea88a78a126431cc4ce09e256fd94340bc8e89b31678305bc751e8c",
+          "baseState": {
+            "name": "equipped-BELT",
+            "directions": 4
+          },
+          "sha256": "94b24dafa5f7739c86d1bb9c7412c46535ed57f1ec8020cfc9ea577f8d6bbf01"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "fb320746bbb141cc33893c3b740d5aaad1d67cec84ac53a01c7bbd3d1688439f",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "a1162a02318650fd5b51cd3aa97fe1ac3107ba98bac28cd49f4746480009c14c"
+        },
+        {
+          "name": "inhand-left",
+          "baseSha256": "5b614baa2330ed467e8a8d00a27beac9725fd31deded7c48aac03181e5430e67",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "sha256": "78d9aff3b896c88e31e05bf100c645e2ed064fadcb0c26cd0c5c7ac8ee66382a"
+        },
+        {
+          "name": "inhand-right",
+          "baseSha256": "30789e71abafd4c238cb1d569a8138dd9908f111e289ab20af1fe71576444d63",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "sha256": "e4e33316acf1e0139fb7294deba3e1d6207840d8970d354a029cbc49be5d5838"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Tools/Hydroponics/sprays.rsi",
+      "source": "SS14_SS220@56ff814176b0b3a81f7600ad68e3df804f01ebd1:Resources/Textures/Objects/Tools/Hydroponics/sprays.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/c6e3401f2e7e1e55c57060cdf956a98ef1fefc24, resprited by cana5887 (Discord) for SS220",
+      "consumers": [
+        "BioGenPestKiller",
+        "BioGenPlantBGone",
+        "BioGenWeedKiller",
+        "PestSpray",
+        "PlantBGoneSpray",
+        "WeedSpray"
+      ],
+      "baseMetaSha256": "d3e99e6ed7e869b3c09b642d02bf3a077afbd543d5f922c13a662818f8ba7b26",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "pestspray",
+          "baseSha256": "aea00e8d5ee5f5964a4a4863018f5009ddcadbb120bf346073bf8b4614c29f60",
+          "baseState": {
+            "name": "pestspray"
+          },
+          "sha256": "e69b378be494b0e5c62b84b574a08c16fe367597fcd0549c8e6ccc6db8fe9bb2"
+        },
+        {
+          "name": "plantbgone",
+          "baseSha256": "3f388dd4fe4c80e6f8af50700453847911a9bf4aa5e454e5b979fdc2521d6464",
+          "baseState": {
+            "name": "plantbgone"
+          },
+          "sha256": "b5b58f1e9563e1a706cf0ae5567b8507a4d0813a2b1299d50540e1d1f6402847"
+        },
+        {
+          "name": "weedspray",
+          "baseSha256": "cfa5879cf8397537aef20931c23fd2b3f0b5cb593c07232862389627fbb8bb5e",
+          "baseState": {
+            "name": "weedspray"
+          },
+          "sha256": "21963569d642bf940a84175549c53f466f082a7d8f17362852e35939a64c7272"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Tools/Lighters/gorlex.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Objects/Tools/Lighters/gorlex.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at https://github.com/tgstation/tgstation/blob/HEAD/icons/obj/cigarettes.dmi",
+      "consumers": [
+        "GorlexMatchbox"
+      ],
+      "baseMetaSha256": "1e5aa1b4bfec3e644027a22808c6d8408fef89d726e5f67c4a16c46ba726bce8",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "matchbox",
+          "baseSha256": "46bf733b0428aaad43ea5d5dfa186c4bd7df4657f2e49c354d7e7514c743f839",
+          "baseState": {
+            "name": "matchbox"
+          },
+          "sha256": "acf752076a65178c782400446637dc3e6eabca0a7db0623053b42e90920a8951"
+        },
+        {
+          "name": "matchbox-open",
+          "baseSha256": "c4c30fbdb0ffbd348dc0791a1bac13b1ce79e17d54de725b77dbaec9974bd606",
+          "baseState": {
+            "name": "matchbox-open"
+          },
+          "sha256": "abfc4990b2d32794c4fc2a8c4a0cd69257b39aa2270c6d6daa435b6b5969e6d4"
+        },
+        {
+          "name": "matchbox1",
+          "baseSha256": "34d4e638ec5af15dc2ddfd4a9f5c057590aa2f9a51ed50b801903f142a60d929",
+          "baseState": {
+            "name": "matchbox1"
+          },
+          "sha256": "a13f6dd7ba82443a3904ac3bbd2ccabf0566856602db46006edb3168944b7b16"
+        },
+        {
+          "name": "matchbox2",
+          "baseSha256": "ff6a46bfa5e76d8976782b0852a5e5fcca25353f8b4b29dd653615f315aafb36",
+          "baseState": {
+            "name": "matchbox2"
+          },
+          "sha256": "5aa0ff87a2c360460f6ddf23cd8edcaa85a76b7fd98dc07422239b0894e700ab"
+        },
+        {
+          "name": "matchbox3",
+          "baseSha256": "e532dd259c930febe0b0a6a1635236352c600bdba19703e2fc4dbd4f27d70201",
+          "baseState": {
+            "name": "matchbox3"
+          },
+          "sha256": "fa82e189e781f4bde3d2443b96a79a6b897f5a050edc80fe61357538589b8d8b"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Tools/crowbar.rsi",
+      "source": "SS14_SS220@56ff814176b0b3a81f7600ad68e3df804f01ebd1:Resources/Textures/Objects/Tools/crowbar.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from skyrat-tg at https://github.com/Skyrat-SS13/Skyrat-tg/commit/31156a1fcd48d67a717e7b63c11513172b28eeb1, storage and red-storage by SonicHDC, other storage colors based on red-storage",
+      "consumers": [
+        "BaseCrowbar",
+        "Content.IntegrationTests/Tests/Hands/MultiHandedItemTest.cs#L103",
+        "Crowbar",
+        "CrowbarGreen",
+        "CrowbarOrange",
+        "CrowbarRed",
+        "CrowbarYellow",
+        "Prying"
+      ],
+      "baseMetaSha256": "9c6b7a3f8a05cde36e0bd2d81f24a779613c792fb72a12ef2c72afbcc8112f82",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "cover-icon",
+          "baseSha256": "f322360d44cfb91e05a941c98c8177002bee314897a8bca1c5f6a612559520a5",
+          "baseState": {
+            "name": "cover-icon"
+          },
+          "sha256": "6f19e680315d60c24c1cd60e1d9e72a5ddb850afc66ff1e19f1f07d5a4d69bf4"
+        },
+        {
+          "name": "green-storage",
+          "baseSha256": "99cc8eded2c13ac10c940e587ac682377d324deedc4a18f33354ac8061b9fb3e",
+          "baseState": {
+            "name": "green-storage"
+          },
+          "sha256": "e5d24de15fa5f4463560ea9268b61c030a3b0a4f24d40b45121fad4cac087069"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "9cc55ae7b49b9651e459192e61372e06a6fad5e972ccadb775fd82f42eb916bb",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "9c4437c2137c14fa91907c4af880a6d5e605533b9400f5cbf2fa6878c07f37ec"
+        },
+        {
+          "name": "orange-storage",
+          "baseSha256": "b1d16d2c1a404f66f237bb6360f83a62c5bff88617acc7e8760eeb24185d7198",
+          "baseState": {
+            "name": "orange-storage"
+          },
+          "sha256": "d92287ba3cef80d6c9be84bd6b3f1256f372c90dd8676503deeae90ac4ed7b7d"
+        },
+        {
+          "name": "red-storage",
+          "baseSha256": "af4ed621b8c7f3b782403955f09b04956649d44ddfa53604c520b43da9306677",
+          "baseState": {
+            "name": "red-storage"
+          },
+          "sha256": "d4a08cb00c30c8bab3a2e6fda127e0f7fbe1712ae8c5cea455b4745120251ca1"
+        },
+        {
+          "name": "storage",
+          "baseSha256": "b468d9b88ee7378bc3ee0e994dcd08f092d7b44b15fb7743e6add2e25a4ed91d",
+          "baseState": {
+            "name": "storage"
+          },
+          "sha256": "27a0afaecf723ffbb1ad97e4e0bb424f573d5f7df0d7a98efc1382b00f49771d"
+        },
+        {
+          "name": "yellow-storage",
+          "baseSha256": "1f2b1f43fce76bd568134b6485d42346b3f0aeaaa5ce66b4c159e46d6b47fda6",
+          "baseState": {
+            "name": "yellow-storage"
+          },
+          "sha256": "6eb33a923b980f1925e619533ddb2ed1b16a38651d91b26034a13221ea4887e6"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Tools/emag.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Objects/Tools/emag.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at https://github.com/tgstation/tgstation/commit/ab90ddbf8216aa2708b21d70ba2c04292330323a, inhand sprites modified from tgstation at commit https://github.com/tgstation/tgstation/commit/d917f4c2a088419d5c3aec7656b7ff8cebd1822e",
+      "consumers": [
+        "DieObjective",
+        "DoorjackObjective",
+        "EmagUnlimited"
+      ],
+      "baseMetaSha256": "4ebf4b41cdf85753f3e7588818e3943451138d0125f80c9676c89539001a0009",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "icon",
+          "baseSha256": "3a33dad0660916f12f02c53f4f430250041785802297e27b5bf74d3c5feea7a0",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "369eabeb7b739c69afe1438f9e58c00af5afbdd579b587991f5cbe73bcd322e3"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Tools/jaws_of_life.rsi",
+      "source": "SS14_SS220@56ff814176b0b3a81f7600ad68e3df804f01ebd1:Resources/Textures/Objects/Tools/jaws_of_life.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from skyrat-tg at https://github.com/Skyrat-SS13/Skyrat-tg/commit/31156a1fcd48d67a717e7b63c11513172b28eeb1",
+      "consumers": [
+        "JawsOfLife",
+        "SyndicateJawsOfLife",
+        "XenoborgJawsOfLife"
+      ],
+      "baseMetaSha256": "d8bb3bf5db6c72ed0d21545ee2b931dcd0ef8f241f7a017f81c6cf08d55e955d",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "inhand-left",
+          "baseSha256": "eb21c54a9e66f13ed1510ed67acf51f5663df1b6ae1426c8c81f6c0863eb64ab",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "sha256": "a611d3da4b5b6bd45e2649f744b48be8f12bd285bc310a3584fe7ee863c00a2a"
+        },
+        {
+          "name": "inhand-right",
+          "baseSha256": "4a00fb7502bb7384ed6826d030d76bdca1f9826580afae30e5e91ae6ab2f6f46",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "sha256": "a110715f4ddf9865ac63c7f1233f338a5a220fb47f0f3dbdcb2354718a4948f5"
+        },
+        {
+          "name": "jaws_cutter",
+          "baseSha256": "b2da79d75c929cba7f179da4a9c0483fd91499bba8dfe323410b46b21e65ede8",
+          "baseState": {
+            "name": "jaws_cutter"
+          },
+          "sha256": "d55b28747a92493e4e1cc137974a8134c9c2edbe915b45c94af592ec508aff6d"
+        },
+        {
+          "name": "jaws_pry",
+          "baseSha256": "e337da886cd3d001b9e76737cd7ba5beea7bcc59e2da46809576b32782707637",
+          "baseState": {
+            "name": "jaws_pry"
+          },
+          "sha256": "6d91f925ffdbe40eff86c67298c9e61fff47a133d31d24ef02760ee3f05dcc70"
+        },
+        {
+          "name": "syn_inhand-left",
+          "baseSha256": "76a57ed2d08e5d22b0467054a837b28b90fa413ddcf22b929ce9309bf478135b",
+          "baseState": {
+            "name": "syn_inhand-left",
+            "directions": 4
+          },
+          "sha256": "b287e31399f3cce1c00cf08ffaa2e276e06c140311d9c53d0997b2a78ffdc709"
+        },
+        {
+          "name": "syn_inhand-right",
+          "baseSha256": "fad83d4d8fe4ab9716e02a367d7333202b7901a078d8fa8d5e148ce437c35cce",
+          "baseState": {
+            "name": "syn_inhand-right",
+            "directions": 4
+          },
+          "sha256": "d5d7d215b8076c9a238783756e5a827b7c4f704a71cee05c623726b9e70c6912"
+        },
+        {
+          "name": "syn_jaws_cutter",
+          "baseSha256": "44df5b7c57572e43147d1181f2ec82deb133995c1cc9d1c2e9e62815289021b5",
+          "baseState": {
+            "name": "syn_jaws_cutter"
+          },
+          "sha256": "46b966432242be2b3b2736a054aa6496a6cfcebae12e90df02cf7e7eeb828141"
+        },
+        {
+          "name": "syn_jaws_pry",
+          "baseSha256": "5e262e0103ddbc717881a84ad85c096bb2d4c197425072df1e9d85d36a2359e8",
+          "baseState": {
+            "name": "syn_jaws_pry"
+          },
+          "sha256": "da81f9b67e6f6ec82cbb603f59befc30f027b1d4ffb159c89b29f7838f1e842d"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Tools/matches.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Objects/Tools/matches.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at https://github.com/tgstation/tgstation/blob/HEAD/icons/obj/cigarettes.dmi",
+      "consumers": [
+        "ImprovisedShotgunShellGraph",
+        "Matchbox",
+        "Matchstick"
+      ],
+      "baseMetaSha256": "bfdc3979605c036697c2eb9f7b9d58ead0ffd5cff3cc3b96084e33ffe0137cd0",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "match_burnt",
+          "baseSha256": "f001432f39ea93c436922ec55fad84460d59299826e9361b59eaeb41e476a811",
+          "baseState": {
+            "name": "match_burnt"
+          },
+          "sha256": "9b1533fc8466e044bc1704ba73bc90eb2d5731a1422e3e5eabae90d2fc6d21a0"
+        },
+        {
+          "name": "match_lit",
+          "baseSha256": "c2ede09d60b09ad1534c13a1c4d15a0845375fbc8e12e4b040ec90b3a525d0b3",
+          "baseState": {
+            "name": "match_lit",
+            "delays": [
+              [
+                0.2,
+                0.2,
+                0.2
+              ]
+            ]
+          },
+          "state": {
+            "name": "match_lit",
+            "delays": [
+              [
+                0.2,
+                0.2,
+                0.2,
+                0.2
+              ]
+            ]
+          },
+          "sha256": "f2019239c198bae105969b584dcb87f5ad277868118781e6b86bfd5342147a64"
+        },
+        {
+          "name": "match_unlit",
+          "baseSha256": "fc518678e7dca8656d7dfcd5a0874fc212bc0647599ac91087e154efa87f6646",
+          "baseState": {
+            "name": "match_unlit"
+          },
+          "sha256": "c36bd41729afbd7713990d0176cc96e29390d5671c7481b13c5b6b6f244acdee"
+        },
+        {
+          "name": "matchbox",
+          "baseSha256": "d5f1073e9e86b939ba52ac7d76c63de0915931527569e26573ad06a807bca9e7",
+          "baseState": {
+            "name": "matchbox"
+          },
+          "sha256": "bbba99872593e7bc637b1a714e50457595651916c7bb0623b9050381e25e54fc"
+        },
+        {
+          "name": "matchbox-inhand-left",
+          "baseSha256": "2d14dd3a005b039820bbac92cef3969a6f5dad864a3c55190ae0b627b503625b",
+          "baseState": {
+            "name": "matchbox-inhand-left",
+            "directions": 4
+          },
+          "sha256": "a52b7b2d1d4d06762fb8686649aeccf6ad508f3b80ffc8778d1f20a381a95ee9"
+        },
+        {
+          "name": "matchbox-inhand-right",
+          "baseSha256": "efebb9b24854c0bb3229b70db6884b21e2a6f70b82cc3a1e8901c484e5f2e161",
+          "baseState": {
+            "name": "matchbox-inhand-right",
+            "directions": 4
+          },
+          "sha256": "d28ad1be388451e7e1445bd4f45ca8b53dc1d7eb0ade4a54ebd5e8e7ec2a0a4a"
+        },
+        {
+          "name": "matchbox-open",
+          "baseSha256": "21a0fff2e9c306c46618d6d0f028365b31d15af1105d889776cb8c8e8efdd3e0",
+          "baseState": {
+            "name": "matchbox-open"
+          },
+          "sha256": "f2a112e7c7252411bb3e22889868c72ebdf82e840d636c8e68825e544c50f932"
+        },
+        {
+          "name": "matchbox1",
+          "baseSha256": "759deae70112c2932d973e2bd9e55b24059e577583aa9ac6af4802d36c38a6b1",
+          "baseState": {
+            "name": "matchbox1"
+          },
+          "sha256": "7478d34e82d6d1b84a917a7826607009d07c9c6e385c6f0c59e7875f2c79c9e6"
+        },
+        {
+          "name": "matchbox2",
+          "baseSha256": "789beacbad7d64d6b13d23f3218b52266ddd55027a3f4c598ac537e811d08cdd",
+          "baseState": {
+            "name": "matchbox2"
+          },
+          "sha256": "790e40cffeb18dbfc7c2bf54a2290a6aaf95808648b1baf6910c51d2bc24a0b4"
+        },
+        {
+          "name": "matchbox3",
+          "baseSha256": "e4b765d85e74979e21cd43295e7f907d656fb5dbebddacb01338a8c41fd7e203",
+          "baseState": {
+            "name": "matchbox3"
+          },
+          "sha256": "ba8c5144c0a431d2f683df7ade7780e76e981836615fcf766f75da43fe944801"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Tools/network_configurator.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Objects/Tools/network_configurator.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Made by 20kdc (github) for ss14, Resprite by github: Mureixlol",
+      "consumers": [
+        "NetworkConfigurator"
+      ],
+      "baseMetaSha256": "6dc6c3a9a5914ee871b40964bf7b3fb709e0266ada22e946cd4c0aab2a5d0440",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-BELT",
+          "baseSha256": "a94e9b389cbd5c715ec99b1d84c0f130740743712a532569a978ee85832ddfc6",
+          "baseState": {
+            "name": "equipped-BELT",
+            "directions": 4
+          },
+          "sha256": "9b4829162d70a7492e394430314bbe15ce58d27c2dd3821e6b7174b6df5920d4"
+        },
+        {
+          "name": "icon",
+          "baseSha256": "c38c1cf1a889d5503c7bb44f1ac2dcdddd5340b70064c37aac74385a936484ed",
+          "baseState": {
+            "name": "icon",
+            "delays": [
+              [
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1
+              ]
+            ]
+          },
+          "state": {
+            "name": "icon",
+            "delays": [
+              [
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1
+              ]
+            ]
+          },
+          "sha256": "24f737b7aafafd8849f02ef10fe6706bd50b6a03102b4d2f16403a1836f7ec11"
+        },
+        {
+          "name": "inhand-left",
+          "baseSha256": "b87b8dbbc79f6b99811a5b2693b13c87cc1a4bc4bf51a48109162377b77ebd77",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "sha256": "51d83a41c6e96947397075a88acd9b94228fd6f63912494cdea8a57feb62bb2a"
+        },
+        {
+          "name": "inhand-right",
+          "baseSha256": "07761a3b24e2a78b8f6a04999d2f9d87fab9d76e2b32b893e68934f827235f2b",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "sha256": "c72868cac20abf37fff0313ea94e6279abdfb05c175a40af983924a013b19c0b"
+        },
+        {
+          "name": "mode-link",
+          "baseSha256": "eab93fc5d9cc87ea5a3adb8de29c0ee828bb53ed141f9b069b6093a7f933cf89",
+          "baseState": {
+            "name": "mode-link"
+          },
+          "sha256": "44a995686451e48e1df988fcbd4b7d6063426c9ed523092b18253fc0d7eccbac"
+        },
+        {
+          "name": "mode-list",
+          "baseSha256": "4be016c3ef5cf432452330e5f2ca93d8ffcae622305bb83dd97a4507c2f73d26",
+          "baseState": {
+            "name": "mode-list"
+          },
+          "sha256": "961ed41c10fcc52a707574dc952c3e4e9a56a9655cff4513a293352c883dd6f9"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Tools/rcd.rsi",
+      "source": "SS14_SS220@56ff814176b0b3a81f7600ad68e3df804f01ebd1:Resources/Textures/Objects/Tools/rcd.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from skyrat-tg at https://github.com/Skyrat-SS13/Skyrat-tg/commit/31156a1fcd48d67a717e7b63c11513172b28eeb1 and ammo modified by Swept",
+      "consumers": [
+        "EngineeringRCD",
+        "EngineeringRCDAmmo",
+        "RCD",
+        "RCDAmmo"
+      ],
+      "baseMetaSha256": "8c4135ec91cf6eab43d882f38491365c24fbfe27f57a280e5ba267711b9c5138",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "icon",
+          "baseSha256": "ec2bffb5113b0f2b3a945d9ace29ecf7cf00ff0d112800fda989b263e8b34501",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "2696c2f377164e7a0c4d1894bcc5bbd5ceaf62f3d53d433ebdcecfd6eb7794cd"
+        },
+        {
+          "name": "inhand-left",
+          "baseSha256": "628d271d5c8ff53a426dd9d6dbb75609915ea6c795737f1aecddf9007ba4706a",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "sha256": "afafd95ec0fa90d862db64d3c299345809d85cf8cbef5fd4137e62a6ba64f176"
+        },
+        {
+          "name": "inhand-right",
+          "baseSha256": "64a7ed9959de54d83147267dcc71a077b4b87a5e59fe221b2ed18c5178341b08",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "sha256": "ef3581f50992c291fce144fed1c5411c69b17fd1202100fc9ad3394a22bd56f7"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Tools/t-ray.rsi",
+      "source": "SS14_SS220@56ff814176b0b3a81f7600ad68e3df804f01ebd1:Resources/Textures/Objects/Tools/t-ray.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "/tg/station, 'icons/obj/device.dmi' commit 2b8b045d, redrawn by Ubaser, inhands by TiniestShark (github).",
+      "consumers": [
+        "TRayScanner"
+      ],
+      "baseMetaSha256": "9809130fbf651ef961c67048ab54abcddcb268f6fbad689c2d84433a47a2c808",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "tray-off",
+          "baseSha256": "837aec24a82abd7cb80a45a7ebd1d0419389f4ae47f8be4c2ce3d1b2a9101f07",
+          "baseState": {
+            "name": "tray-off"
+          },
+          "sha256": "4042a5afcd0694dfc0ac217d96e6792601922e69ba653f294fa9a66a2fb83fb0"
+        },
+        {
+          "name": "tray-on",
+          "baseSha256": "c01e099a0ac459f8737ab3b65fd6bfc7662ef101ca9dccef202bfcad48a49740",
+          "baseState": {
+            "name": "tray-on",
+            "delays": [
+              [
+                0.1,
+                1.0
+              ]
+            ]
+          },
+          "sha256": "d3b5d8bd45a4a01e8308821e96cd34b9e1656adaf2a0d1fdc0cf0b42004891e1"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Tools/wrench.rsi",
+      "source": "SS14_SS220@56ff814176b0b3a81f7600ad68e3df804f01ebd1:Resources/Textures/Objects/Tools/wrench.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from skyrat-tg at https://github.com/Skyrat-SS13/Skyrat-tg/commit/31156a1fcd48d67a717e7b63c11513172b28eeb1, storage by SonicHDC (github)",
+      "consumers": [
+        "ActionDisguiseAnchor",
+        "Anchoring",
+        "Content.Server/Construction/Conditions/EntityAnchored.cs#L46",
+        "Wrench"
+      ],
+      "baseMetaSha256": "00850195a9db09222ed2db481506768367fa78ea7ad05eb8c23a97baee283637",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "icon",
+          "baseSha256": "4246c3365fab5fdc05dc208c6671e09d546f99ab1419b871132ce35d2a65c37a",
+          "baseState": {
+            "name": "icon"
+          },
+          "sha256": "716bd86adef6976c7c9d1ffd6b6b4f56dd0fdec7367fdf308fbb987a9a911a3d"
+        },
+        {
+          "name": "storage",
+          "baseSha256": "07fd1150aff95bf7f2d723aeeada57dfadec361ab893728d42a59631cfa95605",
+          "baseState": {
+            "name": "storage"
+          },
+          "sha256": "15762838518f1227f62ad3f706adb1a949ffe646ab5398afb84f8b4851e803b0"
+        }
+      ]
+    }
+  ]
+}
