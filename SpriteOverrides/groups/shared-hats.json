@@ -4081,6 +4081,1123 @@
           "sha256": "a17d5ef2ac3cbe5d1cae26ddf49ffe3d5515ddf1a41a5bb8a54dbc033c066f5c"
         }
       ]
+    },
+    {
+      "path": "Clothing/Head/Hats/beret_cmo.rsi",
+      "source": "SS14_SS220@56ff814176b0b3a81f7600ad68e3df804f01ebd1:Resources/Textures/Clothing/Head/Hats/beret_cmo.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Made by 𝘽𝙚𝙡𝙖𝙮#7441",
+      "consumers": [
+        "ClothingHeadHatBeretCmo"
+      ],
+      "baseMetaSha256": "d3f492c67443013d8b23134d9a3e0beb8bdb3044d7f4d931abe55eec3421b07d",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-HELMET-dog",
+          "add": true,
+          "state": {
+            "name": "equipped-HELMET-dog",
+            "directions": 4
+          },
+          "sha256": "22b309b513faa185b0be1821cc3c80099a0e8e4a06352afd0ff4f3ffc71e7212"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Head/Hats/beret_engineering.rsi",
+      "source": "SS14_SS220@56ff814176b0b3a81f7600ad68e3df804f01ebd1:Resources/Textures/Clothing/Head/Hats/beret_engineering.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/4f6190e2895e09116663ef282d3ce1d8b35c032e, resprite by muriexlol",
+      "consumers": [
+        "ClothingHeadHatBeretEngineering"
+      ],
+      "baseMetaSha256": "b0d97134e771d10e83c8d3acec851fb065c40673d96ea748895a0c2c07746a99",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-HELMET-dog",
+          "add": true,
+          "state": {
+            "name": "equipped-HELMET-dog",
+            "directions": 4
+          },
+          "sha256": "9f2535bc44921595fa78130ed659ca5e8e48b2b6c239d72567d2c835cb697dfb"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Head/Hats/beret_hos.rsi",
+      "source": "SS14_SS220@56ff814176b0b3a81f7600ad68e3df804f01ebd1:Resources/Textures/Clothing/Head/Hats/beret_hos.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/4f6190e2895e09116663ef282d3ce1d8b35c032e, Resprited by MureixloL",
+      "consumers": [
+        "ClothingHeadHatBeretHoS"
+      ],
+      "baseMetaSha256": "b0d97134e771d10e83c8d3acec851fb065c40673d96ea748895a0c2c07746a99",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-HELMET-dog",
+          "add": true,
+          "state": {
+            "name": "equipped-HELMET-dog",
+            "directions": 4
+          },
+          "sha256": "2a839c4f53d3b3c2f2321bf307d2c3f43f89538c5131ae234c2a5086b851d5ce"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Head/Hats/beret_hos.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Clothing/Head/Hats/beret_hos.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/4f6190e2895e09116663ef282d3ce1d8b35c032e, Resprited by MureixloL, resprite by pyfya (discord) for Space Station 14 server Мёртвый Космос",
+      "consumers": [
+        "ClothingHeadHatBeretHoS"
+      ],
+      "baseMetaSha256": "b0d97134e771d10e83c8d3acec851fb065c40673d96ea748895a0c2c07746a99",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-HELMET-hamster",
+          "baseState": {
+            "name": "equipped-HELMET-hamster",
+            "directions": 4
+          },
+          "baseSha256": "123293d54f72b388d7716a724b857eeb9cacf33bfa35642f88a7d092e7e68609",
+          "sha256": "01c7ae79d4efe69e680a538b3e768fb24f2a0f8df86b5e76543d64316057a378"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Head/Hats/beret_qm.rsi",
+      "source": "SS14_SS220@56ff814176b0b3a81f7600ad68e3df804f01ebd1:Resources/Textures/Clothing/Head/Hats/beret_qm.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/4f6190e2895e09116663ef282d3ce1d8b35c032e, recoloured by Hanzdegloker, Resprited by Kit0vras (Github)",
+      "consumers": [
+        "ClothingHeadHatBeretQM"
+      ],
+      "baseMetaSha256": "42a2ff23de75b96b7101076f1f540663a185104e83cb1f7cf6ebf344cd16ce64",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-HELMET-hamster",
+          "baseState": {
+            "name": "equipped-HELMET-hamster",
+            "directions": 4
+          },
+          "baseSha256": "ddc2201d3642c56b3a1bce317030833d0e6e9ef93e5dacb7553e9fe5f0b768b0",
+          "sha256": "bd541f04ddf3841ab9337bb3fc52ff9297daa24d2523dad7ac98395dc34801a4"
+        },
+        {
+          "name": "inhand-right",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "baseSha256": "bb7e6447cf7e47246f5d6e414ef2f6297789604471387f35fb6a5866d6b14280",
+          "sha256": "ee55766efa2266caee29984f3427c1445704d25f9b31e3a9daf3347f6c936aab"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Head/Hats/beret_qm.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Clothing/Head/Hats/beret_qm.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/4f6190e2895e09116663ef282d3ce1d8b35c032e, resprite by @mureixlol, recoloured by Hanzdegloker, resprited by semkagamez (discord) for Space Station 14 server Мёртвый Космос",
+      "consumers": [
+        "ClothingHeadHatBeretQM"
+      ],
+      "baseMetaSha256": "42a2ff23de75b96b7101076f1f540663a185104e83cb1f7cf6ebf344cd16ce64",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-HELMET-vox",
+          "add": true,
+          "state": {
+            "name": "equipped-HELMET-vox",
+            "directions": 4
+          },
+          "sha256": "c3f4905ef2fcaf1bdd92837b6e066d595fc0f9715b9f34ab1fbaf6ef166b1f98"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Head/Hats/beret_rnd.rsi",
+      "source": "SS14_SS220@56ff814176b0b3a81f7600ad68e3df804f01ebd1:Resources/Textures/Clothing/Head/Hats/beret_rnd.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/4f6190e2895e09116663ef282d3ce1d8b35c032e and changed by lazik, resprite by muriexlol, Resprited by Kit0vras (Github) for SS220",
+      "consumers": [
+        "ClothingHeadHatBeretRND"
+      ],
+      "baseMetaSha256": "cf3d623b5016bf5c3baa20a87064daeaab62013cfdbab49eb71d30ee9d8aea5b",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-HELMET-dog",
+          "add": true,
+          "state": {
+            "name": "equipped-HELMET-dog",
+            "directions": 4
+          },
+          "sha256": "d84df74ca87fbee52c292544e41767efc3697e96e6150656b0acfc1de414dab4"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Head/Hats/beret_rnd.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Clothing/Head/Hats/beret_rnd.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/4f6190e2895e09116663ef282d3ce1d8b35c032e, resprite by @mureixlol, recoloured by Hanzdegloker, resprited by semkagamez (discord) and recoloured by KingFroozy (github) for Space Station 14 server Мёртвый Космос",
+      "consumers": [
+        "ClothingHeadHatBeretRND"
+      ],
+      "baseMetaSha256": "cf3d623b5016bf5c3baa20a87064daeaab62013cfdbab49eb71d30ee9d8aea5b",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-HELMET-vox",
+          "add": true,
+          "state": {
+            "name": "equipped-HELMET-vox",
+            "directions": 4
+          },
+          "sha256": "4949fcf145ae537828320061c977f31aa2425d88612fd0116c7bf261df60d5a0"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Head/Hats/beret_security.rsi",
+      "source": "SS14_SS220@56ff814176b0b3a81f7600ad68e3df804f01ebd1:Resources/Textures/Clothing/Head/Hats/beret_security.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/4f6190e2895e09116663ef282d3ce1d8b35c032e, resprite by muriexlol",
+      "consumers": [
+        "ClothingHeadHatBeretSecurity"
+      ],
+      "baseMetaSha256": "ce6dcbe526073c067fc45a54d43deefd027365cf567ea2aaa111a80305024234",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-HELMET-dog",
+          "add": true,
+          "state": {
+            "name": "equipped-HELMET-dog",
+            "directions": 4
+          },
+          "sha256": "fedb4932e5ab539cd4b37505b3aff48b3ef80e72b653566e41ea1a67b8e7e6b6"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Head/Hats/beret_warden.rsi",
+      "source": "SS14_SS220@56ff814176b0b3a81f7600ad68e3df804f01ebd1:Resources/Textures/Clothing/Head/Hats/beret_warden.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/4f6190e2895e09116663ef282d3ce1d8b35c032e, Inhands by onesch",
+      "consumers": [
+        "ClothingHeadHatBeretWarden"
+      ],
+      "baseMetaSha256": "35c6cf80dcfad9e4937ba2c9616923544dec4fdda0955d49ce7e8643869e4923",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-HELMET-dog",
+          "add": true,
+          "state": {
+            "name": "equipped-HELMET-dog",
+            "directions": 4
+          },
+          "sha256": "af1680e02934406a715f4ba4fae40cbce48b836e83224a170ffa1cb6c3a0cff3"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Head/Hats/brownfedora.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Clothing/Head/Hats/brownfedora.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/5ea6d8b4422027d0c22cb415d1f05a08bf39aaa0, resprite by pyfya and inspector_jeleshka (discord) for Space Station 14 server Мёртвый Космос\ninhand-left <- inhand-left (fill-view)\ninhand-right <- inhand-right (fill-view)",
+      "consumers": [
+        "ClothingHeadHatFedoraBrown"
+      ],
+      "baseMetaSha256": "7d9c1efb79600b8d809732d1790e7a84c9e15a31ec08c77de44a49b02fa4c13d",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-HELMET-hamster",
+          "add": true,
+          "state": {
+            "name": "equipped-HELMET-hamster",
+            "directions": 4
+          },
+          "sha256": "fe76a19f60fc6a51c1a766f025f0802d04ad1722403ee78f6b448c2115eed084"
+        },
+        {
+          "name": "inhand-left",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "baseSha256": "87b1abd5ea6b7d5b30e64b76694a0a187d74a2c054c6ccd174b908ea41d8872d",
+          "sha256": "56a0c9d987e2b7400a6298a474be4cd4fc130d3b45f236eb2d416969f4c2d700"
+        },
+        {
+          "name": "inhand-right",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "baseSha256": "d94b8695d94e754057bba8bfcf07476689831a8a445f4be31819afd8c880ad86",
+          "sha256": "63f26accf3c7417f6793fde2346e082c4bfa10bdc613e36cd0921696e88fb385"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Head/Hats/capcap.rsi",
+      "source": "SS14_SS220@56ff814176b0b3a81f7600ad68e3df804f01ebd1:Resources/Textures/Clothing/Head/Hats/capcap.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at https://github.com/tgstation/tgstation/commit/0671297bb1c1b31d5885f2768aecbe9dc51d39e7 , edited by Skarletto (github), edited by Emisse for ss14, inhand sprites by SeamLesss (GitHub), hamster version edited by Ghagliiarghii (github)",
+      "consumers": [
+        "ClothingHeadHatCapcap"
+      ],
+      "baseMetaSha256": "9f617f1df9b0383f102bc5d3f2bb2c45d853562895296065df3e2097352188e6",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-HELMET-dog",
+          "add": true,
+          "state": {
+            "name": "equipped-HELMET-dog",
+            "directions": 4
+          },
+          "sha256": "7c1153e364d40ed00ac39024926e4b014b9766b35dad4036802c25a9c1f568f7"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Head/Hats/captain.rsi",
+      "source": "SS14_SS220@56ff814176b0b3a81f7600ad68e3df804f01ebd1:Resources/Textures/Clothing/Head/Hats/captain.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at https://github.com/tgstation/tgstation/pull/69842/commits/d8138946b0ed06fced522729ac8eaa0596864329 edited by Skarletto (github), edited by Emisse for ss14, hamster version edited by Ghagliiarghii (github)",
+      "consumers": [
+        "ClothingHeadHatCaptain"
+      ],
+      "baseMetaSha256": "680bc09cab1dd25fe1be806c95a96e5895e7e03f2901fc568a19ae351ccbe4c0",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-HELMET-dog",
+          "add": true,
+          "state": {
+            "name": "equipped-HELMET-dog",
+            "directions": 4
+          },
+          "sha256": "aef330ba7765020624ee3c45175ec95146986cee6bbb19fefc93dc78a1955545"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Head/Hats/captain.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Clothing/Head/Hats/captain.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/2fea0a59470c476cf3f927833d3918d89cbe6af8, sprites inhand & hamster created by svarshiksatanist on discord\nTaken from tgstation at https://github.com/tgstation/tgstation/pull/69842/commits/d8138946b0ed06fced522729ac8eaa0596864329 edited by Skarletto (github), edited by Emisse for ss14, hamster version edited by Ghagliiarghii (github)",
+      "consumers": [
+        "ClothingHeadHatCaptain"
+      ],
+      "baseMetaSha256": "680bc09cab1dd25fe1be806c95a96e5895e7e03f2901fc568a19ae351ccbe4c0",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-HELMET-hamster",
+          "baseState": {
+            "name": "equipped-HELMET-hamster",
+            "directions": 4
+          },
+          "baseSha256": "18d6b4c360edcafda6af846bad0406ff707ed39d81ba57091145e685f4ff1ad9",
+          "sha256": "55bb190e91ae72ffed809ffbcf72147fe7e4bac8d76a2d4166c4283f1aba0c00"
+        },
+        {
+          "name": "inhand-left",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "baseSha256": "7c2c871aa7708a700fb647a2df344f1b50dbf57db2fec22ae9f1d9c1c04b9a4e",
+          "sha256": "699d6eb617f053f3caaabab0855623ef0b3c0cbce066e686d0259850c3d6fa8c"
+        },
+        {
+          "name": "inhand-right",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "baseSha256": "89b299ab4805ca2a746b11687bf2fa1fbdbde251d1f4ada3f46893bf6303710f",
+          "sha256": "fac3b64f45324824546f2ac949a629e233a38d030355e3d1105dc37ba850f632"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Head/Hats/casa.rsi",
+      "source": "SS14_SS220@56ff814176b0b3a81f7600ad68e3df804f01ebd1:Resources/Textures/Clothing/Head/Hats/casa.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Sprite by joestarguy, code by kxvvv",
+      "consumers": [
+        "ClothingHeadHatCasa"
+      ],
+      "baseMetaSha256": "65379fdd55d9ac62479bb89467f26b3b8e6aa24d7b26c7ef8f60ff1ebb26e46d",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-HELMET-dog",
+          "add": true,
+          "state": {
+            "name": "equipped-HELMET-dog",
+            "directions": 4
+          },
+          "sha256": "54def6f20b147db35051ecb6ce132ff6195a39f448f65e639bf3243b7efbad34"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Head/Hats/centcom.rsi",
+      "source": "SS14_SS220@56ff814176b0b3a81f7600ad68e3df804f01ebd1:Resources/Textures/Clothing/Head/Hats/centcom.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/2fea0a59470c476cf3f927833d3918d89cbe6af8",
+      "consumers": [
+        "ClothingHeadHatCentcom"
+      ],
+      "baseMetaSha256": "3a9a06589648ec1bd80deb596f829d502309f3e536652dae668e82aab54a76d4",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-HELMET-dog",
+          "add": true,
+          "state": {
+            "name": "equipped-HELMET-dog",
+            "directions": 4
+          },
+          "sha256": "1844bb17b2848111e863ff673a343727571d5fc94f4ead3c0eaf4c5b6f01f87c"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Head/Hats/comcap.rsi",
+      "source": "SS14_SS220@56ff814176b0b3a81f7600ad68e3df804f01ebd1:Resources/Textures/Clothing/Head/Hats/comcap.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at https://github.com/tgstation/tgstation/commit/0671297bb1c1b31d5885f2768aecbe9dc51d39e7 , edited by Skarletto (github), Greenified by MACMAN2003, inhand sprites by SeamLesss (GitHub)",
+      "consumers": [
+        "ClothingHeadHatCentcomcap"
+      ],
+      "baseMetaSha256": "be0aae779d9aa6a3adb3cf609bfe7f86692a1116ae8516e99515f38515e9a128",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-HELMET-dog",
+          "add": true,
+          "state": {
+            "name": "equipped-HELMET-dog",
+            "directions": 4
+          },
+          "sha256": "77e10803c4c229b5c40b7f4010b3ae07f7f432a9b14169399e4e67017a6e1a9b"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Head/Hats/greyfedora.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Clothing/Head/Hats/greyfedora.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/5ea6d8b4422027d0c22cb415d1f05a08bf39aaa0, resprite by pyfya and inspector_jeleshka (discord) for Space Station 14 server Мёртвый Космос\ninhand-left <- inhand-left (fill-view)\ninhand-right <- inhand-right (fill-view)",
+      "consumers": [
+        "ClothingHeadHatFedoraGrey"
+      ],
+      "baseMetaSha256": "612f1d4e95c421cead237a2c90eb5dd9ca6d14200d56cc8a219874468d6472e9",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "inhand-left",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "baseSha256": "6e76a77586015f6dc01c7ac4a9f61100bd22e3336a82a20adcab9331a6a843dd",
+          "sha256": "1834e217e07c196bf4ca731ac91c25d5fc6373411c05acef44d67584f9d2adff"
+        },
+        {
+          "name": "inhand-right",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "baseSha256": "63160481dc5604de840c6a20bf80407eb684026a24d9c3a2ba3658d90367ac54",
+          "sha256": "d254fa2fd3088e22da29708d0f7b1adf43255cd68038a767bf4a71ba6587d782"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Head/Hats/hopcap.rsi",
+      "source": "SS14_SS220@56ff814176b0b3a81f7600ad68e3df804f01ebd1:Resources/Textures/Clothing/Head/Hats/hopcap.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/2fea0a59470c476cf3f927833d3918d89cbe6af8",
+      "consumers": [
+        "ClothingHeadHatHopcap"
+      ],
+      "baseMetaSha256": "b0d97134e771d10e83c8d3acec851fb065c40673d96ea748895a0c2c07746a99",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-HELMET-dog",
+          "add": true,
+          "state": {
+            "name": "equipped-HELMET-dog",
+            "directions": 4
+          },
+          "sha256": "d353a5a19ba54038fb153177c62fe01033be11be66e2d374ea7053ecc9c6204e"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Head/Hats/hoshat.rsi",
+      "source": "SS14_SS220@56ff814176b0b3a81f7600ad68e3df804f01ebd1:Resources/Textures/Clothing/Head/Hats/hoshat.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from cev-eris at commit https://github.com/discordia-space/CEV-Eris/commit/a75dee2e6d236612dbd403dd5f8687ca930c01f1, resprite by @mureixlol",
+      "consumers": [
+        "ClothingHeadHatHoshat"
+      ],
+      "baseMetaSha256": "c15ae2e7f9669f81c3ae10e752cc9cd5010c10b68d12ce4a974ae68fa6fb0b4d",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-HELMET-dog",
+          "add": true,
+          "state": {
+            "name": "equipped-HELMET-dog",
+            "directions": 4
+          },
+          "sha256": "ce3888f73aaa161439a397ac3b698083919e8e25b833e951615c85669f17d54d"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Head/Hats/hoshat.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Clothing/Head/Hats/hoshat.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from cev-eris at commit https://github.com/discordia-space/CEV-Eris/commit/a75dee2e6d236612dbd403dd5f8687ca930c01f1, resprite by @mureixlol\ninhand-left <- inhand-left (fill-view)\ninhand-right <- inhand-right (fill-view)",
+      "consumers": [
+        "ClothingHeadHatHoshat"
+      ],
+      "baseMetaSha256": "c15ae2e7f9669f81c3ae10e752cc9cd5010c10b68d12ce4a974ae68fa6fb0b4d",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-HELMET-hamster",
+          "add": true,
+          "state": {
+            "name": "equipped-HELMET-hamster",
+            "directions": 4
+          },
+          "sha256": "3b57925f72ecf5a169143ab0fcdee1c6ad7263b135363c7a5ba043418c7a324d"
+        },
+        {
+          "name": "inhand-left",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "baseSha256": "7a55551d2958814434888114b2b7554bfe3b7329df67f67d60f44ee482caff60",
+          "sha256": "f6ea7d2ed8487ac194641740e405e829d17bc022613076cf268f1c9330670089"
+        },
+        {
+          "name": "inhand-right",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "baseSha256": "e548a10ba35b44dc3064c32a7fe5f5c9dec009c581e77b7641fb495c637baa50",
+          "sha256": "e998f1b51eb018027ffec0c88f1da03b2b17fc05fb0b8b5d67c748a65f66cf85"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Head/Hats/warden.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Clothing/Head/Hats/warden.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/2fea0a59470c476cf3f927833d3918d89cbe6af8\ninhand-left <- inhand-left (fill-view)\ninhand-right <- inhand-right (fill-view)",
+      "consumers": [
+        "ClothingHeadHatWarden"
+      ],
+      "baseMetaSha256": "b6ddeb1a44fee81bf868b414da6ebea9dddec7eb4f5c30a6bca97b60156abc33",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "inhand-left",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "baseSha256": "04ee376a6968505557d75929f69ba938a1115c024827ccc1fc85ca211badc9c6",
+          "sha256": "6e2628c3e74656f375c1576fa40ee37d7d0e4fbeade7975b27893b0e1725e9a4"
+        },
+        {
+          "name": "inhand-right",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "baseSha256": "1115361c5dd10fc3cf0d1abd23152e635b915461cde89946a5075c21f1def6fc",
+          "sha256": "956f101de166c60d0e1104b37b1136f854aa6ca392b27613064e3664f5b9a1e8"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Head/Hoods/Bio/cmo.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Clothing/Head/Hoods/Bio/cmo.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/2fea0a59470c476cf3f927833d3918d89cbe6af8. equipped-HELMET-vox state taken from /vg/station at commit https://github.com/vgstation-coders/vgstation13/commit/31d6576ba8102135d058ef49c3cb6ecbe8db8a79, resprite by pyfya (discord) for Space Station 14 server Мёртвый Космос, equipped-HELMET-reptilian made by yri_nouri",
+      "consumers": [
+        "ClothingHeadHatHoodBioCmo"
+      ],
+      "baseMetaSha256": "037dd7d7ce379c0ee1d57a7c3df4b67ba698f383395d2fe9f5db480e34b41935",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-HELMET-reptilian",
+          "add": true,
+          "state": {
+            "name": "equipped-HELMET-reptilian",
+            "directions": 4
+          },
+          "sha256": "44c1bae9ee9d2004d950d561d3619be0026028fdd3601d1678dfe783a6ccf7b2"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Head/Hoods/Bio/general.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Clothing/Head/Hoods/Bio/general.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/2fea0a59470c476cf3f927833d3918d89cbe6af8. equipped-HELMET-vox state taken from /vg/station at commit https://github.com/vgstation-coders/vgstation13/commit/31d6576ba8102135d058ef49c3cb6ecbe8db8a79, resprite by pyfya (discord) for Space Station 14 server Мёртвый Космос, equipped-HELMET-reptilian made by yri_nouri",
+      "consumers": [
+        "ClothingHeadHatHoodBioGeneral",
+        "EmergencyBiosuit"
+      ],
+      "baseMetaSha256": "037dd7d7ce379c0ee1d57a7c3df4b67ba698f383395d2fe9f5db480e34b41935",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-HELMET-reptilian",
+          "add": true,
+          "state": {
+            "name": "equipped-HELMET-reptilian",
+            "directions": 4
+          },
+          "sha256": "7111a3c920fe9d2b24b91e4d79481578cf864316eda5d519936d8eda4f3512c7"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Head/Hoods/Bio/janitor.rsi",
+      "source": "SS14_CorvaxGoob@ac1a461b21d69e213a1fc11e7c89cef514677333:Resources/Textures/Clothing/Head/Hoods/Bio/janitor.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/4f6190e2895e09116663ef282d3ce1d8b35c032e. equipped-HELMET-vox state taken from /vg/station at commit https://github.com/vgstation-coders/vgstation13/commit/31d6576ba8102135d058ef49c3cb6ecbe8db8a79, vulp version by YERO",
+      "consumers": [
+        "ClothingHeadHatHoodBioJanitor",
+        "JanitorialBiosuit"
+      ],
+      "baseMetaSha256": "037dd7d7ce379c0ee1d57a7c3df4b67ba698f383395d2fe9f5db480e34b41935",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-HELMET-vulpkanin",
+          "add": true,
+          "state": {
+            "name": "equipped-HELMET-vulpkanin",
+            "directions": 4
+          },
+          "sha256": "37daa138f15ce0403b61543110b26008a90d316fce3cc681f0baacc91d58a807"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Head/Hoods/Bio/virology.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Clothing/Head/Hoods/Bio/virology.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/2fea0a59470c476cf3f927833d3918d89cbe6af8. equipped-HELMET-vox state taken from /vg/station at commit https://github.com/vgstation-coders/vgstation13/commit/31d6576ba8102135d058ef49c3cb6ecbe8db8a79, resprite by pyfya (discord) for Space Station 14 server Мёртвый Космос, equipped-HELMET-reptilian made by yri_nouri",
+      "consumers": [
+        "ClothingHeadHatHoodBioVirology"
+      ],
+      "baseMetaSha256": "037dd7d7ce379c0ee1d57a7c3df4b67ba698f383395d2fe9f5db480e34b41935",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-HELMET-reptilian",
+          "add": true,
+          "state": {
+            "name": "equipped-HELMET-reptilian",
+            "directions": 4
+          },
+          "sha256": "d38f716dbf2d7cca3e70d37fa74cf1bc667ec8fe575197dbb1584b365156db42"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Head/Hoods/Bio/virology.rsi",
+      "source": "SS14_CorvaxGoob@ac1a461b21d69e213a1fc11e7c89cef514677333:Resources/Textures/Clothing/Head/Hoods/Bio/virology.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/4f6190e2895e09116663ef282d3ce1d8b35c032e. equipped-HELMET-vox state taken from /vg/station at commit https://github.com/vgstation-coders/vgstation13/commit/31d6576ba8102135d058ef49c3cb6ecbe8db8a79,  vulp version by YERO",
+      "consumers": [
+        "ClothingHeadHatHoodBioVirology"
+      ],
+      "baseMetaSha256": "037dd7d7ce379c0ee1d57a7c3df4b67ba698f383395d2fe9f5db480e34b41935",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-HELMET-vulpkanin",
+          "add": true,
+          "state": {
+            "name": "equipped-HELMET-vulpkanin",
+            "directions": 4
+          },
+          "sha256": "e17cd91bcf27f0f21529ce4c3f4a7ca076ba79abdbcc74e63f495e3df493c410"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Head/Hoods/chaplain.rsi",
+      "source": "SS14_SS220@56ff814176b0b3a81f7600ad68e3df804f01ebd1:Resources/Textures/Clothing/Head/Hoods/chaplain.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/4f6190e2895e09116663ef282d3ce1d8b35c032e, resprited for 220 by NightmareStalker (github)",
+      "consumers": [
+        "ClothingHeadHatHoodChaplainHood"
+      ],
+      "baseMetaSha256": "b0d97134e771d10e83c8d3acec851fb065c40673d96ea748895a0c2c07746a99",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-HELMET-hamster",
+          "baseState": {
+            "name": "equipped-HELMET-hamster",
+            "directions": 4
+          },
+          "baseSha256": "5829d83465117104bcecf7632862be709c935715ae08f165a07ecf10d25af46e",
+          "sha256": "ba3b86a684d89ae9469bfa72a14af7433b5e0b9e75777c365875572d4288d023"
+        },
+        {
+          "name": "equipped-HELMET-vox",
+          "add": true,
+          "state": {
+            "name": "equipped-HELMET-vox",
+            "directions": 4
+          },
+          "sha256": "c47b4a830735b362c85735e4bd52b4fd3e02e1227953ec93348b117824f09b43"
+        },
+        {
+          "name": "inhand-left",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "baseSha256": "7acae426fd1375c2978e2011c145cd15840aa972af0bbf0e0642e3839496099d",
+          "sha256": "533df9f9b149123be04016a0da7305c7b39e1193a7f59bd7f11c846f0ca80792"
+        },
+        {
+          "name": "inhand-right",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "baseSha256": "407d0caa91cad580f7860f02cdfb948fe064891ffd57a2d003b01a141f941b53",
+          "sha256": "4e409d6328897d5e0ea17e9dccc90e69722f59e4d3667ee56334e9a5df62d57a"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Head/Hoods/chaplain.rsi",
+      "source": "SS14_CorvaxGoob@ac1a461b21d69e213a1fc11e7c89cef514677333:Resources/Textures/Clothing/Head/Hoods/chaplain.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/4f6190e2895e09116663ef282d3ce1d8b35c032e, vulp version by YERO",
+      "consumers": [
+        "ClothingHeadHatHoodChaplainHood"
+      ],
+      "baseMetaSha256": "b0d97134e771d10e83c8d3acec851fb065c40673d96ea748895a0c2c07746a99",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-HELMET-vulpkanin",
+          "add": true,
+          "state": {
+            "name": "equipped-HELMET-vulpkanin",
+            "directions": 4
+          },
+          "sha256": "0390dc71f01350d87d15f7a1bc1a0c1219d57b35526f67177b4dfd621cb499c0"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Head/Hoods/cult.rsi",
+      "source": "SS14_SS220@56ff814176b0b3a81f7600ad68e3df804f01ebd1:Resources/Textures/Clothing/Head/Hoods/cult.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/4f6190e2895e09116663ef282d3ce1d8b35c032e, SS220-add-vox-coat-hood-sprite (equipped-HELMET-vox) resprited for SS220 by dinazewwr (Discord)",
+      "consumers": [
+        "ClothingHeadHatHoodCulthood"
+      ],
+      "baseMetaSha256": "3a9a06589648ec1bd80deb596f829d502309f3e536652dae668e82aab54a76d4",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-HELMET-vox",
+          "add": true,
+          "state": {
+            "name": "equipped-HELMET-vox",
+            "directions": 4
+          },
+          "sha256": "2e99af0685344b37bafd1b8ce41efc7bd726e5f7356e9bdcb7a6e963361756c9"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Head/Hoods/cult.rsi",
+      "source": "SS14_CorvaxGoob@ac1a461b21d69e213a1fc11e7c89cef514677333:Resources/Textures/Clothing/Head/Hoods/cult.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/4f6190e2895e09116663ef282d3ce1d8b35c032e, vulp version by YERO",
+      "consumers": [
+        "ClothingHeadHatHoodCulthood"
+      ],
+      "baseMetaSha256": "3a9a06589648ec1bd80deb596f829d502309f3e536652dae668e82aab54a76d4",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-HELMET-vulpkanin",
+          "add": true,
+          "state": {
+            "name": "equipped-HELMET-vulpkanin",
+            "directions": 4
+          },
+          "sha256": "5547f290093b91f979f8db709bdae0aca13de1b4a8a38b3348731f6c3537a0fd"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Head/Hoods/nun.rsi",
+      "source": "SS14_SS220@56ff814176b0b3a81f7600ad68e3df804f01ebd1:Resources/Textures/Clothing/Head/Hoods/nun.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/4f6190e2895e09116663ef282d3ce1d8b35c032e, resprited for 220 by NightmareStalker (github)",
+      "consumers": [
+        "ClothingHeadHatHoodNunHood"
+      ],
+      "baseMetaSha256": "b0d97134e771d10e83c8d3acec851fb065c40673d96ea748895a0c2c07746a99",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-HELMET-hamster",
+          "baseState": {
+            "name": "equipped-HELMET-hamster",
+            "directions": 4
+          },
+          "baseSha256": "0f388db28983f8bb821f0b560757804227df0e14ac7d9683e813154bee2a3c4b",
+          "sha256": "da4ce5d930eb7716315d39f835d28200f875b286e9ca063b0f567f68400a4ad8"
+        },
+        {
+          "name": "equipped-HELMET-vox",
+          "add": true,
+          "state": {
+            "name": "equipped-HELMET-vox",
+            "directions": 4
+          },
+          "sha256": "a7518390201826f3c5517977f2e40638a5fe86a73a7778965449bda7b3ee6b19"
+        },
+        {
+          "name": "inhand-left",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "baseSha256": "0948843174fbf2cee78e224499ac82a40e80ace9b740cf5b6237cbbbbd3eb420",
+          "sha256": "4699588b2db912bf3c46194fe7db282918cc249998d8bf785efecfc9830b3e7c"
+        },
+        {
+          "name": "inhand-right",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "baseSha256": "a099691f8b57f51cd7f5c7765653af145dd2beb7ac20e2697d831cdcaaf24954",
+          "sha256": "9dde31666b52b06da5662007c8cc9461c6b34eed8113b87c96f03af2764756f1"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Head/Hoods/nun.rsi",
+      "source": "SS14_CorvaxGoob@ac1a461b21d69e213a1fc11e7c89cef514677333:Resources/Textures/Clothing/Head/Hoods/nun.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/4f6190e2895e09116663ef282d3ce1d8b35c032e, vulp version by Yero",
+      "consumers": [
+        "ClothingHeadHatHoodNunHood"
+      ],
+      "baseMetaSha256": "b0d97134e771d10e83c8d3acec851fb065c40673d96ea748895a0c2c07746a99",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-HELMET-vulpkanin",
+          "add": true,
+          "state": {
+            "name": "equipped-HELMET-vulpkanin",
+            "directions": 4
+          },
+          "sha256": "b7e41f777d2156abb1ea9c72c38f025bbdf504c5698948d5044d847f8836c46b"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Head/Hoods/rad.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Clothing/Head/Hoods/rad.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/2fea0a59470c476cf3f927833d3918d89cbe6af8, vox state by Flareguy, equipped-HELMET-reptilian made by yri_nouri",
+      "consumers": [
+        "ClothingHeadHatHoodRad"
+      ],
+      "baseMetaSha256": "ce880f71485e0da4801b8c65cee762df992901f9cddc569829d1c2c05fab75b4",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-HELMET-vulpkanin",
+          "baseState": {
+            "name": "equipped-HELMET-vulpkanin",
+            "directions": 4
+          },
+          "baseSha256": "2d46ec153158f11a3b81984c44ab93f9ef82ee454c982ae37df6c45703ea4339",
+          "sha256": "5a96c0edee40df44e67f81b2b828381714cb01c7ccebdd25f3ed5db14fcdce19"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Head/Misc/pwig.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Clothing/Head/Misc/pwig.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/4f6190e2895e09116663ef282d3ce1d8b35c032e",
+      "consumers": [
+        "ClothingHeadHatPwig"
+      ],
+      "baseMetaSha256": "1921080769c3fa6ea053a4d13b58760b7535a0ab1ef3cd0d95c625fca6344d23",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-HELMET",
+          "baseState": {
+            "name": "equipped-HELMET",
+            "directions": 4
+          },
+          "baseSha256": "93877c3de3d46ac7f70d023daf066f381a947dc02e6bf3bc3987872592471442",
+          "sha256": "7f5b57dd1c588d338b9ac4db7441db4bad37859047af26e7dd62923db09515db"
+        }
+      ]
     }
   ]
 }

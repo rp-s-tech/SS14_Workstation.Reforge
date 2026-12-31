@@ -212,7 +212,18 @@ public sealed partial class ClientClothingSystem : ClothingSystem
         if (speciesId != null && rsi.TryGetState($"{state}-{speciesId}", out _))
             state = $"{state}-{speciesId}";
         else if (!rsi.TryGetState(state, out _))
-            return false;
+        {
+            // Some guns inherit a different weapon's clothing sheet. Resolve missing
+            // slots on the actual item without overriding an explicitly configured state.
+            if (ent.Comp.RsiPath == null || ent.Comp.EquippedState != null
+                || !_spriteQuery.TryComp(ent, out var own) || own.BaseRSI is not { } sheet
+                || sheet == rsi || !sheet.TryGetState(state, out _))
+                return false;
+
+            rsi = sheet;
+            if (speciesId != null && rsi.TryGetState($"{state}-{speciesId}", out _))
+                state = $"{state}-{speciesId}";
+        }
 
         layers = new() {
             new() {
@@ -380,10 +391,11 @@ public sealed partial class ClientClothingSystem : ClothingSystem
                 _sprite.LayerSetRsi(layer, clothingSprite.BaseRSI);
             }
 
+            var fittedPetLayer = TryApplyPetVisual(slot, inventory, sprite, layerData);
             _sprite.LayerSetData((equipee, sprite), index, layerData);
             _sprite.LayerSetOffset(layer, layer.Offset + slotDef.Offset);
 
-            if (displacementData is not null)
+            if (!fittedPetLayer && displacementData is not null)
             {
                 //Checking that the state is not tied to the current race. In this case we don't need to use the displacement maps.
                 if (layerData.State is not null && inventory.SpeciesId is not null && layerData.State.EndsWith(inventory.SpeciesId))

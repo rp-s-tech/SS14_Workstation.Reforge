@@ -26,8 +26,21 @@ public sealed partial class AlertLevelDisplaySystem : EntitySystem
             return;
         }
 
-        _sprite.LayerSetRsiState((uid, args.Sprite),
-            layer,
-            alertLevelDisplay.AlertVisuals.GetValueOrDefault(level) ?? alertLevelDisplay.AlertVisuals.Values.First());
+        var state = alertLevelDisplay.AlertVisuals.GetValueOrDefault(level);
+        // The optional fire alarm art has distinct indicators for levels that share a fallback.
+        // Keep explicit prototype mappings and the stock RSI working independently of the override.
+        var indicator = (level.Id, state) switch
+        {
+            ("Yellow", "fire_1") => "fire_4",
+            ("Violet", "fire_1") => "fire_5",
+            ("Gamma", null) => "fire_6",
+            _ => null,
+        };
+        if (indicator != null
+            && _sprite.LayerMapTryGet((uid, args.Sprite), "fireAlarmState", out _, false)
+            && _sprite.LayerGetEffectiveRsi((uid, args.Sprite), layer)?.TryGetState(indicator, out _) == true)
+            state = indicator;
+
+        _sprite.LayerSetRsiState((uid, args.Sprite), layer, state ?? alertLevelDisplay.AlertVisuals.Values.First());
     }
 }

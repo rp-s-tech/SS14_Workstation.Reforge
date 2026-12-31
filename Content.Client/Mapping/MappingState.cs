@@ -4,6 +4,7 @@ using Content.Client.Administration.Managers;
 using Content.Client.ContextMenu.UI;
 using Content.Client.Decals;
 using Content.Client.Gameplay;
+using Content.Client.Localizations;
 using Content.Client.UserInterface.Controls;
 using Content.Client.UserInterface.Systems.Gameplay;
 using Content.Client.Verbs;
@@ -461,7 +462,7 @@ public sealed partial class MappingState : GameplayStateBase
                 textures.AddRange(_sprite.GetPrototypeTextures(entity).Select(t => t.Default));
                 break;
             case DecalPrototype decal:
-                textures.Add(_sprite.Frame0(decal.Sprite));
+                textures.Add(_sprite.Frame0(_sprite.Localize(decal.Sprite)));
                 break;
             case ContentTileDefinition tile:
                 if (tile.Sprite?.ToString() is { } sprite)

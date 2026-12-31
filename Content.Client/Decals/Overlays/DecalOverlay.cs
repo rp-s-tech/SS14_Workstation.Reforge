@@ -1,4 +1,5 @@
 using System.Numerics;
+using Content.Client.Localizations;
 using Content.Shared.Decals;
 using Robust.Client.GameObjects;
 using Robust.Client.Graphics;
@@ -18,6 +19,7 @@ namespace Content.Client.Decals.Overlays
         private readonly EntityQuery<DecalChunkComponent> _decalQuery;
 
         private readonly Dictionary<string, (Texture Texture, bool SnapCardinals)> _cachedTextures = new(64);
+        private bool _usingRussian;
 
         private readonly List<(DecalIndex Index, Decal Decal)> _decals = new();
 
@@ -48,7 +50,14 @@ namespace Content.Client.Decals.Overlays
             if (xform.MapID != args.MapId)
                 return;
 
-            // Shouldn't need to clear cached textures unless the prototypes get reloaded.
+            // Language-specific textures must not outlive the language they were resolved for.
+            var russian = LocalizedSprite.IsRussian;
+            if (_usingRussian != russian)
+            {
+                _cachedTextures.Clear();
+                _usingRussian = russian;
+            }
+
             var handle = args.WorldHandle;
             var xformSystem = _entManager.System<TransformSystem>();
             var eyeAngle = args.Viewport.Eye?.Rotation ?? Angle.Zero;
@@ -96,7 +105,7 @@ namespace Content.Client.Decals.Overlays
                         continue;
                     }
 
-                    cache = (_sprites.Frame0(decalProto.Sprite), decalProto.SnapCardinals);
+                    cache = (_sprites.Frame0(_sprites.Localize(decalProto.Sprite)), decalProto.SnapCardinals);
                     _cachedTextures[decal.Id] = cache;
                 }
 

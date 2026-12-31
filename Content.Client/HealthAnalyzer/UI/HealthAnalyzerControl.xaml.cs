@@ -1,5 +1,6 @@
 using System.Linq;
 using System.Numerics;
+using Content.Client.Localizations;
 using Content.Shared.Atmos;
 using Content.Shared.Damage.Components;
 using Content.Shared.Damage.Prototypes;
@@ -35,6 +36,7 @@ public sealed partial class HealthAnalyzerControl : BoxContainer
     public HealthAnalyzerControl()
     {
         RobustXamlLoader.Load(this);
+        NoDataTex.TexturePath = LocalizedSprite.Texture(new ResPath("/Textures/Interface/Misc/health_analyzer_out_of_range.png")).ToString();
 
         var dependencies = IoCManager.Instance!;
         _cache = dependencies.Resolve<IResourceCache>();

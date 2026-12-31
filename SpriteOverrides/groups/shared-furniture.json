@@ -6581,6 +6581,130 @@
           "sha256": "972e9c351bec40a63868a2380b7aa732c3d48f634be103b945ac7bfb483f6637"
         }
       ]
+    },
+    {
+      "path": "Structures/Furniture/golden_toilet.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Structures/Furniture/golden_toilet.rsi",
+      "license": "CC-BY-NC-SA-3.0",
+      "copyright": "Made by brainfood1183 (github) for ss14, modified by Nimfar11\nby Ko4erga (discord)",
+      "consumers": [
+        "ToiletGoldenDirtyWater",
+        "ToiletGoldenEmpty"
+      ],
+      "baseMetaSha256": "4ed81ad76426ec9778cc7e1c068275a945a1c528dea381b364da7e9176810cd7",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "disposal-up",
+          "baseState": {
+            "name": "disposal-up",
+            "directions": 4
+          },
+          "baseSha256": "9d9a25ad98a03f26eae8c14b4738381c930d7b42a27fca54d29405f772e761ae",
+          "sha256": "690cdb5cfa361a1ce653f8e28f7b17b91a4449edac16fbcbb45760ee056156c9"
+        }
+      ]
+    },
+    {
+      "path": "Structures/Furniture/toilet.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Structures/Furniture/toilet.rsi",
+      "license": "CC-BY-NC-SA-3.0",
+      "copyright": "Made by brainfood1183 (github) for ss14\nby Ko4erga (discord)",
+      "consumers": [
+        "BaseToilet"
+      ],
+      "baseMetaSha256": "858d621dd601472b343cb2e15394a54ada83fa8664cf98e6d3c72e1c99b79cf8",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "disposal-up",
+          "baseState": {
+            "name": "disposal-up",
+            "directions": 4
+          },
+          "baseSha256": "1078906aaab99315da784387dea0970a773d30d64a42b10ce4a9bc4edae26c6e",
+          "sha256": "04334246eeb91f3162e36855bee805d5b3f5aa62a12a227f31045d4903a26270"
+        }
+      ]
+    },
+    {
+      "path": "Structures/Storage/tanks.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Structures/Storage/tanks.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/Skyrat-SS13/Skyrat-tg/commit/44cfb65dece652f7e1b200f5774732d5555ce82f, hightwattertank recolored by Morty. Degree of fullness and generic tank made by SonicHDC (GitHub), dispensers taken from paradise at https://github.com/ParadiseSS13/Paradise/commit/846ce475b2258a4336d8895f07f2c0f4053963bc Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/8442af39ee82b813194f71db82edd2923d97818d, watercooler Taken from paradise at https://github.com/ParadiseSS13/Paradise/commit/ae2258d9235752ac6d80ec11e36553fe3b6ae59e",
+      "consumers": [
+        "GenericTank",
+        "MaterialFuelTank",
+        "MaterialWaterTank",
+        "SalvageSpawnerStructuresVarious",
+        "WaterCooler",
+        "WaterTank",
+        "WaterTankHighCapacity",
+        "WeldingFuelTank",
+        "WeldingFuelTankHighCapacity"
+      ],
+      "baseMetaSha256": "b90cd4465ed504c19cb781929378dec94ef11810bdca19553b19f2e41a586389",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "generictank-1-1",
+          "add": true,
+          "state": {
+            "name": "generictank-1-1"
+          },
+          "sha256": "9ce6d69ab28daf7acb64ca886a4af68cdf3dc7669668406579a0e9124e8c925a"
+        },
+        {
+          "name": "generictank-1-2",
+          "add": true,
+          "state": {
+            "name": "generictank-1-2"
+          },
+          "sha256": "65ac0b857606f90f2eb21a74a5dd85bce4ea665815823097f42629e3cbd7abae"
+        },
+        {
+          "name": "generictank-1-3",
+          "add": true,
+          "state": {
+            "name": "generictank-1-3"
+          },
+          "sha256": "3c20d911a94385d406270ca5c72707a518a2abfb7db57ef37822c043c2539726"
+        },
+        {
+          "name": "generictank-1-4",
+          "add": true,
+          "state": {
+            "name": "generictank-1-4"
+          },
+          "sha256": "3d47f81cf05562182f0af0a78564ed9cda16a91b25697b4de9f8bae433f47b8d"
+        },
+        {
+          "name": "generictank-1-5",
+          "add": true,
+          "state": {
+            "name": "generictank-1-5"
+          },
+          "sha256": "ab4f51461722281aea5f2063f9f1e1211811fbe880573b8addef091593b4fe80"
+        }
+      ]
     }
   ]
 }

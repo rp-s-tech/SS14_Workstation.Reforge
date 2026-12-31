@@ -2550,6 +2550,127 @@
           "sha256": "a329f5fc9a2e5e2a31281e92558dbecb695532e324512d4537f3ad698081037a"
         }
       ]
+    },
+    {
+      "path": "Clothing/Uniforms/Jumpskirts/Service/musician.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Clothing/Uniforms/Jumpskirts/Service/musician.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Made by: meowstushka; Discord: meowstushka; (UwU)\ninhand-left <- inhand-left (fill-view)\ninhand-right <- inhand-right (fill-view)",
+      "consumers": [
+        "ClothingUniformJumpskirtMusician"
+      ],
+      "baseMetaSha256": "a1b4470b2a320403fe5c78c36da1239bd88a5f8dfb3be0ccbd37bd0d149fb406",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "inhand-left",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "baseSha256": "41a37489d841928fbac3f90eb32128f58ff8ea3527dd9df75fd94a3dba167b12",
+          "sha256": "312efc87f3b12b7124e4f144a703a4293193ebf8c88516588dbe9b830c71b7fd"
+        },
+        {
+          "name": "inhand-right",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "baseSha256": "b2b26e2eb2a8732f96de6d10d0e4278485d245ac8cb51e923e7df696915eca9c",
+          "sha256": "7ccb93acfdc56fa4dfbe4ee4c47d11883145889edfcbd29c0c97de6e359d83a9"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Uniforms/Scrubs/blue.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Clothing/Uniforms/Scrubs/blue.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Made by pyfya (discord) for Space Station 14 server Мёртвый Космос",
+      "consumers": [
+        "UniformScrubsColorBlue"
+      ],
+      "baseMetaSha256": "81b0f407a829fd686ed73321b01f29efbe9ec27d18aa75cd226797ec0d48046e",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-INNERCLOTHING-monkey",
+          "baseState": {
+            "name": "equipped-INNERCLOTHING-monkey",
+            "directions": 4
+          },
+          "baseSha256": "0723229236b17edd60115eb28b9c670e01c8171ab9202cf0be49ec427cf5a5ed",
+          "sha256": "787a5a0af063581a5c8cc80ac1f9bb33847bcbf13f10a485a1b2fcb3254222b2"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Uniforms/Scrubs/green.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Clothing/Uniforms/Scrubs/green.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Made by pyfya (discord) for Space Station 14 server Мёртвый Космос",
+      "consumers": [
+        "UniformScrubsColorGreen"
+      ],
+      "baseMetaSha256": "81b0f407a829fd686ed73321b01f29efbe9ec27d18aa75cd226797ec0d48046e",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-INNERCLOTHING-monkey",
+          "baseState": {
+            "name": "equipped-INNERCLOTHING-monkey",
+            "directions": 4
+          },
+          "baseSha256": "346cd87b4b1e2f1a13bba701c34cbfb79851d2791d1618cd48260b63ec5b87aa",
+          "sha256": "3ac5732abedf619daf60e0d2709861fcda7c125521e040dd2d60660dbeebf3c9"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Uniforms/Scrubs/purple.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Clothing/Uniforms/Scrubs/purple.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Made by pyfya (discord) for Space Station 14 server Мёртвый Космос",
+      "consumers": [
+        "UniformScrubsColorPurple"
+      ],
+      "baseMetaSha256": "81b0f407a829fd686ed73321b01f29efbe9ec27d18aa75cd226797ec0d48046e",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-INNERCLOTHING-monkey",
+          "baseState": {
+            "name": "equipped-INNERCLOTHING-monkey",
+            "directions": 4
+          },
+          "baseSha256": "372493d541f12718462e703510700164dfca37d9a152d57abed6fd7c72b374ff",
+          "sha256": "12e51487ba43bd64c22073396c37572e1e4fec89d3d06415a311ac1a02b99466"
+        }
+      ]
     }
   ]
 }

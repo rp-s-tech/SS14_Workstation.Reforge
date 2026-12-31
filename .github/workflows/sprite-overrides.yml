@@ -31,7 +31,7 @@ jobs:
         env:
           SS14_SPRITE_PILOT: '1'
         run: |
-          dotnet test Content.IntegrationTests -c DebugOpt --filter "FullyQualifiedName~SpriteOverridePilotTest|FullyQualifiedName~SpriteOverrideEquipmentTest|FullyQualifiedName~ItemSpriteTest|FullyQualifiedName~MagazineVisualsSpriteTest|FullyQualifiedName~FillLevelSpriteTest" -- NUnit.ConsoleOut=0 NUnit.MapWarningTo=Failed
+          dotnet test Content.IntegrationTests -c DebugOpt --filter "FullyQualifiedName~Tests.Sprite.|FullyQualifiedName~ItemSpriteTest|FullyQualifiedName~MagazineVisualsSpriteTest|FullyQualifiedName~FillLevelSpriteTest" -- NUnit.ConsoleOut=0 NUnit.MapWarningTo=Failed
           dotnet run --project Content.YAMLLinter -c DebugOpt
       - name: Check composition and upstream conflicts
         run: |
@@ -39,6 +39,8 @@ jobs:
           python Tools/test_sprite_overrides.py "$p"
           dotnet "$p" sprites stage "$RUNNER_TEMP/stage"
           python Tools/test_sprite_layer.py --stage "$RUNNER_TEMP/stage"
+          python Tools/test_sprite_doors.py --resources "$RUNNER_TEMP/stage/Resources"
+          python Tools/test_sprite_ammo.py --resources "$RUNNER_TEMP/stage/Resources"
           python Tools/test_sprite_pilot.py --resources "$RUNNER_TEMP/stage/Resources"
           python RobustToolbox/Schemas/validate_rsis.py "$RUNNER_TEMP/stage/Resources/"
       - name: Verify the packaged client and server

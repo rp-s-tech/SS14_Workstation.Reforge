@@ -2278,6 +2278,669 @@
           "sha256": "1cf0baf88185c04745c86e219a8603a6c040b35cb7916b7eab3c4aef80a21859"
         }
       ]
+    },
+    {
+      "path": "Clothing/Mask/blushingmime.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Clothing/Mask/blushingmime.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/4f6190e2895e09116663ef282d3ce1d8b35c032e. Reptilian edit by Nairod(Github). equipped-MASK-vox state taken from /vg/station at commit https://github.com/vgstation-coders/vgstation13/commit/4638130fab5ff0e9faa220688811349d3297a33e | vulpkanin version taken from Paradise station at https://github.com/ParadiseSS13/Paradise/commit/f0fa4e1fd809482fbc104a310aa34cebf7df157d edited by Floofers, adjusted by pivo_3amopckoe. (discord) for Space station 14 server Мёртвый космос",
+      "consumers": [
+        "ClothingMaskBlushingMime"
+      ],
+      "baseMetaSha256": "c34a8f116794af94d5ce71584fa38868689b43fc7706608b473f5a44adccccae",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-MASK",
+          "baseState": {
+            "name": "equipped-MASK",
+            "directions": 4
+          },
+          "baseSha256": "70384f10a445951ed37db34dcd2dad114a41263ad4c42aaf44190dd08aefe5f4",
+          "sha256": "651e65778d185472813acffff967a98c1218cdec91316243e469f05c40b3b93b"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Mask/gascaptain.rsi",
+      "source": "SS14_SS220@56ff814176b0b3a81f7600ad68e3df804f01ebd1:Resources/Textures/Clothing/Mask/gascaptain.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/4f6190e2895e09116663ef282d3ce1d8b35c032e, edited by Emisse for ss14. Reptilian edit by eptilian and Nairod(Github). equipped-MASK-vox state taken from 'gas-alt' state in /vg/station at commit https://github.com/vgstation-coders/vgstation13/commit/4638130fab5ff0e9faa220688811349d3297a33e, and modified by Flareguy, equipped-MASK-hamlet sprited by dinazewwr (Discord) for SS220  | vulpkanin version taken from Paradise station at https://github.com/ParadiseSS13/Paradise/commit/f0fa4e1fd809482fbc104a310aa34cebf7df157d edited by Floofers",
+      "consumers": [
+        "ClothingMaskGasCaptain"
+      ],
+      "baseMetaSha256": "a425e5628a3c2bacde7fc1a99175c09fbeef26db2bb685b832acabea7ef29ebc",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-MASK-hamlet",
+          "add": true,
+          "state": {
+            "name": "equipped-MASK-hamlet",
+            "directions": 4
+          },
+          "sha256": "6a5cdd71ebab2646493ae690c4120b8567d5cea8797112364eb402ea4b1998e1"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Mask/gascaptain.rsi",
+      "source": "SS14_CorvaxGoob@ac1a461b21d69e213a1fc11e7c89cef514677333:Resources/Textures/Clothing/Mask/gascaptain.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/4f6190e2895e09116663ef282d3ce1d8b35c032e, remade by 𝚆𝚊𝚛𝚝𝚊𝚐𝚕𝚎𝚡#0912. Reptilian edit by Nairod(Github). equipped-MASK-vox state taken from 'gas-alt' state in /vg/station at commit https://github.com/vgstation-coders/vgstation13/commit/4638130fab5ff0e9faa220688811349d3297a33e, and modified by Flareguy, equipped-MASK-feroxi by RedTerror. hydrakin sprite by Zethine / @synthetic_086 (discord).",
+      "consumers": [
+        "ClothingMaskGasCaptain"
+      ],
+      "baseMetaSha256": "a425e5628a3c2bacde7fc1a99175c09fbeef26db2bb685b832acabea7ef29ebc",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-MASK-reptilian",
+          "baseState": {
+            "name": "equipped-MASK-reptilian",
+            "directions": 4
+          },
+          "baseSha256": "84f38e06553edd753d04b1d0eb5efd3df7f26def6316b257113e85043b1213fb",
+          "sha256": "cc1128b59334bce9498b4f74ca85f0db7bd508085ef980b15f278b1f3b35af06"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Mask/gascaptain.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Clothing/Mask/gascaptain.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/4f6190e2895e09116663ef282d3ce1d8b35c032e, edited by Emisse for ss14. Reptilian edit by Nairod(Github). equipped-MASK-vox state taken from 'gas-alt' state in /vg/station at commit https://github.com/vgstation-coders/vgstation13/commit/4638130fab5ff0e9faa220688811349d3297a33e, and modified by Flareguy | vulpkanin version taken from Paradise station at https://github.com/ParadiseSS13/Paradise/commit/f0fa4e1fd809482fbc104a310aa34cebf7df157d edited by Floofers\nTaken from tgstation at commit https://github.com/tgstation/tgstation/commit/4f6190e2895e09116663ef282d3ce1d8b35c032e, remade by 𝚆𝚊𝚛𝚝𝚊𝚐𝚕𝚎𝚡#0912. Reptilian edit by Nairod(Github). equipped-MASK-vox state taken from 'gas-alt' state in /vg/station at commit https://github.com/vgstation-coders/vgstation13/commit/4638130fab5ff0e9faa220688811349d3297a33e, and modified by Flareguy",
+      "consumers": [
+        "ClothingMaskGasCaptain"
+      ],
+      "baseMetaSha256": "a425e5628a3c2bacde7fc1a99175c09fbeef26db2bb685b832acabea7ef29ebc",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-MASK-vox",
+          "baseState": {
+            "name": "equipped-MASK-vox",
+            "directions": 4
+          },
+          "baseSha256": "43a96d0743022119a766b044a458b76d6d432d4f841bef9d5b9946bd2cf531b3",
+          "sha256": "a3b452bb73c1fcb186359ef8f2c54753ab12a286212154659ded7c23985be350"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Mask/gassecurity.rsi",
+      "source": "SS14_SS220@56ff814176b0b3a81f7600ad68e3df804f01ebd1:Resources/Textures/Clothing/Mask/gassecurity.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/4f6190e2895e09116663ef282d3ce1d8b35c032e. Reptilian edit by Nairod(Github). equipped-MASK-vox & up-equipped-MASK-vox states taken from Paradise at https://github.com/ParadiseSS13/Paradise/blob/bc095ad398790a2b718b2bab4f2157cdd80a51da/icons/mob/clothing/species/vox/mask.dmi, equipped-MASK-vox resprited & equipped-MASK-hamlet sprited by dinazewwr (Discord) for SS220 | vulpkanin version taken from Paradise station at https://github.com/ParadiseSS13/Paradise/commit/f0fa4e1fd809482fbc104a310aa34cebf7df157d",
+      "consumers": [
+        "ClothingMaskGasSecurity"
+      ],
+      "baseMetaSha256": "adac790e0e9dbb50d584d971a9be4a4faea98d7e67cadaaad2bc041150961248",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-MASK-hamlet",
+          "add": true,
+          "state": {
+            "name": "equipped-MASK-hamlet",
+            "directions": 4
+          },
+          "sha256": "ea5792026915841eae8def04a30c9e1b658ff117e1a463745526f6558afb74d6"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Mask/medicalsecurity.rsi",
+      "source": "SS14_SS220@56ff814176b0b3a81f7600ad68e3df804f01ebd1:Resources/Textures/Clothing/Mask/medicalsecurity.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Sprited by LinkUyx#6557. Reptilian edit by Nairod(Github), equipped-MASK-hamlet & equipped-MASK-vox & equipped-MASK-secdog sprited by dinazewwr (Discord) for SS220  | vulpkanin version taken from Paradise station at https://github.com/ParadiseSS13/Paradise/commit/f0fa4e1fd809482fbc104a310aa34cebf7df157d",
+      "consumers": [
+        "ClothingMaskBreathMedicalSecurity"
+      ],
+      "baseMetaSha256": "eb003794f3b1035e99139de2bb79662073c53ae54f101f455db4d13a8fa2d676",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-MASK-hamlet",
+          "add": true,
+          "state": {
+            "name": "equipped-MASK-hamlet",
+            "directions": 4
+          },
+          "sha256": "6cbc1e1d2f11f5d5c19b71dc7b752b3594818d63f5f5c85dc1617e6d95832c80"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Mask/plaguedoctormask.rsi",
+      "source": "SS14_CorvaxGoob@ac1a461b21d69e213a1fc11e7c89cef514677333:Resources/Textures/Clothing/Mask/plaguedoctormask.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from TGstation github https://github.com/tgstation/tgstation/commit/e89db4dd4f42377b0adafb06806a763314a89034 , edited by Alekshhh. equipped-MASK-vox state taken from /vg/station at commit https://github.com/vgstation-coders/vgstation13/commit/4638130fab5ff0e9faa220688811349d3297a33e, equipped-MASK-feroxi by RedTerror",
+      "consumers": [
+        "ClothingMaskPlague"
+      ],
+      "baseMetaSha256": "ac3080739fbd0f337a0ddec499a519977b2056bf53606f09a7dce40264632b45",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-MASK-vulpkanin",
+          "baseState": {
+            "name": "equipped-MASK-vulpkanin",
+            "directions": 4
+          },
+          "baseSha256": "9ec556a2e5e647aa7a9b11aace11bd277e598a8cf81b2dc29ddba0c1e25004cb",
+          "sha256": "da6547485d453307a2c953e0e4f5f45b122794a567069c5ed819d77248857a54"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Mask/sadmime.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Clothing/Mask/sadmime.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/harmonyn/-tg-station/blob/11043a07f6136d3d196b0378c31deb3dc1a9532f/icons/obj/clothing/masks.dmi. Reptilian edit by Nairod(Github).Vox edit by foboscheshir (github) | vulpkanin version taken from Paradise station at https://github.com/ParadiseSS13/Paradise/commit/f0fa4e1fd809482fbc104a310aa34cebf7df157d edited by Floofers, adjusted by pivo_3amopckoe. (discord) for Space station 14 server Мёртвый космос",
+      "consumers": [
+        "ClothingMaskSadMime"
+      ],
+      "baseMetaSha256": "92f1a8adeabfde97fadb667ae6318ee7bd7361f3c3cccef4fd353ef01c23801e",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-MASK",
+          "baseState": {
+            "name": "equipped-MASK",
+            "directions": 4
+          },
+          "baseSha256": "c268bc0b6310a73ceeeabaca96edd78f6be8c9942f51bf3039c3672fc2c5c0a5",
+          "sha256": "56d42e0845dbd89d6b32e79ca52c957a2c97363a5717fee65ef60f137db79cc3"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Mask/scaredmime.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Clothing/Mask/scaredmime.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/harmonyn/-tg-station/blob/11043a07f6136d3d196b0378c31deb3dc1a9532f/icons/obj/clothing/masks.dmi. Reptilian edit by Nairod(Github). . Vox edit by foboscheshir (github) | vulpkanin version taken from https://github.com/SPLURT-Station/S.P.L.U.R.T-Station-13/commit/091d9ec00f186052b87bd65125e896f78faefe38 edited by Floofers, adjusted by pivo_3amopckoe. (discord) for Space station 14 server Мёртвый космос",
+      "consumers": [
+        "ClothingMaskScaredMime"
+      ],
+      "baseMetaSha256": "ab181f59ac14e56d4c9bd61c680e72b89dd063d72c14bb6d20a20f032a5f125e",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-MASK",
+          "baseState": {
+            "name": "equipped-MASK",
+            "directions": 4
+          },
+          "baseSha256": "ab8c253f46abd01862957f3acb0f806286301b5ac8e82a2159d9af690ad1b7dc",
+          "sha256": "40701b9bdecbce12e63c4a885aed69082709444a7bb1cfc10f803b52c46cb75c"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Mask/squadron.rsi",
+      "source": "SS14_CorvaxGoob@ac1a461b21d69e213a1fc11e7c89cef514677333:Resources/Textures/Clothing/Mask/squadron.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Made by Nimfar11 (GitHub) for Space Station 14. Reptilian edit by Nairod(Github), vox edit by Flareguy, equipped-MASK-feroxi by RedTerror",
+      "consumers": [
+        "ClothingMaskGasDeathSquad"
+      ],
+      "baseMetaSha256": "a6152ca2b9afe8fa5396cbbfef5282b679d64b9f4b9516a439a073383dfd7796",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-MASK-vulpkanin",
+          "baseState": {
+            "name": "equipped-MASK-vulpkanin",
+            "directions": 4
+          },
+          "baseSha256": "3cbb841780c24ced8c34c3302bdb43e718e46092d9b30d5a7b0cb4307ca87fbf",
+          "sha256": "97aa2eba55d60cffa99dda8b7e4ed9730f4839e3cd7ff5438e77eab1207f7ee6"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Neck/Cloaks/capcloakformal.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Clothing/Neck/Cloaks/capcloakformal.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/2fea0a59470c476cf3f927833d3918d89cbe6af8, sprites in hand by PuroSlavKing (Github) and RudeyCoolLeet#3875",
+      "consumers": [
+        "ClothingNeckCloakCapFormal"
+      ],
+      "baseMetaSha256": "ad38fec7a0c5faaf209bff214868e0e8686a2644705a5336549a709a3d158343",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "inhand-left",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "baseSha256": "36fae15bce298ebf2bd50ef3af50b69989d74935652e8e8cce7fdac699ab5eb0",
+          "sha256": "183ef414776b0a2d4f6e8745b917b4bc9a8562b3034cebafaf6c07205e13ed90"
+        },
+        {
+          "name": "inhand-right",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "baseSha256": "ee584d8af034dce00b557ef304a062f192b0f4a551bcc5eeb0891c0aa1e1d48d",
+          "sha256": "86f79bc428a1e2c06a155faed71e12c764723d2c1d065ccb7fbf7b39c797eff3"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Neck/Cloaks/qm.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Clothing/Neck/Cloaks/qm.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/2fea0a59470c476cf3f927833d3918d89cbe6af8, resprited by semkagamez (discord) for Space Station 14 server Мёртвый Космос",
+      "consumers": [
+        "ClothingNeckCloakQm"
+      ],
+      "baseMetaSha256": "1f2a5ce4248ca38616b2fc662b898b5d6ae6553d839938c2ce97785dae8f4a15",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-NECK-vox",
+          "add": true,
+          "state": {
+            "name": "equipped-NECK-vox",
+            "directions": 4
+          },
+          "sha256": "14e2ed371f392a1a3f2fb1605b7697e1cd6f305fe2d999785f50e73f48f7c6a3"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Neck/Cloaks/rd.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Clothing/Neck/Cloaks/rd.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/2fea0a59470c476cf3f927833d3918d89cbe6af8 and resprited by KingFroozy (github) for Space station 14 server Мёртвый космос",
+      "consumers": [
+        "ClothingNeckCloakRd"
+      ],
+      "baseMetaSha256": "1f2a5ce4248ca38616b2fc662b898b5d6ae6553d839938c2ce97785dae8f4a15",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "inhand-left",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "baseSha256": "50b2b02467ac21a97d1c539987f1cc0bd39806711328677bb23054be20df6638",
+          "sha256": "6218788b7cf96f699bd9d99fac204d90fec351e2487a584287c00fd0c23f0a85"
+        },
+        {
+          "name": "inhand-right",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "baseSha256": "d9f45769fb7c1a339c25c5feb8482b72fc78df467c0eb45635228ef078ca4588",
+          "sha256": "3ea6642e372e8d37e5b48b19b0d95b86a9780dcb8a28c62fb7f28cfa1d429477"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Neck/Ties/redtie.rsi",
+      "source": "SS14_SS220@56ff814176b0b3a81f7600ad68e3df804f01ebd1:Resources/Textures/Clothing/Neck/Ties/redtie.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/5a73e8f825ff279e82949b9329783a9e3070e2da, edited by Flareguy for Space Station 14 | In hand sprites sprited by PuroSlavKing (Github) for Space Station 14. Storage by TiniestShark (Github)",
+      "consumers": [
+        "ChangelingFleshClothingNeck",
+        "ClothingNeckTieRed"
+      ],
+      "baseMetaSha256": "b345fd2c74d154edbd5a92bb6390caceab80923c9d3de90360459c0504b52a4f",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-NECK-mothroach",
+          "add": true,
+          "state": {
+            "name": "equipped-NECK-mothroach",
+            "directions": 4
+          },
+          "sha256": "36d84ca6e9cbbe6ae0ae42d1ffc8b773a422bd7fc7964183d17cea635858992e"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Neck/Ties/scitie.rsi",
+      "source": "SS14_SS220@56ff814176b0b3a81f7600ad68e3df804f01ebd1:Resources/Textures/Clothing/Neck/Ties/scitie.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/5a73e8f825ff279e82949b9329783a9e3070e2da, edited by Flareguy for Space Station 14 | In hand sprites sprited by PuroSlavKing (Github) for Space Station 14. Storage by TiniestShark (Github)",
+      "consumers": [
+        "ClothingNeckTieSci"
+      ],
+      "baseMetaSha256": "b345fd2c74d154edbd5a92bb6390caceab80923c9d3de90360459c0504b52a4f",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-NECK-mothroach",
+          "add": true,
+          "state": {
+            "name": "equipped-NECK-mothroach",
+            "directions": 4
+          },
+          "sha256": "ac2623e8ecb6def6a01e2d38ce173a7be420266ce9e680692f27630a1692e22c"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Mask/bat.rsi",
+      "source": "SS14_SS220@56ff814176b0b3a81f7600ad68e3df804f01ebd1:Resources/Textures/Clothing/Mask/bat.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/dannno/-tg-station/blob/a51c5a85d327f562004cef2f36c081ad0d95fd9a/icons/obj/clothing/masks.dmi. Reptilian edit by Nairod(Github)\nequipped-MASK-vulpkanin <- equipped-MASK-Vulpkanin (copy)",
+      "consumers": [
+        "ClothingMaskBat"
+      ],
+      "baseMetaSha256": "8cb73ef4a883b959ac51f5f0c951e744f796bde8396e7aa90e9e2b0cd040cf6b",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-MASK-vulpkanin",
+          "add": true,
+          "state": {
+            "name": "equipped-MASK-vulpkanin",
+            "directions": 4
+          },
+          "sha256": "63469bb638fa594125b3731b834c4aade6b2b6105c68a389797d092609c77d1b"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Mask/bear.rsi",
+      "source": "SS14_SS220@56ff814176b0b3a81f7600ad68e3df804f01ebd1:Resources/Textures/Clothing/Mask/bear.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/dannno/-tg-station/blob/a51c5a85d327f562004cef2f36c081ad0d95fd9a/icons/obj/clothing/masks.dmi. Reptilian edit by Nairod(Github)\nequipped-MASK-vulpkanin <- equipped-MASK-Vulpkanin (copy)",
+      "consumers": [
+        "ClothingMaskBear"
+      ],
+      "baseMetaSha256": "8cb73ef4a883b959ac51f5f0c951e744f796bde8396e7aa90e9e2b0cd040cf6b",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-MASK-vulpkanin",
+          "add": true,
+          "state": {
+            "name": "equipped-MASK-vulpkanin",
+            "directions": 4
+          },
+          "sha256": "c9773c3a121ac53258f66ec333023378b2fb86244cdde16e48a71e97a963d487"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Mask/bee.rsi",
+      "source": "SS14_SS220@56ff814176b0b3a81f7600ad68e3df804f01ebd1:Resources/Textures/Clothing/Mask/bee.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/dannno/-tg-station/blob/a51c5a85d327f562004cef2f36c081ad0d95fd9a/icons/obj/clothing/masks.dmi. Reptilian edit by Nairod(Github). equipped-MASK-vox state taken from Paradise at https://github.com/ParadiseSS13/Paradise/blob/bc095ad398790a2b718b2bab4f2157cdd80a51da/icons/mob/clothing/species/vox/mask.dmi\nequipped-MASK-vulpkanin <- equipped-MASK-Vulpkanin (copy)",
+      "consumers": [
+        "ClothingMaskBee"
+      ],
+      "baseMetaSha256": "247b2cfa7f2d27f9682d691b5f8043c02a91c7c63d6ba663ca67bac40e5b9f0c",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-MASK-vulpkanin",
+          "add": true,
+          "state": {
+            "name": "equipped-MASK-vulpkanin",
+            "directions": 4
+          },
+          "sha256": "2cdc30a72338de91397c5c5a70bb805f8d3ffabc605059a046d3af031090d487"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Mask/fox.rsi",
+      "source": "SS14_SS220@56ff814176b0b3a81f7600ad68e3df804f01ebd1:Resources/Textures/Clothing/Mask/fox.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/dannno/-tg-station/blob/a51c5a85d327f562004cef2f36c081ad0d95fd9a/icons/obj/clothing/masks.dmi. Reptilian edit by Nairod(Github)\nequipped-MASK-vulpkanin <- equipped-MASK-Vulpkanin (copy)",
+      "consumers": [
+        "ClothingMaskFox"
+      ],
+      "baseMetaSha256": "8cb73ef4a883b959ac51f5f0c951e744f796bde8396e7aa90e9e2b0cd040cf6b",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-MASK-vulpkanin",
+          "add": true,
+          "state": {
+            "name": "equipped-MASK-vulpkanin",
+            "directions": 4
+          },
+          "sha256": "19b1e2e817a43f79eab59baf1ed92d8fa2dcb3bd7223b1d3afcf1489d81f2fbd"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Mask/jackal.rsi",
+      "source": "SS14_SS220@56ff814176b0b3a81f7600ad68e3df804f01ebd1:Resources/Textures/Clothing/Mask/jackal.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/dannno/-tg-station/blob/a51c5a85d327f562004cef2f36c081ad0d95fd9a/icons/obj/clothing/masks.dmi. Reptilian edit by Nairod(Github)\nequipped-MASK-vulpkanin <- equipped-MASK-Vulpkanin (copy)",
+      "consumers": [
+        "ClothingMaskJackal"
+      ],
+      "baseMetaSha256": "8cb73ef4a883b959ac51f5f0c951e744f796bde8396e7aa90e9e2b0cd040cf6b",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-MASK-vulpkanin",
+          "add": true,
+          "state": {
+            "name": "equipped-MASK-vulpkanin",
+            "directions": 4
+          },
+          "sha256": "ce31da156d1ca27c46b9e8cff88622f9743661ac0f5dcc38acd0f45791411d63"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Mask/joy.rsi",
+      "source": "SS14_SS220@56ff814176b0b3a81f7600ad68e3df804f01ebd1:Resources/Textures/Clothing/Mask/joy.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/4f6190e2895e09116663ef282d3ce1d8b35c032e. Reptilian edit by Nairod(Github). Vox edit by Flareguy\nequipped-MASK-vulpkanin <- equipped-MASK-Vulpkanin (copy)",
+      "consumers": [
+        "ClothingMaskJoy"
+      ],
+      "baseMetaSha256": "1267d922c608107ae08809acd257823a2695c3dc88ae3cd74a3bedf1810974d8",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-MASK-vulpkanin",
+          "add": true,
+          "state": {
+            "name": "equipped-MASK-vulpkanin",
+            "directions": 4
+          },
+          "sha256": "9613a24397209d4582bcc70c0935bb79ef186ee8d9d1e435782a1e3511327b1b"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Mask/rat.rsi",
+      "source": "SS14_SS220@56ff814176b0b3a81f7600ad68e3df804f01ebd1:Resources/Textures/Clothing/Mask/rat.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/dannno/-tg-station/blob/a51c5a85d327f562004cef2f36c081ad0d95fd9a/icons/obj/clothing/masks.dmi. Reptilian edit by Nairod(Github)\nequipped-MASK-vulpkanin <- equipped-MASK-Vulpkanin (copy)",
+      "consumers": [
+        "ClothingMaskRat"
+      ],
+      "baseMetaSha256": "ce9624116096daf7e15e2f3fbe1e71409756edf46817e4ec09600b9dc762f65d",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-MASK-vulpkanin",
+          "add": true,
+          "state": {
+            "name": "equipped-MASK-vulpkanin",
+            "directions": 4
+          },
+          "sha256": "0c2524cb81942377368bb278dc7ce9ef95119b96955627a3a62d16c56a041c73"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Mask/raven.rsi",
+      "source": "SS14_SS220@56ff814176b0b3a81f7600ad68e3df804f01ebd1:Resources/Textures/Clothing/Mask/raven.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/dannno/-tg-station/blob/a51c5a85d327f562004cef2f36c081ad0d95fd9a/icons/obj/clothing/masks.dmi. Reptilian edit by Nairod(Github)\nequipped-MASK-vulpkanin <- equipped-MASK-Vulpkanin (copy)",
+      "consumers": [
+        "ClothingMaskRaven"
+      ],
+      "baseMetaSha256": "8cb73ef4a883b959ac51f5f0c951e744f796bde8396e7aa90e9e2b0cd040cf6b",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-MASK-vulpkanin",
+          "add": true,
+          "state": {
+            "name": "equipped-MASK-vulpkanin",
+            "directions": 4
+          },
+          "sha256": "249cc38767a91474414eabc07742dde0ead0225b9d23ee308acccbf2ee1e004e"
+        }
+      ]
     }
   ]
 }

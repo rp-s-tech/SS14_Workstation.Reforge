@@ -1,6 +1,7 @@
 using System.Numerics;
 using Content.Client.Actions;
 using Content.Client.Decals.Overlays;
+using Content.Client.Localizations;
 using Content.Shared.Actions;
 using Content.Shared.Actions.Components;
 using Content.Shared.Decals;
@@ -159,7 +160,7 @@ public sealed partial class DecalPlacementSystem : EntitySystem
         var action = Comp<ActionComponent>(actionId);
         var ent = (actionId, action);
         _actions.SetEvent(actionId, actionEvent);
-        _actions.SetIcon(ent, decalProto.Sprite);
+        _actions.SetIcon(ent, _sprite.Localize(decalProto.Sprite));
         _actions.SetIconColor(ent, _decalColor);
 
         _metaData.SetEntityName(actionId, $"{_decalId} ({_decalColor.ToHex()}, {(int) _decalAngle.Degrees})");

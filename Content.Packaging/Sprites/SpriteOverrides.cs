@@ -127,11 +127,19 @@ internal sealed class SpriteOverrides
             || consumers.Any(c => string.IsNullOrWhiteSpace(c?.GetValue<string>())))
             throw new InvalidDataException("Expected consumer IDs");
 
-        var original = Resolve(_original, path);
         if (path.EndsWith(".png", StringComparison.Ordinal) && !path.Contains(".rsi/", StringComparison.OrdinalIgnoreCase))
         {
-            Fields(asset, path, "path", "source", "license", "copyright", "consumers", "sha256", "baseSha256");
-            var png = File.ReadAllBytes(original);
+            Fields(asset, path, "path", "source", "license", "copyright", "consumers", "sha256", "baseSha256", "localizedFrom");
+            var sourcePath = path;
+            if (asset.ContainsKey("localizedFrom"))
+            {
+                sourcePath = Required(asset, "localizedFrom");
+                if (!sourcePath.EndsWith(".png", StringComparison.Ordinal) || path != sourcePath[..^4] + "-ru.png"
+                    || File.Exists(Path.Combine(_original, path)))
+                    throw new InvalidDataException("Invalid or colliding localized texture");
+            }
+
+            var png = File.ReadAllBytes(Resolve(_original, sourcePath));
             CheckHash(path, png, Required(asset, "baseSha256"));
             var replacement = Replacement(path, asset);
             if (SpriteValidation.Dimensions(png) != SpriteValidation.Dimensions(replacement))
@@ -145,6 +153,7 @@ internal sealed class SpriteOverrides
         Fields(asset, path, "path", "source", "license", "copyright", "consumers", "baseMetaSha256", "expectedHeader", "states");
         if (!path.EndsWith(".rsi", StringComparison.Ordinal) || asset["states"] is not JsonArray { Count: > 0 } patches)
             throw new InvalidDataException("Expected a non-empty RSI patch");
+        var original = Resolve(_original, path);
         var key = path + "/meta.json";
         var raw = File.ReadAllBytes(Resolve(original, "meta.json"));
         var upstream = ReadJson(raw, key);

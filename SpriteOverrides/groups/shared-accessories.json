@@ -4137,6 +4137,859 @@
           "sha256": "d6828bd946f675428572509aa6e48f9f8a9cbcd466b2dee6de3b4e0c3bb41f50"
         }
       ]
+    },
+    {
+      "path": "Clothing/Ears/Headsets/ninja.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Clothing/Ears/Headsets/ninja.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/f8f4aeda930fcd0805ca4cc76d9bc9412a5b3428 and recolored by Alwayswannahunt(github), resprite by nasdfx (discord) for space station 14 server Мёртвый космос",
+      "consumers": [
+        "ClothingHeadsetNinja"
+      ],
+      "baseMetaSha256": "43e955c714d69dbacbee472cdcf3a153ddf404f05318ba83f461c51540005ace",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "icon",
+          "baseState": {
+            "name": "icon",
+            "delays": [
+              [
+                0.5,
+                0.35,
+                0.3,
+                0.3,
+                0.35
+              ]
+            ]
+          },
+          "baseSha256": "fae09cad278f55e06897a46b4c294774dcd600f8e8dd88791abc0948b321194b",
+          "state": {
+            "name": "icon",
+            "delays": [
+              [
+                0.5,
+                0.35,
+                0.3,
+                0.3
+              ]
+            ]
+          },
+          "sha256": "a81ad610fb67f92a1e24183bebab7bfe43bc706b03d6c82c5704962b09fe58fb"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Eyes/Glasses/commandglasses.rsi",
+      "source": "SS14_CorvaxGoob@ac1a461b21d69e213a1fc11e7c89cef514677333:Resources/Textures/Clothing/Eyes/Glasses/commandglasses.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/5a73e8f825ff279e82949b9329783a9e3070e2da, edited by Ghagliiarghii, equipped-EYES-arachnid and equipped-EYES-moth modified from equipped-EYES by HTMLSystem. equipped-EYES-dog from equipped-EYES by Sparlight (GitHub).",
+      "consumers": [
+        "ClothingEyesGlassesCommand"
+      ],
+      "baseMetaSha256": "e5aeffe17b6ca2c7fb00f71dde8b90ef0d66b6145b65485565982799b86b0949",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-EYES-dog",
+          "add": true,
+          "state": {
+            "name": "equipped-EYES-dog",
+            "directions": 4
+          },
+          "sha256": "c825ed85057853c955b865a302f2be55757dc06f137c2f3b9ba3fbe8e025098c"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Eyes/Glasses/jamjar.rsi",
+      "source": "SS14_SS220@56ff814176b0b3a81f7600ad68e3df804f01ebd1:Resources/Textures/Clothing/Eyes/Glasses/jamjar.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/5a73e8f825ff279e82949b9329783a9e3070e2da, equipped-EYES-vox Sprited by Dinazewwr (Discord) for SS220. Equipped-EYES-arachnid and equipped-EYES-moth modified from equipped-EYES by HTMLSystem",
+      "consumers": [
+        "ClothingEyesGlassesJamjar"
+      ],
+      "baseMetaSha256": "e3d6a28a304f8a6078bc552be3f1a261c4769ea14199b7eaccd4e443859a5a4a",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-EYES-vox",
+          "add": true,
+          "state": {
+            "name": "equipped-EYES-vox",
+            "directions": 4
+          },
+          "sha256": "335bc05e9a1cdcdbbee0e0bec54132dfda2573689b16fd53f90570583e4186fd"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Eyes/Glasses/meson.rsi",
+      "source": "SS14_CorvaxGoob@ac1a461b21d69e213a1fc11e7c89cef514677333:Resources/Textures/Clothing/Eyes/Glasses/meson.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/5a73e8f825ff279e82949b9329783a9e3070e2da. equipped-EYES-secdog modified from equipped-EYES by TJohnson. Equipped-EYES-arachnid and equipped-EYES-moth modified from equipped-EYES by HTMLSystem. equipped-EYES-dog modified from equipped-EYES by Sparlight (GitHub).",
+      "consumers": [
+        "ClothingEyesGlassesMeson"
+      ],
+      "baseMetaSha256": "e5d615a6eed5dbfc3492cf3144eb94d89c97cdc1a566fb12652b1d9bc8e48a3b",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-EYES-dog",
+          "add": true,
+          "state": {
+            "name": "equipped-EYES-dog",
+            "directions": 4
+          },
+          "sha256": "a7af115c670b553140a0978d660b703a440bd2c2a311e962c0fd83f717f02a56"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Eyes/Glasses/ninjavisor.rsi",
+      "source": "SS14_SS220@56ff814176b0b3a81f7600ad68e3df804f01ebd1:Resources/Textures/Clothing/Eyes/Glasses/ninjavisor.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from paradise station https://github.com/ParadiseSS13/Paradise/commit/ede55cc8f5b50abcd4f51d37779b56853a440a9a, equipped-EYES-vox Sprited by Dinazewwr (Discord) for SS220, equipped-EYES-arachnid modified from equipped-EYES by HTMLSystem",
+      "consumers": [
+        "ClothingEyesVisorNinja"
+      ],
+      "baseMetaSha256": "c38c3aff6847f7b203d240d138b67c30a3d9486bf83067134a49d8c4017eecb6",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-EYES-vox",
+          "add": true,
+          "state": {
+            "name": "equipped-EYES-vox",
+            "directions": 4
+          },
+          "sha256": "e933b53f1fd47c58ff5be26586be39ded89b13dff254989172d9e3bf80075338"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Eyes/Glasses/outlawglasses.rsi",
+      "source": "SS14_SS220@56ff814176b0b3a81f7600ad68e3df804f01ebd1:Resources/Textures/Clothing/Eyes/Glasses/outlawglasses.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/5a73e8f825ff279e82949b9329783a9e3070e2da and modified by лазік#7305, equipped-EYES-vox Sprited by Dinazewwr (Discord) for SS220. Equipped-EYES-arachnid and equipped-EYES-moth modified from equipped-EYES by HTMLSystem",
+      "consumers": [
+        "ClothingEyesGlassesOutlawGlasses"
+      ],
+      "baseMetaSha256": "74a74cfe840b4148e59e27f4eb791c7808522f5b5f2ae6738853a53c0ebc22fb",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-EYES-vox",
+          "add": true,
+          "state": {
+            "name": "equipped-EYES-vox",
+            "directions": 4
+          },
+          "sha256": "22435e9372e30ad483fd7dce29ee7aa99b58bd155249595ee47575b37fa4d2d4"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Eyes/Glasses/science.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Clothing/Eyes/Glasses/science.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/5a73e8f825ff279e82949b9329783a9e3070e2da. Equipped-EYES-arachnid and equipped-EYES-moth modified from equipped-EYES by HTMLSystem. equipped-EYES-dog modified from equipped-EYES by Sparlight (GitHub), resprite by pyfya (discord) for Space Station 14 server РњС‘СЂС‚РІС‹Р№ РљРѕСЃРјРѕСЃ.",
+      "consumers": [
+        "ClothingEyesGlassesChemical"
+      ],
+      "baseMetaSha256": "e5d615a6eed5dbfc3492cf3144eb94d89c97cdc1a566fb12652b1d9bc8e48a3b",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-EYES-arachnid",
+          "baseState": {
+            "name": "equipped-EYES-arachnid",
+            "directions": 4
+          },
+          "baseSha256": "689f4c9a43a1cdf43980024296a4548bfd3a2972836a6d9f2986a4565d5e5885",
+          "sha256": "828540e7bb6808684ae01312da16fe6b278fa69be23264c4882710c11296ff25"
+        },
+        {
+          "name": "equipped-EYES-moth",
+          "baseState": {
+            "name": "equipped-EYES-moth",
+            "directions": 4
+          },
+          "baseSha256": "4a8b830cbebf4da5078ee8512b9375f4734ca67bc79ed18d9187dd7870bc9154",
+          "sha256": "09540c2354802d558f4a5ce04489f63a3163bf7ac8c779826dc8ca37b16d47da"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Eyes/Glasses/science.rsi",
+      "source": "SS14_CorvaxGoob@ac1a461b21d69e213a1fc11e7c89cef514677333:Resources/Textures/Clothing/Eyes/Glasses/science.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/5a73e8f825ff279e82949b9329783a9e3070e2da. Equipped-EYES-arachnid and equipped-EYES-moth modified from equipped-EYES by HTMLSystem. equipped-EYES-dog modified from equipped-EYES by Sparlight (GitHub).",
+      "consumers": [
+        "ClothingEyesGlassesChemical"
+      ],
+      "baseMetaSha256": "e5d615a6eed5dbfc3492cf3144eb94d89c97cdc1a566fb12652b1d9bc8e48a3b",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-EYES-dog",
+          "add": true,
+          "state": {
+            "name": "equipped-EYES-dog",
+            "directions": 4
+          },
+          "sha256": "85939f8a80868af9f4b0e62f9e10430eed90c34212c52be78da87814ecf8002f"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Eyes/Glasses/secglasses.rsi",
+      "source": "SS14_CorvaxGoob@ac1a461b21d69e213a1fc11e7c89cef514677333:Resources/Textures/Clothing/Eyes/Glasses/secglasses.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/5a73e8f825ff279e82949b9329783a9e3070e2da. equipped-EYES-secdog modified from equipped-EYES-hamster by TJohnson. Equipped-EYES-arachnid and equipped-EYES-moth modified from equipped-EYES by HTMLSystem. equipped-EYES-dog modified from equipped-EYES-secdog by Sparlight (GitHub).",
+      "consumers": [
+        "ClothingEyesGlassesSecurity"
+      ],
+      "baseMetaSha256": "c71681ceec925418e983634fde161353402cacc18a1dd1d0e4843d13a836ead1",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-EYES-dog",
+          "add": true,
+          "state": {
+            "name": "equipped-EYES-dog",
+            "directions": 4
+          },
+          "sha256": "741300055628597edbd7864a672e24411754234642247ebc4415884903fd591b"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Eyes/Glasses/sunglasses.rsi",
+      "source": "SS14_CorvaxGoob@ac1a461b21d69e213a1fc11e7c89cef514677333:Resources/Textures/Clothing/Eyes/Glasses/sunglasses.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/5a73e8f825ff279e82949b9329783a9e3070e2da. equipped-EYES-secdog modified from equipped-EYES by TJohnson. Equipped-EYES-arachnid and equipped-EYES-moth modified from equipped-EYES by HTMLSystem. equipped-EYES-dog modified from equipped-EYES by Sparlight (GitHub).",
+      "consumers": [
+        "ClothingEyesChameleon",
+        "ClothingEyesGlassesCheapSunglasses",
+        "ClothingEyesGlassesNoir",
+        "GlassesSecHUD"
+      ],
+      "baseMetaSha256": "22c7d1a5b8d26d0cebc2b6718b961ada109742987a06cbe8803d23f12acb4189",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-EYES-dog",
+          "add": true,
+          "state": {
+            "name": "equipped-EYES-dog",
+            "directions": 4
+          },
+          "sha256": "7e31f969e0cae1a81b3013724e8d6eb03397352894e40d3100fc09cb7e19ca74"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Eyes/Hud/beergoggles.rsi",
+      "source": "SS14_CorvaxGoob@ac1a461b21d69e213a1fc11e7c89cef514677333:Resources/Textures/Clothing/Eyes/Hud/beergoggles.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/5a73e8f825ff279e82949b9329783a9e3070e2da. Equipped-EYES-arachnid and equipped-EYES-moth motified from equipped-EYES, inhand-left and inhand-right modified from inhand-left and inhand-right from the glasses folder by HTMLSystem. equipped-EYES-dog modified from equipped-EYES by Sparlight (GitHub).",
+      "consumers": [
+        "ClothingEyesHudBeer"
+      ],
+      "baseMetaSha256": "157d4e20d3af811c514af4744d9ef6528834805a23c58002d0b56470eee40124",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-EYES-dog",
+          "add": true,
+          "state": {
+            "name": "equipped-EYES-dog",
+            "directions": 4
+          },
+          "sha256": "348624bdc442c45f77bd15d82c9dc07d94eb308c283c3f45a654823490ad5896"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Eyes/Hud/command.rsi",
+      "source": "SS14_CorvaxGoob@ac1a461b21d69e213a1fc11e7c89cef514677333:Resources/Textures/Clothing/Eyes/Hud/command.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/5a73e8f825ff279e82949b9329783a9e3070e2da, edited by SlamBamActionman, equipped-EYES-arachnid and equipped-EYES-moth modified from equipped-EYES by HTMLSystem. equipped-eyes-dog from equipped-EYES by Sparlight (GitHub).",
+      "consumers": [
+        "ClothingEyesHudCommand"
+      ],
+      "baseMetaSha256": "fdd65de19996939dafedbd631b01263289ec6950716b629c17fa188d792ec7ae",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-EYES-dog",
+          "add": true,
+          "state": {
+            "name": "equipped-EYES-dog",
+            "directions": 4
+          },
+          "sha256": "f7968ef8af0f0633933bfe4f4b6e0248a20d987f3a87a0b98793537ed3a4b839"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Eyes/Hud/med.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Clothing/Eyes/Hud/med.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/5a73e8f825ff279e82949b9329783a9e3070e2da. Equipped-EYES-arachnid and equipped-EYES-moth modified from equipped-EYES by HTMLSystem. equipped-EYES-dog modified from equipped-EYES by Sparlight (GitHub), resprite by pyfya (discord) for Space Station 14 server РњС‘СЂС‚РІС‹Р№ РљРѕСЃРјРѕСЃ.\nequipped-EYES <- equipped-EYES (fill-view)\nequipped-EYES-arachnid <- equipped-EYES-arachnid (fill-view)\nequipped-EYES-moth <- equipped-EYES-moth (fill-view)",
+      "consumers": [
+        "ClothingEyesHudMedical",
+        "HudMedSec"
+      ],
+      "baseMetaSha256": "e5d615a6eed5dbfc3492cf3144eb94d89c97cdc1a566fb12652b1d9bc8e48a3b",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-EYES",
+          "baseState": {
+            "name": "equipped-EYES",
+            "directions": 4
+          },
+          "baseSha256": "c675d15d90661702d170bf1333d6db3a92e05e25595fa0c9daef861c46452cf7",
+          "sha256": "0c2123edd14a7c97f8a92269bfb5ad8fc1cae16e4973b63c430217b42460dcdd"
+        },
+        {
+          "name": "equipped-EYES-arachnid",
+          "baseState": {
+            "name": "equipped-EYES-arachnid",
+            "directions": 4
+          },
+          "baseSha256": "535b6644d4d9af9469e0f3f826cca610a391c72898d63abbd9e92961b268937a",
+          "sha256": "fdfc2d19fe8c47e6d7bb7dbf8b294ee0ef0099f4f251cc706dbaa6c0b2174524"
+        },
+        {
+          "name": "equipped-EYES-moth",
+          "baseState": {
+            "name": "equipped-EYES-moth",
+            "directions": 4
+          },
+          "baseSha256": "cd3c9d125ebf8088f4f2fc1b24165cdaa7afccdb47ec45c04118bf3df6171db7",
+          "sha256": "444569bb0337859ea17fe082cd56b975be7c3a914de9ae29c976bdd52dbe98f2"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Eyes/Hud/medpatch.rsi",
+      "source": "SS14_SS220@56ff814176b0b3a81f7600ad68e3df804f01ebd1:Resources/Textures/Clothing/Eyes/Hud/medpatch.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/5a73e8f825ff279e82949b9329783a9e3070e2da , edited by Alekshhh, modified & sprited by dinazewwr (Discord) for SS220. Equipped-EYES-moth modified from equipped-EYES by HTMLSystem.",
+      "consumers": [
+        "ClothingEyesEyepatchHudMedical"
+      ],
+      "baseMetaSha256": "832f758a5d84a75101d9d6dfafff1ab1fb1eb996ab8340296343591765dd9f67",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-EYES-vox",
+          "add": true,
+          "state": {
+            "name": "equipped-EYES-vox",
+            "directions": 4
+          },
+          "sha256": "a72c8cfea2864696c24c40bb203af7f1da3fd4d612e4efedd055a26552563b3a"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Eyes/Hud/synd.rsi",
+      "source": "SS14_CorvaxGoob@ac1a461b21d69e213a1fc11e7c89cef514677333:Resources/Textures/Clothing/Eyes/Hud/synd.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Made by IntegerTempest. Equipped-EYES-arachnid modified from equipped-EYES by HTMLSystem. equipped-EYES-dog modified from equipped-EYES by Sparlight (GitHub).",
+      "consumers": [
+        "ClothingEyesHudSyndicate"
+      ],
+      "baseMetaSha256": "3becdce6f9aaa7aaa1ae3b87eba94e43e923d0945246287798ca941649a323e1",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-EYES-dog",
+          "add": true,
+          "state": {
+            "name": "equipped-EYES-dog",
+            "directions": 4
+          },
+          "sha256": "f342f05b2f13ac6d4e1c8638be6e1c074f39249ae29ec00f7a2fa71a647765d0"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Eyes/Hud/syndagent.rsi",
+      "source": "SS14_CorvaxGoob@ac1a461b21d69e213a1fc11e7c89cef514677333:Resources/Textures/Clothing/Eyes/Hud/syndagent.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Made by IntegerTempest, edited by Golinth. Equipped-EYES-arachnid modified from equipped-EYES by HTMLSystem. equipped-EYES-dog modified from equipped-EYES by Sparlight (GitHub).",
+      "consumers": [
+        "ClothingEyesHudSyndicateAgent"
+      ],
+      "baseMetaSha256": "80ae8414985ba273befc4b3d9300289ea3ffa8b1bce3f4ebb6d6d5a0b7902979",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-EYES-dog",
+          "add": true,
+          "state": {
+            "name": "equipped-EYES-dog",
+            "directions": 4
+          },
+          "sha256": "a316905e4f82a66f6e49cef9465d080c168086746225f03eb41227c9162704fe"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Hands/Gloves/captain.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Clothing/Hands/Gloves/captain.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/2fea0a59470c476cf3f927833d3918d89cbe6af8",
+      "consumers": [
+        "ClothingHandsGlovesCaptain"
+      ],
+      "baseMetaSha256": "dfec11dcc49cb5f47827b8d11d3e69527bb5a3510d98e0f46855e1c80085b550",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "inhand-left",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "baseSha256": "1436d384dadb0e92a5d3213477fc1192ac61205ecf0d8b5a73222b0b02e46b4e",
+          "sha256": "ecf079bc524337d27b719537653e7e5414d525c5da754c0924a6ee8d3ac2fbc1"
+        },
+        {
+          "name": "inhand-right",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "baseSha256": "da88fe41028248804efab40bcaec7b9a6aba4d52824e59dcb6a6c70f20a992cb",
+          "sha256": "38f68e67e536c6f598daeeddbdde73ac8d66dedb24fa0277b721b7f301d0cb10"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Hands/Gloves/combat.rsi",
+      "source": "SS14_CorvaxGoob@ac1a461b21d69e213a1fc11e7c89cef514677333:Resources/Textures/Clothing/Hands/Gloves/combat.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from Skyrat-tg at commit https://github.com/Skyrat-SS13/Skyrat-tg/commit/b9c06b16579dc828ac4d6f603995e083075725b2\ninhand-left <- inhand-left (fill-view)\ninhand-right <- inhand-right (fill-view)",
+      "consumers": [
+        "ClothingHandsGlovesCombat"
+      ],
+      "baseMetaSha256": "35f0f946db1d86a7f53079243a0f5b9e91b1c08281dc12c1223a0efa73a489e0",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "inhand-left",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "baseSha256": "3e3024d5adfb677aeafa0d553782dbb037c3252ed7413c08aae42e553eaf2492",
+          "sha256": "25c5a8922237fa9406d6613f8f3dda57acfa4c9192a9aad14eb88863e1470d0d"
+        },
+        {
+          "name": "inhand-right",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "baseSha256": "acf56906d56754af32a853dbd3f95a211fb8ac0577d38a51e66474e95c67d960",
+          "sha256": "28ec3c4ed29b8d8c0f0e307684055f9b2d783f328448de07dc2974e12f7f0aa3"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Hands/Gloves/fingerlessinsuls.rsi",
+      "source": "SS14_SS220@56ff814176b0b3a81f7600ad68e3df804f01ebd1:Resources/Textures/Clothing/Hands/Gloves/fingerlessinsuls.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/4f6190e2895e09116663ef282d3ce1d8b35c032e, resprited by okroshka59 (Discord) for SS220. Inhand sprites by SeamLesss (Github)",
+      "consumers": [
+        "ClothingHandsGlovesFingerlessInsulated"
+      ],
+      "baseMetaSha256": "3842de1b6fea2e3aba5d363f9412de7673adb61c5d25f009e4ebbe69b66ed575",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "inhand-left",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "baseSha256": "6575697094ea189a8b3df41cb45c3a9b01dceff5944e3c7aeb8b764f5eba4b96",
+          "sha256": "56725ab96ed915ca5e2987ae31928571888e92a5b1cc47e73b4dfd4e2228dce1"
+        },
+        {
+          "name": "inhand-right",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "baseSha256": "cee47fb07d024553635cfe35d2758c6c3391f1a21949523c748db1257a937230",
+          "sha256": "fffacead3783a21c028affd2259ad92a12f25a37ea6cd7d9001cee28099e6ddd"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Hands/Gloves/forensic.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Clothing/Hands/Gloves/forensic.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from paradise station at https://github.com/ss220-space/Paradise/blob/e13af16eec39b663112e014901960c89fb09ef8b/icons/obj/clothing/gloves.dmi, resprite by pyfya (discord) for Space Station 14 server Мёртвый Космос\ninhand-left <- inhand-left (fill-view)\ninhand-right <- inhand-right (fill-view)",
+      "consumers": [
+        "ClothingHandsGlovesForensic"
+      ],
+      "baseMetaSha256": "15d3d6544614de1d0115393032cdad146ed3d1425c53774c79da5bfb7fd4a295",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "inhand-left",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "baseSha256": "9381879bb5f87ccbff41199c659375ddaec1dc9c5fe46ab327e91379fd6a41e2",
+          "sha256": "4c7b4aacfb97fa34e2a770ace6281282b39c293cd59c0e608999cd56976c288a"
+        },
+        {
+          "name": "inhand-right",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "baseSha256": "944598d3c31a9f53f93fb45f115c46de832556a13d85d9c52421ee9b9bb77e58",
+          "sha256": "7deae6fe2cacfaeb49df9484a3cf2ea9c9c818ba57403a7ed3fbcccf3d184c84"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Hands/Gloves/latex.rsi",
+      "source": "SS14_SS220@56ff814176b0b3a81f7600ad68e3df804f01ebd1:Resources/Textures/Clothing/Hands/Gloves/latex.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/4f6190e2895e09116663ef282d3ce1d8b35c032e, color edited by okroshka59 (Discord) for SS220. Inhand sprites by SeamLesss (Github)\ninhand-left <- inhand-left (fill-view)\ninhand-right <- inhand-right (fill-view)",
+      "consumers": [
+        "ClothingHandsGlovesLatex",
+        "Content.Client/UserInterface/Systems/Emotes/EmotesUIController.cs#L33"
+      ],
+      "baseMetaSha256": "57857eb2adca369fb28770f80c688523e0cb621cc1d4722a697d4bcdd73f596d",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "inhand-left",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "baseSha256": "c2af64179d22fa172781c1d66f8318554b65352a924ea721866586c7a17c9a47",
+          "sha256": "25ad986a8db3e09f7f270a9db06ebc19adaecf64852000e3987b5f53f582154f"
+        },
+        {
+          "name": "inhand-right",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "baseSha256": "0522c6041e609f904c975c755e6f61615ccb2a0279e062aeb3d79360dc6f7e0f",
+          "sha256": "04a447690933bcfbafe5f9c478ea23766c4d608822a7d55b221802c1fd4c1041"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Hands/Gloves/leather.rsi",
+      "source": "SS14_SS220@56ff814176b0b3a81f7600ad68e3df804f01ebd1:Resources/Textures/Clothing/Hands/Gloves/leather.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/4f6190e2895e09116663ef282d3ce1d8b35c032e. Modified by potato1234x (github) for SS14, resprited by dinazewwr (Discord) for SS220, inhand sprites by SeamLesss (Github)\ninhand-left <- inhand-left (fill-view)\ninhand-right <- inhand-right (fill-view)",
+      "consumers": [
+        "ClothingHandsGlovesLeather"
+      ],
+      "baseMetaSha256": "8d1603e0cb7bc8de4a39d823b9db2c2b0c9354263a9ff30938d333f6068656a4",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "inhand-left",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "baseSha256": "097b1740c2f6b52a637eb663fc3350ad123b2d9eec8e5f155a1daafc2a2cbd3c",
+          "sha256": "381267c05556054c7729c1c172f149c95fcff521664ef99afa23caab81a1da67"
+        },
+        {
+          "name": "inhand-right",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "baseSha256": "715afa816b129d975ea0ab0681a6e759999c585ba445ffeae3fc0715d5350eab",
+          "sha256": "20f10282c737dd2919fbf7541acd33c4623878728ad276e12426b1f03be82bf2"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Hands/Gloves/nitrile.rsi",
+      "source": "SS14_SS220@56ff814176b0b3a81f7600ad68e3df804f01ebd1:Resources/Textures/Clothing/Hands/Gloves/nitrile.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/4f6190e2895e09116663ef282d3ce1d8b35c032e. Inhand sprites by SeamLesss (Github)\ninhand-left <- inhand-left (fill-view)\ninhand-right <- inhand-right (fill-view)",
+      "consumers": [
+        "ClothingHandsGlovesNitrile"
+      ],
+      "baseMetaSha256": "57857eb2adca369fb28770f80c688523e0cb621cc1d4722a697d4bcdd73f596d",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "inhand-left",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "baseSha256": "f577afaee9c094eaa102aa1b7d5a364bbbfee8cf8bd7eba5e3399d26f4400b89",
+          "sha256": "6a0e935328eb0bc48378a5717fcf62b053c04ede88b47b8caf547955300636c0"
+        },
+        {
+          "name": "inhand-right",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "baseSha256": "a8e12dde94e0d84cfa0413b65444c9505251f3c843c726a7643a819b4c06228e",
+          "sha256": "638791c36e40c5ea862801dbd61ae5b28f37d1e89ebf7c43e694cd8d7e7e9994"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Hands/Gloves/spaceninja.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Clothing/Hands/Gloves/spaceninja.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation ss13, resprite by yri_nouri (discord) for Space Station 14 server Мёртвый Космос",
+      "consumers": [
+        "ClothingHandsGlovesSpaceNinja"
+      ],
+      "baseMetaSha256": "589a796af26f428c240464aa42616380a70ec47b6f8ee0e7a8d57d90ed5e13d4",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "green-equipped-HAND-unshaded",
+          "add": true,
+          "state": {
+            "name": "green-equipped-HAND-unshaded",
+            "directions": 4
+          },
+          "sha256": "f3df93ee5a841467e76e439e38de81576cfae4ab0bbeaeab8b132edb7dc54fc8"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Shoes/Specific/spaceninja.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Clothing/Shoes/Specific/spaceninja.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation ss13, resprite by yri_nouri (discord) for Space Station 14 server Мёртвый Космос",
+      "consumers": [
+        "ClothingShoesSpaceNinja"
+      ],
+      "baseMetaSha256": "a6eeda2d1e1ff47f90b93de88a4fa91f8906cd0b9ac3923170feb4fb5d66184b",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-FEET-unshaded",
+          "add": true,
+          "state": {
+            "name": "equipped-FEET-unshaded",
+            "directions": 4
+          },
+          "sha256": "2a7b0875767bbe80e0e488c2e5f82809438912cee1e1eaa237ac44a7a7619ac6"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Shoes/color.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Clothing/Shoes/color.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/5bef7fadcf3e30fb8cc777b00f9a0ae650e3866c and modified by Flareguy for Space Station 14",
+      "consumers": [
+        "ChangelingFleshClothingFeet",
+        "ClothingShoesChameleon",
+        "ClothingShoesColorBlack",
+        "ClothingShoesColorBlue",
+        "ClothingShoesColorBrown",
+        "ClothingShoesColorGreen",
+        "ClothingShoesColorOrange",
+        "ClothingShoesColorPurple",
+        "ClothingShoesColorRed",
+        "ClothingShoesColorWhite",
+        "ClothingShoesColorYellow",
+        "ClothingUniformJumpsuitChameleon"
+      ],
+      "baseMetaSha256": "cbcf5c2be729a999446df2700d98ab083c93b909a4ef6b7e055beddc64120b85",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "soles-equipped-FEET",
+          "baseState": {
+            "name": "soles-equipped-FEET",
+            "directions": 4
+          },
+          "baseSha256": "5704cb92babb03b473158c7c162201ba7d6df830a48f97bed63eeb6448cd761f",
+          "sha256": "46cb850115faa6bf508ec37e503899471008e8b8b512349d88d674194e8ebc6a"
+        }
+      ]
     }
   ]
 }

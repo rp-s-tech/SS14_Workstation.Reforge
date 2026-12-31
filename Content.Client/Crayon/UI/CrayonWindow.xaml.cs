@@ -1,4 +1,5 @@
 using System.Linq;
+using Content.Client.Localizations;
 using Content.Client.Stylesheets.Palette;
 using Content.Shared.Crayon;
 using Content.Shared.Decals;
@@ -183,7 +184,7 @@ namespace Content.Client.Crayon.UI
                 if (decalPrototype.Tags.Count > 1 && decalPrototype.Tags[1].StartsWith("crayon-"))
                     category = decalPrototype.Tags[1].Replace("crayon-", "");
                 var list = _decals.GetOrNew(category);
-                list.Add((decalPrototype.ID, _spriteSystem.Frame0(decalPrototype.Sprite)));
+                list.Add((decalPrototype.ID, _spriteSystem.Frame0(_spriteSystem.Localize(decalPrototype.Sprite))));
                 _allDecals.Add(decalPrototype.ID);
             }
 

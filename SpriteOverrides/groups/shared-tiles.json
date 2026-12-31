@@ -519,6 +519,116 @@
       ],
       "baseSha256": "b74d5da528cbad8481c0aee0e039149145963e3d50f9bead61ce5b80b7d2da1f",
       "sha256": "6746c0e073f5a3fe45e801269b24c91763e4151019e8dc0681fef3d6b820da4c"
+    },
+    {
+      "path": "Tiles/Basic/Dark/dark-mono.png",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Tiles/Basic/Dark/dark-mono.png",
+      "consumers": [
+        "FloorDarkMono"
+      ],
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Tiles/Basic/Gray/gray-mono.png CC-BY-SA-3.0 vgstation13 at roughly commit e4d3ea7f69d21c3667be12b114fa935c4640cb05, asteroid_red and asteroid_tile taken from commit /vg/station at commit 02b9f6894af4419c9f7e699a22c402b086d8067, mono resprited by @mishutka09 (discord:1152277579206774854), freezer resprited by Ko4erga (discord), showroom by sentryprimies (discord) https://github.com/vgstation-coders/vgstation13\nPalette of Tiles/Basic/Dark/dark-mini.png CC0-1.0 Created by github user @morb0 https://github.com/space-syndicate/space-station-14/pull/489\nSeries by Morb0 (#528), Ko4ergaPunk (#1868). Ko4ergaPunk https://github.com/space-syndicate/space-station-14/commit/bdebedd5d776c2c31f105032a065b76338e6f56f\nSingle tile matches all four cells of Tiles/dark_mono.png at https://github.com/space-syndicate/space-station-14/commit/7f644b8c71105b54c81d6a5e27a90517ed99a767.\nCorvax tile layout by Dmitry (DIMMoon1), https://github.com/space-syndicate/space-station-14/commit/10949236ee28940f23666d076ca3554a8222297f",
+      "sha256": "0b05f6636f4dabeff7ef052758a9a90977de8e6e6864784a080c730307e097c2",
+      "baseSha256": "dad323e38f6524564a6e53c38c079c123d0626206aff94976b2c036699570d3b"
+    },
+    {
+      "path": "Tiles/Basic/Dark/dark-pavement-vertical.png",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Tiles/Basic/Dark/dark-pavement-vertical.png",
+      "consumers": [
+        "FloorDarkPavementVertical"
+      ],
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Transposed Tiles/Basic/Gray/gray-pavement.png CC0-1.0 Created by github user @morb0 https://github.com/space-syndicate/space-station-14/pull/489\nPalette of Tiles/Basic/Dark/dark-mini.png CC0-1.0 Created by github user @morb0 https://github.com/space-syndicate/space-station-14/pull/489\nCC0-1.0 Created by github user @morb0 https://github.com/space-syndicate/space-station-14/pull/489\nCC-BY-SA-3.0 Created by github user @Flareguy, original, unedited base tiles modified from /tg/station at commit 6665eec76c98a4f3f89bebcd10b34b47dcc0b8ae and github user @moonheart08 https://github.com/space-wizards/space-station-14/\nSeries by Morb0 (#528), Ko4ergaPunk (#1868). Ko4ergaPunk https://github.com/space-syndicate/space-station-14/commit/6497450e96dfbacd96f493d4eb88a32be8937d40\nSingle tile matches all four cells of Tiles/dark_pavement_vertical.png at https://github.com/space-syndicate/space-station-14/commit/7f644b8c71105b54c81d6a5e27a90517ed99a767.\nCorvax tile layout by Dmitry (DIMMoon1), https://github.com/space-syndicate/space-station-14/commit/10949236ee28940f23666d076ca3554a8222297f",
+      "sha256": "708472d09bae3bfaf67fdec4769109a73fe4a58d52b7d4df4ec9cca352a87045",
+      "baseSha256": "14ee26bb3888250d587290da9b98c1bbafb184a402b5312301c63c31f313ac4a"
+    },
+    {
+      "path": "Tiles/Basic/Gray/gray-pavement-vertical.png",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Tiles/Basic/Gray/gray-pavement-vertical.png",
+      "consumers": [
+        "FloorSteelPavementVertical"
+      ],
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Transposed Tiles/Basic/Gray/gray-pavement.png CC0-1.0 Created by github user @morb0 https://github.com/space-syndicate/space-station-14/pull/489\nCC0-1.0 Created by github user @morb0 https://github.com/space-syndicate/space-station-14/pull/489\nCC-BY-SA-3.0 Created by github user @Flareguy, original, unedited base tiles modified from /tg/station at commit 6665eec76c98a4f3f89bebcd10b34b47dcc0b8ae and github user @moonheart08 https://github.com/space-wizards/space-station-14/\nSeries by Morb0 (#528), Ko4ergaPunk (#1868). Ko4ergaPunk https://github.com/space-syndicate/space-station-14/commit/6497450e96dfbacd96f493d4eb88a32be8937d40\nSingle tile matches all four cells of Tiles/steel_pavement_vertical.png at https://github.com/space-syndicate/space-station-14/commit/7f644b8c71105b54c81d6a5e27a90517ed99a767.\nCorvax tile layout by Dmitry (DIMMoon1), https://github.com/space-syndicate/space-station-14/commit/10949236ee28940f23666d076ca3554a8222297f",
+      "sha256": "1ef554ae30e70bb91e292b75d381a67fdda2bb86e763ea41f7849c5c5d2061eb",
+      "baseSha256": "5400f6063206381d089f80e45fe56e96f867287570ad4715e7fd61e73f49fcab"
+    },
+    {
+      "path": "Tiles/Basic/White/white-herringbone.png",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Tiles/Basic/White/white-herringbone.png",
+      "consumers": [
+        "FloorWhiteHerringbone"
+      ],
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Tiles/Basic/Dark/dark-herringbone.png CC0-1.0 Morb0 commit https://github.com/space-syndicate/space-station-14/pull/528 https://github.com/space-syndicate/space-station-14/pull/528\nPalette of Tiles/Basic/White/white-mini.png CC-BY-SA-3.0 Created by github user @Flareguy, original, unedited base tiles modified from /tg/station at commit 6665eec76c98a4f3f89bebcd10b34b47dcc0b8ae and github user @moonheart08 https://github.com/space-wizards/space-station-14/\nSeries by Morb0 (#528), Ko4ergaPunk (#1868). Morb0 https://github.com/space-syndicate/space-station-14/commit/a48ec4b92e61d424c56ef8f828b5ce7ed29b5701\nSingle tile matches all four cells of Tiles/white_herringbone.png at https://github.com/space-syndicate/space-station-14/commit/7f644b8c71105b54c81d6a5e27a90517ed99a767.\nCorvax tile layout by Dmitry (DIMMoon1), https://github.com/space-syndicate/space-station-14/commit/10949236ee28940f23666d076ca3554a8222297f",
+      "sha256": "7d29a2954b074a5d0f081dc93466579ab2e701a3b78fd4fa6d53fca04146129f",
+      "baseSha256": "ec435e04b69117f2f7fbe10ee3221511cdfdbbeece0c016c894aa859877f87cd"
+    },
+    {
+      "path": "Tiles/Basic/White/white-pavement-vertical.png",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Tiles/Basic/White/white-pavement-vertical.png",
+      "consumers": [
+        "FloorWhitePavementVertical"
+      ],
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Transposed Tiles/Basic/White/white-pavement.png CC-BY-SA-3.0 Created by github user @Flareguy, original, unedited base tiles modified from /tg/station at commit 6665eec76c98a4f3f89bebcd10b34b47dcc0b8ae and github user @moonheart08 https://github.com/space-wizards/space-station-14/\nCC0-1.0 Created by github user @morb0 https://github.com/space-syndicate/space-station-14/pull/489\nCC-BY-SA-3.0 Created by github user @Flareguy, original, unedited base tiles modified from /tg/station at commit 6665eec76c98a4f3f89bebcd10b34b47dcc0b8ae and github user @moonheart08 https://github.com/space-wizards/space-station-14/\nSeries by Morb0 (#528), Ko4ergaPunk (#1868). Ko4ergaPunk https://github.com/space-syndicate/space-station-14/commit/6497450e96dfbacd96f493d4eb88a32be8937d40\nSingle tile matches all four cells of Tiles/white_pavement_vertical.png at https://github.com/space-syndicate/space-station-14/commit/7f644b8c71105b54c81d6a5e27a90517ed99a767.\nCorvax tile layout by Dmitry (DIMMoon1), https://github.com/space-syndicate/space-station-14/commit/10949236ee28940f23666d076ca3554a8222297f",
+      "sha256": "a07c3ced6085f6646171ff03914f8e340075ae08c15bd6a918dcb6057148c25f",
+      "baseSha256": "7199a399b8ca958a5ae4d161ca1864b3799b89263023dda86bb8449c4a2192ce"
+    },
+    {
+      "path": "Tiles/Basic/White/white-plastic.png",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Tiles/Basic/White/white-plastic.png",
+      "consumers": [
+        "FloorWhitePlastic"
+      ],
+      "license": "CC-BY-SA-3.0",
+      "copyright": "CC0-1.0 Created by github user @morb0 https://github.com/space-syndicate/space-station-14/pull/489\nCC-BY-SA-3.0 Created by github user @Flareguy, original, unedited base tiles modified from /tg/station at commit 6665eec76c98a4f3f89bebcd10b34b47dcc0b8ae and github user @moonheart08 https://github.com/space-wizards/space-station-14/\nKo4ergaPunk https://github.com/space-syndicate/space-station-14/commit/f44a52c0b6d51783a694f39ba0304dffba5a87f0\nSingle tile matches all four cells of Tiles/white_plastic.png at https://github.com/space-syndicate/space-station-14/commit/7f644b8c71105b54c81d6a5e27a90517ed99a767.\nCorvax tile layout by Dmitry (DIMMoon1), https://github.com/space-syndicate/space-station-14/commit/10949236ee28940f23666d076ca3554a8222297f",
+      "sha256": "fb6816bc80d9f67ae03ffaebf9fd2315bf22c5b96eb3e98b1f596b8af5661883",
+      "baseSha256": "f37e9055b30fae812c1b0d120e85711b8ef96e855355f7e9693983165b3d1580"
+    },
+    {
+      "path": "Tiles/Checker/checker-light.png",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Tiles/Checker/checker-light.png",
+      "consumers": [
+        "FloorSteelCheckerLight"
+      ],
+      "license": "CC-BY-SA-3.0",
+      "copyright": "CC-BY-SA-3.0 Created by github user @Flareguy, original, unedited base tiles modified from /tg/station at commit 6665eec76c98a4f3f89bebcd10b34b47dcc0b8ae and github user @moonheart08 https://github.com/space-wizards/space-station-14/\nSingle tile matches all four cells of Tiles/cafeteria.png at https://github.com/space-syndicate/space-station-14/commit/7f644b8c71105b54c81d6a5e27a90517ed99a767.\nCorvax tile layout by Dmitry (DIMMoon1), https://github.com/space-syndicate/space-station-14/commit/10949236ee28940f23666d076ca3554a8222297f",
+      "sha256": "0c4f2fb1a7b8b5793d2eebaacfa22a38a0f0f6eb566f5b9e233c0928c9d7bd65",
+      "baseSha256": "7f88eea4abaddec8a00a4404842806210f8e4c6052433499bba7cc3695ed9130"
+    },
+    {
+      "path": "Tiles/gold.png",
+      "source": "SS14_CorvaxGoob@ac1a461b21d69e213a1fc11e7c89cef514677333:Resources/Textures/Tiles/gold.png",
+      "consumers": [
+        "FloorGold"
+      ],
+      "license": "CC-BY-SA-3.0",
+      "copyright": "tgstation commit 8abb19545828230d92ba18827feeb42a67a55d49, cropped_parallax modified from parallax, wood.png resprited by Meowstushka and modified by Ko4erga (discord) https://github.com/tgstation/tgstation/",
+      "sha256": "350272ac792f89af6fc459b7fbc375d16bc94ccc6f6dbe8d25b02d8fdc991c99",
+      "baseSha256": "93e590ee708d7495d8f6f1db9ba8883ac5bca50b03a7441cdbbaf2c45dd03fb3"
+    },
+    {
+      "path": "Tiles/lino.png",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Tiles/lino.png",
+      "consumers": [
+        "FloorLino"
+      ],
+      "license": "CC-BY-SA-3.0",
+      "copyright": "vgstation13 at roughly commit e4d3ea7f69d21c3667be12b114fa935c4640cb05. Modified by AftrLite (GitHub). https://github.com/vgstation-coders/vgstation13\nCC-BY-SA-3.0 vgstation13 at roughly commit e4d3ea7f69d21c3667be12b114fa935c4640cb05, asteroid_red and asteroid_tile taken from commit /vg/station at commit 02b9f6894af4419c9f7e699a22c402b086d8067, mono resprited by @mishutka09 (discord:1152277579206774854), freezer resprited by Ko4erga (discord), showroom by sentryprimies (discord) https://github.com/vgstation-coders/vgstation13\nCorvax tile layout by Dmitry (DIMMoon1), https://github.com/space-syndicate/space-station-14/commit/10949236ee28940f23666d076ca3554a8222297f",
+      "sha256": "be7f37fcd5d781dc04095bf10044f734e2c0f75eeea95ef114149075c35ea587",
+      "baseSha256": "b5b686b7fc4d9b6cd6284c14e57c7defc3357df72335ed4b9df4f1532ca87d59"
+    },
+    {
+      "path": "Tiles/silver.png",
+      "source": "SS14_CorvaxGoob@ac1a461b21d69e213a1fc11e7c89cef514677333:Resources/Textures/Tiles/silver.png",
+      "consumers": [
+        "FloorSilver"
+      ],
+      "license": "CC-BY-SA-3.0",
+      "copyright": "tgstation commit 8abb19545828230d92ba18827feeb42a67a55d49, cropped_parallax modified from parallax, wood.png resprited by Meowstushka and modified by Ko4erga (discord) https://github.com/tgstation/tgstation/",
+      "sha256": "35c487a23590eccb55618ffe04ce44e7d836eb947ff752063876f49fd039fcb6",
+      "baseSha256": "0599f33111f8f30ca7dac658f3ba3aa872a1995ea0707ef6967984610a494832"
     }
   ]
 }

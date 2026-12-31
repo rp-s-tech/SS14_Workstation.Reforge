@@ -279,10 +279,10 @@ public sealed partial class TextScreenSystem : VisualizerSystem<TextScreenVisual
         if (CharStatePairs.TryGetValue(character.Value, out var value))
             return value;
 
-        // Or else it checks if its a normal letter or digit
-        // (With apologies to those using non-latin character sets)
-        if (char.IsAscii(character.Value) && char.IsLetterOrDigit(character.Value))
-            return character.Value.ToString().ToLower();
+        // State IDs are lowercase in every locale. Only map letters with a glyph in text.rsi.
+        var c = character.Value;
+        if (char.IsAsciiLetterOrDigit(c) || c is >= 'А' and <= 'я' or 'Ё' or 'ё')
+            return char.ToLowerInvariant(c).ToString();
 
         return null;
     }
@@ -492,6 +492,11 @@ public sealed partial class TextScreenSystem : VisualizerSystem<TextScreenVisual
 
             if (SpriteSystem.LayerMapTryGet(sprite, layerTuple.Key, out var layerIndex, false))
             {
+                // Builds without the Cyrillic sprite group should leave the cell empty.
+                if (newState != null && !char.IsAscii(rowData.Text[charIndex]) &&
+                    SpriteSystem.LayerGetEffectiveRsi(sprite, layerIndex)?.TryGetState(newState, out _) != true)
+                    newState = null;
+
                 SpriteSystem.LayerSetRsiState(sprite, layerIndex, newState);
                 SpriteSystem.LayerSetOffset(sprite, layerIndex, Vector2.Multiply(
                     screen.TextOffset +

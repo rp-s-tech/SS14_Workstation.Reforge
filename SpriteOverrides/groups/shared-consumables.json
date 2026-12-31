@@ -1948,6 +1948,247 @@
           "sha256": "ba721bb91a2a61a04087c423c924ea71c0c6f5003e7a00068f9d219f7072c9d3"
         }
       ]
+    },
+    {
+      "path": "Objects/Consumable/Drinks/ice_tea_can.rsi",
+      "source": "SS14_SS220@56ff814176b0b3a81f7600ad68e3df804f01ebd1:Resources/Textures/Objects/Consumable/Drinks/ice_tea_can.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "https://github.com/tgstation/tgstation/blob/e10fd978b89bbc951d3f3546426aa7e4191c6967/icons/obj/drinks/soda.dmi\ninhand-left <- inhand-left (fill-view)\ninhand-right <- inhand-right (fill-view)",
+      "consumers": [
+        "DrinkIcedTeaCan"
+      ],
+      "baseMetaSha256": "b0e9acdf95db790a404c9e6fa7a3ffb729c6bdb0a1079c4033295b10c8b882e1",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "inhand-left",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "baseSha256": "272212f18d4f58baeee597d111de584a6ec6ae6bcce14dda0b711d9e9eb9b875",
+          "sha256": "807f832df2fd3820055e6c229f4fd5c2e6366a6ddd850700117d01982ceb7436"
+        },
+        {
+          "name": "inhand-right",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "baseSha256": "37d3bc9372860aa82ebb2eef0aadf8a987f499efd6dd7e6e5da4db72310f6f14",
+          "sha256": "3f16f88f4bdf923637c648eaa8fe79c7c5e4af5682f2f03551418b262281730d"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Consumable/Drinks/purple_can.rsi",
+      "source": "SS14_SS220@56ff814176b0b3a81f7600ad68e3df804f01ebd1:Resources/Textures/Objects/Consumable/Drinks/purple_can.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "https://github.com/tgstation/tgstation/blob/e10fd978b89bbc951d3f3546426aa7e4191c6967/icons/obj/drinks/soda.dmi\ninhand-left <- inhand-left (fill-view)\ninhand-right <- inhand-right (fill-view)",
+      "consumers": [
+        "DrinkGrapeCan"
+      ],
+      "baseMetaSha256": "7c7a34e52cbc758c7a889210534d9456a1a6343e181ab0a58ecd0f9e1a008dad",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "inhand-left",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "baseSha256": "05236971898b6fc7f99dc67ecc590f6531e6f4b9d0c418ba99c0cff6fe32678d",
+          "sha256": "6eb5f7c3bc8e8fdfe1abc156e011dbde4a01ad8d2c871b50b4a0e967d88f5d34"
+        },
+        {
+          "name": "inhand-right",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "baseSha256": "a1df6b6f657d9f9d52a14200ff9063b34040c41667fed45a0350b23d2a124ccd",
+          "sha256": "39b03c2b26e439421d9f08e93fb091b0d0f9404876a3885fc604392d3169ca0d"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Consumable/Drinks/robustnukie.rsi",
+      "source": "SS14_SS220@56ff814176b0b3a81f7600ad68e3df804f01ebd1:Resources/Textures/Objects/Consumable/Drinks/robustnukie.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Sprite made by discord:kuro_0001 (388673708753027083)\ninhand-left <- inhand-left (fill-view)\ninhand-right <- inhand-right (fill-view)",
+      "consumers": [
+        "DrinkNukieCan"
+      ],
+      "baseMetaSha256": "8d8e372cccfe163572f5e423c9c8733ed03ae69a353eebc50e5e826ef31b6eda",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "inhand-left",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "baseSha256": "fab6b8546a28b4b5d0924f0d887b39c14b1245a9c2f34bb363449b8836eecd0c",
+          "sha256": "4a69fc0ffec3b5d7c1db27e1dd09693d64165cd20148c364202b310a7228076b"
+        },
+        {
+          "name": "inhand-right",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "baseSha256": "ec9bd754818360f003e2ffe3d02a9efbded30a89fa0f582426e9f74d4db9d2ab",
+          "sha256": "325ac3aea1d00cc37fa386c702f1c5c650e6bc989b93d2c4cc0444d0ce85ca11"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Consumable/Food/Baked/donut.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Objects/Consumable/Food/Baked/donut.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation and modified by Swept at https://github.com/tgstation/tgstation/commit/40d75cc340c63582fb66ce15bf75a36115f6bdaa, further modified by ps3moira (github)",
+      "consumers": [
+        "FoodBoxDonut",
+        "FoodDonutBase"
+      ],
+      "baseMetaSha256": "d7736c7bac4a63ed0406f44f383f6e4a4ba1dd97d31b2185c6c6bbfca0efdb86",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "box",
+          "baseState": {
+            "name": "box"
+          },
+          "baseSha256": "7002a0c1e754180d4faf9f631bee9bdc352c912e3b02b39013302a9664277201",
+          "sha256": "cdb5be2269be22b6b7188606c0b9637f3ac3dcd8a1b6673adb5eb670b5b6543a"
+        },
+        {
+          "name": "box-open",
+          "baseState": {
+            "name": "box-open"
+          },
+          "baseSha256": "2227f1b09185e3c20436d29f98e6c3aaa6cc5df4cab3c9e817e4bffb81c046fd",
+          "sha256": "e5f72b65b39fcb36060f1c67a48e8f36420839e54dcec4048960e3364df321d5"
+        },
+        {
+          "name": "box1",
+          "baseState": {
+            "name": "box1"
+          },
+          "baseSha256": "ca141e4c9436c6f5a9c24fc67ce3feb10c21374ba400613ae181dae635d07683",
+          "sha256": "e27a06dc7b85ded613233fd56851fec6b4efe40e831335b93cf60ac86b0fa5f4"
+        },
+        {
+          "name": "box3",
+          "baseState": {
+            "name": "box3"
+          },
+          "baseSha256": "9cb414acfe692b58bf7149f02698a1be23ba9f622faf011ed995e704dc67f1d9",
+          "sha256": "ac7f8e79e083eb9be79f8e006db76931e8488670ffddf047edb25ad28b87acca"
+        },
+        {
+          "name": "box5",
+          "baseState": {
+            "name": "box5"
+          },
+          "baseSha256": "7de1d9bea4a5d51308a4329651eb457c44953d1de05ad3d05abaed35cdb33c09",
+          "sha256": "55b742ffda07e445e20e31d8e69b970bde39245837eedb2caac3ca8c9dff7f91"
+        },
+        {
+          "name": "pink-box2",
+          "baseState": {
+            "name": "pink-box2"
+          },
+          "baseSha256": "e4a30dafcd8ca0214fcb92e211d8ac22207c71b8d5600a057b929a948f3b3c76",
+          "sha256": "21de92cb37c5bc33f10f1386572613312af9c9aa4fdae2fa4dec5de113ac47e9"
+        },
+        {
+          "name": "pink-box4",
+          "baseState": {
+            "name": "pink-box4"
+          },
+          "baseSha256": "35e97734261128dbdd77c41e3565d0ddb332b9dc4135b29e52f736e2692f2451",
+          "sha256": "a8b39e80334f46f6a2b171fcab539b7f0a7b5a3d65f0a191dba9887396397b49"
+        },
+        {
+          "name": "pink-box6",
+          "baseState": {
+            "name": "pink-box6"
+          },
+          "baseSha256": "77ffc57137aa9fa9da5acb8566326d2be415cee054a935b545a207d6fef26b4b",
+          "sha256": "a5ad148cfc4bdc8cb3e21e6c56227c18cee0b1ac5ef958d8782dccf54d1ac1f9"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Consumable/Food/burger_sequence.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Objects/Consumable/Food/burger_sequence.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Made by Ma3xak2 для сервера Мёртвый Космос",
+      "consumers": [
+        "BunTopBurger",
+        "CheeseBurger",
+        "FoodBreadBunBottom",
+        "FoodBreadBunTop"
+      ],
+      "baseMetaSha256": "557fa0f5fa562e0dcb89a693ec44fe0f4642c3076f06d0704a66262dae94cf66",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "bun_bottom",
+          "baseState": {
+            "name": "bun_bottom"
+          },
+          "baseSha256": "8517db5cd56c3147da1ee92ca12e44274005087b2532b5a157b1270e31e852a5",
+          "sha256": "cab0a84cd61a848d663174c785a1f99d072c827f4a839ad4659c2b767e82f505"
+        },
+        {
+          "name": "bun_top",
+          "baseState": {
+            "name": "bun_top"
+          },
+          "baseSha256": "fd2ce7bb488bcf8ae852d54f2f4d46dbe59d7660934989ffc3b6bcb9dff6635e",
+          "sha256": "ff131a98d0dcee8fb79bf0adc5c639a00b808d1ae66ef235f28ca5cd9f5e5a9d"
+        },
+        {
+          "name": "cheese",
+          "baseState": {
+            "name": "cheese"
+          },
+          "baseSha256": "e67c4513e9fe1f9b7c8a531406ed04c7a297bc7aef34789fb17fbe6a357b27e1",
+          "sha256": "ccc8aa8ea829b109dd72c764ab2140359f3b51359b9207c05e648c85853f4343"
+        }
+      ]
     }
   ]
 }

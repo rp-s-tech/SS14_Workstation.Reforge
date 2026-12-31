@@ -5,6 +5,13 @@
     <ServerGarbageCollection>True</ServerGarbageCollection>
   </PropertyGroup>
 
+  <!-- A full server rebuild also builds this project through Content.Server.
+       On Windows the packaging CLI still holds its own copies of the assemblies open. -->
+  <PropertyGroup Condition="'$(FullRelease)' == 'true'">
+    <OutputPath>bin/$(Configuration)/FullRelease/</OutputPath>
+    <IntermediateOutputPath>obj/$(Configuration)/FullRelease/</IntermediateOutputPath>
+  </PropertyGroup>
+
   <Import Project="../MSBuild/Content.props" />
 
   <Import Project="..\RobustToolbox\MSBuild\Robust.Properties.targets" />

@@ -112,6 +112,21 @@ def main(packager):
         if (root / "standalone/Resources/Textures/static.png").read_bytes() != replacement.read_bytes():
             raise RuntimeError("Standalone PNG did not reach the stage")
         print("OK standalone")
+
+        localized = dict(standalone, path="static-ru.png", localizedFrom="static.png")
+        variant = replacement.with_name(localized["path"])
+        shutil.copyfile(replacement, variant)
+        target.write_text(json.dumps({**fixture, "sprites": [localized]}), encoding="utf-8")
+        subprocess.run(["dotnet", packager, "sprites", "stage", "localized"], cwd=root, check=True)
+        textures = root / "localized/Resources/Textures"
+        if (textures / "static.png").read_bytes() != flat.read_bytes() or (textures / "static-ru.png").read_bytes() != variant.read_bytes():
+            raise RuntimeError("Localized variant must preserve the original")
+        print("OK localized")
+        shutil.copyfile(flat, flat.with_name("static-ru.png"))
+        result = subprocess.run(["dotnet", packager, "sprites", "stage", "collision"], cwd=root, capture_output=True)
+        if not result.returncode or b"colliding localized texture" not in result.stderr:
+            raise RuntimeError("Overwrote an upstream localized texture")
+        print("OK locale collision")
         target.unlink()
         dest = root / "empty"
         subprocess.run(["dotnet", packager, "sprites", "stage", dest], cwd=root, check=True)

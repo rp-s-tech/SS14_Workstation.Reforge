@@ -95,6 +95,10 @@ public sealed partial class SolutionContainerVisualsSystem : VisualizerSystem<So
             if (fillSprite != null)
                 SpriteSystem.LayerSetSprite(ent, fillLayer, fillSprite);
 
+            // Both tanks share the upstream water gauge. Only the generic tank has a wider replacement.
+            if (fillBaseName == "watertank-2-" && maxFillLevels == 5 && HasGenericTankGauge(ent, fillLayer))
+                fillBaseName = "generictank-1-";
+
             SpriteSystem.LayerSetRsiState(ent, fillLayer, fillBaseName + closestFillSprite);
 
             if (changeColor && args.TryGetData<Color>(SolutionContainerVisuals.Color, out var color))
@@ -144,6 +148,22 @@ public sealed partial class SolutionContainerVisualsSystem : VisualizerSystem<So
         }
 
         return reagentProto;
+    }
+
+    private bool HasGenericTankGauge(Entity<SpriteComponent?> ent, int fillLayer)
+    {
+        if (!SpriteSystem.TryGetLayer(ent, fillLayer, out var layer, false)
+            || layer.ActualRsi is not { } rsi
+            || rsi.Path.CanonPath != "/Textures/Structures/Storage/tanks.rsi"
+            || SpriteSystem.LayerGetRsiState(ent, 0).Name != "generictank-1")
+            return false;
+
+        // Keep a consistent gauge at every level if overrides are disabled or incomplete.
+        return rsi.TryGetState("generictank-1-1", out _)
+               && rsi.TryGetState("generictank-1-2", out _)
+               && rsi.TryGetState("generictank-1-3", out _)
+               && rsi.TryGetState("generictank-1-4", out _)
+               && rsi.TryGetState("generictank-1-5", out _);
     }
 
     private void OnGetHeldVisuals(Entity<SolutionContainerVisualsComponent> ent, ref GetInhandVisualsEvent args)

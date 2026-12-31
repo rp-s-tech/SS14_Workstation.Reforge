@@ -7,7 +7,7 @@ namespace Content.Shared.Botany.Items.Components;
 /// <summary>
 /// Component for items that can function as a plant cross-pollination tool.
 /// </summary>
-[RegisterComponent, NetworkedComponent, AutoGenerateComponentState]
+[RegisterComponent, NetworkedComponent, AutoGenerateComponentState(raiseAfterAutoHandleState: true)]
 [Access(typeof(BotanySwabSystem))]
 public sealed partial class BotanySwabComponent : Component
 {

@@ -2777,6 +2777,608 @@
           "sha256": "1ea139ab6e83982dbc5d8ab06039ccc8cf9c1dec4756f46efb2476f5169f3524"
         }
       ]
+    },
+    {
+      "path": "Mobs/Aliens/Carps/dragon.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Mobs/Aliens/Carps/dragon.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from /tg/station at https://github.com/Toastgoats/tgstation/commit/024a840eed2a1be3f72435c2bb39faac8025f822. Resprite by amaliz (Discord) for Space Station 14 Мёртвый Космос",
+      "consumers": [
+        "BaseMobDragon",
+        "DragonSurviveObjective",
+        "SpawnPointGhostDragon"
+      ],
+      "baseMetaSha256": "b6f2ac2e50681072885b224aa8c04a7fcfe882db6474ce4a974ffdf2aade775b",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 64,
+          "y": 64
+        }
+      },
+      "states": [
+        {
+          "name": "alive",
+          "baseState": {
+            "name": "alive",
+            "directions": 4,
+            "delays": [
+              [
+                0.2,
+                0.2,
+                0.2,
+                0.2
+              ],
+              [
+                0.2,
+                0.2,
+                0.2,
+                0.2
+              ],
+              [
+                0.2,
+                0.2,
+                0.2,
+                0.2
+              ],
+              [
+                0.2,
+                0.2,
+                0.2,
+                0.2
+              ]
+            ]
+          },
+          "baseSha256": "e4c45c5c727bebe13a6dc3baee0054848950752449aed2494edf6bdbc7d04815",
+          "state": {
+            "name": "alive",
+            "directions": 4,
+            "delays": [
+              [
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2
+              ],
+              [
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2
+              ],
+              [
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2
+              ],
+              [
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2
+              ]
+            ]
+          },
+          "sha256": "b9f8d5e38cc53b24f6db31038b07f0e9d9072f7a8b4db4232f7b0ba4cb31cce1"
+        },
+        {
+          "name": "alive-eyes",
+          "add": true,
+          "state": {
+            "name": "alive-eyes",
+            "directions": 4,
+            "delays": [
+              [
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2
+              ],
+              [
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2
+              ],
+              [
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2
+              ],
+              [
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2
+              ]
+            ]
+          },
+          "sha256": "499e6aa6a08dae9e80dc754e5a864529a0bebc316d2efa856c11876f1431ba95"
+        },
+        {
+          "name": "alive-unshaded",
+          "baseState": {
+            "name": "alive-unshaded",
+            "directions": 4,
+            "delays": [
+              [
+                0.2,
+                0.2,
+                0.2,
+                0.2
+              ],
+              [
+                0.2,
+                0.2,
+                0.2,
+                0.2
+              ],
+              [
+                0.2,
+                0.2,
+                0.2,
+                0.2
+              ],
+              [
+                0.2,
+                0.2,
+                0.2,
+                0.2
+              ]
+            ]
+          },
+          "baseSha256": "20c941be64913965811cb9c51a5f2b66171c40a856583048ce2ea0778815785a",
+          "state": {
+            "name": "alive-unshaded",
+            "directions": 4,
+            "delays": [
+              [
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2
+              ],
+              [
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2
+              ],
+              [
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2
+              ],
+              [
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2
+              ]
+            ]
+          },
+          "sha256": "b9dcb89e0433232f1264495fc25034122042d10d034e00a9e810629f7fa70a22"
+        },
+        {
+          "name": "crit",
+          "baseState": {
+            "name": "crit"
+          },
+          "baseSha256": "10355a20967e2572c477cf5d472b7c0531da72c429a4def1761bbad475daa211",
+          "sha256": "91058d44cecf1eed85d02841b6a14395018bf255c6891d110f5817fbd9f6b85b"
+        },
+        {
+          "name": "crit-unshaded",
+          "baseState": {
+            "name": "crit-unshaded"
+          },
+          "baseSha256": "6139a51b96a21b4ba5dc30a3b6887a7127873e25fd78f58665c00764a3e92cef",
+          "sha256": "6441d68d001c22122f758880572f3d2c4508fe6629958dd63104f885a573c70b"
+        },
+        {
+          "name": "dead",
+          "baseState": {
+            "name": "dead"
+          },
+          "baseSha256": "e4ca1485ed32ac0b87686398d7b13dbee11fb7cfd2702389159f49410b25fa8e",
+          "sha256": "8128e9632e09dec86a42e9277ad485ae8d9ea47921ec3c76e65849ea90221d7a"
+        },
+        {
+          "name": "dead-unshaded",
+          "baseState": {
+            "name": "dead-unshaded"
+          },
+          "baseSha256": "27cf59a3925250c75d8198cb89a5b85acd3b897b411c4f878f6cdf22aa68acce",
+          "sha256": "141801612ec15230eeb43916d4df8bcc00b5583fc3aaef39a9860b6ab9a75064"
+        }
+      ]
+    },
+    {
+      "path": "Mobs/Customization/Vulpkanin/tail_markings.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Mobs/Customization/Vulpkanin/tail_markings.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from https://github.com/ParadiseSS13/Paradise edited by Floofers Taken from https://github.com/DeltaV-Station/Delta-v/commit/65d35d0b3c20aa4e8a0e749a4de8392e53051e86. Fluffy created by Skarletto (Github). Modified by FairlySadPanda and TiniestShark (Github/Discord). Wagging animations by TiniestShark (Github)\nvulp-wagging <- vulp_wag (copy)\nvulp-wagging-tip <- vulp_wag-tip (copy)\nvulp-wagging-fade <- vulp_wag-fade (copy)",
+      "consumers": [
+        "ActionToggleWaggingVulpkanin",
+        "VulpTailCoyote",
+        "VulpTailCoyoteAnimated",
+        "VulpTailFennec",
+        "VulpTailFennecAnimated",
+        "VulpTailFluffy",
+        "VulpTailFluffyAnimated",
+        "VulpTailHusky",
+        "VulpTailHuskyAnimated",
+        "VulpTailLong",
+        "VulpTailLongAnimated",
+        "VulpTailVulp",
+        "VulpTailVulpAnimated",
+        "VulpTailVulpFade",
+        "VulpTailVulpFadeAnimated"
+      ],
+      "baseMetaSha256": "534eacb58f2ce8ddbc2184ee567714958c1fe166a0ba498d10ed14f1fbd355b0",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "vulp-wagging",
+          "baseState": {
+            "name": "vulp-wagging",
+            "directions": 4,
+            "delays": [
+              [
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1
+              ],
+              [
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1
+              ],
+              [
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1
+              ],
+              [
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1
+              ]
+            ]
+          },
+          "baseSha256": "21738dd69080fa0201daf780195ff7e311a6c182ee1f3de04fb8e073b5344bfc",
+          "state": {
+            "name": "vulp-wagging",
+            "directions": 4,
+            "delays": [
+              [
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2
+              ],
+              [
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2
+              ],
+              [
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2
+              ],
+              [
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2
+              ]
+            ]
+          },
+          "sha256": "ae25113ef86f982010e3485578d3b6647cad8f4d3de5b225e91792ac4474a2a6"
+        },
+        {
+          "name": "vulp-wagging-tip",
+          "baseState": {
+            "name": "vulp-wagging-tip",
+            "directions": 4,
+            "delays": [
+              [
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1
+              ],
+              [
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1
+              ],
+              [
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1
+              ],
+              [
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1
+              ]
+            ]
+          },
+          "baseSha256": "da0307fd244dc9e1de77e5ecc82645ee833804b7f035b396212b33174a626dac",
+          "state": {
+            "name": "vulp-wagging-tip",
+            "directions": 4,
+            "delays": [
+              [
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2
+              ],
+              [
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2
+              ],
+              [
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2
+              ],
+              [
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2
+              ]
+            ]
+          },
+          "sha256": "5559a84a82dbeaac5fcf2c2f0f893076dc3d0116dea7ce8d19ffc0c7e30c6445"
+        },
+        {
+          "name": "vulp-wagging-fade",
+          "baseState": {
+            "name": "vulp-wagging-fade",
+            "directions": 4,
+            "delays": [
+              [
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1
+              ],
+              [
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1
+              ],
+              [
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1
+              ],
+              [
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1
+              ]
+            ]
+          },
+          "baseSha256": "e53c435bd16373cb195bde9155ef590eb5142bc6c696b41ff3f630d68a06f003",
+          "state": {
+            "name": "vulp-wagging-fade",
+            "directions": 4,
+            "delays": [
+              [
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2
+              ],
+              [
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2
+              ],
+              [
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2
+              ],
+              [
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2
+              ]
+            ]
+          },
+          "sha256": "27fd7b2bdbae6d5a0143fe0ad56b018ec5fd86c1775197a5c1732f58ffd37b4a"
+        }
+      ]
     }
   ]
 }

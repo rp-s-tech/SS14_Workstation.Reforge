@@ -1,5 +1,6 @@
 using Content.Client.Wires.Visualizers;
 using Content.Shared.Computer;
+using Content.Shared.Shuttles.Components;
 using Robust.Client.GameObjects;
 
 namespace Content.Client.Computer.Visualizers;
@@ -47,11 +48,30 @@ public sealed partial class ComputerVisualizerSystem : VisualizerSystem<Computer
 
         Entity<SpriteComponent?> spriteEnt = (ent, sprite);
 
+        // The evacuation console uses a single keyboard image, including the keys.
+        // Keep the prototype layout if it was customized or the optional set is incomplete.
+        const string screen = "emergencyshuttle";
+        const string keyboard = "emergencyshuttle_key";
+        const string panel = "emergencyshuttle_panel";
+        var emergency = HasComp<EmergencyShuttleConsoleComponent>(ent)
+                        && ent.Comp is
+                        {
+                            StateFrame: "computer",
+                            StateScreen: "generic",
+                            StateKeyboard: "generic_keyboard",
+                            StateKeys: "generic_keys",
+                            StatePanel: "generic_panel_open"
+                        }
+                        && sprite.BaseRSI is { } rsi
+                        && rsi.TryGetState(screen, out _)
+                        && rsi.TryGetState(keyboard, out _)
+                        && rsi.TryGetState(panel, out _);
+
         TrySetLayerState(spriteEnt, ComputerVisualLayers.Frame, ent.Comp.StateFrame);
-        TrySetLayerState(spriteEnt, ComputerVisualLayers.Keyboard, ent.Comp.StateKeyboard);
-        TrySetLayerState(spriteEnt, ComputerVisualLayers.Keys, ent.Comp.StateKeys);
-        TrySetLayerState(spriteEnt, ComputerVisualLayers.Screen, ent.Comp.StateScreen);
-        TrySetLayerState(spriteEnt, WiresVisualLayers.MaintenancePanel, ent.Comp.StatePanel);
+        TrySetLayerState(spriteEnt, ComputerVisualLayers.Keyboard, emergency ? keyboard : ent.Comp.StateKeyboard);
+        TrySetLayerState(spriteEnt, ComputerVisualLayers.Keys, emergency ? null : ent.Comp.StateKeys);
+        TrySetLayerState(spriteEnt, ComputerVisualLayers.Screen, emergency ? screen : ent.Comp.StateScreen);
+        TrySetLayerState(spriteEnt, WiresVisualLayers.MaintenancePanel, emergency ? panel : ent.Comp.StatePanel);
     }
 
     private void TrySetLayerState(Entity<SpriteComponent?> ent, Enum key, string? state)

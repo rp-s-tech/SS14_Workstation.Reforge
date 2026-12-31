@@ -1252,32 +1252,6 @@
           "sha256": "47577b84a13e2672906f67d1b39712c506f73dc8ae966c614f4befc68bdf5ad2"
         },
         {
-          "name": "inhand-left-0",
-          "baseSha256": "9cea4be5c725129e3243d5aff03ff680959eedec0145e2dcbc80a8e06920f6e9",
-          "baseState": {
-            "name": "inhand-left-0",
-            "directions": 4
-          },
-          "sha256": "fb54ff304b166cea3e03c3fd657bf4899a20500dd51facc990300e1e61962c3a"
-        },
-        {
-          "name": "inhand-right-0",
-          "baseSha256": "2944553697e7db05346b9fe5fa6e5c4b5308f168ff21ad56ff3f60c690ecbd5f",
-          "baseState": {
-            "name": "inhand-right-0",
-            "directions": 4
-          },
-          "sha256": "df0f6da4e50a71828da9e623fae47f37e61beeb553441fd4d1e531fd398980f0"
-        },
-        {
-          "name": "mag-unshaded-0",
-          "baseSha256": "65e89d706b1067b4b490c5e3f44b2399bf399893a612dafd4ffdafdb5ce432d0",
-          "baseState": {
-            "name": "mag-unshaded-0"
-          },
-          "sha256": "d1d5ad6de2cef2ae7e8563c42bc6ed8fc943107d6412ae96a0e2df937b6321d0"
-        },
-        {
           "name": "mag-unshaded-1",
           "baseSha256": "8dc521dce67e9427015dd3e94ab31c1770622ed53e51bbadbe532b5a50cef277",
           "baseState": {
@@ -5014,6 +4988,1048 @@
             "directions": 4
           },
           "sha256": "9f26d421ed2d2ea9fb612f60eb7879b90f936222d8452ca6079b4b78ced37322"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Weapons/Guns/Ammunition/Boxes/anti_materiel.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Objects/Weapons/Guns/Ammunition/Boxes/anti_materiel.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from vgstation at commit https://github.com/vgstation-coders/vgstation13/commit/ca674eff9d23e04357b7609ef7e07eadfc1a993f, modified by ps3moira (github), resprite by sastr. (discord) for Space Station 14 server Мёртвый Космос\nmag-2 <- mag-3 (copy)\nmag-3 <- mag-4 (copy)",
+      "consumers": [
+        "BaseMagazineBoxAntiMateriel"
+      ],
+      "baseMetaSha256": "eeef623aee7ea7c0225e199b9907b5523885b1186635ef235f7d78335aa26a19",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "base",
+          "baseState": {
+            "name": "base"
+          },
+          "baseSha256": "62fe5ed8b52e2b3f230acec96e63511b66ab61aa8f5a1ef2a06255a7e4f1072e",
+          "sha256": "637ff617986c7c7b2a84bab0c69645712ce7e3ca065b785192ea65a6012406a4"
+        },
+        {
+          "name": "mag-1",
+          "baseState": {
+            "name": "mag-1"
+          },
+          "baseSha256": "d3fa712b60a0066e1e151692acc56c33ea867a864f4330588ae629111fe83db5",
+          "sha256": "8d7d7339478e40074295af61f3df668c57d083d1a114e6e68c98ff2cddbcdc70"
+        },
+        {
+          "name": "mag-2",
+          "baseState": {
+            "name": "mag-2"
+          },
+          "baseSha256": "db62c7ff22eb82227c254d9fed5d710a62efa20ebf409dec2a5625ea94288385",
+          "sha256": "549037ea6ec5628d9b7e55589ec6d0d844b6fb6543e9b30090245b3d65ec654d"
+        },
+        {
+          "name": "mag-3",
+          "baseState": {
+            "name": "mag-3"
+          },
+          "baseSha256": "4ce8321743b7e4c6144d47738a85e4b407d43b3ebe414249e543f4cf4cefe880",
+          "sha256": "ef67c72fd8f1661e07d4a76fc74c3701ca84059478ae56566d89003b861daba9"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Weapons/Guns/Ammunition/Boxes/caseless_rifle.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Objects/Weapons/Guns/Ammunition/Boxes/caseless_rifle.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from vgstation at commit https://github.com/vgstation-coders/vgstation13/commit/ca674eff9d23e04357b7609ef7e07eadfc1a993f, modified by ps3moira (github), resprite by sastr. (discord) for Space Station 14 server Мёртвый Космос\nmag-2 <- mag-3 (copy)\nmag-3 <- mag-4 (copy)",
+      "consumers": [
+        "BaseMagazineBoxCaselessRifle"
+      ],
+      "baseMetaSha256": "60f5119218ac3e2c1ddc7d1ab2e722c6958492451b800a2765610fb418b68ec9",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "base",
+          "baseState": {
+            "name": "base"
+          },
+          "baseSha256": "61b964226e1ca560f419e7f340e6ddb9575ad9e2ab773bb81931971b0b9a90aa",
+          "sha256": "93d8bf0a23d5122214959ad60fe41fbe242ef51929e42385723cac986154f14a"
+        },
+        {
+          "name": "mag-1",
+          "baseState": {
+            "name": "mag-1"
+          },
+          "baseSha256": "943111e84cdc8b558705059f383a62e7daa761ad1f80368830869e8bf1a69a52",
+          "sha256": "3343beb2c799485dbaf0de8e43bea35f27cbe964297cc5ec7eff1be1403c15d8"
+        },
+        {
+          "name": "mag-2",
+          "baseState": {
+            "name": "mag-2"
+          },
+          "baseSha256": "19b488faec4484dd978cc59cf662c825a1c4cf1124ad735f7122aa0dd21aaf74",
+          "sha256": "93d71de523ce5e415d81de206221321016af6d379603b0d309f6f5d38491fe45"
+        },
+        {
+          "name": "mag-3",
+          "baseState": {
+            "name": "mag-3"
+          },
+          "baseSha256": "9396fd22c50d4aa4b5895c9ea3015e96fe0856715bb6b76615c8184bfa81fcd6",
+          "sha256": "1e68ba57f8b0911a5319b30145844e3f02aef855e02cee17423e2ab65210cfe5"
+        },
+        {
+          "name": "practice",
+          "baseState": {
+            "name": "practice"
+          },
+          "baseSha256": "23b03c8bed1cff6a57c89029bcfbde4b4b9a12617b29d79b46f191336c3a8c8a",
+          "sha256": "4c1bba496c4026fb7a4c2678cabd017c5497cc314d8379e104fc1c9f9e71b524"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Weapons/Guns/Ammunition/Boxes/light_rifle.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Objects/Weapons/Guns/Ammunition/Boxes/light_rifle.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from vgstation at commit https://github.com/vgstation-coders/vgstation13/commit/ca674eff9d23e04357b7609ef7e07eadfc1a993f, modified by ps3moira (github), resprite by sastr. (discord) for Space Station 14 server Мёртвый Космос\nmag-2 <- mag-3 (copy)\nmag-3 <- mag-4 (copy)",
+      "consumers": [
+        "BaseMagazineBoxLightRifle"
+      ],
+      "baseMetaSha256": "361243558399ff826e52658e75040b2e27256f4c56ed95686f7ef750200a7b37",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "base",
+          "baseState": {
+            "name": "base"
+          },
+          "baseSha256": "b8c13c1f59516270f8638ed799978894b59ced91a11137b9ed67fbe442ca6806",
+          "sha256": "52b65d7df5c4a89970e6f8913561a0ee2bd4f4e9dad15d291a3d4d7e4b4f2ce9"
+        },
+        {
+          "name": "incendiary",
+          "baseState": {
+            "name": "incendiary"
+          },
+          "baseSha256": "6d4366dad3f60cd2f1d7b5db934ff8955d4b78794ea4fc40602d460a66aa08d3",
+          "sha256": "9720d17496d13f18d0091d69789ac48ecc3f1c819cc0a20be57e1a8f7515bd0f"
+        },
+        {
+          "name": "mag-1",
+          "baseState": {
+            "name": "mag-1"
+          },
+          "baseSha256": "ae855c19c9ebf777bf0dcd3541dedad2808d14be6a2e826ea8c3e0447d3f57b5",
+          "sha256": "7d554627c578935bf860518391d44c3643946891df4f9aa7fd39821da572b927"
+        },
+        {
+          "name": "mag-2",
+          "baseState": {
+            "name": "mag-2"
+          },
+          "baseSha256": "8147d1a7d7000c6228072db74025141c70d305a207b431db72c8b13fa6ceaf2e",
+          "sha256": "44c163be18ed1ef075a51d3a9d7960a38b98bce547a032cd1031c6b91967cf52"
+        },
+        {
+          "name": "mag-3",
+          "baseState": {
+            "name": "mag-3"
+          },
+          "baseSha256": "c04a0148594b88344b28e608f42fa4d51d9ef8d24a6b8148c8014f95bd7f2434",
+          "sha256": "c65f6e1fc776ec66fd6273bfcc24170c434ca5fe4b2b28c39029bdafd852d135"
+        },
+        {
+          "name": "practice",
+          "baseState": {
+            "name": "practice"
+          },
+          "baseSha256": "5f3bbcced52c40cacbdbdf9849d14c6e6a3c29d82e141757273ba391c19dd690",
+          "sha256": "7c08cb90de0fb95696d94762d42422a45fcf6a2e41deea6b37bc7fa4e2c7fe50"
+        },
+        {
+          "name": "uranium",
+          "baseState": {
+            "name": "uranium"
+          },
+          "baseSha256": "0988b43dd68b6d21b4f1b9fe6b4683162d1c0c833131effd7e814d763ef09643",
+          "sha256": "db0e890e0ba5707bc095aa0e422771f54c3daf9b50b1a9c431191d99574cd7fc"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Weapons/Guns/Ammunition/Boxes/magnum.rsi",
+      "source": "SS14_CorvaxGoob@ac1a461b21d69e213a1fc11e7c89cef514677333:Resources/Textures/Objects/Weapons/Guns/Ammunition/Boxes/magnum.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from cev-eris at https://github.com/discordia-space/CEV-Eris/raw/89456d18dd3e7c330839121e3c6bc8c609700137/icons/obj/ammo.dmi. capbase and cap modified from base and rubber by potato1234x (github) for ss14, tweaked by Aleshhh\ncapbase <- cap (copy)\nmag-cap-1 <- mag-1 (copy)\nmag-cap-2 <- mag-2 (copy)\nmag-cap-3 <- mag-3 (copy)",
+      "consumers": [
+        "BaseMagazineBoxMagnum",
+        "BoxCartridgeCap"
+      ],
+      "baseMetaSha256": "7cd93cf6f074b6a0950b5cfd12aef126cdf446bf43497a55b7e9a6863ef1e0f3",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "base",
+          "baseState": {
+            "name": "base"
+          },
+          "baseSha256": "67fbbb8901835182a291dc25a455e0f29f55115123bc56213c2edf018ad68ad5",
+          "sha256": "25062c7b876d76647ef55fcb01c9d106d5a5a40261523b0538adcfdde55aa2c3"
+        },
+        {
+          "name": "capbase",
+          "baseState": {
+            "name": "capbase"
+          },
+          "baseSha256": "b10f0faaf5499857fa1c84c936dd0f2b051a121f536be59dc6c07d736d8e7a61",
+          "sha256": "791d72f116450670acca097c8c2efa5afbc4bd27211fab971969fd0b3c720a24"
+        },
+        {
+          "name": "incendiary",
+          "baseState": {
+            "name": "incendiary"
+          },
+          "baseSha256": "af8d70057861c13d806f050fc2f27ab9a388a7be23a9f19415c1dfed23839188",
+          "sha256": "c89abe3ae5c203f52437e39ea729ba87d57caf60589ffdc97e8236fda4dc4428"
+        },
+        {
+          "name": "mag-1",
+          "baseState": {
+            "name": "mag-1"
+          },
+          "baseSha256": "ba98ea58bf5f545462edba360f4566f3846366bc04f151662aa09b9fe653ef6c",
+          "sha256": "60eaa14803b76a934a281d84b25c47f0137efeb32210167ff9e4b35baf87bee3"
+        },
+        {
+          "name": "mag-2",
+          "baseState": {
+            "name": "mag-2"
+          },
+          "baseSha256": "6c86b99ff67db5d8fcf6bf7880b11e8098e6b9b6cf09a8194da81bf51a7af80b",
+          "sha256": "b7612b65befcd5e7843a3dc2bd177e27a74e462a55cbb6de11cc296bef87c26b"
+        },
+        {
+          "name": "mag-3",
+          "baseState": {
+            "name": "mag-3"
+          },
+          "baseSha256": "297680a5c5d5d1c86d51a67491d46a4bab33a321059fb49fb26a2b6319cdbd7a",
+          "sha256": "a009ad9df3996119b3a7185bcabba682e12af1f55f9a5e5beb4ca383406aec8d"
+        },
+        {
+          "name": "mag-cap-1",
+          "baseState": {
+            "name": "mag-cap-1"
+          },
+          "baseSha256": "d2b89d92808168dadf0d87f97300f51ac32015d26c8618baf2b03d8f32c48d29",
+          "sha256": "60eaa14803b76a934a281d84b25c47f0137efeb32210167ff9e4b35baf87bee3"
+        },
+        {
+          "name": "mag-cap-2",
+          "baseState": {
+            "name": "mag-cap-2"
+          },
+          "baseSha256": "f2b83f2bb5db03d2f54b7c91af75f1a2d7aa2d67df7b30a3e2d5eeefc6e7a897",
+          "sha256": "b7612b65befcd5e7843a3dc2bd177e27a74e462a55cbb6de11cc296bef87c26b"
+        },
+        {
+          "name": "mag-cap-3",
+          "baseState": {
+            "name": "mag-cap-3"
+          },
+          "baseSha256": "76a82d8f8938ce98caf930efc6c36646657c23ac7f1bf7b9896497692af3a2d1",
+          "sha256": "a009ad9df3996119b3a7185bcabba682e12af1f55f9a5e5beb4ca383406aec8d"
+        },
+        {
+          "name": "piercing",
+          "baseState": {
+            "name": "piercing"
+          },
+          "baseSha256": "0fda26e3e97a0d42fe287aeacd2abd0df0ae20e2c96db488f99cbe4f2a9a5ef1",
+          "sha256": "c0a81f92584cbfcf5ced890a47b2af295a1474a8fb68d48cae83dfcd9e3e4c2d"
+        },
+        {
+          "name": "practice",
+          "baseState": {
+            "name": "practice"
+          },
+          "baseSha256": "23b03c8bed1cff6a57c89029bcfbde4b4b9a12617b29d79b46f191336c3a8c8a",
+          "sha256": "b833ef0dddf6d5904444006c21286f7c19f8548dc5a860cf922357da46c426fb"
+        },
+        {
+          "name": "uranium",
+          "baseState": {
+            "name": "uranium"
+          },
+          "baseSha256": "36eaa585a7b0a6023ee67d3947186c063844270c4462bf0d2c50a68e80a19f2a",
+          "sha256": "b8561274198dd7676158085d5a9e2218fb02be3d028daa83c5ada0fdba075f2c"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Weapons/Guns/Ammunition/Boxes/pistol.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Objects/Weapons/Guns/Ammunition/Boxes/pistol.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from vgstation at commit https://github.com/vgstation-coders/vgstation13/commit/ca674eff9d23e04357b7609ef7e07eadfc1a993f, modified by ps3moira (github), resprited by dakone22 (github) for Space Station 14 server Мёртвый Космос, resprite by sastr. (discord) for Space Station 14 server Мёртвый Космос\nmag-2 <- mag-3 (copy)",
+      "consumers": [
+        "BaseMagazineBoxPistol",
+        "DraconicMunitions"
+      ],
+      "baseMetaSha256": "2bdc33f8bede926a1b3d08d03cb40fb74d4a06b615a4bb0cd7b4f3efbfd0013b",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "base",
+          "baseState": {
+            "name": "base"
+          },
+          "baseSha256": "463fda663140b469143b58bfeb72465337f09c4e31d840246aa2f8ee97fab42b",
+          "sha256": "6a38bc82dd07a1a92a9644277673f2fde352327fccbd6babb9f9e1d7e08dd7b8"
+        },
+        {
+          "name": "incendiary",
+          "baseState": {
+            "name": "incendiary"
+          },
+          "baseSha256": "af8d70057861c13d806f050fc2f27ab9a388a7be23a9f19415c1dfed23839188",
+          "sha256": "2686c185f74e36a834554c33b024c16766fbda0427d792dc5e411b10090af113"
+        },
+        {
+          "name": "incendiarydisplay",
+          "baseState": {
+            "name": "incendiarydisplay"
+          },
+          "baseSha256": "5b514934f4ab1bb838c81649c8b94952dd0ce3048aba1d51bc1859a298ce8d0e",
+          "sha256": "4357b1a64637045fe78f6c42335d186b6d40832681f2d0b961aa7ab1677c0f71"
+        },
+        {
+          "name": "mag-1",
+          "baseState": {
+            "name": "mag-1"
+          },
+          "baseSha256": "51852252e560d794faf6877128c09a7e96b63b4b93cfb14a595382f209fe6c58",
+          "sha256": "346ed572903986b3ec4ecdd88e8298e5a611818b48d72ccdbcfe176060518b87"
+        },
+        {
+          "name": "mag-2",
+          "baseState": {
+            "name": "mag-2"
+          },
+          "baseSha256": "6a7348d0636d88174f48c0ff3c1663616cbd5b1228f01df71f4d06a6fb06d33a",
+          "sha256": "67255949a7afe15d88e1b7cc095b0a4c2b4be8b77461bc8329b6b55ae61d33df"
+        },
+        {
+          "name": "practice",
+          "baseState": {
+            "name": "practice"
+          },
+          "baseSha256": "23b03c8bed1cff6a57c89029bcfbde4b4b9a12617b29d79b46f191336c3a8c8a",
+          "sha256": "d23d9c05794630e2ef60c60f0cbbaca5dfc25487d7dd64b15a03722349dfa048"
+        },
+        {
+          "name": "uranium",
+          "baseState": {
+            "name": "uranium"
+          },
+          "baseSha256": "36eaa585a7b0a6023ee67d3947186c063844270c4462bf0d2c50a68e80a19f2a",
+          "sha256": "44f132a6fd8345a5436b2bddee5efb5d470f96c2c0331f9ac6de14b695cc831d"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Weapons/Guns/Ammunition/Boxes/rifle.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Objects/Weapons/Guns/Ammunition/Boxes/rifle.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from vgstation at commit https://github.com/vgstation-coders/vgstation13/commit/ca674eff9d23e04357b7609ef7e07eadfc1a993f, modified by ps3moira (github), resprited by dakone22 (github) for Space Station 14 server Мёртвый Космос, resprite by sastr. (discord) for Space Station 14 server Мёртвый Космос\nmag-2 <- mag-3 (copy)\nmag-3 <- mag-5 (copy)",
+      "consumers": [
+        "BaseMagazineBoxRifle"
+      ],
+      "baseMetaSha256": "e22a0ad6b0146d4b8e1f67112688fb2ecba036acaed4ccac0bcf1f03f199a21c",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "base",
+          "baseState": {
+            "name": "base"
+          },
+          "baseSha256": "c0f665faa571b4cd8c7a090c98ad3a7242f67e0f31c9646c25822f5efa3b81bd",
+          "sha256": "a27f2fce9b63e10f9e16eee43d7af312b8adf8f636b82e8e32f44ef65786185c"
+        },
+        {
+          "name": "incendiary",
+          "baseState": {
+            "name": "incendiary"
+          },
+          "baseSha256": "a719f090b800afb8fdf444fc924066d34d9b3f1a076de871087feadf5087f401",
+          "sha256": "b6777768c5453b28489cf18c6461ee585633b51cfd383b4a7b60bc34f740525d"
+        },
+        {
+          "name": "mag-1",
+          "baseState": {
+            "name": "mag-1"
+          },
+          "baseSha256": "963a13585696c435da8e0a7f5ed696c2cdc7e26d630134f7936b51fe72404c49",
+          "sha256": "ea58f5f2e75a401261e7fc03231aff59c5ef72addb49bec809d1682abe6e7a6f"
+        },
+        {
+          "name": "mag-2",
+          "baseState": {
+            "name": "mag-2"
+          },
+          "baseSha256": "b06d60655c655a5e4a0ac6a9c82e98ca92f016e593d908d1b879a706fd11f6fc",
+          "sha256": "ea218db6ad1abf13629e343b516401d16e59d4ce1beb1ca0afab928a4308e9be"
+        },
+        {
+          "name": "mag-3",
+          "baseState": {
+            "name": "mag-3"
+          },
+          "baseSha256": "8db51d47459707fafcba93eaee970d0aff5ce667a421a97c22d62cd9cc29970e",
+          "sha256": "1fe2ff7456d4518835365655651749369d59ae16a3ca6dd69ef5382a69ca99af"
+        },
+        {
+          "name": "practice",
+          "baseState": {
+            "name": "practice"
+          },
+          "baseSha256": "b2d773c4fbd64966d64745b338d10ce7d761a4b572e9c5bb22b1e697207e72c6",
+          "sha256": "1570e3230664007674316dc15a4d9b5d4caa54144f6a8bbb2d7012370e234638"
+        },
+        {
+          "name": "uranium",
+          "baseState": {
+            "name": "uranium"
+          },
+          "baseSha256": "3e64e5ec7285e1ae4f09ce2b43ac2bef0af574ef5e4e28bba0d62c967297953b",
+          "sha256": "e3700283370043644d2d0fc20e78d06dc85ac8b0c7ea4bed2e7448e94a1e3bc8"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Weapons/Guns/Ammunition/Boxes/shotgun.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Objects/Weapons/Guns/Ammunition/Boxes/shotgun.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Sprites by SpaceRox1244, another sprites mags by @mishutka09(discord:1152277579206774854)",
+      "consumers": [
+        "AmmoProviderShotgunShell"
+      ],
+      "baseMetaSha256": "80c9e09a7460f066d5a830bc29eb903acd3949ef5d9d9c9015b68f9ccd665516",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "base",
+          "baseState": {
+            "name": "base"
+          },
+          "baseSha256": "e43117432bc6d14c6943c0294d7cebc219999f8f0cca6c310f919696fdced12c",
+          "sha256": "a46effd7621a146fcee873b1a07d870107a851dbfd976b0bc1b6264e9a670b04"
+        },
+        {
+          "name": "beanbag",
+          "baseState": {
+            "name": "beanbag"
+          },
+          "baseSha256": "9dc47045e5373f1c5307baa3d1902faf82e0870afde13e0453bed327045c5f0a",
+          "sha256": "79461216f11ac119aec97c4fbfb3f5c8c5999abb3250546dd4f9816eb591d5b8"
+        },
+        {
+          "name": "flare",
+          "baseState": {
+            "name": "flare"
+          },
+          "baseSha256": "c349750db8158524a19f8fc85d21589f43ec75282b0cfa4dc937917d3171ff3f",
+          "sha256": "c1d8e43c2f4a1d1ecc8644b640525b325c4c3c022abd32420077642317ba003f"
+        },
+        {
+          "name": "incendiary",
+          "baseState": {
+            "name": "incendiary"
+          },
+          "baseSha256": "30e2f210fc9bf6b890c5d12b14286aad176718801ddbc2161036b472c018d9ef",
+          "sha256": "9d014ddd7dd511d7f673eb03ac07b39f498f3edefcbb5cd8c2dacbcf63f516dd"
+        },
+        {
+          "name": "lethal",
+          "baseState": {
+            "name": "lethal"
+          },
+          "baseSha256": "d5d8ee17b290b85d483f84fd61563aff74e84b13f70ddc8d383f7e779d443ee8",
+          "sha256": "4f9dbb2d1df942453636c9ae950e6325582af4becd4084d7b06ab95f22452e09"
+        },
+        {
+          "name": "mag-1",
+          "baseState": {
+            "name": "mag-1"
+          },
+          "baseSha256": "86141c10aeb9c70a161aa26c3b12e73c29ffc89120317782fc068023c608147d",
+          "sha256": "a0298d7a20eddde6c4127416957022d1d1202c5ccaf9a1cd97d8a0842e249085"
+        },
+        {
+          "name": "mag-2",
+          "baseState": {
+            "name": "mag-2"
+          },
+          "baseSha256": "6910312ff9734fd1f2f80415311d86cea5cc0d791ce4aed79ed850ca7c0af045",
+          "sha256": "8844a0dcdda7c6d309774dd8ccd0afa7844ad051746f11a15419584156a87d48"
+        },
+        {
+          "name": "mag-3",
+          "baseState": {
+            "name": "mag-3"
+          },
+          "baseSha256": "a0c30d45ba0ac955a8c7eaaf393d306c669d31acea9018cc53e284f3918cc074",
+          "sha256": "d64215e1120d76a5970bceeddf70f58542c807bbf5b5a636587b004c97dae956"
+        },
+        {
+          "name": "mag-4",
+          "baseState": {
+            "name": "mag-4"
+          },
+          "baseSha256": "0c15c76e6aa118609fc071fd91aafa08257aac96623fd59d5226bb8219c9b075",
+          "sha256": "863f5898926e18297f33117880e53696217d750f0d04e72c39f5ffee7827ac5c"
+        },
+        {
+          "name": "practice",
+          "baseState": {
+            "name": "practice"
+          },
+          "baseSha256": "2caa3abb5d207dc5b0d5783f4f48ac0c6afa6ff3345f70d64abcfb86f6219fb0",
+          "sha256": "8681c10ecded797ca36c965ebab0043640894faa41e0529efe8fd5525bce5268"
+        },
+        {
+          "name": "slug",
+          "baseState": {
+            "name": "slug"
+          },
+          "baseSha256": "ad41d79aad149f0dd0e56da49d0162f1bc2acac4d213570f6c47f73607e17284",
+          "sha256": "d641bdab10823a6304a5bef6be61e7c26d13f1950a36b5e2b30e2298083e8b3c"
+        },
+        {
+          "name": "tranquilizer",
+          "baseState": {
+            "name": "tranquilizer"
+          },
+          "baseSha256": "243ec1fc70b78008fd026f8b2d133d6c536770c00c4efe1d4401665088b3180b",
+          "sha256": "5feb2b3b4ddd21cd4ad6551d50b6ead261196f519c6f6c414259e13ac5cbc134"
+        },
+        {
+          "name": "uranium",
+          "baseState": {
+            "name": "uranium"
+          },
+          "baseSha256": "3ac62c9c3d4c711cf51670961a4944faf48bf0856408731a577e320b311a12ef",
+          "sha256": "e4e9379814a5e65e067532f0933698562cda7aa575d90c2977373bb521774f1a"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Weapons/Guns/Ammunition/Magazine/Shotgun/m12.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Objects/Weapons/Guns/Ammunition/Magazine/Shotgun/m12.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "https://github.com/tgstation/tgstation/pull/1684/commits/19e51caef09e78ca1122d26455b539ff5968d334, https://github.com/tgstation/tgstation/blob/master/icons/obj/weapons/guns/ammo.dmi, inhands by TiniestShark (github), resprite by sastr. (discord) for Space Station 14 server Мёртвый Космос\nbase <- incendiary (copy)",
+      "consumers": [
+        "BaseMagazineShotgun",
+        "UplinkMagazineShotgunPellet",
+        "UplinkMagazineShotgunSlug"
+      ],
+      "baseMetaSha256": "01303bc3ead2c396d87693bcb531d546948b7961ab3d56cc06cca910601012d5",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "base",
+          "baseState": {
+            "name": "base"
+          },
+          "baseSha256": "e8d88697da44192e28e389ca3370d5066f93b5c795b0b44a7d18b84761fc9a4e",
+          "sha256": "f915a392086f9263f4f04fdaa485a8426a2866b8e10175403926497749e10ac4"
+        },
+        {
+          "name": "beanbag",
+          "baseState": {
+            "name": "beanbag"
+          },
+          "baseSha256": "76cdb53178e93b5bf5c608bb8e949988a135baa53a0648b5a4e87579f21c8938",
+          "sha256": "c8ce6f19f4a3a5d27d60a928ad134885eb68d49c3cbe0a92585515dbcd2533a2"
+        },
+        {
+          "name": "pellets",
+          "baseState": {
+            "name": "pellets"
+          },
+          "baseSha256": "0cb6cf917453c77a81d4b024d951782211268d61f53539af7cbdedaac46cd83c",
+          "sha256": "42c3d50f98447d638e5b2f243527c065cdac54d46b530bb4819db2158c52bc90"
+        },
+        {
+          "name": "slug",
+          "baseState": {
+            "name": "slug"
+          },
+          "baseSha256": "f4ff2c6245561f01f7a9ca67285eead01ed30481de16481c9386e2737f2e416a",
+          "sha256": "7c48fedc157856401eba614c30763a8a84f1fb563cda6a0eb1f0ce2ea2bf55d8"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Weapons/Guns/Battery/disabler_smg.rsi",
+      "source": "SS14_SS220@56ff814176b0b3a81f7600ad68e3df804f01ebd1:Resources/Textures/Objects/Weapons/Guns/Battery/disabler_smg.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at https://github.com/tgstation/tgstation/blob/26818af618762ff52319b3417be8cdc1279e99b7/icons/obj/weapons/guns/energy.dmi",
+      "consumers": [
+        "NonlethalAmmunition",
+        "WeaponDisablerSMG"
+      ],
+      "baseMetaSha256": "cecc22c375f4d91098f5539a8b22ef6522ac900bf9662f4799387a122bfb2c04",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-BACKPACK",
+          "add": true,
+          "state": {
+            "name": "equipped-BACKPACK",
+            "directions": 4
+          },
+          "sha256": "894a32091b647f1414fb690f295d4facfdf2c6bf5f40713c304df2cb2527b71f"
+        },
+        {
+          "name": "equipped-SUITSTORAGE",
+          "add": true,
+          "state": {
+            "name": "equipped-SUITSTORAGE",
+            "directions": 4
+          },
+          "sha256": "894a32091b647f1414fb690f295d4facfdf2c6bf5f40713c304df2cb2527b71f"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Weapons/Guns/Rifles/lecter.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Objects/Weapons/Guns/Rifles/lecter.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken/modified from tgstation at https://github.com/tgstation/tgstation/pull/41393/commits/1e56473177d0994d163c9edca3d13d6e5b640cc4, https://github.com/tgstation/tgstation/tree/master/icons/obj/weapons/guns backpack sprite by Peptide (copy of carbine), backpack sling sprite edited by Boaz1111, wield sprites by RiceMar1244, resprite by semkagamez (discord) for Space Station 14 server Мёртвый Космос",
+      "consumers": [
+        "ArmoryRifle",
+        "WeaponRifleLecter"
+      ],
+      "baseMetaSha256": "66d5cf23ab04caadf9572e9969aca032e6aacbdddbde74d0de0e6e1fd52b044d",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "inhand-left",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "baseSha256": "29132ca2dca439f2834f1b2be9163af758692519a2efb547a789e7d68beed5a0",
+          "sha256": "21d1f4cf17677cdd27ca495466d8c308d2070fbd0c7d3fb382de21a2dfa02c3a"
+        },
+        {
+          "name": "inhand-right",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "baseSha256": "c3b1ff8ea0af89e427f5d5a53cda47cb618a92d48804161665cc2e3e81e55e2f",
+          "sha256": "accdc52445bfce164d67286b15451d6bd3188db40be53553011e4a152c43f2ff"
+        },
+        {
+          "name": "wielded-inhand-left",
+          "baseState": {
+            "name": "wielded-inhand-left",
+            "directions": 4
+          },
+          "baseSha256": "cb9f7e13cb1edbf1be8c544203473861fbc1147a6ef01f406abdf3de28b6cfe2",
+          "sha256": "3aea6327e01934a3dc31f46c8e073e2e156ea5d04752250102e9b8c0238991ba"
+        },
+        {
+          "name": "wielded-inhand-right",
+          "baseState": {
+            "name": "wielded-inhand-right",
+            "directions": 4
+          },
+          "baseSha256": "44bb60c7c2cd9c706bd049c1f071b8fa4f51b8b9b41730e0448ce86f44a765f3",
+          "sha256": "c40087d43bc83dbee02b2628be5005186cb61e89efd3fd2465e16f9744a38f05"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Weapons/Guns/SMGs/drozd.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Objects/Weapons/Guns/SMGs/drozd.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken/modified from cev-eris at https://github.com/discordia-space/CEV-Eris/raw/56cbafd6ad8c013ccd5472d6c4a0db790f7f872a/icons/obj/guns/projectile/drozd.dmi, sprite modification by Jaсkal 298/TaralGit, backpack sling sprite edited by Boaz1111, wield sprites by RiceMar1244, resprite by semkagamez (discord) for Space Station 14 server Мёртвый Космо",
+      "consumers": [
+        "WeaponSubMachineGunDrozd"
+      ],
+      "baseMetaSha256": "279ec0849a90e9b6bbc3b8a58e219a8b92fa94bf31aeb44bb1e9ef7658105566",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "base",
+          "baseState": {
+            "name": "base"
+          },
+          "baseSha256": "33885faad6c82e3456d2dd075e543354de0aa4aa99b7e806ac545c35314a305e",
+          "sha256": "52deb206ebd61964660e944094eec86f81a90e1778aa1c6d7cd9c7dee98f76bf"
+        },
+        {
+          "name": "bolt-open",
+          "baseState": {
+            "name": "bolt-open"
+          },
+          "baseSha256": "65f826ac69f549e08cf2860dcb789655c5448396102a3b3d7dc80f7a2bfad3b1",
+          "sha256": "bebc4bb9d4aec8073ea18c91bf23187fb9850aa66c9dba6fb489051c8a669a7f"
+        },
+        {
+          "name": "equipped-BACKPACK",
+          "baseState": {
+            "name": "equipped-BACKPACK",
+            "directions": 4
+          },
+          "baseSha256": "aecbcb90114719e169058e80daa592e64809c93b52787ccde70d5f8aedf75b43",
+          "sha256": "7a4940c3a3be04b051c5f61605ebce7bae48e34b677d16a80395df22c7b72e36"
+        },
+        {
+          "name": "equipped-SUITSTORAGE",
+          "baseState": {
+            "name": "equipped-SUITSTORAGE",
+            "directions": 4
+          },
+          "baseSha256": "aecbcb90114719e169058e80daa592e64809c93b52787ccde70d5f8aedf75b43",
+          "sha256": "7a4940c3a3be04b051c5f61605ebce7bae48e34b677d16a80395df22c7b72e36"
+        },
+        {
+          "name": "icon",
+          "baseState": {
+            "name": "icon"
+          },
+          "baseSha256": "086f0ec9405c3eec922b649c12cfeae4195f72b4cafac5918b907cd0a9599282",
+          "sha256": "f09d0e5a54e6d7b8e862637bd534db69f38cb8d48d83eb91c97eef94e59ad2f4"
+        },
+        {
+          "name": "inhand-left",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "baseSha256": "569f7e0cb94ca4c97c485a2e8c3502b2d106df828c1d03cf0c1a68a4f77f70da",
+          "sha256": "72380a6dd0aaf622efd87934b7962fd88a7d7074af3b470096d01c0d5f7462c3"
+        },
+        {
+          "name": "inhand-right",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "baseSha256": "f3887121d0d20319ff5bbb3f5c96d6cc6177a33896fb16a54c2a4770dbb8676b",
+          "sha256": "6ab726f40ea0b7a4bf9102100a1bf2d4b1a2e66b90c237fcd555f5804e6596f5"
+        },
+        {
+          "name": "wielded-inhand-left",
+          "baseState": {
+            "name": "wielded-inhand-left",
+            "directions": 4
+          },
+          "baseSha256": "a6592820d3f7d0b2ff381235c5e1b963d3730a877a9c51224a64a4f13c44c6e1",
+          "sha256": "ba207a5432a10065bc1aa661dc5bfab2756ca5785b48a3e8f3200d39062d490f"
+        },
+        {
+          "name": "wielded-inhand-right",
+          "baseState": {
+            "name": "wielded-inhand-right",
+            "directions": 4
+          },
+          "baseSha256": "1e16a099e9cbaad957569ebc99bc88a11bcc6098e89f7425cbd74e018cca7eb0",
+          "sha256": "b6e2040f0705f5ad47920c224bb1eaa6aba8b5285a9991534c572acb26b45a6c"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Weapons/Guns/Shotguns/bulldog.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Objects/Weapons/Guns/Shotguns/bulldog.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at https://github.com/tgstation/tgstation/commit/1b6831dab1e1a74c0d91f2229adb87abbb089d31, backpack sprite by Peptide, backpack sling sprite edited by Boaz1111, wield sprites by RiceMar1244",
+      "consumers": [
+        "UplinkBulldog",
+        "UplinkBulldogBundle",
+        "WeaponShotgunBulldog"
+      ],
+      "baseMetaSha256": "3d2a53cbe44b0f120ce3f63dcf34cdfbb148fe310b59c8ab2094b0e0ae3d3ddb",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-BACKPACK",
+          "baseState": {
+            "name": "equipped-BACKPACK",
+            "directions": 4
+          },
+          "baseSha256": "9341289b6eca68e79944a7262dfa539be4b58256f632f86b7a0e6bb65ff4b4f3",
+          "sha256": "96395a2d187cdfeffac02fc11f4efced3ebaecb74c8c323fb6c67f24ff54f189"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Weapons/Guns/Shotguns/enforcer.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Objects/Weapons/Guns/Shotguns/enforcer.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from https://github.com/tgstation/tgstation/ at commit fb2d71495bfe81446159ef528534193d09dd8d34, bolt-open modified from icon.png by Flareguy, resprite by semkagamez (discord) for Space Station 14 server Мёртвый Космос",
+      "consumers": [
+        "ArmoryShotgun",
+        "WeaponShotgunEnforcer"
+      ],
+      "baseMetaSha256": "61152b584a1ad7540bd54b81e0c99263420a2dc986eb3fe9086f0a479989105b",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "bolt-open",
+          "baseState": {
+            "name": "bolt-open"
+          },
+          "baseSha256": "117fce936b7060b358a149151b2402f3b677104b82363c1d24e6b24b59f16e19",
+          "sha256": "c79216ff2e8e72e49c1a5b6e8ee4663f9c6aa99b100f940e395c9732b07828e7"
+        },
+        {
+          "name": "equipped-SUITSTORAGE",
+          "baseState": {
+            "name": "equipped-SUITSTORAGE",
+            "directions": 4
+          },
+          "baseSha256": "418c3b051e88d391691d7cd83af2f367e8206dc94b0e67bc333044a78c65baf0",
+          "sha256": "848609c9ef0ce86b9dcafcb1f591cafa8fcd292cf55431e16c801bf2dd238012"
+        },
+        {
+          "name": "icon",
+          "baseState": {
+            "name": "icon"
+          },
+          "baseSha256": "520a918f0d056922cca388160f7ef5c020f8e80321880dd3f09cc07565142273",
+          "sha256": "d61947999cf3bbb2c23d531a4c6eb4f888c1c751cf759af4754f396747f40635"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Weapons/Guns/Snipers/bolt_gun_wood.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Objects/Weapons/Guns/Snipers/bolt_gun_wood.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from InterBay13 at https://github.com/AndySok/InterBay13/commit/84824582fe1381d9ea6282b9da407994ab8ab509, backpack sling sprite edited by Boaz1111, wield sprites by RiceMar1244. Reagent fill sprites by RedBookcase on Github.",
+      "consumers": [
+        "ArmoryMosin",
+        "BaseWeaponSniper",
+        "WeaponSniperMosin"
+      ],
+      "baseMetaSha256": "4634832b34cfe5b09fcd629eff256d2d6d5a4b63f580e30ec9fcf9fba8125c44",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-SUITSTORAGE",
+          "baseState": {
+            "name": "equipped-SUITSTORAGE",
+            "directions": 4
+          },
+          "baseSha256": "ea945a82ca624eeb3ca698c1094b3dbafb1dd341565d2ec24c9974c95eee5019",
+          "sha256": "d1aa52063cf92cb06b7cd61a576cf39fb10564b807ee98aebf4ac83696973254"
+        },
+        {
+          "name": "inhand-left",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "baseSha256": "7baa250c5187e62ae629d8eb78917044d3faf37d5e9d32abe03d303bfd3a1628",
+          "sha256": "975c1a9eb4f2f129ebd05219249a8037edf235327161db3df361df74c3f6ac60"
+        },
+        {
+          "name": "inhand-right",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "baseSha256": "65d71b2c0b2b6cf91a90be1278d76763924a176d7d1201706f91f041ad5a885d",
+          "sha256": "58ade9d8214bdac8b93c21a9c1a98104450bf4eb236965d3164ce648c9d892bc"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Weapons/Guns/Battery/antiquelasergun.rsi",
+      "source": "SS14_SS220@56ff814176b0b3a81f7600ad68e3df804f01ebd1:Resources/Textures/Objects/Weapons/Guns/Battery/antiquelasergun.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "icon by RiceMar1244 based on icon taken from tg station at commit https://github.com/tgstation/tgstation/commit/8b7f8ba6a3327c7381967c550f185dffafd11a57, edited by GaussiArson",
+      "consumers": [
+        "WeaponAntiqueLaser"
+      ],
+      "baseMetaSha256": "a21e704b268c0f07eba001199a8766b023580630068072bf6df9e92b3da43f27",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "inhand-left-0",
+          "baseState": {
+            "name": "inhand-left-0",
+            "directions": 4
+          },
+          "baseSha256": "9cea4be5c725129e3243d5aff03ff680959eedec0145e2dcbc80a8e06920f6e9",
+          "state": {
+            "name": "inhand-left-0",
+            "directions": 4,
+            "delays": [
+              [
+                0.3,
+                0.3
+              ],
+              [
+                0.3,
+                0.3
+              ],
+              [
+                0.3,
+                0.3
+              ],
+              [
+                0.3,
+                0.3
+              ]
+            ]
+          },
+          "sha256": "fb54ff304b166cea3e03c3fd657bf4899a20500dd51facc990300e1e61962c3a"
+        },
+        {
+          "name": "inhand-right-0",
+          "baseState": {
+            "name": "inhand-right-0",
+            "directions": 4
+          },
+          "baseSha256": "2944553697e7db05346b9fe5fa6e5c4b5308f168ff21ad56ff3f60c690ecbd5f",
+          "state": {
+            "name": "inhand-right-0",
+            "directions": 4,
+            "delays": [
+              [
+                0.3,
+                0.3
+              ],
+              [
+                0.3,
+                0.3
+              ],
+              [
+                0.3,
+                0.3
+              ],
+              [
+                0.3,
+                0.3
+              ]
+            ]
+          },
+          "sha256": "df0f6da4e50a71828da9e623fae47f37e61beeb553441fd4d1e531fd398980f0"
+        },
+        {
+          "name": "mag-unshaded-0",
+          "baseState": {
+            "name": "mag-unshaded-0"
+          },
+          "baseSha256": "65e89d706b1067b4b490c5e3f44b2399bf399893a612dafd4ffdafdb5ce432d0",
+          "state": {
+            "name": "mag-unshaded-0",
+            "delays": [
+              [
+                0.1,
+                0.1,
+                0.1,
+                0.1
+              ]
+            ]
+          },
+          "sha256": "d1d5ad6de2cef2ae7e8563c42bc6ed8fc943107d6412ae96a0e2df937b6321d0"
         }
       ]
     }

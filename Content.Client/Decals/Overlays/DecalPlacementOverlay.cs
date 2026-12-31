@@ -1,4 +1,5 @@
 using System.Numerics;
+using Content.Client.Localizations;
 using Robust.Client.GameObjects;
 using Robust.Client.Graphics;
 using Robust.Client.Input;
@@ -63,6 +64,6 @@ public sealed partial class DecalPlacementOverlay : Overlay
         var aabb = Box2.UnitCentered.Translated(localPos);
         var box = new Box2Rotated(aabb, rotation, localPos);
 
-        handle.DrawTextureRect(_sprite.Frame0(decal.Sprite), box, color);
+        handle.DrawTextureRect(_sprite.Frame0(_sprite.Localize(decal.Sprite)), box, color);
     }
 }

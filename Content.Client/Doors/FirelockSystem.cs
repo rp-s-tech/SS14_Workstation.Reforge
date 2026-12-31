@@ -73,7 +73,9 @@ public sealed partial class FirelockSystem : SharedFirelockSystem
         if (!args.TryGetData<DoorState>(DoorVisuals.State, out var state))
             state = DoorState.Closed;
 
-        var boltedVisible = args.TryGetData<bool>(DoorVisuals.BoltLights, out var lights) && lights;
+        // The bolt strips are painted on the closed leaves, never on the frame.
+        var boltedVisible = state is DoorState.Closed or DoorState.Denying
+            && args.TryGetData<bool>(DoorVisuals.BoltLights, out var lights) && lights;
         var unlitVisible =
             state == DoorState.Closing
             || state == DoorState.Opening

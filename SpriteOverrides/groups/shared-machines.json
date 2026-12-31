@@ -2500,6 +2500,1117 @@
           "sha256": "bd8e69d304309ed15824812ce16de733c75c465c83c80dceadc73b39c92f2419"
         }
       ]
+    },
+    {
+      "path": "Structures/Decoration/banner.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Structures/Decoration/banner.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/pull/94997/commits/ffa07f506823033fe3f35f45defb6f16380527df, NT, Cargo, Syndicate, blue, green and yellow banners modified by _Svist_. (Discord) \nbanner-blue-ru <- banner-blue (locale)\nbanner-green-ru <- banner-green (locale)\nbanner-red-ru <- banner-red (locale)\nbanner-yellow-ru <- banner-yellow (locale)",
+      "consumers": [
+        "BannerBase",
+        "BannerBlue",
+        "BannerCargo",
+        "BannerEngineering",
+        "BannerGreen",
+        "BannerMedical",
+        "BannerNanotrasen",
+        "BannerRed",
+        "BannerRevolution",
+        "BannerScience",
+        "BannerSecurity",
+        "BannerSyndicate",
+        "BannerYellow",
+        "ChallengeCargoTechnicianSpawner",
+        "ChallengeVictimSpawner",
+        "CommandVisitorSpawner",
+        "CossackSpawner",
+        "EngineeringVisitorSpawner",
+        "NTVisitorSpawner",
+        "NTVisitorSpawner50",
+        "PirateCaptainScoonerSpawner",
+        "PirateScoonerSpawner",
+        "PlayerBorgSyndicateInvasionGhostRoleSpawner",
+        "RandomHumanoidCossack",
+        "RandomHumanoidPirateCaptainScooner",
+        "RandomHumanoidPirateScooner",
+        "RandomHumanoidSyndieSoldier",
+        "RandomHumanoidSyndieSoldierTeamLeader",
+        "RandomHumanoidSyndieVisitor",
+        "RandomHumanoidVisitorBlackmarketeer",
+        "SecurityVisitorSpawner",
+        "SyndieSoldierSpawner",
+        "SyndieSoldierTeamLeaderSpawner",
+        "SyndieVisitorSpawner",
+        "VisitingCargonianSpawner",
+        "VisitingCivilianSpawner",
+        "VisitingMedicalSpawner",
+        "VisitingScientistSpawner",
+        "VisitorAtmosTechSpawner",
+        "VisitorBartenderSpawner",
+        "VisitorBlackmarketeerSpawner",
+        "VisitorBotanistSpawner",
+        "VisitorBoxerSpawner",
+        "VisitorCESpawner",
+        "VisitorCMOSpawner",
+        "VisitorCaptainSpawner",
+        "VisitorCargoTechnicianSpawner",
+        "VisitorChaplainSpawner",
+        "VisitorChefSpawner",
+        "VisitorChemistSpawner",
+        "VisitorClownSpawner",
+        "VisitorDentistSpawner",
+        "VisitorDetective",
+        "VisitorEngineerSpawner",
+        "VisitorGeneticistSpawner",
+        "VisitorHOPSpawner",
+        "VisitorHOSSpawner",
+        "VisitorJanitorSpawner",
+        "VisitorLawyerCentcomSpawner",
+        "VisitorLawyerSpawner",
+        "VisitorLibrarianSpawner",
+        "VisitorMedicalDoctorSpawner",
+        "VisitorMedicalInternSpawner",
+        "VisitorMimeSpawner",
+        "VisitorMusicianFancySpawner",
+        "VisitorMusicianRelaxedSpawner",
+        "VisitorMusicianSpawner",
+        "VisitorParamedicSpawner",
+        "VisitorPsychologistSpawner",
+        "VisitorQMSpawner",
+        "VisitorRDSpawner",
+        "VisitorReporterSpawner",
+        "VisitorResearchAssistantSpawner",
+        "VisitorSalvageSpecialistSpawner",
+        "VisitorScientistSpawner",
+        "VisitorSecurityCadetSpawner",
+        "VisitorSecurityOfficerSpawner",
+        "VisitorServiceWorkerSpawner",
+        "VisitorTechnicalAssistantSpawner",
+        "VisitorVirologistSpawner",
+        "VisitorWarden",
+        "VisitorZookeeperSpawner"
+      ],
+      "baseMetaSha256": "499cdfcc2da70facce9fbaa6d2137ec2e80c3b0326d73822d06a737e6adcc116",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "banner-blue-ru",
+          "add": true,
+          "state": {
+            "name": "banner-blue-ru"
+          },
+          "sha256": "5eba0bd34eeef91a9186855a1570f61e90bb2099a997004695b924f4534b0890"
+        },
+        {
+          "name": "banner-green-ru",
+          "add": true,
+          "state": {
+            "name": "banner-green-ru"
+          },
+          "sha256": "cbc7f65b68743d36913937eb4471c031cf489da6a83754436a8460d24f5e33db"
+        },
+        {
+          "name": "banner-red-ru",
+          "add": true,
+          "state": {
+            "name": "banner-red-ru"
+          },
+          "sha256": "89d6272213322c143e759fd7fb02667cfc102e1d94434c78b1b080bc2d4000d4"
+        },
+        {
+          "name": "banner-yellow-ru",
+          "add": true,
+          "state": {
+            "name": "banner-yellow-ru"
+          },
+          "sha256": "6ddf7a9e9b5b8c3cd65b7df173dc338a2e0750f82dd500ffb1e362c73f227e5a"
+        }
+      ]
+    },
+    {
+      "path": "Structures/Holo/holofan.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Structures/Holo/holofan.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at https://github.com/tgstation/tgstation/commit/40d89d11ea4a5cb81d61dc1018b46f4e7d32c62a, localized by discord:kuro_0001 (388673708753027083)\nicon-ru <- icon (locale)",
+      "consumers": [
+        "HoloFan"
+      ],
+      "baseMetaSha256": "23fa72d1fe5829deb85bbc1c60c83492a5769ea4b629901c4e9a0a3684632c2e",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "icon-ru",
+          "add": true,
+          "state": {
+            "name": "icon-ru",
+            "delays": [
+              [
+                0.3,
+                0.3,
+                0.3,
+                0.3,
+                0.3,
+                0.3,
+                0.3,
+                0.3,
+                0.3,
+                0.3,
+                0.3,
+                0.3
+              ]
+            ]
+          },
+          "sha256": "b0d64787b5951af1bcf5b8ee3e0bbe677a8751146d5d3a7bd7c24e4dcf637513"
+        }
+      ]
+    },
+    {
+      "path": "Structures/Holo/security.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Structures/Holo/security.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Made by Kit0vras#5869 (discord) / Kit0vras (github) for SS14, localized by discord:kuro_0001 (388673708753027083)\nicon-ru <- icon (locale)",
+      "consumers": [
+        "HolosignSecurity"
+      ],
+      "baseMetaSha256": "10ec76607f4cf3c2ec2470696de42fdcfa57bf627a8e4f2891f9b81cf49c6dac",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "icon-ru",
+          "add": true,
+          "state": {
+            "name": "icon-ru",
+            "delays": [
+              [
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2
+              ]
+            ]
+          },
+          "sha256": "7bbf6a5e90086c422ff909cb005cf22d70af9b533eca7fb9a1846336cab95830"
+        }
+      ]
+    },
+    {
+      "path": "Structures/Holo/wetfloor.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Structures/Holo/wetfloor.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at https://github.com/tgstation/tgstation/commit/40d89d11ea4a5cb81d61dc1018b46f4e7d32c62a, localized by discord:kuro_0001 (388673708753027083)\nicon-ru <- icon (locale)",
+      "consumers": [
+        "HolosignWetFloor"
+      ],
+      "baseMetaSha256": "23fa72d1fe5829deb85bbc1c60c83492a5769ea4b629901c4e9a0a3684632c2e",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "icon-ru",
+          "add": true,
+          "state": {
+            "name": "icon-ru",
+            "delays": [
+              [
+                0.3,
+                0.3,
+                0.3,
+                0.3,
+                0.3,
+                0.3,
+                0.3,
+                0.3,
+                0.3,
+                0.3,
+                0.3,
+                0.3
+              ]
+            ]
+          },
+          "sha256": "c4c9e08f67decda194a0271ca8f415e228b4988ef309e1fc9f1ca995b9003fd8"
+        }
+      ]
+    },
+    {
+      "path": "Structures/Machines/VendingMachines/cart.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Structures/Machines/VendingMachines/cart.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at https://github.com/tgstation/tgstation/commit/1516a728931b4985c1e86f0c5995a5aa1554a1ad and modified by Swept\nnormal-unshaded and deny-unshaded changed by lzk228\neject-unshaded-ru <- eject-unshaded (locale)\nnormal-unshaded-ru <- normal-unshaded (locale)",
+      "consumers": [
+        "VendingMachineCart"
+      ],
+      "baseMetaSha256": "4491cc30076e03a6fc3161ad9b03a02f46bf2656611689c8d5902679753c3fc3",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "eject-unshaded-ru",
+          "add": true,
+          "state": {
+            "name": "eject-unshaded-ru",
+            "delays": [
+              [
+                0.5,
+                0.05,
+                0.5,
+                0.05,
+                0.1
+              ]
+            ]
+          },
+          "sha256": "0418384a49ffa2efc042f4b4b40f0a1e24a2c0093ed56507f1f896b1518f4d17"
+        },
+        {
+          "name": "normal-unshaded-ru",
+          "add": true,
+          "state": {
+            "name": "normal-unshaded-ru",
+            "delays": [
+              [
+                0.5,
+                0.5
+              ]
+            ]
+          },
+          "sha256": "87be7103eb0b37ecc594ed86cad10fc266290f48b57124d27f59d2414b0462c2"
+        }
+      ]
+    },
+    {
+      "path": "Structures/Machines/VendingMachines/clothing.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Structures/Machines/VendingMachines/clothing.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/c6e3401f2e7e1e55c57060cdf956a98ef1fefc24\ndeny-unshaded-ru <- deny-unshaded (locale)",
+      "consumers": [
+        "VendingMachineClothing"
+      ],
+      "baseMetaSha256": "3489df17636b4e01a7176b91bd1070a16f6f9597f1144696b07249378177fef3",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "deny-unshaded-ru",
+          "add": true,
+          "state": {
+            "name": "deny-unshaded-ru",
+            "delays": [
+              [
+                1,
+                0.1
+              ]
+            ]
+          },
+          "sha256": "60912851bc4928498623cf9d597296983ac3b3952b5236f394639655e858e677"
+        }
+      ]
+    },
+    {
+      "path": "Structures/Machines/VendingMachines/dinnerware.rsi",
+      "source": "SS14_CorvaxGoob@ac1a461b21d69e213a1fc11e7c89cef514677333:Resources/Textures/Structures/Machines/VendingMachines/dinnerware.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at https://github.com/tgstation/tgstation/commit/1516a728931b4985c1e86f0c5995a5aa1554a1ad and modified by Swept",
+      "consumers": [
+        "VendingMachineDinnerware"
+      ],
+      "baseMetaSha256": "d22099817ed9c11fc4ea27352702ffe27bb0722a7fb046be37208685ac1e4fbc",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "deny-unshaded",
+          "add": true,
+          "state": {
+            "name": "deny-unshaded",
+            "delays": [
+              [
+                0.1,
+                0.1,
+                0.1
+              ]
+            ]
+          },
+          "sha256": "6a80cad3aec233296fd27761971cb92f452729b30afd198d0590d8e40bd6de9b"
+        }
+      ]
+    },
+    {
+      "path": "Structures/Machines/computers.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Structures/Machines/computers.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/bd6873fd4dd6a61d7e46f1d75cd4d90f64c40894. comm_syndie made by Veritius, based on comm. teleporters_station & teleporters_syndicate by TheShuEd. generic_panel_open made by Errant, commit https://github.com/space-wizards/space-station-14/pull/32273, comms_wizard and wizard_key by ScarKy0, request- variants transfer made by EmoGarbage404 (github), xenorobot by Samuka-C (github), ai-fixer-progress and -purge sprites made by chromiumboy, generic_syndie_keys and request-syndie modified from generic_keys and request by SlamBamActionman, helm taken from Citadel Station at commit 9d6d74d9da4fb39bc722bc7f7b36c54665695ead, telescreen_cameras made by whatston3 based on cameras, television_panel by whatston3, emergencyshuttle, emergencyshuttle_panel & emergencyshuttle_key by ketufaispikinut",
+      "consumers": [
+        "AdvancedEntertainment",
+        "BaseComputer",
+        "ComputerBroken",
+        "SpaceThruster",
+        "WallmountTelescreen",
+        "WallmountTelescreenFrame"
+      ],
+      "baseMetaSha256": "8b821788e6d677cc352b6a2401a0d48435bb22de61cd689dc3f55e3fb3840e54",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "emergencyshuttle",
+          "add": true,
+          "state": {
+            "name": "emergencyshuttle",
+            "directions": 4,
+            "delays": [
+              [
+                0.2,
+                0.2,
+                0.2,
+                0.2
+              ],
+              [
+                0.2,
+                0.2,
+                0.2,
+                0.2
+              ],
+              [
+                0.2,
+                0.2,
+                0.2,
+                0.2
+              ],
+              [
+                0.2,
+                0.2,
+                0.2,
+                0.2
+              ]
+            ]
+          },
+          "sha256": "6f86ea3a1a1690649b08646a762437e88372f0e5c85176f819767bf2dd25907b"
+        },
+        {
+          "name": "emergencyshuttle_key",
+          "add": true,
+          "state": {
+            "name": "emergencyshuttle_key",
+            "directions": 4
+          },
+          "sha256": "8da7dd762912465ebb66a8d05672b8fce452a23ba258977952b4910ccd747e1a"
+        },
+        {
+          "name": "emergencyshuttle_panel",
+          "add": true,
+          "state": {
+            "name": "emergencyshuttle_panel",
+            "directions": 4
+          },
+          "sha256": "5ed35674cc09f4a5cec520b308151eb96646340598e2a1cda5ed2e0a787e82cc"
+        }
+      ]
+    },
+    {
+      "path": "Structures/Machines/fax_machine.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Structures/Machines/fax_machine.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/pull/69397/commits/c3a05813f113a5365dad08e2ac738b7ced957162, inserting alive things and size compression by _Svist_. (Discord)\ninserting <- inserting (duration)\ninserting_hamster <- inserting_hamster (duration)\ninserting_mothroach <- inserting_mothroach (duration)\ninserting_mouse <- inserting_mouse (duration)\nprinting <- printing (duration)",
+      "consumers": [
+        "FaxMachineBase",
+        "FaxMachineCaptain",
+        "ServiceFaxMachine"
+      ],
+      "baseMetaSha256": "2b80f4c273110d6feb8ffb2c5e7372270fef8b32a84e6aca8bd145d11db23866",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "icon",
+          "baseState": {
+            "name": "icon"
+          },
+          "baseSha256": "701e46637bf76a5e56c1df1a60df3811a6d37355e42bd0a944897650e92ebd8c",
+          "sha256": "8acaa1340a44ff4e2edce427aa7b585c96eb7268756a4de5c559a782488ce9d7"
+        },
+        {
+          "name": "idle",
+          "baseState": {
+            "name": "idle",
+            "delays": [
+              [
+                0.4,
+                0.4,
+                0.4,
+                0.4
+              ]
+            ]
+          },
+          "baseSha256": "b7f7615eecbb284b5e91defece6fea0dc857fb2b3f1f8c9b0eb2e55577c041dd",
+          "state": {
+            "name": "idle",
+            "delays": [
+              [
+                0.2,
+                0.2
+              ]
+            ]
+          },
+          "sha256": "f8bf671092795a0f1aa0654424c6d330885d4f4bd2a47a23cac3fa0406b9983f"
+        },
+        {
+          "name": "inserting",
+          "baseState": {
+            "name": "inserting",
+            "delays": [
+              [
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2
+              ]
+            ]
+          },
+          "baseSha256": "828e0b36c68c04f7490705e6a994c5dd6633e8aec89cd85ba710370d1eccc68a",
+          "state": {
+            "name": "inserting",
+            "delays": [
+              [
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.4
+              ]
+            ]
+          },
+          "sha256": "a7d673aca82c03b62c852f61362c6b42fe28d9687ce6aa1c8d0e2cc91bc303c7"
+        },
+        {
+          "name": "inserting_hamster",
+          "baseState": {
+            "name": "inserting_hamster",
+            "delays": [
+              [
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2
+              ]
+            ]
+          },
+          "baseSha256": "0c094ea0629476aefa497b1ea78d7b585ded04580ee827c54fb0882f6929bed6",
+          "state": {
+            "name": "inserting_hamster",
+            "delays": [
+              [
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.4
+              ]
+            ]
+          },
+          "sha256": "f9621a3f4652d7d818a5383c2f779db085f82b915b46557c0af1bfd21d105719"
+        },
+        {
+          "name": "inserting_mothroach",
+          "baseState": {
+            "name": "inserting_mothroach",
+            "delays": [
+              [
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2
+              ]
+            ]
+          },
+          "baseSha256": "4c6352e3ab93df48047d780b0e53b89169ed7eacec8c4df395d4a454da6c9cff",
+          "state": {
+            "name": "inserting_mothroach",
+            "delays": [
+              [
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.4
+              ]
+            ]
+          },
+          "sha256": "c4b3613b30cf63699f7311c0dbc353ef74622eb79a25fdcbc82e0c34b22e963f"
+        },
+        {
+          "name": "inserting_mouse",
+          "baseState": {
+            "name": "inserting_mouse",
+            "delays": [
+              [
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2
+              ]
+            ]
+          },
+          "baseSha256": "6de4ede3e997d22cdd839d20f1747b9c389231c4bfa1b2adaee7d1ff7aec6364",
+          "state": {
+            "name": "inserting_mouse",
+            "delays": [
+              [
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.4
+              ]
+            ]
+          },
+          "sha256": "931b221d8ea8078a65ba1af10d3938a09001c6dcb1aed7912af89fd42f842656"
+        },
+        {
+          "name": "printing",
+          "baseState": {
+            "name": "printing",
+            "delays": [
+              [
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2
+              ]
+            ]
+          },
+          "baseSha256": "6a3c747d0a84dbde86dc4c8e106835c72c0af34560b7785657af8d04dbc39624",
+          "state": {
+            "name": "printing",
+            "delays": [
+              [
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.8
+              ]
+            ]
+          },
+          "sha256": "63ebb048161ad152692f4ad01710f731d8c486889c02b61967aa95756ca63e1d"
+        }
+      ]
+    },
+    {
+      "path": "Structures/Machines/flatpacker.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Structures/Machines/flatpacker.rsi",
+      "license": "CC0-1.0",
+      "copyright": "Taken from tgstation, edited by andrew_fenriz (discord) for Space Station 14 server Мёртвый Космос\nscreen <- unlit (copy)",
+      "consumers": [
+        "MachineFlatpacker",
+        "MechanicalCompression"
+      ],
+      "baseMetaSha256": "028e3c6a96ac364398260a60c701c9cd8df6d16fa39c6ad4bc5acf541328bcbc",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "base",
+          "baseState": {
+            "name": "base"
+          },
+          "baseSha256": "aa26b3ecd544f5ea75908f687ca5aa80872a330acca715f14def9a00f0879b00",
+          "sha256": "d2523e508bc3f42e516a10f48d48c17c18fad204ee94e1333b0785414a45e682"
+        },
+        {
+          "name": "inserting",
+          "baseState": {
+            "name": "inserting",
+            "delays": [
+              [
+                0.2,
+                0.2,
+                0.2,
+                0.2
+              ]
+            ]
+          },
+          "baseSha256": "5e126d74b7f94df60a82585dd1e0dbeed266301793b181a02a4ab60c7877d1c9",
+          "sha256": "cbee33869a16c825845443ff9d0da06ea272b4c8acdcf7429ccbd814ec90c013"
+        },
+        {
+          "name": "packing",
+          "baseState": {
+            "name": "packing",
+            "delays": [
+              [
+                0.1,
+                0.1,
+                0.1,
+                0.1
+              ]
+            ]
+          },
+          "baseSha256": "1bbbe20a141c17b9864a145f3111ceb2db70d6744e0838a246f678179da5f010",
+          "state": {
+            "name": "packing",
+            "delays": [
+              [
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1
+              ]
+            ]
+          },
+          "sha256": "c98ecf8d673cd775ce75b22ca3e707042c5ab0ffee52a88351aeb21713ad29f4"
+        },
+        {
+          "name": "panel",
+          "baseState": {
+            "name": "panel"
+          },
+          "baseSha256": "6cb53bb62041fd1e2a83bb01e306a583563def354c5ce8683a91642b766d7ab1",
+          "sha256": "c7d9b954de182b060626104a0cb308c9631eb759301dd336b544d65069166d59"
+        },
+        {
+          "name": "screen",
+          "baseState": {
+            "name": "screen"
+          },
+          "baseSha256": "db1840ea13c1dd065042a813ab08c5f0bbe264bc3bb1eba812a5fad00e73c5c1",
+          "sha256": "4fd7a9badb9c029faa49add81c8755a857b8cc521368cc4f7575e721e0253ecd"
+        }
+      ]
+    },
+    {
+      "path": "Structures/Power/Generation/Singularity/emitter.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Structures/Power/Generation/Singularity/emitter.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from Skyrat-tg at https://github.com/Skyrat-SS13/Skyrat-tg/commit/f9e3b58ecd64fa061f83420689bd90bfa3a4c185 & modified by github:Morb0\nemitter2 <- emitter (copy)",
+      "consumers": [
+        "Emitter",
+        "EmitterBolt",
+        "EngineSingularityEmitter"
+      ],
+      "baseMetaSha256": "4e9cf4461d07b40ec4a0b502532c7c241a95c71ada9838664776fff378c0b991",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "beam",
+          "baseState": {
+            "name": "beam",
+            "directions": 4
+          },
+          "baseSha256": "8c3f0928f69792919a1ec74b220426d94faaa291433b8283cc49a3b76c3ef297",
+          "sha256": "c7a22e9e8493b0fb6670d549862d47ac9292701a9e822cd5c80c100564dad7d6"
+        },
+        {
+          "name": "locked",
+          "baseState": {
+            "name": "locked",
+            "directions": 4
+          },
+          "baseSha256": "9dc9eed585cf1219aabaed00c4b81d3b97880a0c9bdb3991995f7dcb9be5179b",
+          "sha256": "18173be5ac4c745d457e88e511928ae8c57b9a7a3ddee75cb579140ac94a64f6"
+        },
+        {
+          "name": "underpowered",
+          "baseState": {
+            "name": "underpowered",
+            "directions": 4,
+            "delays": [
+              [
+                0.1,
+                0.1
+              ],
+              [
+                0.1,
+                0.1
+              ],
+              [
+                0.1,
+                0.1
+              ],
+              [
+                0.1,
+                0.1
+              ]
+            ]
+          },
+          "baseSha256": "79bdaccb556b740cf74ea132918b2feafe32bd0b9156aaebe593a2eefb64fb6c",
+          "state": {
+            "name": "underpowered",
+            "directions": 4
+          },
+          "sha256": "0a8a6820250571ab32e70c4f5ce6664dd7634405558ec442d66904c85d6074cf"
+        },
+        {
+          "name": "emitter2",
+          "baseState": {
+            "name": "emitter2",
+            "directions": 4
+          },
+          "baseSha256": "6f0aa12684cfbc5e914592736a783663137b9f0e90da246e07f35a609988a3ec",
+          "sha256": "a28b6f73de2d96e4915626882e16c600dda3a002e8a1c42923a5faed610ea086"
+        }
+      ]
+    },
+    {
+      "path": "Structures/Power/substation.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Structures/Power/substation.rsi",
+      "license": "CC0-1.0",
+      "copyright": "Taken from cev-eris at commit https://github.com/discordia-space/CEV-Eris/commit/b63634bc17efe2f09cf06ef0e9a90d24d37f6203 and remade by SonicHDC (github)",
+      "consumers": [
+        "BaseSubstation",
+        "BaseSubstationWall",
+        "BaseSubstationWallFrame"
+      ],
+      "baseMetaSha256": "519bd00cbeffe0fdfa443dbf5e5559525a0968d22ca81678a8ac50258eef88d0",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "screen_wall",
+          "baseState": {
+            "name": "screen_wall",
+            "directions": 4,
+            "delays": [
+              [
+                5.0,
+                0.5,
+                0.5,
+                0.5
+              ],
+              [
+                5.0,
+                0.5,
+                0.5,
+                0.5
+              ],
+              [
+                5.0,
+                0.5,
+                0.5,
+                0.5
+              ],
+              [
+                5.0,
+                0.5,
+                0.5,
+                0.5
+              ]
+            ]
+          },
+          "baseSha256": "c9f7adb8f74daef2fbb8edd760f8ab2fa7e4d45776e4393d8f08781171e97826",
+          "state": {
+            "name": "screen_wall",
+            "delays": [
+              [
+                0.15,
+                0.15,
+                0.15,
+                0.15,
+                0.15,
+                0.15
+              ]
+            ]
+          },
+          "sha256": "739530cf3089876497a556348c88be5d10f4b060309eac2683c613c87bb1c55c"
+        },
+        {
+          "name": "substation_wall",
+          "baseState": {
+            "name": "substation_wall",
+            "directions": 4
+          },
+          "baseSha256": "8f5766c0280159f7d9d44e45ae13e74357a9db37010da67442693f6edb375a66",
+          "state": {
+            "name": "substation_wall"
+          },
+          "sha256": "954e0934e592d866c0cd7ceeed8c039b0ac718d62fe9249b1dc65fcf480bfbf8"
+        },
+        {
+          "name": "substation_wall_static",
+          "baseState": {
+            "name": "substation_wall_static"
+          },
+          "baseSha256": "ddd2a7cd822292d93aef4022d88e3a66f67d7349572ebb36e9dfffdc4bf201b4",
+          "sha256": "665bd7cdff93ce1ba6a92736cd013fd8d527b6ed6e2a486ebc897b9867068146"
+        }
+      ]
+    },
+    {
+      "path": "Structures/stairs.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Structures/stairs.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from https://github.com/tgstation/tgstation/blob/2ddbdca1b7fb5cb85cbdcd566a489cbc4794edcf/icons/obj/stairs.dmi and https://github.com/tgstation/tgstation/blob/b2dda940c5abb74d1a53d21c371788edffd0db5b/icons/turf/floors.dmi. Modified by jaraten(discord/GitHub)",
+      "consumers": [
+        "StairDark",
+        "StairStage",
+        "StairStageDark",
+        "StairStageWhite",
+        "StairStageWood",
+        "StairWhite",
+        "StairWood",
+        "Stairs"
+      ],
+      "baseMetaSha256": "6910cf2271f968ea6cebf3bd871bb9742d37aef84bb21cd79e61ee4d923dc19a",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "stairs_dark",
+          "baseState": {
+            "name": "stairs_dark",
+            "directions": 4
+          },
+          "baseSha256": "43f38aca598e24cbca4db3a7d6d1b9f3ccad05e413ce8f0e6d22c506781aab30",
+          "state": {
+            "name": "stairs_dark"
+          },
+          "sha256": "02f02932b8b84051513d69e14fb55804fe61b17981901aa014a8aea89ccef16c"
+        },
+        {
+          "name": "stairs_steel",
+          "baseState": {
+            "name": "stairs_steel",
+            "directions": 4
+          },
+          "baseSha256": "f3a28551863f1a0ada72511216db9296c2f6d13d7124613ec572c7a4a7a863c8",
+          "state": {
+            "name": "stairs_steel"
+          },
+          "sha256": "d60d028a88fe70602661ba2b9b12ee2e8eb1c19b610771b94bb2bc1711803844"
+        },
+        {
+          "name": "stairs_white",
+          "baseState": {
+            "name": "stairs_white",
+            "directions": 4
+          },
+          "baseSha256": "65566f8f1c383c07338ad1e25dbc8373031f3f4f04bd6eb3ea271ae54d70e9fe",
+          "state": {
+            "name": "stairs_white"
+          },
+          "sha256": "61efbc2676a0c57b5ff8d4e4279e37527678790a649c289ac01fa99a734e373b"
+        }
+      ]
+    },
+    {
+      "path": "Structures/stairs.rsi",
+      "source": "SS14_CorvaxGoob@ac1a461b21d69e213a1fc11e7c89cef514677333:Resources/Textures/Structures/stairs.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from https://github.com/tgstation/tgstation/blob/2ddbdca1b7fb5cb85cbdcd566a489cbc4794edcf/icons/obj/stairs.dmi and https://github.com/tgstation/tgstation/blob/b2dda940c5abb74d1a53d21c371788edffd0db5b/icons/turf/floors.dmi. Modified by jaraten(discord/GitHub). All was modified by Ko4erga (discord).",
+      "consumers": [
+        "StairDark",
+        "StairStage",
+        "StairStageDark",
+        "StairStageWhite",
+        "StairStageWood",
+        "StairWhite",
+        "StairWood",
+        "Stairs"
+      ],
+      "baseMetaSha256": "6910cf2271f968ea6cebf3bd871bb9742d37aef84bb21cd79e61ee4d923dc19a",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "stairs_stage_wood",
+          "baseState": {
+            "name": "stairs_stage_wood"
+          },
+          "baseSha256": "d93bd29354306560f274b7273b8c8c962b3612b3823ef75b27193a1398988150",
+          "sha256": "0e99ec2535f572c5a29585772a1d171239ea553716a11bd68f20012cbc830dd9"
+        },
+        {
+          "name": "stairs_wood",
+          "baseState": {
+            "name": "stairs_wood",
+            "directions": 4
+          },
+          "baseSha256": "360ad79939be99b0fc002639aa7976f652636e5036e654084a73b6382fe87a68",
+          "state": {
+            "name": "stairs_wood"
+          },
+          "sha256": "d74c39c5c64a1e12f8d3df824b053d6c675c5ef934690676cc7f2a3806bd070f"
+        }
+      ]
     }
   ]
 }

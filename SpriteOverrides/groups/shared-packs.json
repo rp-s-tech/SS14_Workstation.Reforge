@@ -1069,34 +1069,6 @@
     },
     {
       "path": "Clothing/Back/Satchels/atmospherics.rsi",
-      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Clothing/Back/Satchels/atmospherics.rsi",
-      "license": "CC-BY-SA-3.0",
-      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/2e24b7af2221928e4b844a29408e821b60a5fe29, modified by linkblyat (Discord), monkey state by mally0352 (Discord)",
-      "consumers": [
-        "ClothingBackpackSatchelAtmospherics"
-      ],
-      "baseMetaSha256": "434f141026d8fb92fee49c7a16dd97325ef7e40a01c80856aec53192d6a375fe",
-      "expectedHeader": {
-        "version": 1,
-        "size": {
-          "x": 32,
-          "y": 32
-        }
-      },
-      "states": [
-        {
-          "name": "equipped-BACKPACK-monkey",
-          "add": true,
-          "state": {
-            "name": "equipped-BACKPACK-monkey",
-            "directions": 4
-          },
-          "sha256": "c6742f48382cacf03ceb105232148de8d782d33acb06db15bc5b023190a255a8"
-        }
-      ]
-    },
-    {
-      "path": "Clothing/Back/Satchels/atmospherics.rsi",
       "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Clothing/Back/Satchels/atmospherics.rsi",
       "license": "CC-BY-SA-3.0",
       "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/2e24b7af2221928e4b844a29408e821b60a5fe29, modified by linkblyat (Discord)",
@@ -1232,34 +1204,6 @@
     },
     {
       "path": "Clothing/Back/Satchels/cargo.rsi",
-      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Clothing/Back/Satchels/cargo.rsi",
-      "license": "CC-BY-SA-3.0",
-      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/2e24b7af2221928e4b844a29408e821b60a5fe29, modified by linkblyat (Discord), monkey state by mally0352 (Discord)",
-      "consumers": [
-        "ClothingBackpackSatchelCargo"
-      ],
-      "baseMetaSha256": "a23631d11fee66e0037f464a0760f790c9e5c8c865ae4b561d3036a98ef1230c",
-      "expectedHeader": {
-        "version": 1,
-        "size": {
-          "x": 32,
-          "y": 32
-        }
-      },
-      "states": [
-        {
-          "name": "equipped-BACKPACK-monkey",
-          "add": true,
-          "state": {
-            "name": "equipped-BACKPACK-monkey",
-            "directions": 4
-          },
-          "sha256": "f298d7b46486bd5e10beba99a14507386e5e4f02983e8e99b237e5ee15b103b3"
-        }
-      ]
-    },
-    {
-      "path": "Clothing/Back/Satchels/cargo.rsi",
       "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Clothing/Back/Satchels/cargo.rsi",
       "license": "CC-BY-SA-3.0",
       "copyright": "Modified from tgstation at commit https://github.com/tgstation/tgstation/commit/547852588166c8e091b441e4e67169e156bb09c1 by potato1234x (Github) for SS14, resprite by mureixlol",
@@ -1327,34 +1271,6 @@
             "name": "icon"
           },
           "sha256": "d2fc806bf48c28dc667ce6d13f374b4584b68e25da60ccc73374b31ab153c89c"
-        }
-      ]
-    },
-    {
-      "path": "Clothing/Back/Satchels/engineering.rsi",
-      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Clothing/Back/Satchels/engineering.rsi",
-      "license": "CC-BY-SA-3.0",
-      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/2e24b7af2221928e4b844a29408e821b60a5fe29, modified by linkblyat (Discord), monkey state by mally0352 (Discord)",
-      "consumers": [
-        "ClothingBackpackSatchelEngineering"
-      ],
-      "baseMetaSha256": "5195b56f93bdbb302c2390f91453036bf093fbffbed9ee42ac5ee0e6ef371016",
-      "expectedHeader": {
-        "version": 1,
-        "size": {
-          "x": 32,
-          "y": 32
-        }
-      },
-      "states": [
-        {
-          "name": "equipped-BACKPACK-monkey",
-          "add": true,
-          "state": {
-            "name": "equipped-BACKPACK-monkey",
-            "directions": 4
-          },
-          "sha256": "7c688281801b75e9cd436af230bd63b04e03199eb07a85ae222c760a3b628e67"
         }
       ]
     },
@@ -1432,34 +1348,6 @@
     },
     {
       "path": "Clothing/Back/Satchels/hydroponics.rsi",
-      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Clothing/Back/Satchels/hydroponics.rsi",
-      "license": "CC-BY-SA-3.0",
-      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/2e24b7af2221928e4b844a29408e821b60a5fe29, modified by linkblyat (Discord), monkey state by mally0352 (Discord)",
-      "consumers": [
-        "ClothingBackpackSatchelHydroponics"
-      ],
-      "baseMetaSha256": "5195b56f93bdbb302c2390f91453036bf093fbffbed9ee42ac5ee0e6ef371016",
-      "expectedHeader": {
-        "version": 1,
-        "size": {
-          "x": 32,
-          "y": 32
-        }
-      },
-      "states": [
-        {
-          "name": "equipped-BACKPACK-monkey",
-          "add": true,
-          "state": {
-            "name": "equipped-BACKPACK-monkey",
-            "directions": 4
-          },
-          "sha256": "1a6041debad3f159d1e94ec05db39c0f4e765127985fc532fecbf2a32a308dfe"
-        }
-      ]
-    },
-    {
-      "path": "Clothing/Back/Satchels/hydroponics.rsi",
       "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Clothing/Back/Satchels/hydroponics.rsi",
       "license": "CC-BY-SA-3.0",
       "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/2e24b7af2221928e4b844a29408e821b60a5fe29",
@@ -1513,62 +1401,6 @@
       ]
     },
     {
-      "path": "Clothing/Back/Satchels/mime.rsi",
-      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Clothing/Back/Satchels/mime.rsi",
-      "license": "CC-BY-SA-3.0",
-      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/2e24b7af2221928e4b844a29408e821b60a5fe29, modified by linkblyat (Discord), monkey state by mally0352 (Discord)",
-      "consumers": [
-        "ClothingBackpackSatchelMime"
-      ],
-      "baseMetaSha256": "6eb7379493195e48d3c49ce0f07724fbfb65522d8d004edbd18824af64982c9f",
-      "expectedHeader": {
-        "version": 1,
-        "size": {
-          "x": 32,
-          "y": 32
-        }
-      },
-      "states": [
-        {
-          "name": "equipped-BACKPACK-monkey",
-          "add": true,
-          "state": {
-            "name": "equipped-BACKPACK-monkey",
-            "directions": 4
-          },
-          "sha256": "5075ea4808ecf061024fb0daa64eb32b8182fb1cb979d6c661e7713f1975dff3"
-        }
-      ]
-    },
-    {
-      "path": "Clothing/Back/Satchels/satchel.rsi",
-      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Clothing/Back/Satchels/satchel.rsi",
-      "license": "CC-BY-SA-3.0",
-      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/2e24b7af2221928e4b844a29408e821b60a5fe29, modified by linkblyat (Discord), monkey state by mally0352 (Discord)",
-      "consumers": [
-        "ClothingBackpackSatchel"
-      ],
-      "baseMetaSha256": "5195b56f93bdbb302c2390f91453036bf093fbffbed9ee42ac5ee0e6ef371016",
-      "expectedHeader": {
-        "version": 1,
-        "size": {
-          "x": 32,
-          "y": 32
-        }
-      },
-      "states": [
-        {
-          "name": "equipped-BACKPACK-monkey",
-          "add": true,
-          "state": {
-            "name": "equipped-BACKPACK-monkey",
-            "directions": 4
-          },
-          "sha256": "04ae0d65cea19653c923a8d4323bd49f1479167432c15e80962f1ee69ebcecf2"
-        }
-      ]
-    },
-    {
       "path": "Clothing/Back/Satchels/satchel.rsi",
       "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Clothing/Back/Satchels/satchel.rsi",
       "license": "CC-BY-SA-3.0",
@@ -1592,34 +1424,6 @@
             "name": "icon"
           },
           "sha256": "85a807b7b464d4b1dde3c84cffa623f770be57e0bceb01833c75541b7b9a81f8"
-        }
-      ]
-    },
-    {
-      "path": "Clothing/Back/Satchels/science.rsi",
-      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Clothing/Back/Satchels/science.rsi",
-      "license": "CC-BY-SA-3.0",
-      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/2e24b7af2221928e4b844a29408e821b60a5fe29, modified by linkblyat (Discord), monkey state by mally0352 (Discord). inhand recoloured by KingFroozy (github) for Space station 14 server Мёртвый космос",
-      "consumers": [
-        "ClothingBackpackSatchelScience"
-      ],
-      "baseMetaSha256": "5195b56f93bdbb302c2390f91453036bf093fbffbed9ee42ac5ee0e6ef371016",
-      "expectedHeader": {
-        "version": 1,
-        "size": {
-          "x": 32,
-          "y": 32
-        }
-      },
-      "states": [
-        {
-          "name": "equipped-BACKPACK-monkey",
-          "add": true,
-          "state": {
-            "name": "equipped-BACKPACK-monkey",
-            "directions": 4
-          },
-          "sha256": "1527cefd2930baecf381bc4bbd4e52f027422702880c27f3a9cb101f318d3121"
         }
       ]
     },
@@ -2481,6 +2285,2336 @@
             "name": "icon"
           },
           "sha256": "a2f7a1070d05be31f040c44051a38e7674038fc089944beaea599d7aefb1eff1"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Back/Backpacks/atmospherics.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Clothing/Back/Backpacks/atmospherics.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/2e24b7af2221928e4b844a29408e821b60a5fe29, modified by linkblyat (Discord)",
+      "consumers": [
+        "ClothingBackpackAtmospherics"
+      ],
+      "baseMetaSha256": "434f141026d8fb92fee49c7a16dd97325ef7e40a01c80856aec53192d6a375fe",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-BACKPACK",
+          "baseState": {
+            "name": "equipped-BACKPACK",
+            "directions": 4
+          },
+          "baseSha256": "1ec5c77c7c0ab38851707b736dbef6cc32b570ac6620ee7526fed345e8e23177",
+          "sha256": "6356a3ce851ded1e216276cdec0f8260d2913d0d4769413b33c1ca556c1b4c2b"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Back/Backpacks/backpack.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Clothing/Back/Backpacks/backpack.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/2e24b7af2221928e4b844a29408e821b60a5fe29",
+      "consumers": [
+        "ActionOpenStorageImplant",
+        "ChangelingFleshClothingBack",
+        "ClothingBackpack",
+        "ClothingBackpackChameleon",
+        "ClothingBagPet",
+        "UplinkStorageImplanter"
+      ],
+      "baseMetaSha256": "5195b56f93bdbb302c2390f91453036bf093fbffbed9ee42ac5ee0e6ef371016",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-BACKPACK",
+          "baseState": {
+            "name": "equipped-BACKPACK",
+            "directions": 4
+          },
+          "baseSha256": "79e9a9f05355d922c98ef749cb9649822b1cd7afe6ceeaf2456bd81fb7b2a127",
+          "sha256": "5a18c8f577028fe999a428d06a121d374493b1bf60d23ab889c4877ac61c356f"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Back/Backpacks/brigmedic.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Clothing/Back/Backpacks/brigmedic.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Sprited by Hülle#2562 (Discord), Resprited by MureixloL",
+      "consumers": [
+        "ClothingBackpackBrigmedic"
+      ],
+      "baseMetaSha256": "241df9ea2d184b352b0b45cb0a8e3e4f58fba48232d2e88409e986893bfccbc9",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-BACKPACK",
+          "baseState": {
+            "name": "equipped-BACKPACK",
+            "directions": 4
+          },
+          "baseSha256": "06716138837ea1c76cfea515e9c9d0bb33c2d1a6a0faadf51d811165b5f921a7",
+          "sha256": "0b0428fa69141739aa84ddb09db275e32b317ce1f9473d3842d495717b6cc0dd"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Back/Backpacks/captain.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Clothing/Back/Backpacks/captain.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/2e24b7af2221928e4b844a29408e821b60a5fe29, resprite created by svarshiksatanist on discord",
+      "consumers": [
+        "ClothingBackpackCaptain"
+      ],
+      "baseMetaSha256": "5195b56f93bdbb302c2390f91453036bf093fbffbed9ee42ac5ee0e6ef371016",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-BACKPACK",
+          "baseState": {
+            "name": "equipped-BACKPACK",
+            "directions": 4
+          },
+          "baseSha256": "d6223f7e6ba6749cfb28fa6174efcc4c9032be3b69fd9d95cb545f840bb9bc00",
+          "sha256": "99f480ccbb949e346fbeab89899d35887288da6aac508758c4654a80915d7d94"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Back/Backpacks/cargo.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Clothing/Back/Backpacks/cargo.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Modified from tgstation at commit https://github.com/tgstation/tgstation/commit/547852588166c8e091b441e4e67169e156bb09c1 by potato1234x (Github) for SS14, resprite by mureixlol",
+      "consumers": [
+        "ClothingBackpackCargo"
+      ],
+      "baseMetaSha256": "a23631d11fee66e0037f464a0760f790c9e5c8c865ae4b561d3036a98ef1230c",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-BACKPACK",
+          "baseState": {
+            "name": "equipped-BACKPACK",
+            "directions": 4
+          },
+          "baseSha256": "f002f7c14cbf33b1fcdb1729ad84b3e23a3e1c9c599b31688aa099fa99ea9292",
+          "sha256": "54e595bc294e3e138d0370dbbdd6474dba821411b1dfb2f6216289105e5c6ef8"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Back/Backpacks/chemistry.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Clothing/Back/Backpacks/chemistry.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/2e24b7af2221928e4b844a29408e821b60a5fe29",
+      "consumers": [
+        "ClothingBackpackChemistry"
+      ],
+      "baseMetaSha256": "5195b56f93bdbb302c2390f91453036bf093fbffbed9ee42ac5ee0e6ef371016",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-BACKPACK",
+          "baseState": {
+            "name": "equipped-BACKPACK",
+            "directions": 4
+          },
+          "baseSha256": "7502ab07ca95804fca3f52a8cdb279cff8bf321d14ba51d7f7ca4b4dd9f9b0fa",
+          "sha256": "206d93fe6f3c4c547d8fb4e1d3a1144f6a3660a7a424605542cb0cf7efa40963"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Back/Backpacks/chemistry.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Clothing/Back/Backpacks/chemistry.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/2e24b7af2221928e4b844a29408e821b60a5fe29, resprite by sakento (discord) for Space Station 14 server Мёртвый Космос",
+      "consumers": [
+        "ClothingBackpackChemistry"
+      ],
+      "baseMetaSha256": "5195b56f93bdbb302c2390f91453036bf093fbffbed9ee42ac5ee0e6ef371016",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "inhand-left",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "baseSha256": "8005411a613625a318349798304da20bc1b0307ab4c479a504b3c7b695ec2746",
+          "sha256": "0952b9c449a9433f4f16dc301546a096167b16e5df50fa9995127341bba252d3"
+        },
+        {
+          "name": "inhand-right",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "baseSha256": "44352c269eb3e647de9232f2c9542344e25a91d3eccdbccef5192374f81de840",
+          "sha256": "51e87aee0e20dc7a4d65eced923e4cd58620ef8b0693c0f94b4f81f66991f326"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Back/Backpacks/clown.rsi",
+      "source": "SS14_SS220@56ff814176b0b3a81f7600ad68e3df804f01ebd1:Resources/Textures/Clothing/Back/Backpacks/clown.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/547852588166c8e091b441e4e67169e156bb09c1",
+      "consumers": [
+        "ClothingBackpackClown"
+      ],
+      "baseMetaSha256": "5195b56f93bdbb302c2390f91453036bf093fbffbed9ee42ac5ee0e6ef371016",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-BACKPACK",
+          "baseState": {
+            "name": "equipped-BACKPACK",
+            "directions": 4
+          },
+          "baseSha256": "32afbcbf5e611079d5832c4a76189e034c3317eadc3a0f66151ffd899c6e7b7e",
+          "sha256": "858e9bbf8151143e47a6e01c93f97959b2d8e5591a480210f497253a0a241c85"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Back/Backpacks/cluwne.rsi",
+      "source": "SS14_SS220@56ff814176b0b3a81f7600ad68e3df804f01ebd1:Resources/Textures/Clothing/Back/Backpacks/cluwne.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Made by brainfood1183 (github) for ss14",
+      "consumers": [
+        "ClothingBackpackCluwne"
+      ],
+      "baseMetaSha256": "e81d6d9084ac97955b35e77de270619823d8a1c4f486efd7008df149ed999dcf",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-BACKPACK",
+          "baseState": {
+            "name": "equipped-BACKPACK",
+            "directions": 4
+          },
+          "baseSha256": "46c70a395702477bd116238d716f17474a9548b5851303956737d79d597ae38a",
+          "sha256": "1e650f8976fab434d7c275bc97a48ffa06b447f78feef3a60fb73e4b01c7fe6e"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Back/Backpacks/electropack.rsi",
+      "source": "SS14_SS220@56ff814176b0b3a81f7600ad68e3df804f01ebd1:Resources/Textures/Clothing/Back/Backpacks/electropack.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/2d26ce62c273d025bed77a0e6c4bdc770b789bb0",
+      "consumers": [
+        "ClothingBackpackElectropack",
+        "SpecialMeans"
+      ],
+      "baseMetaSha256": "c08e9c1619a4890a296b3897571e9bf89fcb7fc9388edc1fb9fdde1b93e8b608",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-BACKPACK",
+          "baseState": {
+            "name": "equipped-BACKPACK",
+            "directions": 4
+          },
+          "baseSha256": "7a60656b5f777e8adf907238e23dccb36a7d0f9c1272b1ee9c301ea88c20fe36",
+          "sha256": "2b5ce0b7ab634684626ded1f2a20c45f3a88b0ebdb9b862885cef63626464692"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Back/Backpacks/engineering.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Clothing/Back/Backpacks/engineering.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/2e24b7af2221928e4b844a29408e821b60a5fe29",
+      "consumers": [
+        "ClothingBackpackEngineering"
+      ],
+      "baseMetaSha256": "5195b56f93bdbb302c2390f91453036bf093fbffbed9ee42ac5ee0e6ef371016",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-BACKPACK",
+          "baseState": {
+            "name": "equipped-BACKPACK",
+            "directions": 4
+          },
+          "baseSha256": "148b2af77f5264f83f00738fd787dd74e3b35d0aec4627d8a4bafa06c501ca0d",
+          "sha256": "46385b4df4aab382e0809c8cbca3d0b0d4f08d9c57e6871a8c105ba1661cb179"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Back/Backpacks/ertchaplain.rsi",
+      "source": "SS14_SS220@56ff814176b0b3a81f7600ad68e3df804f01ebd1:Resources/Textures/Clothing/Back/Backpacks/ertchaplain.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from paradisestation at commit https://github.com/ParadiseSS13/Paradise/commit/12c21ced8432015485484b17e311dcceb7c458f6, inhands by peptide",
+      "consumers": [
+        "ClothingBackpackERTChaplain"
+      ],
+      "baseMetaSha256": "2770cd04e4cc44c3978e007e2e4e419764cc335170f150fe017fa74316deca64",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-BACKPACK",
+          "baseState": {
+            "name": "equipped-BACKPACK",
+            "directions": 4
+          },
+          "baseSha256": "d58355b81f7016c5ed34e2e3566676d42ad501bcb508fb963d2d93f547660b51",
+          "sha256": "8decc1e8f4b6b85c3e5462b5adab3becdcab2cddb4c0b6c06ca5a834f0239086"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Back/Backpacks/ertclown.rsi",
+      "source": "SS14_SS220@56ff814176b0b3a81f7600ad68e3df804f01ebd1:Resources/Textures/Clothing/Back/Backpacks/ertclown.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from paradisestation at commit https://github.com/ParadiseSS13/Paradise/commit/12c21ced8432015485484b17e311dcceb7c458f6",
+      "consumers": [
+        "ClothingBackpackERTClown"
+      ],
+      "baseMetaSha256": "c6f7d8bf8901147602cd795ca089072b939251a2ef97d4ffd06bcacda7feced4",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-BACKPACK",
+          "baseState": {
+            "name": "equipped-BACKPACK",
+            "directions": 4
+          },
+          "baseSha256": "9fdc6d9b956e647a092aa112ad24474d42a747a7f565632607f4a6a3afd76d89",
+          "sha256": "3f04249dff00f33915b4adbf4d7ee313334ca2dcb50b4e55dfc08f3c0ba4a888"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Back/Backpacks/erteng.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Clothing/Back/Backpacks/erteng.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from paradisestation at commit https://github.com/ParadiseSS13/Paradise/commit/12c21ced8432015485484b17e311dcceb7c458f6",
+      "consumers": [
+        "ClothingBackpackERTEngineer"
+      ],
+      "baseMetaSha256": "c6f7d8bf8901147602cd795ca089072b939251a2ef97d4ffd06bcacda7feced4",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-BACKPACK",
+          "baseState": {
+            "name": "equipped-BACKPACK",
+            "directions": 4
+          },
+          "baseSha256": "5af9aa924518b1d21803da12c3fc0eb19c7cc3207a45e7c7e2d9e2d777d623c3",
+          "sha256": "a9f498399a4cc2e283c932da68a2e559790cbfef5bd1f285c404afe4862c9137"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Back/Backpacks/ertjanitor.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Clothing/Back/Backpacks/ertjanitor.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from paradisestation at commit https://github.com/ParadiseSS13/Paradise/commit/12c21ced8432015485484b17e311dcceb7c458f6",
+      "consumers": [
+        "ClothingBackpackERTJanitor"
+      ],
+      "baseMetaSha256": "c6f7d8bf8901147602cd795ca089072b939251a2ef97d4ffd06bcacda7feced4",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-BACKPACK",
+          "baseState": {
+            "name": "equipped-BACKPACK",
+            "directions": 4
+          },
+          "baseSha256": "8b2a1d6b7169c5c70bd72ee7a986603dd1c906993ae546ed55dfc134af4f1b50",
+          "sha256": "52f7178cccd95677d5fa51cc6232c51d5a398fcec41e56999771115d6a5049c2"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Back/Backpacks/ertleader.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Clothing/Back/Backpacks/ertleader.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from paradisestation at commit https://github.com/ParadiseSS13/Paradise/commit/12c21ced8432015485484b17e311dcceb7c458f6, inhands by peptide",
+      "consumers": [
+        "ClothingBackpackERTLeader"
+      ],
+      "baseMetaSha256": "2770cd04e4cc44c3978e007e2e4e419764cc335170f150fe017fa74316deca64",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-BACKPACK",
+          "baseState": {
+            "name": "equipped-BACKPACK",
+            "directions": 4
+          },
+          "baseSha256": "4f8198a9aae8cf3afd58c4f497a874160d42e0213c304bd95e65874e233c304a",
+          "sha256": "54414979c6b1decc7b7cae7511f1e5be028384dd46f48b6f3dac2b23204572d0"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Back/Backpacks/ertmed.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Clothing/Back/Backpacks/ertmed.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from paradisestation at commit https://github.com/ParadiseSS13/Paradise/commit/12c21ced8432015485484b17e311dcceb7c458f6",
+      "consumers": [
+        "ClothingBackpackERTMedical"
+      ],
+      "baseMetaSha256": "c6f7d8bf8901147602cd795ca089072b939251a2ef97d4ffd06bcacda7feced4",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-BACKPACK",
+          "baseState": {
+            "name": "equipped-BACKPACK",
+            "directions": 4
+          },
+          "baseSha256": "45f8190632b283e77113c6c59b579393ac5df2d9b9748b676a9f7e38ed131fe2",
+          "sha256": "fe99b3d07655177cc464d92a3b4e1be2c6998b8671a57048f65ac73427adc796"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Back/Backpacks/ertsec.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Clothing/Back/Backpacks/ertsec.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from paradisestation at commit https://github.com/ParadiseSS13/Paradise/commit/12c21ced8432015485484b17e311dcceb7c458f6",
+      "consumers": [
+        "ClothingBackpackDeathSquad",
+        "ClothingBackpackERTSecurity"
+      ],
+      "baseMetaSha256": "c6f7d8bf8901147602cd795ca089072b939251a2ef97d4ffd06bcacda7feced4",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-BACKPACK",
+          "baseState": {
+            "name": "equipped-BACKPACK",
+            "directions": 4
+          },
+          "baseSha256": "3013313c57fd9a405903bdc3a9675df99ec7aac44706062ff591dbd2cb461d4d",
+          "sha256": "d16623c58de1cfcbfd5daf634c31168e61eab92af2e72a3afd5ffe0dfeb023d3"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Back/Backpacks/genetics.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Clothing/Back/Backpacks/genetics.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/15c87fd15fe205e4fc71997e48311e06ff02a1d4, resprite by pyfya (discord) & sakento (discord) for Space Station 14 server Мёртвый Космос",
+      "consumers": [
+        "ClothingBackpackGenetics"
+      ],
+      "baseMetaSha256": "2469a57679debf26e43ddb495cc4ade75b565a5b23b3274339c978dc8462ad20",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-BACKPACK",
+          "baseState": {
+            "name": "equipped-BACKPACK",
+            "directions": 4
+          },
+          "baseSha256": "7c4b7962a515fa5ac809c31df08303faed264988a6902566a82126eced375621",
+          "sha256": "484da6aaf4a752fb7e04cc80796858379710c94b72168bd7d4351b4a57e4f18e"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Back/Backpacks/hydroponics.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Clothing/Back/Backpacks/hydroponics.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/2e24b7af2221928e4b844a29408e821b60a5fe29",
+      "consumers": [
+        "ClothingBackpackHydroponics"
+      ],
+      "baseMetaSha256": "5195b56f93bdbb302c2390f91453036bf093fbffbed9ee42ac5ee0e6ef371016",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-BACKPACK",
+          "baseState": {
+            "name": "equipped-BACKPACK",
+            "directions": 4
+          },
+          "baseSha256": "1ec793333b38f16a731c938221619e7ccc1187e03f55ce6a9dcbb322bfff8e36",
+          "sha256": "b61bdd793a8c40025f6c1052744d7b5bf6fa9d72e63594d44e383c34a0ae01c3"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Back/Backpacks/ian.rsi",
+      "source": "SS14_SS220@56ff814176b0b3a81f7600ad68e3df804f01ebd1:Resources/Textures/Clothing/Back/Backpacks/ian.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Made by RobbyTheFish(github) for ss14.",
+      "consumers": [
+        "ClothingBackpackIan"
+      ],
+      "baseMetaSha256": "7e8da68492a920f044f285b591b6d641b89d22a54a16935518a5c0737ee8885f",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-BACKPACK",
+          "baseState": {
+            "name": "equipped-BACKPACK",
+            "directions": 4
+          },
+          "baseSha256": "4d838d08d3b53d9926a083d9a3df8448ff1db92c858f4140ee20454097e938b8",
+          "sha256": "a36c2dd2681bf6d9b263e418ade9da7cf594ffe4d9472723d156148015aa915e"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Back/Backpacks/medical.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Clothing/Back/Backpacks/medical.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/2e24b7af2221928e4b844a29408e821b60a5fe29",
+      "consumers": [
+        "ClothingBackpackMedical"
+      ],
+      "baseMetaSha256": "5195b56f93bdbb302c2390f91453036bf093fbffbed9ee42ac5ee0e6ef371016",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-BACKPACK",
+          "baseState": {
+            "name": "equipped-BACKPACK",
+            "directions": 4
+          },
+          "baseSha256": "d9d8484667b9f804ba859a3acea0b0b6909258a0db4b46e105388f16a11fd022",
+          "sha256": "3644307356c6275a2b40c8ad77359b963d9867899c3a40d8e6e66f51ba21e054"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Back/Backpacks/medical.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Clothing/Back/Backpacks/medical.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/2e24b7af2221928e4b844a29408e821b60a5fe29, resprite by pyfya (discord) & sakento (discord) for Space Station 14 server Мёртвый Космос",
+      "consumers": [
+        "ClothingBackpackMedical"
+      ],
+      "baseMetaSha256": "5195b56f93bdbb302c2390f91453036bf093fbffbed9ee42ac5ee0e6ef371016",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "inhand-left",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "baseSha256": "0f7c44871c4c5eb784722dd8ef9dab0d4e04d993ce1ec2c2d2d6b3b275ca90f4",
+          "sha256": "f1c73707a240cc31ef86487c1ba50e7c08744a22c647201961a9263d0bd40c3c"
+        },
+        {
+          "name": "inhand-right",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "baseSha256": "68715860423c0fbcfb8a74e5d50c770635d269411369dadad29149df5c2f2d28",
+          "sha256": "2ce4474db7f8661413dc5f1d6d19e465f9d3a73b5a8d99254ed233234dc1217e"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Back/Backpacks/merc.rsi",
+      "source": "SS14_SS220@56ff814176b0b3a81f7600ad68e3df804f01ebd1:Resources/Textures/Clothing/Back/Backpacks/merc.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "modified sprite from Jackal298 based on the sprite from tgstation at commit https://github.com/tgstation/tgstation/commit/547852588166c8e091b441e4e67169e156bb09c1",
+      "consumers": [
+        "ClothingBackpackMerc"
+      ],
+      "baseMetaSha256": "a89ff334353d45808979b165f1bfaedadb77e2336ae953698e1d4a2c8ed2f3d8",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-BACKPACK",
+          "baseState": {
+            "name": "equipped-BACKPACK",
+            "directions": 4
+          },
+          "baseSha256": "424493cb2d79607c853993a3d5208c90d883e6c6bb413ea42795d09c184687a4",
+          "sha256": "cd2ed657c152c80de7c720d84c3c5cdec6732a1c30aba9cbdbaa0b4fe5aa09e2"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Back/Backpacks/mime.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Clothing/Back/Backpacks/mime.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/2e24b7af2221928e4b844a29408e821b60a5fe29",
+      "consumers": [
+        "ClothingBackpackMime"
+      ],
+      "baseMetaSha256": "5195b56f93bdbb302c2390f91453036bf093fbffbed9ee42ac5ee0e6ef371016",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-BACKPACK",
+          "baseState": {
+            "name": "equipped-BACKPACK",
+            "directions": 4
+          },
+          "baseSha256": "6ed5f279c941f5f3c5335815ffe1794e09736a45e413ed82bc6272f099598aa0",
+          "sha256": "0558d4d388876bdb61a77e8a58626d0e1fd7cab0529e92ea542e1342102cdd4a"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Back/Backpacks/salvage.rsi",
+      "source": "SS14_SS220@56ff814176b0b3a81f7600ad68e3df804f01ebd1:Resources/Textures/Clothing/Back/Backpacks/salvage.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/2e24b7af2221928e4b844a29408e821b60a5fe29",
+      "consumers": [
+        "ClothingBackpackSalvage"
+      ],
+      "baseMetaSha256": "02c880dcd142cf84308f482a6db0eb11749427721dbb832cc578cf8c5ad11dc0",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-BACKPACK",
+          "baseState": {
+            "name": "equipped-BACKPACK",
+            "directions": 4
+          },
+          "baseSha256": "ff511d69638d0014b3b3f8abe87a9320857413c56b464140f3c13a047cdd3c72",
+          "sha256": "16ef7ffdfec36ff5ea00fcb991089cb6de6852594dea640de8a9aed60c79a8bf"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Back/Backpacks/science.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Clothing/Back/Backpacks/science.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/2e24b7af2221928e4b844a29408e821b60a5fe29",
+      "consumers": [
+        "ClothingBackpackScience"
+      ],
+      "baseMetaSha256": "5195b56f93bdbb302c2390f91453036bf093fbffbed9ee42ac5ee0e6ef371016",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-BACKPACK",
+          "baseState": {
+            "name": "equipped-BACKPACK",
+            "directions": 4
+          },
+          "baseSha256": "ced484ba887de5ef9fb35770a88d76daf17f403a020319562e11c6118968ede1",
+          "sha256": "ab58ac147764951e215daae77eeab7a613da0d14a6bf2f64849db2f74b2056e9"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Back/Backpacks/science.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Clothing/Back/Backpacks/science.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/2e24b7af2221928e4b844a29408e821b60a5fe29. inhand recoloured by KingFroozy (github) for Space station 14 server Мёртвый космос",
+      "consumers": [
+        "ClothingBackpackScience"
+      ],
+      "baseMetaSha256": "5195b56f93bdbb302c2390f91453036bf093fbffbed9ee42ac5ee0e6ef371016",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "inhand-left",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "baseSha256": "7eb3275c3882b595a2e7169091751cf0e413f4497d06cc9329388eb36793bfdd",
+          "sha256": "f2eab2bc929df47dc7ffa0c20e34baa16eeae21a4aadf0ee652083ed5cd25f15"
+        },
+        {
+          "name": "inhand-right",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "baseSha256": "62e3d4b5e58016845f420c8fbce1531131b3dea22765689ebd9f6d77c4b694a5",
+          "sha256": "091c13ddbb8f861c8a80bf5cf08f6d25be9cb74e35179ec81257f3213644edff"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Back/Backpacks/security.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Clothing/Back/Backpacks/security.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/2e24b7af2221928e4b844a29408e821b60a5fe29, tweak by @mureixlol",
+      "consumers": [
+        "ClothingBackpackSecurity"
+      ],
+      "baseMetaSha256": "71c2538828b5a857fae1674e1ea02cbea4db9a7e77b7e7c6d1b79c03e0fa36be",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-BACKPACK",
+          "baseState": {
+            "name": "equipped-BACKPACK",
+            "directions": 4
+          },
+          "baseSha256": "722ad7da1279f76630cee07950aa3d37d9141d1040df60c0732ef6ac08b56dd5",
+          "sha256": "54d81b2cfb8b670b2378e041fc51320e317e561f0b66f485f7704eff3adc17fb"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Back/Backpacks/syndicate.rsi",
+      "source": "SS14_SS220@56ff814176b0b3a81f7600ad68e3df804f01ebd1:Resources/Textures/Clothing/Back/Backpacks/syndicate.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Made by gabova (discord)",
+      "consumers": [
+        "ClothingBackpackSyndicate"
+      ],
+      "baseMetaSha256": "b741ae9cd52168a1d68d1971588382af38bb043451a4e73cabf5fc5204de382b",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-BACKPACK",
+          "baseState": {
+            "name": "equipped-BACKPACK",
+            "directions": 4
+          },
+          "baseSha256": "919e5ff6f5256389ed7a91e0edc7dc6e1519a771f4bd7f0ea43cd2fc4fd8b63a",
+          "sha256": "6ba471f32882b631284f60546390cd890648684dbead2908858669b08fd0440c"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Back/Backpacks/virology.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Clothing/Back/Backpacks/virology.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/2e24b7af2221928e4b844a29408e821b60a5fe29",
+      "consumers": [
+        "ClothingBackpackVirology"
+      ],
+      "baseMetaSha256": "5195b56f93bdbb302c2390f91453036bf093fbffbed9ee42ac5ee0e6ef371016",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-BACKPACK",
+          "baseState": {
+            "name": "equipped-BACKPACK",
+            "directions": 4
+          },
+          "baseSha256": "a37b13c27731d17f521c6f7a9269631c812f02da5251e4b1b80322b416d90db6",
+          "sha256": "8fd6f3307a30b0d1ca9160fa0cc2bb0c0dabf88f676721e8d68cff3a801348ca"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Back/Backpacks/virology.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Clothing/Back/Backpacks/virology.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/2e24b7af2221928e4b844a29408e821b60a5fe29, resprite by pyfya (discord) & sakento (discord) for Space Station 14 server Мёртвый Космос",
+      "consumers": [
+        "ClothingBackpackVirology"
+      ],
+      "baseMetaSha256": "5195b56f93bdbb302c2390f91453036bf093fbffbed9ee42ac5ee0e6ef371016",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "inhand-left",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "baseSha256": "a8ede1bc4b16ddf001bc60d80284a4c8afb010b51b1f768e9ea879ff853ba8d1",
+          "sha256": "39f4368c1f002dd037c39f73d974844e86bcd4be1b7635a71c7fb4030b26db40"
+        },
+        {
+          "name": "inhand-right",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "baseSha256": "540c0da546e42801cb34251d74b41db2f6f99efae11bf6cd2164d2da60909729",
+          "sha256": "838fe31cfb2675d1214254c3369dd13cf19c1940f47c3e39fe371eb3c7c15fa7"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Back/Backpacks/waterbackpack.rsi",
+      "source": "SS14_SS220@56ff814176b0b3a81f7600ad68e3df804f01ebd1:Resources/Textures/Clothing/Back/Backpacks/waterbackpack.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/f7337f1aa9efdcc1403ca4771d638e0634074537, icon-filled by PS3MOIRA",
+      "consumers": [
+        "ClothingBackpackWaterTank"
+      ],
+      "baseMetaSha256": "397cd76a401ecde3ad04c2705a2e5902dd47d22689ff82ba154c654afeabf468",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-BACKPACK",
+          "baseState": {
+            "name": "equipped-BACKPACK",
+            "directions": 4
+          },
+          "baseSha256": "6014b83e346f109f7d27b0894f41392c806c2d5f060d235c86edd702d4fef32f",
+          "sha256": "09a4bf58a24d68a090f4f11ca5cb9e407ed0441f1b26b497ed984f616e7568b3"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Back/Duffels/atmospherics.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Clothing/Back/Duffels/atmospherics.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Modified from tgstation at commit https://github.com/tgstation/tgstation/commit/547852588166c8e091b441e4e67169e156bb09c1 by KingFroozy (Github) for SS14, and modified for corvax by linkblyat (Discord)",
+      "consumers": [
+        "ClothingBackpackDuffelAtmospherics"
+      ],
+      "baseMetaSha256": "434f141026d8fb92fee49c7a16dd97325ef7e40a01c80856aec53192d6a375fe",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-BACKPACK",
+          "baseState": {
+            "name": "equipped-BACKPACK",
+            "directions": 4
+          },
+          "baseSha256": "bd485b5e05b7ba7b4a084a664ed05fbae37fb5d9a67ff20cfdc7d75d89227a77",
+          "sha256": "e0849707dae39b53d9648627b385a99609e587cae214f685c70b46d98d3f59ff"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Back/Duffels/brigmedic.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Clothing/Back/Duffels/brigmedic.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Sprited by Hülle#2562 (Discord), Resprited by MureixloL",
+      "consumers": [
+        "ClothingBackpackDuffelBrigmedic"
+      ],
+      "baseMetaSha256": "241df9ea2d184b352b0b45cb0a8e3e4f58fba48232d2e88409e986893bfccbc9",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-BACKPACK",
+          "baseState": {
+            "name": "equipped-BACKPACK",
+            "directions": 4
+          },
+          "baseSha256": "aba4de03f470cfda407534ca2a4d629bc04b9d16fb4d30d73871a23d33e584fd",
+          "sha256": "37b6c08094791c59006dd5258b1f734627dafe59602d9c8426084401a56e3bcd"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Back/Duffels/captain.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Clothing/Back/Duffels/captain.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/547852588166c8e091b441e4e67169e156bb09c1, resprite created by svarshiksatanist on discord",
+      "consumers": [
+        "ClothingBackpackDuffelCaptain"
+      ],
+      "baseMetaSha256": "5195b56f93bdbb302c2390f91453036bf093fbffbed9ee42ac5ee0e6ef371016",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-BACKPACK",
+          "baseState": {
+            "name": "equipped-BACKPACK",
+            "directions": 4
+          },
+          "baseSha256": "b5aaccf6d232ebd3ce82b4a095edc33931e228e6f7699f789480317869abbdb0",
+          "sha256": "dc5d5d4b77fbbd0826a949172375ab45b79ec155893b5db1fba48312bc9cdfcd"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Back/Duffels/cargo.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Clothing/Back/Duffels/cargo.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Modified from tgstation at commit https://github.com/tgstation/tgstation/commit/547852588166c8e091b441e4e67169e156bb09c1 by potato1234x (Github) for SS14, resprite by mureixlol",
+      "consumers": [
+        "ClothingBackpackDuffelCargo"
+      ],
+      "baseMetaSha256": "a23631d11fee66e0037f464a0760f790c9e5c8c865ae4b561d3036a98ef1230c",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-BACKPACK",
+          "baseState": {
+            "name": "equipped-BACKPACK",
+            "directions": 4
+          },
+          "baseSha256": "e2d17401bf770f6608dc483e54c3506ca17e7532a5de938e9f773fb328c0b0b5",
+          "sha256": "7b607233ed0151058b42d73817c2b42dcd9c47a138d2e09a7f202e68f067ee63"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Back/Duffels/chemistry.rsi",
+      "source": "SS14_SS220@56ff814176b0b3a81f7600ad68e3df804f01ebd1:Resources/Textures/Clothing/Back/Duffels/chemistry.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/2e24b7af2221928e4b844a29408e821b60a5fe29",
+      "consumers": [
+        "ClothingBackpackDuffelChemistry"
+      ],
+      "baseMetaSha256": "240a0c10059ae8ce435b9743c98218461447977f0e17b185b39cbf4bb75339fb",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-BACKPACK",
+          "baseState": {
+            "name": "equipped-BACKPACK",
+            "directions": 4
+          },
+          "baseSha256": "ec767143bed75e9aa7b6618d9788e25089080393ac342b86e84c290d4ae1e611",
+          "sha256": "91c733b37852bd5faee687aa76210d012cc3dd442a12ef56d30cc4a33ce8060f"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Back/Duffels/clown.rsi",
+      "source": "SS14_SS220@56ff814176b0b3a81f7600ad68e3df804f01ebd1:Resources/Textures/Clothing/Back/Duffels/clown.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/547852588166c8e091b441e4e67169e156bb09c1",
+      "consumers": [
+        "ClothingBackpackDuffelClown"
+      ],
+      "baseMetaSha256": "5195b56f93bdbb302c2390f91453036bf093fbffbed9ee42ac5ee0e6ef371016",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-BACKPACK",
+          "baseState": {
+            "name": "equipped-BACKPACK",
+            "directions": 4
+          },
+          "baseSha256": "846564f97faf2336066b8735205f567d1b678355fbeb65af5b850e6150dc36d0",
+          "sha256": "ebf81748463211b33422aeb010594691ccaad56fd5f0e5f38b152dae36c6a0e2"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Back/Duffels/duffel.rsi",
+      "source": "SS14_SS220@56ff814176b0b3a81f7600ad68e3df804f01ebd1:Resources/Textures/Clothing/Back/Duffels/duffel.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/547852588166c8e091b441e4e67169e156bb09c1",
+      "consumers": [
+        "ClothingBackpackDuffel"
+      ],
+      "baseMetaSha256": "5195b56f93bdbb302c2390f91453036bf093fbffbed9ee42ac5ee0e6ef371016",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-BACKPACK",
+          "baseState": {
+            "name": "equipped-BACKPACK",
+            "directions": 4
+          },
+          "baseSha256": "8614f77c18dbfebf13e25ee5619b0d1a292878f6f7f56a3d484a4512a810d63b",
+          "sha256": "4ca4dff03a79faeb655f7f7c94ad72620d3434cab4a366560154dada6c2c0ad4"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Back/Duffels/engineering.rsi",
+      "source": "SS14_SS220@56ff814176b0b3a81f7600ad68e3df804f01ebd1:Resources/Textures/Clothing/Back/Duffels/engineering.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/547852588166c8e091b441e4e67169e156bb09c1",
+      "consumers": [
+        "ClothingBackpackDuffelEngineering"
+      ],
+      "baseMetaSha256": "5195b56f93bdbb302c2390f91453036bf093fbffbed9ee42ac5ee0e6ef371016",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-BACKPACK",
+          "baseState": {
+            "name": "equipped-BACKPACK",
+            "directions": 4
+          },
+          "baseSha256": "319eaf75e5e2841359e85661bf5c0d4a96ce7bc348b2c70f71c82f08102f283b",
+          "sha256": "f67b728a3c94fb3c8b89608cd2f7b99d3d1b85704ffc31020fd6bf7fed4d7a14"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Back/Duffels/genetics.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Clothing/Back/Duffels/genetics.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/15c87fd15fe205e4fc71997e48311e06ff02a1d4, Resprited by Mureixlol",
+      "consumers": [
+        "ClothingBackpackDuffelGenetics"
+      ],
+      "baseMetaSha256": "cd61839fa674fd5528366fb93d704e5f6b793d61e967aebd357b1b8c7d6087b8",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-BACKPACK",
+          "baseState": {
+            "name": "equipped-BACKPACK",
+            "directions": 4
+          },
+          "baseSha256": "0a8f29d0ef95145a05c4150a07bb21bfc43ba3cabd262179a64b2870c4ce7fce",
+          "sha256": "475352fd043052b8b2c9402459ec4538cedcd6d411ad7d87110a456d852e99a6"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Back/Duffels/holding.rsi",
+      "source": "SS14_SS220@56ff814176b0b3a81f7600ad68e3df804f01ebd1:Resources/Textures/Clothing/Back/Duffels/holding.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from Citadelstation at commit https://github.com/Citadel-Station-13/Citadel-Station-13/commit/0a4a0fadb32e3245f8bc2ee03f88d776de1852b5",
+      "consumers": [
+        "ClothingBackpackDuffelHolding"
+      ],
+      "baseMetaSha256": "9e2cdb715353e4e164148e3737ce210d8502b9356b40644a128b5854e1fa4de2",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-BACKPACK",
+          "baseState": {
+            "name": "equipped-BACKPACK",
+            "directions": 4
+          },
+          "baseSha256": "4e2e616455007351729de8771539d2b8e407a1da404e2309d49a284122559857",
+          "state": {
+            "name": "equipped-BACKPACK",
+            "directions": 4,
+            "delays": [
+              [
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1
+              ],
+              [
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1
+              ],
+              [
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1
+              ],
+              [
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1
+              ]
+            ]
+          },
+          "sha256": "cd385e56163a56e6cd5437c1ccf751e5a849edeb74ff0460323e45f4d4672a29"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Back/Duffels/hydroponics.rsi",
+      "source": "SS14_SS220@56ff814176b0b3a81f7600ad68e3df804f01ebd1:Resources/Textures/Clothing/Back/Duffels/hydroponics.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/547852588166c8e091b441e4e67169e156bb09c1. Modified by potato1234x (github) for SS14",
+      "consumers": [
+        "ClothingBackpackDuffelHydroponics"
+      ],
+      "baseMetaSha256": "ad026cfb3d56249a03a1606b8d4e0dd3ee5207785700f7e5761ef6079ef7ee91",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-BACKPACK",
+          "baseState": {
+            "name": "equipped-BACKPACK",
+            "directions": 4
+          },
+          "baseSha256": "0697501d73151556fa19ea51709ccb4d1a2e8ed869cdb5bb6c1353d7fe296e92",
+          "sha256": "123ad6b25c72d542f10b1e9103023c54095f41d7f23d3a7417a4918e99a58e54"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Back/Duffels/medical.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Clothing/Back/Duffels/medical.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/547852588166c8e091b441e4e67169e156bb09c1, resprite by pyfya (discord) & sakento (discord) for Space Station 14 server Мёртвый Космос",
+      "consumers": [
+        "ClothingBackpackDuffelMedical"
+      ],
+      "baseMetaSha256": "240a0c10059ae8ce435b9743c98218461447977f0e17b185b39cbf4bb75339fb",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-BACKPACK",
+          "baseState": {
+            "name": "equipped-BACKPACK",
+            "directions": 4
+          },
+          "baseSha256": "20a5c598c5fa1f4fa1b59534e25cc145f298583287cbb3c0285ef085f712c636",
+          "sha256": "6b52d5ce0f815ca22ad1ac57bfbedfaff04eada6d1b81a476e26726a4b4f3f5e"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Back/Duffels/mime.rsi",
+      "source": "SS14_SS220@56ff814176b0b3a81f7600ad68e3df804f01ebd1:Resources/Textures/Clothing/Back/Duffels/mime.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/547852588166c8e091b441e4e67169e156bb09c1",
+      "consumers": [
+        "ClothingBackpackDuffelMime"
+      ],
+      "baseMetaSha256": "240a0c10059ae8ce435b9743c98218461447977f0e17b185b39cbf4bb75339fb",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-BACKPACK",
+          "baseState": {
+            "name": "equipped-BACKPACK",
+            "directions": 4
+          },
+          "baseSha256": "1f5634f799091980f3e3f22fba9a14451ae20af45972c22cd76e8a86e27d44e6",
+          "sha256": "8c0071da9b6079b69370309a567f12de3d8add367b4cbfd1e8b3addcb678ed71"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Back/Duffels/salvage.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Clothing/Back/Duffels/salvage.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/eeb99fcbde07bcf2e8bce93383744e3e142839df",
+      "consumers": [
+        "ClothingBackpackDuffelSalvage"
+      ],
+      "baseMetaSha256": "02c880dcd142cf84308f482a6db0eb11749427721dbb832cc578cf8c5ad11dc0",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-BACKPACK",
+          "baseState": {
+            "name": "equipped-BACKPACK",
+            "directions": 4
+          },
+          "baseSha256": "8a5b8b04e17698ef7ea8ee0c50b4fd21211455000cca0d643cbf379269107f19",
+          "sha256": "67ccb714d7925db5609b3cb69430aef8d8018a8dc1279f017a3b5521b2732e50"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Back/Duffels/science.rsi",
+      "source": "SS14_SS220@56ff814176b0b3a81f7600ad68e3df804f01ebd1:Resources/Textures/Clothing/Back/Duffels/science.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/2e24b7af2221928e4b844a29408e821b60a5fe29",
+      "consumers": [
+        "ClothingBackpackDuffelScience"
+      ],
+      "baseMetaSha256": "240a0c10059ae8ce435b9743c98218461447977f0e17b185b39cbf4bb75339fb",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-BACKPACK",
+          "baseState": {
+            "name": "equipped-BACKPACK",
+            "directions": 4
+          },
+          "baseSha256": "8233054f3a9229bb2470e23ea2dbcdadf286ea4a5941161ad01819c6df752391",
+          "sha256": "08104c1ac502cc1b572e15d87d2f98479bd34b17596bb51c00055edcaa973d37"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Back/Duffels/security.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Clothing/Back/Duffels/security.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/547852588166c8e091b441e4e67169e156bb09c1, tweak by @mureixlol",
+      "consumers": [
+        "ClothingBackpackDuffelSecurity"
+      ],
+      "baseMetaSha256": "5195b56f93bdbb302c2390f91453036bf093fbffbed9ee42ac5ee0e6ef371016",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-BACKPACK",
+          "baseState": {
+            "name": "equipped-BACKPACK",
+            "directions": 4
+          },
+          "baseSha256": "3f440d232221132e5d5e3d2f696db0b976d4756cba9875439c7118244f820f0b",
+          "sha256": "62863827545c81728aab34f5f09077491142a0618fabc3bb8850329125e879c0"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Back/Duffels/syndicate.rsi",
+      "source": "SS14_SS220@56ff814176b0b3a81f7600ad68e3df804f01ebd1:Resources/Textures/Clothing/Back/Duffels/syndicate.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/547852588166c8e091b441e4e67169e156bb09c1, modified Syndi medic bag to change red cross for blue to avoid Geneva issues by CDWimmer (GitHub).",
+      "consumers": [
+        "ClothingBackpackDuffelSyndicate",
+        "ClothingBackpackDuffelSyndicateAmmo",
+        "ClothingBackpackDuffelSyndicateMedical"
+      ],
+      "baseMetaSha256": "c76ca4f4590aee80c72e9b4b748124426b586250e06a3f870be514210fa6d846",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "ammo-equipped-BACKPACK",
+          "baseState": {
+            "name": "ammo-equipped-BACKPACK",
+            "directions": 4
+          },
+          "baseSha256": "c58f10b38c60aa114c55336c1d5ddab3e9247eeaedc071fee62b379c54818ad8",
+          "sha256": "140664e49a6579a6bb74d05afbd8e74deb6307f2e3415a8abddde77dcfd2ef92"
+        },
+        {
+          "name": "equipped-BACKPACK",
+          "baseState": {
+            "name": "equipped-BACKPACK",
+            "directions": 4
+          },
+          "baseSha256": "110e8c9bfcfc4126a183aa53148df40d2817d8a740320d0e7376c70719c10854",
+          "sha256": "5c3517c99e3669d65a663a6031cced9b8301276445e0ae5d72ff57f3cf86c5d9"
+        },
+        {
+          "name": "med-equipped-BACKPACK",
+          "baseState": {
+            "name": "med-equipped-BACKPACK",
+            "directions": 4
+          },
+          "baseSha256": "f00881dc0606d2e1391f938dee00cd1f45dfbc737456647a61f5025d49f7d8d4",
+          "sha256": "b93c5db90f145c19d3d6b9c4dd8fca90280f74ccb929c232b0bf4e68507edcfe"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Back/Duffels/virology.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Clothing/Back/Duffels/virology.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/15c87fd15fe205e4fc71997e48311e06ff02a1d4, Resprited by Mureixlol",
+      "consumers": [
+        "ClothingBackpackDuffelVirology"
+      ],
+      "baseMetaSha256": "cd61839fa674fd5528366fb93d704e5f6b793d61e967aebd357b1b8c7d6087b8",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-BACKPACK",
+          "baseState": {
+            "name": "equipped-BACKPACK",
+            "directions": 4
+          },
+          "baseSha256": "4e19cc0e9c42b34532c65bf5cee77e3b1a1100a1abb3e697901868177decf5fe",
+          "sha256": "8ffd0d3ed5986c544c904066c9444728ba4554d32341135c6e5e38ef3dd2e3bb"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Back/Satchels/atmospherics.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Clothing/Back/Satchels/atmospherics.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/2e24b7af2221928e4b844a29408e821b60a5fe29, modified by linkblyat (Discord)",
+      "consumers": [
+        "ClothingBackpackSatchelAtmospherics"
+      ],
+      "baseMetaSha256": "434f141026d8fb92fee49c7a16dd97325ef7e40a01c80856aec53192d6a375fe",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-BACKPACK",
+          "baseState": {
+            "name": "equipped-BACKPACK",
+            "directions": 4
+          },
+          "baseSha256": "c8ba58bcfe0dfd48fbc366fefd501c63e8d577a86c2dbfa65380193b5c39ef4c",
+          "sha256": "a57691f3b69ed672d1c3ecfc9edfcf38b71cf6815890772ed8bdb6670cfb1fb9"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Back/Satchels/brigmedic.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Clothing/Back/Satchels/brigmedic.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Sprited by Hülle#2562 (Discord), Resprited by MureixloL",
+      "consumers": [
+        "ClothingBackpackSatchelBrigmedic"
+      ],
+      "baseMetaSha256": "241df9ea2d184b352b0b45cb0a8e3e4f58fba48232d2e88409e986893bfccbc9",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-BACKPACK",
+          "baseState": {
+            "name": "equipped-BACKPACK",
+            "directions": 4
+          },
+          "baseSha256": "2f3e5d85bc6e7c913edf8397fb910747f4f2627818ad1d2c8b77351a0cc602de",
+          "sha256": "164bb60c0277da63133993e7b119e30c7dafbafca6eda5c062a5882a30f1968b"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Back/Satchels/captain.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Clothing/Back/Satchels/captain.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/2e24b7af2221928e4b844a29408e821b60a5fe29, resprite created by svarshiksatanist on discord",
+      "consumers": [
+        "ClothingBackpackSatchelCaptain"
+      ],
+      "baseMetaSha256": "5195b56f93bdbb302c2390f91453036bf093fbffbed9ee42ac5ee0e6ef371016",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-BACKPACK",
+          "baseState": {
+            "name": "equipped-BACKPACK",
+            "directions": 4
+          },
+          "baseSha256": "c89e834f8d06d5de7a27fc3b00d4ead392d4cadcd111e15267139920a0aa448c",
+          "sha256": "774285201ba545bf4994f26ad4b63cc267c1a8ff22f38784042bc352c039220a"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Back/Satchels/cargo.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Clothing/Back/Satchels/cargo.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Modified from tgstation at commit https://github.com/tgstation/tgstation/commit/547852588166c8e091b441e4e67169e156bb09c1 by potato1234x (Github) for SS14, resprite by mureixlol",
+      "consumers": [
+        "ClothingBackpackSatchelCargo"
+      ],
+      "baseMetaSha256": "a23631d11fee66e0037f464a0760f790c9e5c8c865ae4b561d3036a98ef1230c",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-BACKPACK",
+          "baseState": {
+            "name": "equipped-BACKPACK",
+            "directions": 4
+          },
+          "baseSha256": "08e359a03bb8060d6041803fa50163897f9be11df7ea6d74600d1798932da0be",
+          "sha256": "021e9cc5c22dc37333cc2e81b5d231c7a86d1f9c5feebaad27687e35a1bf14f7"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Back/Satchels/chemistry.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Clothing/Back/Satchels/chemistry.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/2e24b7af2221928e4b844a29408e821b60a5fe29",
+      "consumers": [
+        "ClothingBackpackSatchelChemistry"
+      ],
+      "baseMetaSha256": "5195b56f93bdbb302c2390f91453036bf093fbffbed9ee42ac5ee0e6ef371016",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-BACKPACK",
+          "baseState": {
+            "name": "equipped-BACKPACK",
+            "directions": 4
+          },
+          "baseSha256": "b90d8bca7628b3b722a36cd664e989bb17fe42e7ff87ac61440d00e3477a5c7e",
+          "sha256": "6a927e71eea3ebfc50ee3f8b1dfdf83c04f2806259f824a47dc0f3bbfdb6df94"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Back/Satchels/chemistry.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Clothing/Back/Satchels/chemistry.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/2e24b7af2221928e4b844a29408e821b60a5fe29, modified by linkblyat (Discord), monkey state by mally0352 (Discord), resprite by pyfya (discord) & sakento (discord) for Space Station 14 server Мёртвый Космос",
+      "consumers": [
+        "ClothingBackpackSatchelChemistry"
+      ],
+      "baseMetaSha256": "5195b56f93bdbb302c2390f91453036bf093fbffbed9ee42ac5ee0e6ef371016",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "inhand-left",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "baseSha256": "4d58dc36952e697cb664e57e6dfb711065607ef404f95200be86efdf4997af3b",
+          "sha256": "e79a3db1f34fa9836f1dd9b294441119dabac48b5ce1d3303cdf65b7b18b8ba9"
+        },
+        {
+          "name": "inhand-right",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "baseSha256": "9cdb7b990499aa52c8ab00f0a59e8c3d7e24b8a65f495fec42b4461d5778de38",
+          "sha256": "4168462b0bf6c48cbf7ed9eda3f973d0f61f413959c33590630ac4001e09cd40"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Back/Satchels/clown.rsi",
+      "source": "SS14_SS220@56ff814176b0b3a81f7600ad68e3df804f01ebd1:Resources/Textures/Clothing/Back/Satchels/clown.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Made by lzk228(discord 455630609641897984)",
+      "consumers": [
+        "ClothingBackpackSatchelClown"
+      ],
+      "baseMetaSha256": "38bc19953c3224e324c97229968db2a6a55467ef937608c6c58362886f78e2b4",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-BACKPACK",
+          "baseState": {
+            "name": "equipped-BACKPACK",
+            "directions": 4
+          },
+          "baseSha256": "b5dfeca95f28963d5e095ef1dec17c5f371b4aea19abaa3ff41666280ec49f38",
+          "sha256": "2e55e18b4cdd396202db03657fc9bfa2b3ce62ea1ed22f369467cfb7eb2ce7bb"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Back/Satchels/engineering.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Clothing/Back/Satchels/engineering.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/2e24b7af2221928e4b844a29408e821b60a5fe29",
+      "consumers": [
+        "ClothingBackpackSatchelEngineering"
+      ],
+      "baseMetaSha256": "5195b56f93bdbb302c2390f91453036bf093fbffbed9ee42ac5ee0e6ef371016",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-BACKPACK",
+          "baseState": {
+            "name": "equipped-BACKPACK",
+            "directions": 4
+          },
+          "baseSha256": "fe4eb7b021b58177b2cd461404f0ac36565d8bf8701f78660fb51a3888ecb892",
+          "sha256": "03a3fc2e15bd474681d20faaceec76fbe6618c12a39ea5310cc8ac76a0fd6421"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Back/Satchels/genetics.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Clothing/Back/Satchels/genetics.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Modified from tgstation at commit https://github.com/tgstation/tgstation/commit/15c87fd15fe205e4fc71997e48311e06ff02a1d4, Resprited by Mureixlol",
+      "consumers": [
+        "ClothingBackpackSatchelGenetics"
+      ],
+      "baseMetaSha256": "f4d78a17c8f31531623496d33b6074e608f33bbfc9a461e70a2fa96fcfc4d82e",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-BACKPACK",
+          "baseState": {
+            "name": "equipped-BACKPACK",
+            "directions": 4
+          },
+          "baseSha256": "aea45ae5b87190fc2f54c505ff797c6421253fe9da4c5e6abc399e6cf391071f",
+          "sha256": "aac6294acc14ffd75cf1a43fc2f8807c7157b4b88ff0894b506cfc4903caaaf1"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Back/Satchels/holding.rsi",
+      "source": "SS14_SS220@56ff814176b0b3a81f7600ad68e3df804f01ebd1:Resources/Textures/Clothing/Back/Satchels/holding.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from Citadelstation at commit https://github.com/Citadel-Station-13/Citadel-Station-13/commit/0a4a0fadb32e3245f8bc2ee03f88d776de1852b5",
+      "consumers": [
+        "ClothingBackpackSatchelHolding"
+      ],
+      "baseMetaSha256": "9e2cdb715353e4e164148e3737ce210d8502b9356b40644a128b5854e1fa4de2",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-BACKPACK",
+          "baseState": {
+            "name": "equipped-BACKPACK",
+            "directions": 4
+          },
+          "baseSha256": "f2e4cc524467cd9f329210986143a8c1c849c4ed6bb2457f52920a0d5787a116",
+          "state": {
+            "name": "equipped-BACKPACK",
+            "directions": 4,
+            "delays": [
+              [
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1
+              ],
+              [
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1
+              ],
+              [
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1
+              ],
+              [
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1
+              ]
+            ]
+          },
+          "sha256": "69440038236c6ec9cd7684b43547ed965eb6923d839f06831649b61293eacb27"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Back/Satchels/hydroponics.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Clothing/Back/Satchels/hydroponics.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/2e24b7af2221928e4b844a29408e821b60a5fe29",
+      "consumers": [
+        "ClothingBackpackSatchelHydroponics"
+      ],
+      "baseMetaSha256": "5195b56f93bdbb302c2390f91453036bf093fbffbed9ee42ac5ee0e6ef371016",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-BACKPACK",
+          "baseState": {
+            "name": "equipped-BACKPACK",
+            "directions": 4
+          },
+          "baseSha256": "ff7b7ed3605f352b841d283f91908038d36f79af884b9bdb39930b61458534b2",
+          "sha256": "2079e094ca8f8197347329f8047525161012fda5d3e95a0b0b81d34f75c91588"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Back/Satchels/leather.rsi",
+      "source": "SS14_CorvaxGoob@ac1a461b21d69e213a1fc11e7c89cef514677333:Resources/Textures/Clothing/Back/Satchels/leather.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation. icon from https://github.com/tgstation/tgstation/commit/c4ce2e965d33f3491173964fcbee3e43c0839bae , inhand-left and inhand-right from https://github.com/tgstation/tgstation/commit/a340fbac628722955b98c7d082bb8a3bb3ef664b , equipped-BACKPACK from https://github.com/tgstation/tgstation/commit/f13f1fba5350c90d1f09476471bb1cc296f0ad3b",
+      "consumers": [
+        "ClothingBackpackSatchelLeather"
+      ],
+      "baseMetaSha256": "150fefa5a761000536f18e9884aacc881e78a89efa1a7ee25894338ae01541ef",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-BACKPACK",
+          "baseState": {
+            "name": "equipped-BACKPACK",
+            "directions": 4
+          },
+          "baseSha256": "d3ca84a34388375ed0ba535f257e161f297c103e14228f82387e242fbf505677",
+          "sha256": "79c41d8a50fc268ac7d814853f6e503d626b0c7eee6ee8374ca2331456bd2bdd"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Back/Satchels/medical.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Clothing/Back/Satchels/medical.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/2e24b7af2221928e4b844a29408e821b60a5fe29",
+      "consumers": [
+        "ClothingBackpackSatchelMedical"
+      ],
+      "baseMetaSha256": "5195b56f93bdbb302c2390f91453036bf093fbffbed9ee42ac5ee0e6ef371016",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-BACKPACK",
+          "baseState": {
+            "name": "equipped-BACKPACK",
+            "directions": 4
+          },
+          "baseSha256": "129a67fbb554e08b15a52c62c6babd418829964bb8433f666bb9a2729002d53a",
+          "sha256": "c70c0bec50d63c0d824a22ea669e3d701c183ef1da6944c4cd3caccdd785bd93"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Back/Satchels/medical.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Clothing/Back/Satchels/medical.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/2e24b7af2221928e4b844a29408e821b60a5fe29, modified by linkblyat (Discord), monkey state by mally0352 (Discord), resprite by pyfya (discord) & sakento (discord) for Space Station 14 server Мёртвый Космос",
+      "consumers": [
+        "ClothingBackpackSatchelMedical"
+      ],
+      "baseMetaSha256": "5195b56f93bdbb302c2390f91453036bf093fbffbed9ee42ac5ee0e6ef371016",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "inhand-left",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "baseSha256": "b0f07541b64571c8ac0766702e80c1608bcbbdbd2d302683371c4417df940d73",
+          "sha256": "ea69b506865b60a066b4b63424646096400be27c613eb940d332c126cdb7d2a1"
+        },
+        {
+          "name": "inhand-right",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "baseSha256": "1ac150a7e0fe329ddd1b01e3e12b3286f42fc32c97c5ef1f31f24693d441aeb5",
+          "sha256": "164eb617d85b9176d2701e1730755280fe87b01b1c13038ad1026aa23917bfc5"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Back/Satchels/mime.rsi",
+      "source": "SS14_SS220@56ff814176b0b3a81f7600ad68e3df804f01ebd1:Resources/Textures/Clothing/Back/Satchels/mime.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Made by mureixlol (discord)",
+      "consumers": [
+        "ClothingBackpackSatchelMime"
+      ],
+      "baseMetaSha256": "6eb7379493195e48d3c49ce0f07724fbfb65522d8d004edbd18824af64982c9f",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-BACKPACK",
+          "baseState": {
+            "name": "equipped-BACKPACK",
+            "directions": 4
+          },
+          "baseSha256": "4980e3a0d72b7321fb95010434df50feba036d66a734980da849724c37baf0f9",
+          "sha256": "85d5c3a243cc1b252cb34b250d6067ecfbd067d3230dcca2f0cffe5667568105"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Back/Satchels/ninja.rsi",
+      "source": "SS14_SS220@56ff814176b0b3a81f7600ad68e3df804f01ebd1:Resources/Textures/Clothing/Back/Satchels/ninja.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Sprites by YoungThugSS14 (Github) ",
+      "consumers": [
+        "ClothingBackpackSatchelNinja"
+      ],
+      "baseMetaSha256": "c7ea66afdc13c9a8a564c3469488478a1676f1d219917b90d6fc25a140b4e2d0",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-BACKPACK",
+          "baseState": {
+            "name": "equipped-BACKPACK",
+            "directions": 4
+          },
+          "baseSha256": "c256911677a860a5dcda00cb349dde60bc46427760da385c36ed341c008e8e38",
+          "sha256": "8cac906e8bd6f518c94b934d635af84b37c102ccaeae96cb9d044af52884a83c"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Back/Satchels/salvage.rsi",
+      "source": "SS14_SS220@56ff814176b0b3a81f7600ad68e3df804f01ebd1:Resources/Textures/Clothing/Back/Satchels/salvage.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/2e24b7af2221928e4b844a29408e821b60a5fe29",
+      "consumers": [
+        "ClothingBackpackSatchelSalvage"
+      ],
+      "baseMetaSha256": "02c880dcd142cf84308f482a6db0eb11749427721dbb832cc578cf8c5ad11dc0",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-BACKPACK",
+          "baseState": {
+            "name": "equipped-BACKPACK",
+            "directions": 4
+          },
+          "baseSha256": "1233e6d219da213ac01dadb5d673ed6b30ceb7dfff9f4ff0e675bf06749a9caf",
+          "sha256": "911d5b8dff6a0205d110166dbee587a8604423e22ab21794bcf7848648980d43"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Back/Satchels/satchel.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Clothing/Back/Satchels/satchel.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/2e24b7af2221928e4b844a29408e821b60a5fe29",
+      "consumers": [
+        "ClothingBackpackSatchel"
+      ],
+      "baseMetaSha256": "5195b56f93bdbb302c2390f91453036bf093fbffbed9ee42ac5ee0e6ef371016",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-BACKPACK",
+          "baseState": {
+            "name": "equipped-BACKPACK",
+            "directions": 4
+          },
+          "baseSha256": "2b98733c5262969c4e2819d52458183f596766bfbc1ac96ef3d2094f49392e84",
+          "sha256": "2c5708b8fc08696dc7496a20f43c1fbe1191b5ef5efeec356a3ea0b54e63611c"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Back/Satchels/science.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Clothing/Back/Satchels/science.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/2e24b7af2221928e4b844a29408e821b60a5fe29",
+      "consumers": [
+        "ClothingBackpackSatchelScience"
+      ],
+      "baseMetaSha256": "5195b56f93bdbb302c2390f91453036bf093fbffbed9ee42ac5ee0e6ef371016",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-BACKPACK",
+          "baseState": {
+            "name": "equipped-BACKPACK",
+            "directions": 4
+          },
+          "baseSha256": "b0f7470d8b1706aeaed66400578c4591657bb6ad74c35a9e4733ef2683e7138b",
+          "sha256": "902c1b05990df82a4869a7f9128312983c36790bca64974dada7c6e60f684ea6"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Back/Satchels/science.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Clothing/Back/Satchels/science.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/2e24b7af2221928e4b844a29408e821b60a5fe29, modified by linkblyat (Discord), monkey state by mally0352 (Discord). inhand recoloured by KingFroozy (github) for Space station 14 server Мёртвый космос",
+      "consumers": [
+        "ClothingBackpackSatchelScience"
+      ],
+      "baseMetaSha256": "5195b56f93bdbb302c2390f91453036bf093fbffbed9ee42ac5ee0e6ef371016",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "inhand-left",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "baseSha256": "ceac3bb12a635bdc388eb1bdc3faa1ec7c056c50a3e508b224b47a7c31ad4e4a",
+          "sha256": "e4adfc4a2445f9f2163ddd426b12a655b8e3c05a086b8c40109272d077c25672"
+        },
+        {
+          "name": "inhand-right",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "baseSha256": "2cbd11dcf57ba77b5324957af487ddccbd0e726eebabc30e2743ec8a7e9b186b",
+          "sha256": "f643b2901148afa2f05bce7f368d285daf17a00c7a0f7c79b71414177e5b17db"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Back/Satchels/security.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Clothing/Back/Satchels/security.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/2e24b7af2221928e4b844a29408e821b60a5fe29, tweak by @mureixlol",
+      "consumers": [
+        "ClothingBackpackSatchelSecurity"
+      ],
+      "baseMetaSha256": "5195b56f93bdbb302c2390f91453036bf093fbffbed9ee42ac5ee0e6ef371016",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-BACKPACK",
+          "baseState": {
+            "name": "equipped-BACKPACK",
+            "directions": 4
+          },
+          "baseSha256": "542c337ca631aa425b2419555aabd6f674f292e8209f43e88f0888a606842c1e",
+          "sha256": "e7d1c2d77cf5b3aa7e86b904825ccf3055b9923e39db6d4968f80a9807953c52"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Back/Satchels/smuggler.rsi",
+      "source": "SS14_SS220@56ff814176b0b3a81f7600ad68e3df804f01ebd1:Resources/Textures/Clothing/Back/Satchels/smuggler.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at https://github.com/tgstation/tgstation/commit/a8056c6ba7f5367934ef829116e57d743226e1f0, folded by princesscheeseballs (Discord)(https://github.com/Pronana).",
+      "consumers": [
+        "ClothingBackpackSatchelSmuggler",
+        "ClothingBackpackSatchelSmugglerFilled",
+        "ClothingBackpackSatchelSmugglerUnanchored",
+        "RandomSatchelSpawner",
+        "SatchelThief"
+      ],
+      "baseMetaSha256": "213667adc53c0c01a00e7c642c9d474c76587fd854c841e2e6500388c3313821",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-BACKPACK",
+          "baseState": {
+            "name": "equipped-BACKPACK",
+            "directions": 4
+          },
+          "baseSha256": "2b98733c5262969c4e2819d52458183f596766bfbc1ac96ef3d2094f49392e84",
+          "sha256": "78b781871109c8ecaf1d578dead4cbfa4d41e4a3e9494a05841064ff2f7001d9"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Back/Satchels/virology.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Clothing/Back/Satchels/virology.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Modified from tgstation at commit https://github.com/tgstation/tgstation/commit/547852588166c8e091b441e4e67169e156bb09c1, Resprited by Mureixlol",
+      "consumers": [
+        "ClothingBackpackSatchelVirology"
+      ],
+      "baseMetaSha256": "c9d9a46dd77cd5858700a595bd1f54586ab70a5298fbe6dddee819c2ba948d66",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-BACKPACK",
+          "baseState": {
+            "name": "equipped-BACKPACK",
+            "directions": 4
+          },
+          "baseSha256": "a42d0dbd47aa409e9e1effbd1b1f927d01633522eb308ae7103ed2b044c0926b",
+          "sha256": "7afd67cbf860de698c38fd575e93eebfbf372b186c91dca724527c88c2c217a0"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Belt/mercwebbing.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Clothing/Belt/mercwebbing.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "modified sprite from Jackal298 based on the sprite from tgstation at commit https://github.com/tgstation/tgstation/commit/c838ba21dae97db345e0113f99596decd1d66039. Minor vox edit by jckspjf (GitHub)",
+      "consumers": [
+        "ClothingBeltMercWebbing"
+      ],
+      "baseMetaSha256": "f08ced1aa7ccdaaee83eac1daf5d14cf6f68ac1174e5758ea64ad5bda2c5dc51",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-BELT-vox",
+          "add": true,
+          "state": {
+            "name": "equipped-BELT-vox",
+            "directions": 4
+          },
+          "sha256": "1b5bf7ae94cd37efcbb06eb6eaababca7d86b164139f68dc47e106d175e92151"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Belt/militarywebbing.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Clothing/Belt/militarywebbing.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/c838ba21dae97db345e0113f99596decd1d66039. Minor vox edit by jckspjf (GitHub)",
+      "consumers": [
+        "ClothingBeltMilitaryWebbing"
+      ],
+      "baseMetaSha256": "e71d48fc91a376d44ca800cd4e57b9afc2af32ad07ee00512db60cd8f89f9828",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-BELT-vox",
+          "add": true,
+          "state": {
+            "name": "equipped-BELT-vox",
+            "directions": 4
+          },
+          "sha256": "9e611013d149104673825c47530ec64f505c5d326490e39f506657c5f24b7ba5"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Belt/militarywebbingmed.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Clothing/Belt/militarywebbingmed.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/c838ba21dae97db345e0113f99596decd1d66039 and modified by emisse for ss14. Minor vox edit by jckspjf (GitHub)",
+      "consumers": [
+        "ClothingBeltMilitaryWebbingMed"
+      ],
+      "baseMetaSha256": "47cf9d7c4269a28d0e9df041ad2bc529c34dc5f548bccaa805273a2f93d57063",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-BELT-vox",
+          "add": true,
+          "state": {
+            "name": "equipped-BELT-vox",
+            "directions": 4
+          },
+          "sha256": "d704a0a023747d47970ac9a64c63d230256db2cc5001f0e77dc5a491dac32f17"
         }
       ]
     }

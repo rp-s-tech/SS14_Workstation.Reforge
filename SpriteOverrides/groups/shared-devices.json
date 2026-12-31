@@ -5814,6 +5814,1893 @@
           "sha256": "50465d951ee4832111d26395c5f2c77bc671d588b9aaf1bc50a265faeeef25d0"
         }
       ]
+    },
+    {
+      "path": "Objects/Devices/encryption_keys.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Objects/Devices/encryption_keys.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Created by DSC@300074782328750080 for Space Station 14, borg_label taken from https://github.com/vgstation-coders/vgstation13/blob/e71d6c4fba5a51f99b81c295dcaec4fc2f58fb19/icons/mob/screen1.dmi and modified by ArtisticRoomba, crypt states modified by Flareguy for Space Station 14, lawcommand by PERed (discord) for Space Station 14 server Мёртвый Космос",
+      "consumers": [
+        "EncryptionKey",
+        "LootSpawnerEncryptionKey",
+        "UplinkBinaryTranslatorKey",
+        "UplinkHeadsetEncryptionKey",
+        "UplinkRadioImplanter"
+      ],
+      "baseMetaSha256": "c5af31bd4f909ff19ea17e33aa6f0fa34bc68c7ee8f17b19111d8bdd49bc0d87",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "sec_label",
+          "baseState": {
+            "name": "sec_label"
+          },
+          "baseSha256": "8669071b753c76c83ab7a0d6fc1f7c7886cdabd0536fbbcc84bcc306f515fd38",
+          "sha256": "6879659dd5646ea93067cb1b9a3d22aeced81592543b4c82171a3faa565aec82"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Devices/nuke.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Objects/Devices/nuke.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from https://github.com/vgstation-coders/vgstation13/blob/835fd60545178a19064f5df9981dac6e1b220775/icons/obj/stationobjs.dmi, nukefestive by Alekshhh (Github), nuclearbomb_gay by PJB3005",
+      "consumers": [
+        "NuclearBomb",
+        "NuclearBombKeg"
+      ],
+      "baseMetaSha256": "8c43b0bc1910c24322cef92741014b57fd737575edfdee3c28086041cd9eebb9",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "nuclearbomb_base",
+          "baseState": {
+            "name": "nuclearbomb_base"
+          },
+          "baseSha256": "c5d3de82c770309cbecaf7bfa1fd470eed1a9742e2d695dfa9db9fc62ae5e0d4",
+          "sha256": "72847fa6e43740909f4febc0e22093d7783fe555200c58c3bda0ba44251e6d15"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Devices/pda.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Objects/Devices/pda.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at https://github.com/tgstation/tgstation/commit/59f2a4e10e5ba36033c9734ddebfbbdc6157472d, pda-cluwne made by brainfood1183 (github) ss14 | pda-brigmedic and pda-centcom made by PuroSlavKing (Github) | pda-brigemdic resprited by HГјlle#2562 (Discord), pda-pirate made by brainfood1183 (Github), pda-syndi-agent drawn by Ubaser, resprited all by semkagamez (discrod), pda-brigmedic pda-hos pda-interncadet pda-security pda-seniorofficer and pda-warden resprite by pyfya (discord) for Space Station 14 server РњС‘СЂС‚РІС‹Р№ РљРѕСЃРјРѕСЃ, pda-wizard recolour by Velken, resprite by sastr. (discord) for Space Station 14 server РњС‘СЂС‚РІС‹Р№ РљРѕСЃРјРѕСЃ Taken from tgstation at https://github.com/tgstation/tgstation/commit/59f2a4e10e5ba36033c9734ddebfbbdc6157472d, pda-cluwne made by brainfood1183 (github) ss14 | pda-brigmedic and pda-centcom made by PuroSlavKing (Github) | pda-brigemdic resprited by HГјlle#2562 (Discord), pda-pirate made by brainfood1183 (Github), pda-syndi-agent drawn by Ubaser, pda-wizard recolour by Velken, pda-syndi-commander/operative by Archee1 (Github), pda-ninja by ThatGuyUSA (github), made pda-black-centcom by sastr. (discord) for Space Station 14 server Мёртвый Космос, made pda-ninja by sakent0 (discord) for Space Station 14 server Мёртвый Космос, pda-iaaofficer made by golubok_epta for Space Station 14 server Мёртвый Космос\npda-centcom <- pda-centcom (timing)\nws-id_overlay <- id_overlay (copy)\nws-light_overlay <- light_overlay (copy)",
+      "consumers": [
+        "BasePDA",
+        "BaseWidePDA"
+      ],
+      "baseMetaSha256": "28d24157234c63661723151dd63aa9c102995cbb12a0c134fd56c3ec1caf4276",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-BELT",
+          "add": true,
+          "state": {
+            "name": "equipped-BELT",
+            "directions": 4
+          },
+          "sha256": "f3fc579cf9e9df42cda039a3fabefee1b59c2293c0daab84a47266ea374eee4d"
+        },
+        {
+          "name": "equipped-IDCARD",
+          "add": true,
+          "state": {
+            "name": "equipped-IDCARD",
+            "directions": 4
+          },
+          "sha256": "f3fc579cf9e9df42cda039a3fabefee1b59c2293c0daab84a47266ea374eee4d"
+        },
+        {
+          "name": "pda",
+          "baseState": {
+            "name": "pda"
+          },
+          "baseSha256": "680a791970d9d6550a7088296b452016ee74885d686f1d03bf723bb73696b915",
+          "state": {
+            "name": "pda",
+            "delays": [
+              [
+                0.3,
+                0.3,
+                0.3,
+                0.3
+              ]
+            ]
+          },
+          "sha256": "711641e5c3a22deb599f12eaf21c289ba713c353842e6d548c4a10121da72545"
+        },
+        {
+          "name": "pda-atmos",
+          "baseState": {
+            "name": "pda-atmos"
+          },
+          "baseSha256": "4f4f6f05cd2df87d93a946cbe2f6894cbdcc88c1dedd86ec3fd47560fed02755",
+          "state": {
+            "name": "pda-atmos",
+            "delays": [
+              [
+                0.3,
+                0.3,
+                0.3,
+                0.3
+              ]
+            ]
+          },
+          "sha256": "f18ced3fcff845ef40504d9159a63b9a2c833b9bcff525532c4f92df31308348"
+        },
+        {
+          "name": "pda-bartender",
+          "baseState": {
+            "name": "pda-bartender"
+          },
+          "baseSha256": "8dd7e3b821ae16b319afcc9127b1364e48057d111a3082e5ea34c59f25291b08",
+          "state": {
+            "name": "pda-bartender",
+            "delays": [
+              [
+                0.3,
+                0.3,
+                0.3,
+                0.3
+              ]
+            ]
+          },
+          "sha256": "8aa6922f259e9df4cdb3f492f60497656a8389038549209ba52e8f61914e9550"
+        },
+        {
+          "name": "pda-boxer",
+          "baseState": {
+            "name": "pda-boxer"
+          },
+          "baseSha256": "71fa37521f945cf0dae466ccc1e40f87b5b7182dc535a53bdd56b2a6b70c370b",
+          "state": {
+            "name": "pda-boxer",
+            "delays": [
+              [
+                0.3,
+                0.3,
+                0.3,
+                0.3
+              ]
+            ]
+          },
+          "sha256": "8cb141b94c2144955a9671856d4cfd796e7616d1398733b96801d719ea5f4aef"
+        },
+        {
+          "name": "pda-brigmedic",
+          "baseState": {
+            "name": "pda-brigmedic",
+            "delays": [
+              [
+                0.3,
+                0.3,
+                0.3,
+                0.3
+              ]
+            ]
+          },
+          "baseSha256": "f2e0f49321e3f73f2746e84ee4a376a312ea10a00750f65f18d7d2d000f4004f",
+          "sha256": "84b4d686f5f484e5e7bbde466e72adcf31d8532695d2ad64ddb47e67e3b21a9d"
+        },
+        {
+          "name": "pda-captain",
+          "baseState": {
+            "name": "pda-captain"
+          },
+          "baseSha256": "2c0ee831cc83116b0cf248e32de6c90ce2182afd9b59e0fd803258a7c0e04702",
+          "state": {
+            "name": "pda-captain",
+            "delays": [
+              [
+                0.3,
+                0.3,
+                0.3,
+                0.3
+              ]
+            ]
+          },
+          "sha256": "62cd2d088acf7c107935b47d6ad82035267a0d0c3256ced446d5e876eb356cf7"
+        },
+        {
+          "name": "pda-cargo",
+          "baseState": {
+            "name": "pda-cargo"
+          },
+          "baseSha256": "3842e146c14550adc6433760ef525246d2dfb30deb3d8b1682b8697c73c85fd8",
+          "state": {
+            "name": "pda-cargo",
+            "delays": [
+              [
+                0.3,
+                0.3,
+                0.3,
+                0.3
+              ]
+            ]
+          },
+          "sha256": "394a7dc3a1d9498c5a8217c9cd6bb14e0ad4aa461d26059e55cd136cf38c6a4f"
+        },
+        {
+          "name": "pda-ce",
+          "baseState": {
+            "name": "pda-ce"
+          },
+          "baseSha256": "6153ff648fbbcf290c246801b83fea00e9692f7f210e2b77e51126e4fb62c970",
+          "state": {
+            "name": "pda-ce",
+            "delays": [
+              [
+                0.3,
+                0.3,
+                0.3,
+                0.3
+              ]
+            ]
+          },
+          "sha256": "082869805258a1cda60f551e687af61e09e86b98014288fa6cf24c4cd1dad955"
+        },
+        {
+          "name": "pda-centcom",
+          "baseState": {
+            "name": "pda-centcom",
+            "delays": [
+              [
+                1.2,
+                1.2,
+                1.2,
+                1.2
+              ]
+            ]
+          },
+          "baseSha256": "b78902247a93ffabae251d17261c051d6553bc60da0e304148221b86c9229347",
+          "sha256": "607b0ef649b1062fa80d87dadbf86e810712575b4cb889f81616c8ac79fae288"
+        },
+        {
+          "name": "pda-chaplain",
+          "baseState": {
+            "name": "pda-chaplain"
+          },
+          "baseSha256": "9f15b7e856b100b487948e7807314cd029913f4b86e97ac7a031cd290a6316d5",
+          "state": {
+            "name": "pda-chaplain",
+            "delays": [
+              [
+                0.3,
+                0.3,
+                0.3,
+                0.3
+              ]
+            ]
+          },
+          "sha256": "d1765ef6a9185f6d691093312e6c9ed9042591436b5256ac989aecc6df924889"
+        },
+        {
+          "name": "pda-chemistry",
+          "baseState": {
+            "name": "pda-chemistry"
+          },
+          "baseSha256": "1bee4c9edcb67b9beecbbd6ef9e53a35cc10da60c8155fe81fa2dd8090862f77",
+          "state": {
+            "name": "pda-chemistry",
+            "delays": [
+              [
+                0.3,
+                0.3,
+                0.3,
+                0.3
+              ]
+            ]
+          },
+          "sha256": "d89fd0ad70942b207313f926efdfce63d9b0084c0289ac7c2f62c04fdcbeb833"
+        },
+        {
+          "name": "pda-clear",
+          "baseState": {
+            "name": "pda-clear"
+          },
+          "baseSha256": "89bcee0f5cde6e01b2158cd5954022d4cd15de2f5cd5f1cb04b60123fc2e5501",
+          "state": {
+            "name": "pda-clear",
+            "delays": [
+              [
+                0.3,
+                0.3,
+                0.3,
+                0.3
+              ]
+            ]
+          },
+          "sha256": "b9b003160818d7dfba1e9a8e92b5306d7cc22985356d55ccea925ef6d75527ff"
+        },
+        {
+          "name": "pda-clown",
+          "baseState": {
+            "name": "pda-clown"
+          },
+          "baseSha256": "d27fe3a8c0e98ac861c241e6a67788425b10ea0a37d9282159a715bf019bce00",
+          "state": {
+            "name": "pda-clown",
+            "delays": [
+              [
+                0.3,
+                0.3,
+                0.3,
+                0.3
+              ]
+            ]
+          },
+          "sha256": "3b25d2d93492596e5bc641090bf154b65f4bef52c883b707f2a04738f077eddb"
+        },
+        {
+          "name": "pda-cluwne",
+          "baseState": {
+            "name": "pda-cluwne"
+          },
+          "baseSha256": "5f4291cfe04a544096240bd0a2942ef1a17c26b6b77518c7c94566f99281276e",
+          "state": {
+            "name": "pda-cluwne",
+            "delays": [
+              [
+                0.3,
+                0.3,
+                0.3,
+                0.3
+              ]
+            ]
+          },
+          "sha256": "3338f357edca72fc6e18d5406455429aad2030ec988a7e285b04c5ce9d5b36f1"
+        },
+        {
+          "name": "pda-cmo",
+          "baseState": {
+            "name": "pda-cmo"
+          },
+          "baseSha256": "4f82bc708e814bf48c27aadfd199ca54b02ab833c74509c08f7ae400bad2adfd",
+          "state": {
+            "name": "pda-cmo",
+            "delays": [
+              [
+                0.3,
+                0.3,
+                0.3,
+                0.3
+              ]
+            ]
+          },
+          "sha256": "9d5e874e3b8ee2e3e1cafabf787f0514892743c5c3db2bfdf1672980fe5425b3"
+        },
+        {
+          "name": "pda-cook",
+          "baseState": {
+            "name": "pda-cook"
+          },
+          "baseSha256": "7d93b87b47713bcea71fa43d9acd53c4fce20f00e35da62d386bcfb30ff46bd1",
+          "state": {
+            "name": "pda-cook",
+            "delays": [
+              [
+                0.3,
+                0.3,
+                0.3,
+                0.3
+              ]
+            ]
+          },
+          "sha256": "3a4443aa09cdfc854565db6e08fbe24ae8498010faa1b893ae581a1c8c5c29be"
+        },
+        {
+          "name": "pda-detective",
+          "baseState": {
+            "name": "pda-detective"
+          },
+          "baseSha256": "8be62b2fab35031258b5d0cbe8a2aaca8af2fbf64cd0de88d847d7f2715c0465",
+          "state": {
+            "name": "pda-detective",
+            "delays": [
+              [
+                0.3,
+                0.3,
+                0.3,
+                0.3
+              ]
+            ]
+          },
+          "sha256": "f3f1e3f0d2e909e6c17a598dc6866cd8af7931cff34c75bea1f07e7f5e8e9bdd"
+        },
+        {
+          "name": "pda-engineer",
+          "baseState": {
+            "name": "pda-engineer"
+          },
+          "baseSha256": "de5bf5b86e6653304c4e19882bb9162c3409a0ab5e641302ded67450b73fe2d8",
+          "state": {
+            "name": "pda-engineer",
+            "delays": [
+              [
+                0.3,
+                0.3,
+                0.3,
+                0.3
+              ]
+            ]
+          },
+          "sha256": "b2dcb686db99ff067e7aa650a9e4e0800884f97041845a305ebef7fce62a302b"
+        },
+        {
+          "name": "pda-ert",
+          "baseState": {
+            "name": "pda-ert"
+          },
+          "baseSha256": "131dfe26f902ff2f901aaecbf1a759e2638b52d3b2124e7197dee3a53a186c45",
+          "state": {
+            "name": "pda-ert",
+            "delays": [
+              [
+                0.3,
+                0.3,
+                0.3,
+                0.3
+              ]
+            ]
+          },
+          "sha256": "75e7956d445c74cb853f4217fa8e628b3021f65b28c8af53f85c1a6b0080cb7b"
+        },
+        {
+          "name": "pda-hop",
+          "baseState": {
+            "name": "pda-hop"
+          },
+          "baseSha256": "a5bd0d35d6cdd415144dfea7c16293494caa5c172e35fed85192ba54521f8a7d",
+          "state": {
+            "name": "pda-hop",
+            "delays": [
+              [
+                0.3,
+                0.3,
+                0.3,
+                0.3
+              ]
+            ]
+          },
+          "sha256": "1084b7241aa3307dbf9cf9e37ac669d33637f4f8a5f9716719d7ce3d3a1401cc"
+        },
+        {
+          "name": "pda-hos",
+          "baseState": {
+            "name": "pda-hos"
+          },
+          "baseSha256": "7d46256bbf3f90c76f5df50b5ae212b7db248d7521fcf17afc986acf53d697a6",
+          "state": {
+            "name": "pda-hos",
+            "delays": [
+              [
+                0.3,
+                0.3,
+                0.3,
+                0.3
+              ]
+            ]
+          },
+          "sha256": "0bc8c321ef8ec3ce6fc84748fc6584106eb4740beec411ab95dd0850d1c252ea"
+        },
+        {
+          "name": "pda-hydro",
+          "baseState": {
+            "name": "pda-hydro"
+          },
+          "baseSha256": "262d32b210a25c85517898e2d9ea66c559c89766e32ab75bc9fc824cb6ff4bd2",
+          "state": {
+            "name": "pda-hydro",
+            "delays": [
+              [
+                0.3,
+                0.3,
+                0.3,
+                0.3
+              ]
+            ]
+          },
+          "sha256": "3b3c21f654ddb3284c9e3ac09ff2e72dcc0ea926272ea238d4907afd98e2275f"
+        },
+        {
+          "name": "pda-interncadet",
+          "baseState": {
+            "name": "pda-interncadet"
+          },
+          "baseSha256": "79173b0de36f69fd2e3f4550617dc35c60b4fde16427a66207f6e04ad289c88f",
+          "state": {
+            "name": "pda-interncadet",
+            "delays": [
+              [
+                0.3,
+                0.3,
+                0.3,
+                0.3
+              ]
+            ]
+          },
+          "sha256": "a1652402ae24c5682c75c622a0162081c3e8884787add69793f338d4b9245247"
+        },
+        {
+          "name": "pda-internmed",
+          "baseState": {
+            "name": "pda-internmed"
+          },
+          "baseSha256": "e3d88bb01bfd21ce6d270f223f6fda7aff5c242e59151339d01ab62374461aed",
+          "state": {
+            "name": "pda-internmed",
+            "delays": [
+              [
+                0.3,
+                0.3,
+                0.3,
+                0.3
+              ]
+            ]
+          },
+          "sha256": "47a80f4d96717be2aad0e44619a00997344e762919373d414aaac0dfc5b100a8"
+        },
+        {
+          "name": "pda-internsci",
+          "baseState": {
+            "name": "pda-internsci"
+          },
+          "baseSha256": "c9bba487999aa0fb0930224ced07053821399e707ca1d5f64ca8099713eb48f9",
+          "state": {
+            "name": "pda-internsci",
+            "delays": [
+              [
+                0.3,
+                0.3,
+                0.3,
+                0.3
+              ]
+            ]
+          },
+          "sha256": "3f4cf2dde40ed0abc31481af7b69f8191932cd3108ce1d13966b9c08fc1402bb"
+        },
+        {
+          "name": "pda-internservice",
+          "baseState": {
+            "name": "pda-internservice"
+          },
+          "baseSha256": "9da7082de4e55846eda252c25f685821beb773b06240a69d28c6705520700154",
+          "state": {
+            "name": "pda-internservice",
+            "delays": [
+              [
+                0.3,
+                0.3,
+                0.3,
+                0.3
+              ]
+            ]
+          },
+          "sha256": "3ad425fa06739ec73da7f59d047230e382b1fcfd7b8667281958e5c1c105ad26"
+        },
+        {
+          "name": "pda-interntech",
+          "baseState": {
+            "name": "pda-interntech"
+          },
+          "baseSha256": "7b7774558d3ff1039feec5ba07f66d181f58addd90ce8dd199a65daede255255",
+          "state": {
+            "name": "pda-interntech",
+            "delays": [
+              [
+                0.3,
+                0.3,
+                0.3,
+                0.3
+              ]
+            ]
+          },
+          "sha256": "e5e642493009f6483ab1db2a9838272f45854d31004b82f21b066a857ba60d76"
+        },
+        {
+          "name": "pda-janitor",
+          "baseState": {
+            "name": "pda-janitor"
+          },
+          "baseSha256": "d99b13ff657d63d8212e1acb71b254d534a0cb07806bd39d78bd38b1a19641ee",
+          "state": {
+            "name": "pda-janitor",
+            "delays": [
+              [
+                0.3,
+                0.3,
+                0.3,
+                0.3
+              ]
+            ]
+          },
+          "sha256": "0800a2e0f1983d645e49d7700a7cff5bb8819d095992ec0074bba507e8ef65d7"
+        },
+        {
+          "name": "pda-lawyer",
+          "baseState": {
+            "name": "pda-lawyer"
+          },
+          "baseSha256": "a92d3abda202ca446bd3194b5b3bac267a83718323589730d6f13a2b3cb6abea",
+          "state": {
+            "name": "pda-lawyer",
+            "delays": [
+              [
+                0.3,
+                0.3,
+                0.3,
+                0.3
+              ]
+            ]
+          },
+          "sha256": "098be68c5c6c8e7318cd6fa9bfcefca56dc39ab3274701fe6bc5b0b48fd9022a"
+        },
+        {
+          "name": "pda-library",
+          "baseState": {
+            "name": "pda-library",
+            "delays": [
+              [
+                0.3,
+                0.3,
+                0.3,
+                0.3
+              ]
+            ]
+          },
+          "baseSha256": "b107518b2501ce3e15c00a320b23fdeeed19afbd96cd29678bd970dcc12170e9",
+          "sha256": "6bfcdbbf6b794dc59a802b52451599933fe08371c66656fec2b676dbdbb57eba"
+        },
+        {
+          "name": "pda-medical",
+          "baseState": {
+            "name": "pda-medical"
+          },
+          "baseSha256": "1268aea701c631d5338b72d8034df1d62cf978459da0a21f08e5f4e2b663a00e",
+          "state": {
+            "name": "pda-medical",
+            "delays": [
+              [
+                0.3,
+                0.3,
+                0.3,
+                0.3
+              ]
+            ]
+          },
+          "sha256": "632954147a34f0afaaa5de0ddf098e965bd544f1e7a76024a700b2b23cfa557e"
+        },
+        {
+          "name": "pda-mime",
+          "baseState": {
+            "name": "pda-mime"
+          },
+          "baseSha256": "d25928a13574dee6f7cf53f90d42cffe8e3f149596d860cdb7116ab596a45f9c",
+          "state": {
+            "name": "pda-mime",
+            "delays": [
+              [
+                0.3,
+                0.3,
+                0.3,
+                0.3
+              ]
+            ]
+          },
+          "sha256": "592cd55c85ae31ce842e709c42ac71d2224bbe85558bbdadbb058063be2a7eb2"
+        },
+        {
+          "name": "pda-miner",
+          "baseState": {
+            "name": "pda-miner"
+          },
+          "baseSha256": "35dc69b6edb14378c4b3a05c747a181a1e1613ca09682b29d9324c8875b63901",
+          "state": {
+            "name": "pda-miner",
+            "delays": [
+              [
+                0.3,
+                0.3,
+                0.3,
+                0.3
+              ]
+            ]
+          },
+          "sha256": "2deb7f21c60e3b69d1659180e631d0e258e3a50a4fa53845f032e1d3a3a1362c"
+        },
+        {
+          "name": "pda-musician",
+          "baseState": {
+            "name": "pda-musician"
+          },
+          "baseSha256": "a2d5e8c85315940933b3a59da1718eb059a38e88d9c36d9d392e0c77d47e5483",
+          "state": {
+            "name": "pda-musician",
+            "delays": [
+              [
+                0.3,
+                0.3,
+                0.3,
+                0.3
+              ]
+            ]
+          },
+          "sha256": "096fb580a944ea4ffc1e4a2e0d6cd15f1c1e6a6d186c85a6386af36d93f2b687"
+        },
+        {
+          "name": "pda-ninja",
+          "baseState": {
+            "name": "pda-ninja"
+          },
+          "baseSha256": "6d0ee656d8550aa2d04f72dffb860fecce631c466ce2a55e934bb5c406463bf4",
+          "state": {
+            "name": "pda-ninja",
+            "delays": [
+              [
+                2.0,
+                0.3,
+                2.0,
+                0.3
+              ]
+            ]
+          },
+          "sha256": "6e97bd9212e3a5aeda1f0be4734fed95aa58f4bc1177ab61ec3bd8a9734c5ab4"
+        },
+        {
+          "name": "pda-paramedic",
+          "baseState": {
+            "name": "pda-paramedic"
+          },
+          "baseSha256": "df9683e2ea829aa887df8f93eb8ccdc8709c69855914fadef9e80cade3e06ce5",
+          "state": {
+            "name": "pda-paramedic",
+            "delays": [
+              [
+                0.3,
+                0.3,
+                0.3,
+                0.3
+              ]
+            ]
+          },
+          "sha256": "24e1c8362b719783090be03171b736e90eb680dc659be73652f2a78cf36d5d52"
+        },
+        {
+          "name": "pda-pirate",
+          "baseState": {
+            "name": "pda-pirate"
+          },
+          "baseSha256": "6819d03badb52694d081dba8217c082820b5b6e286ee634663d92e1827674158",
+          "state": {
+            "name": "pda-pirate",
+            "delays": [
+              [
+                0.3,
+                0.3,
+                0.3,
+                0.3
+              ]
+            ]
+          },
+          "sha256": "1126f38bfb131f1380ae3d83ba7ce16f4f3d9bcb04994a80d45519659bfab616"
+        },
+        {
+          "name": "pda-qm",
+          "baseState": {
+            "name": "pda-qm"
+          },
+          "baseSha256": "f1c83aa7d9d4d2c48dd28e89b6a72d7197cda832c00b1d392ed793a68bbc149e",
+          "state": {
+            "name": "pda-qm",
+            "delays": [
+              [
+                0.3,
+                0.3,
+                0.3,
+                0.3
+              ]
+            ]
+          },
+          "sha256": "d4bc0d26992f2ce9da9f73e6a1b86f436d23745862ecb07a4f26568a9ced31c9"
+        },
+        {
+          "name": "pda-rd",
+          "baseState": {
+            "name": "pda-rd"
+          },
+          "baseSha256": "1b1b1a40dc92ba1e19eedd87050c706608ad2d7834f78152ef967c405390319b",
+          "state": {
+            "name": "pda-rd",
+            "delays": [
+              [
+                0.3,
+                0.3,
+                0.3,
+                0.3
+              ]
+            ]
+          },
+          "sha256": "91278d25df928d0f0c84ddea1474a043b8542714353a6869d852c698d5ec850b"
+        },
+        {
+          "name": "pda-reporter",
+          "baseState": {
+            "name": "pda-reporter"
+          },
+          "baseSha256": "6218556fd82e24d6ee8a7bf13283b7c17db939e0524ce15ba8118b2e169749b9",
+          "state": {
+            "name": "pda-reporter",
+            "delays": [
+              [
+                0.3,
+                0.3,
+                0.3,
+                0.3
+              ]
+            ]
+          },
+          "sha256": "2dcc879365b8d1c4a81092b0ad515d031942ec473e2e45eaeb024e18ffefb70d"
+        },
+        {
+          "name": "pda-science",
+          "baseState": {
+            "name": "pda-science"
+          },
+          "baseSha256": "20507ddf870b176addf5a4b1f8d4d884a0c9e8ce842eae56d46fdae31342e422",
+          "state": {
+            "name": "pda-science",
+            "delays": [
+              [
+                0.3,
+                0.3,
+                0.3,
+                0.3
+              ]
+            ]
+          },
+          "sha256": "e21892801abff896a2b591ea3db0a97db73efcc66727025c4d3affd5f7e3a17c"
+        },
+        {
+          "name": "pda-security",
+          "baseState": {
+            "name": "pda-security"
+          },
+          "baseSha256": "b79a895bb7a65e09b6e59a892a31a95a91dd629608195ab384e879ed7e319874",
+          "state": {
+            "name": "pda-security",
+            "delays": [
+              [
+                0.3,
+                0.3,
+                0.3,
+                0.3
+              ]
+            ]
+          },
+          "sha256": "7ab7b2656dcd0d1bfecf3e0f7ccb67242737476292dabf7cc53a57a1861280fa"
+        },
+        {
+          "name": "pda-seniorcourier",
+          "baseState": {
+            "name": "pda-seniorcourier"
+          },
+          "baseSha256": "07f0985aaa72285506911508127b9223063dfa01eb897bf8b1e6f64d97bb4e8a",
+          "state": {
+            "name": "pda-seniorcourier",
+            "delays": [
+              [
+                0.3,
+                0.3,
+                0.3,
+                0.3
+              ]
+            ]
+          },
+          "sha256": "24a0d777b0bdb1f1769dfbbc373cbb30a45ea139b7bcd8e34250ef7a9cd85a98"
+        },
+        {
+          "name": "pda-seniorengineer",
+          "baseState": {
+            "name": "pda-seniorengineer"
+          },
+          "baseSha256": "c6baf272ca94ade19dd27bcf85871f53691ef916678a8ef4cbd2facbdb383d6b",
+          "state": {
+            "name": "pda-seniorengineer",
+            "delays": [
+              [
+                0.3,
+                0.3,
+                0.3,
+                0.3
+              ]
+            ]
+          },
+          "sha256": "5bf598055e8c4ce34e3b8708dc3e78652d763f550edec8cd1d2d7bc8782d8a57"
+        },
+        {
+          "name": "pda-seniorofficer",
+          "baseState": {
+            "name": "pda-seniorofficer"
+          },
+          "baseSha256": "501caea4f86d0c77bb37090ee9e7fba0c034e36dc4cd61aeb89b24b128773e46",
+          "state": {
+            "name": "pda-seniorofficer",
+            "delays": [
+              [
+                0.3,
+                0.3,
+                0.3,
+                0.3
+              ]
+            ]
+          },
+          "sha256": "a8ff991c5518526742d7dba557b62ffdbfab1bdb288403a99d1250cd1589f6a3"
+        },
+        {
+          "name": "pda-seniorphysician",
+          "baseState": {
+            "name": "pda-seniorphysician"
+          },
+          "baseSha256": "ba2464b9afaa18054afd1c25d3be43a4bc3a610df7689fbcdf1313b2409ba731",
+          "state": {
+            "name": "pda-seniorphysician",
+            "delays": [
+              [
+                0.3,
+                0.3,
+                0.3,
+                0.3
+              ]
+            ]
+          },
+          "sha256": "74e6e7ea08d8327a5ae3afd0d0b61f788c9c6db4cc9df003bb661e19baa34dd2"
+        },
+        {
+          "name": "pda-seniorresearcher",
+          "baseState": {
+            "name": "pda-seniorresearcher"
+          },
+          "baseSha256": "f0fb078069f003d5d2a4a13f5bb57e0eec5c9b5eeed8824fb8e2147d9036e3f6",
+          "state": {
+            "name": "pda-seniorresearcher",
+            "delays": [
+              [
+                0.3,
+                0.3,
+                0.3,
+                0.3
+              ]
+            ]
+          },
+          "sha256": "9c5351dbba591209bb93cc1fabadffceddf927048ef7783b27ca804f72398d93"
+        },
+        {
+          "name": "pda-syndi",
+          "baseState": {
+            "name": "pda-syndi"
+          },
+          "baseSha256": "8dd83af5e0b11f456c12656dc975bc9333562b815d223125daf3cd74e09d09fc",
+          "state": {
+            "name": "pda-syndi",
+            "delays": [
+              [
+                0.3,
+                0.3,
+                0.3,
+                0.3
+              ]
+            ]
+          },
+          "sha256": "310e1ad36c11bef4d28e2e0d39e42d69c3476ec97edf19d74ccd5fe7001f3037"
+        },
+        {
+          "name": "pda-syndi-commander",
+          "baseState": {
+            "name": "pda-syndi-commander"
+          },
+          "baseSha256": "1b63277de96c5ffcc2f9fc182f3fba1cb419f1845e658acaa0f61ab26cc98e0b",
+          "state": {
+            "name": "pda-syndi-commander",
+            "delays": [
+              [
+                0.3,
+                0.3,
+                0.3,
+                0.3
+              ]
+            ]
+          },
+          "sha256": "20a1e08cf76f03019a9078ac882eccd275d9ca918412d44eab8e57fb4c35d428"
+        },
+        {
+          "name": "pda-syndi-corpsman",
+          "baseState": {
+            "name": "pda-syndi-corpsman"
+          },
+          "baseSha256": "ae02a7a3d482b97de28c77197a28045480e8f9b0b3569bf47ffc146c7d6d0c60",
+          "state": {
+            "name": "pda-syndi-corpsman",
+            "delays": [
+              [
+                0.3,
+                0.3,
+                0.3,
+                0.3
+              ]
+            ]
+          },
+          "sha256": "283eccf8d7c8a99bdae6d5511af1b9c08bb206d3774cfe5c3ca9c5edf43ad79c"
+        },
+        {
+          "name": "pda-syndi-operative",
+          "baseState": {
+            "name": "pda-syndi-operative"
+          },
+          "baseSha256": "a4c7d2448e7c427b4ed32b10321b79b17af7c013257645aa9a295e24e40edf0b",
+          "state": {
+            "name": "pda-syndi-operative",
+            "delays": [
+              [
+                0.3,
+                0.3,
+                0.3,
+                0.3
+              ]
+            ]
+          },
+          "sha256": "8d9ead1306603ee63d7c5ac42197b07707ba677d6f91402ce34bbde2d969fabe"
+        },
+        {
+          "name": "pda-warden",
+          "baseState": {
+            "name": "pda-warden"
+          },
+          "baseSha256": "5a64c9c95372b062de61727ce28f1f1d5725a86642cbd5dc0655cbc89cf52f5a",
+          "state": {
+            "name": "pda-warden",
+            "delays": [
+              [
+                0.3,
+                0.3,
+                0.3,
+                0.3
+              ]
+            ]
+          },
+          "sha256": "874357fe201c418ce7090d64d232194de8cc4501261e398c944d3897f141ed82"
+        },
+        {
+          "name": "pda-wizard",
+          "baseState": {
+            "name": "pda-wizard",
+            "delays": [
+              [
+                0.3,
+                0.3,
+                0.3,
+                0.3
+              ]
+            ]
+          },
+          "baseSha256": "2edfa066970351fd6fa2b6334e01ba758cc0ae6f94b6e96be5d093aa81850f21",
+          "sha256": "5e25e91c42507afc543fad7f82d6711f640a70a2f4036529cc7d379825978b0d"
+        },
+        {
+          "name": "pda-zookeeper",
+          "baseState": {
+            "name": "pda-zookeeper"
+          },
+          "baseSha256": "7979cf8a2c07903addc1f733913baa7d3aac5300f68a88abb010d43b86634428",
+          "state": {
+            "name": "pda-zookeeper",
+            "delays": [
+              [
+                0.3,
+                0.3,
+                0.3,
+                0.3
+              ]
+            ]
+          },
+          "sha256": "45d560a8e2b642a572e077e9d0bd7e51c2369cb8fd971e50f8d8b317edfb7a02"
+        },
+        {
+          "name": "ws-id_overlay",
+          "add": true,
+          "state": {
+            "name": "ws-id_overlay"
+          },
+          "sha256": "25288c937a026fea302ca527a820401f7046be59596a5a3b54631edde22a089e"
+        },
+        {
+          "name": "ws-light_overlay",
+          "add": true,
+          "state": {
+            "name": "ws-light_overlay"
+          },
+          "sha256": "6ca48738e514476625bab06859d7487a6606648c6c3a843ecb1536d16e46f2ba"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Devices/securityhandy.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Objects/Devices/securityhandy.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from cev-eris and modified by Swept at https://github.com/discordia-space/CEV-Eris/commit/efce5b6c3be75458ce238dcc01510e8f8a653ca6, resprite by pyfya (discord) for Space Station 14 server Мёртвый Космос, sprite on neck by nasfx (discord) for Space Station 14 server Мёртвый Космос\nwalkietalkie <- walkietalkie-off (copy)",
+      "consumers": [
+        "RadioHandheldSecurity"
+      ],
+      "baseMetaSha256": "aa2a1e4499b7b57a820b4f1f3f14c6798f529eeea27e71764f6e3eece6e6b832",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "walkietalkie",
+          "baseState": {
+            "name": "walkietalkie"
+          },
+          "baseSha256": "f872a2af38121e0a240742106f51644762802e9202a9f72b2586da1bf333626e",
+          "sha256": "2bf2f626510e6b5f53bbec2be90dd114ef20b6d7d4dd5ba2b6ae2bd62b52ada8"
+        },
+        {
+          "name": "walkietalkie-inhand-left",
+          "baseState": {
+            "name": "walkietalkie-inhand-left",
+            "directions": 4
+          },
+          "baseSha256": "42c4cb64ec38b5213dd935660771cb12d341c6af2180b8491727cb3b0a4de680",
+          "sha256": "fedda9089d39ea1b8a4d16712fc685ae5138f8789c0dae0fcf78e7468a9140e0"
+        },
+        {
+          "name": "walkietalkie-inhand-right",
+          "baseState": {
+            "name": "walkietalkie-inhand-right",
+            "directions": 4
+          },
+          "baseSha256": "dec1a533aaf7227f91be6b4f571c61d77b268524565e64c9896fa36a24de6bae",
+          "sha256": "44a7515ec337bba76bfa8381e0329ee0094284ba7a3f482d32bc9124bcfc2ddc"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Materials/Sheets/glass.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Objects/Materials/Sheets/glass.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/c6e3401f2e7e1e55c57060cdf956a98ef1fefc24 clockwork glass sprited by MACMAN2003 and skyrat-tg at https://github.com/Skyrat-SS13/Skyrat-tg/commit/72ef384db938dfef549413970258cda93d42dafb, resprite by semkagamez (discord) for Space Station 14 server Мёртвый Космос",
+      "consumers": [
+        "BrassGlass",
+        "ClockworkGlass",
+        "Glass",
+        "MaterialGlass",
+        "PlasmaGlass",
+        "ReinforcedGlass",
+        "ReinforcedPlasmaGlass",
+        "ReinforcedUraniumGlass",
+        "SheetGlassBase",
+        "UraniumGlass"
+      ],
+      "baseMetaSha256": "91bc7d2c045398923068923ecb1a8ad511491961608f26d3361a3fe0c3b4154d",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "cglass",
+          "baseState": {
+            "name": "cglass"
+          },
+          "baseSha256": "8a6ab3185be978345568891312b29fd5dcfbd429188747ea76bc248e46be1be4",
+          "sha256": "b543e8267ed9e9c47942b452fb84ebde9c118e34b5344cee431116edda460f57"
+        },
+        {
+          "name": "cglass_2",
+          "baseState": {
+            "name": "cglass_2"
+          },
+          "baseSha256": "a1619c0510ba95ddf8e466f2f90f9ce2a91e66cd15aa9205326e2b58d357b2ac",
+          "sha256": "f30183f5365e61de429f359c30ba2278fafffa67863aa54ab9fd1a5b5de2097e"
+        },
+        {
+          "name": "cglass_3",
+          "baseState": {
+            "name": "cglass_3"
+          },
+          "baseSha256": "53c319f3f5dc1ca96926e854cdb508eebb204f4a4c54c31452112046aac9fd0a",
+          "sha256": "d5c66a6022916ba051a1450b4563e0cccdc9a4fb6d2afd2ef02c1b7147e9507b"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Materials/Sheets/metal.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Objects/Materials/Sheets/metal.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/c6e3401f2e7e1e55c57060cdf956a98ef1fefc24 and skyrat-tg at https://github.com/Skyrat-SS13/Skyrat-tg/commit/72ef384db938dfef549413970258cda93d42dafb, resprite by semkagamez (discord) for Space Station 14 server Мёртвый Космос",
+      "consumers": [
+        "Brass",
+        "LootSpawnerMaterials",
+        "LootSpawnerMaterialsHighValueConstruction",
+        "LootSpawnerMaterialsSurplus",
+        "MaterialBrass",
+        "MaterialPlasteel",
+        "MaterialSteel",
+        "Plasteel",
+        "SheetMetalBase",
+        "Steel"
+      ],
+      "baseMetaSha256": "f47566554cd79cc25b571a0d244a6fa9cecb0483e91f7f87510206b61a501e3e",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "brass",
+          "baseState": {
+            "name": "brass"
+          },
+          "baseSha256": "2d53dc5c2bd18d0763db01ab63b36b8e0a4192aebc761013b14e944cbfee3e70",
+          "sha256": "cde2166f0dd5ac9b310180b19dcd40cd6f488997bbfc38d85f418ffd5232905e"
+        },
+        {
+          "name": "brass_2",
+          "baseState": {
+            "name": "brass_2"
+          },
+          "baseSha256": "10019b6947504ad14657263b1c53877b57010eeb169baf7f51ed1823ef4f8adf",
+          "sha256": "1aba5e64b67ad7a09a105c6ad45c08775a1d0ddfb1d015530ad8a2b608d68ebd"
+        },
+        {
+          "name": "brass_3",
+          "baseState": {
+            "name": "brass_3"
+          },
+          "baseSha256": "e02c7d82b0d15e67bc18fca1d1adbf9f5eac84ca63db39a84a6865896a1706c5",
+          "sha256": "383222ed239823990fb11664bc5ad6d7c966314d7a27855d7639576f0f667485"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Storage/boxes.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Objects/Storage/boxes.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from vgstation at commit https://github.com/vgstation-coders/vgstation13/commit/ca674eff9d23e04357b7609ef7e07eadfc1a993f and modified by Flareguy (github), encryptokey was taken from Baystation12 at https://github.com/infinitystation/Baystation12/blob/073f678cdce92edb8fcd55f9ffc9f0523bf31506/icons/obj/radio.dmi and modified by lapatison. boxwidetoy, shelltoy, swab, flare, inflatable, trashbag, magazine, holo and forensic created by potato1234x (github) for ss14 based on toys.rsi, mouth_swab.rsi, flare.rsi, inflatable_wall.rsi, trashbag.rsi, caseless_pistol_mag.rsi, guardians.rsi and bureaucracy.rsi respectively, candle and darts created by TheShuEd for ss14, throwing_knives and vials was drawn by Ubaser, evidence_markers by moomoobeef, nitrogentank modified from extendedtank by Errant, agrichemkit by Cerol, modified by ps3moira (github). sechud renamed to secglasses, new sechud, sunglasses by K-Dynamic (github), trigger by IProduceWidgets, utensils by gentleman-bird (github). stamp, totes modified from box by Mixelz.",
+      "consumers": [
+        "BaseAmmoProvider",
+        "BoxBase",
+        "BoxDonkSoftBox",
+        "HugBot"
+      ],
+      "baseMetaSha256": "145be37485883d8989d49a1e0c871b83b169ac1843adae55119b97049e22d8bf",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "agrichemkit",
+          "baseState": {
+            "name": "agrichemkit"
+          },
+          "baseSha256": "3fce89218cc9eca7b668b9b709736a9117ba3d370f61afda10fa2ffefde24a72",
+          "sha256": "e3ab52ee227e40e75c122d8d5fcd0cf85e38e306c4796976c4ca8219834b8743"
+        },
+        {
+          "name": "envelope",
+          "baseState": {
+            "name": "envelope"
+          },
+          "baseSha256": "f9505fb7a9b3763831272871bdfe72bda25a38cf3d226d8e57d6387ae8804a84",
+          "sha256": "5f875b7e2dfbbfee5ed1ab25f2bd24b8a2181c3f46b541bd82159024f39d40bb"
+        },
+        {
+          "name": "france",
+          "baseState": {
+            "name": "france"
+          },
+          "baseSha256": "222297550fc9d886692430cf3728ab8e67e110ce3bdc908dbf2a974beb9e95db",
+          "sha256": "1845449b627ee54772a0d006af7be9c9af73e897d32f441ff866951ee4e0cbd9"
+        },
+        {
+          "name": "hug-inhand-left",
+          "baseState": {
+            "name": "hug-inhand-left",
+            "directions": 4
+          },
+          "baseSha256": "1d71891ea7d2636f61ad5ac4f4e8629d54dbb9367ce9d675b2f9b883bd6291a8",
+          "sha256": "440b192114feacde3d6628ad6509eed5f23481fabe94061f97589ba292ccb3ec"
+        },
+        {
+          "name": "hug-inhand-right",
+          "baseState": {
+            "name": "hug-inhand-right",
+            "directions": 4
+          },
+          "baseSha256": "51350d3b71905e9083a131e574724f9d2c91b6d36201f33eaeb5f043883e0649",
+          "sha256": "687c5d9b996e75ef0ad5fa89437d399cb8eee00891e42a9e0838522bd8df7851"
+        },
+        {
+          "name": "inhand-left",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "baseSha256": "984be2cf2dc8740e671f18ba48244a2bab469b8c238db00163f97ef9f846fda2",
+          "sha256": "7a08ee4652f37ae9d2afdb9b9813506558c554e920641e72324c3adfe9325d01"
+        },
+        {
+          "name": "inhand-right",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "baseSha256": "97f75012499b30a58c2ae8f598092f3b9d5f1e1a33caaaacb9a68860e0fff50b",
+          "sha256": "defeeabbf4936b244ad1cb28a1d8f2dfb164a712d9d2199a219f0325db4c66c8"
+        },
+        {
+          "name": "secglasses",
+          "baseState": {
+            "name": "secglasses"
+          },
+          "baseSha256": "763a75247dc1993681184498fc840b2fd7a9d78d8baf8d98b95be7d6cc5f586d",
+          "sha256": "9bb3433797075b92e470a396e814526ac73d31fde22aa98174998ed43f42b44f"
+        },
+        {
+          "name": "stamp",
+          "baseState": {
+            "name": "stamp"
+          },
+          "baseSha256": "2e15a0c58291759829b4c4e6d8bfa30c2608c3f6028bd124230418cd6847e777",
+          "sha256": "82a76ace4cc0b2198cce58e081400f30009df0d67fd130e208cb44cb5ac13ba9"
+        },
+        {
+          "name": "sunglasses",
+          "baseState": {
+            "name": "sunglasses"
+          },
+          "baseSha256": "4b8b7c68fd10f801dcbd54036925d7c9d5794a0343c6ef6b410a1642f41c3b06",
+          "sha256": "dd444faaed646d950f26bd58131b88844c2d3c1db73df588df088b0eb91f7364"
+        },
+        {
+          "name": "throwing_knives",
+          "baseState": {
+            "name": "throwing_knives"
+          },
+          "baseSha256": "79d0726515a01a1fb3829a6e1f3b5d7cbad3519fb347f3869e1f9d8df93e092c",
+          "sha256": "4bb66d713fc8df259c145145e7dff9cf4f747da6f77ab84b56c47a95da249fab"
+        },
+        {
+          "name": "tote-0",
+          "baseState": {
+            "name": "tote-0"
+          },
+          "baseSha256": "91a2971cf7c8078b9902b44d3c245eb907f7ca9f8bb57c1cb5e485ae08de9830",
+          "sha256": "376c29b8bee2ab6967aed4c2f40adbc556f5fd8ff90d803cbd4165e55063374f"
+        },
+        {
+          "name": "tote-1",
+          "baseState": {
+            "name": "tote-1"
+          },
+          "baseSha256": "86be06da19f0224f27bd85166ee7251fb29cb8bfc297774ff8bf7f6af744770b",
+          "sha256": "ce0c41abad1d1add730bc15f417da59314557af8f5247be6e4da2f07cbd99bf3"
+        },
+        {
+          "name": "tote-2",
+          "baseState": {
+            "name": "tote-2"
+          },
+          "baseSha256": "25c5cbad4b73e60d002471ee41dfc8ab8eb48895f70e46dca215990c41542432",
+          "sha256": "4f136e470296245bed168cb5964c4396f672adf86e0e73efad2c41c9aa6466cf"
+        },
+        {
+          "name": "trigger",
+          "baseState": {
+            "name": "trigger"
+          },
+          "baseSha256": "03d2e761e9fa5f510eb5e6747bc803592ac8c76fca433c8811edf0466a091cf4",
+          "sha256": "f85678f7b7e9e56a9f73ac72a323e22779caf9ba5b8d3d9f7406b696ea75dd64"
+        },
+        {
+          "name": "utensils",
+          "baseState": {
+            "name": "utensils"
+          },
+          "baseSha256": "99bce9a1e9caa6c3a72909fc7356bb9b733c4d2502459f40fb14f7680b9789af",
+          "sha256": "fdaaf1c424415532b8d210202effc8d58db0a28006494e34be20cb98f6b0b64f"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Tanks/Jetpacks/black.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Objects/Tanks/Jetpacks/black.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at https://github.com/tgstation/tgstation/commit/8337d99a131ce67fcb53dff18af957eefc06bc5e. Dog states modified from base states by Sparlight (GitHub). Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/1592a112e3d33eec4a0704b518a138d5a976f455.",
+      "consumers": [
+        "JetpackBlack"
+      ],
+      "baseMetaSha256": "0aa666b3043d6343bd54977e2d20aa6b1a3c123e257b315282edf3088de13ca8",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "icon",
+          "baseState": {
+            "name": "icon",
+            "directions": 1
+          },
+          "baseSha256": "3ba9b7abf3a74bcbc98146c2d2313c5654ef5931f29fe9cb2a30ec04bc8c47df",
+          "sha256": "f86a15a2514bd5fc5972479cd9d8a47c7562964162e5949174fd5b52261944b9"
+        },
+        {
+          "name": "icon-on",
+          "baseState": {
+            "name": "icon-on",
+            "directions": 1,
+            "delays": [
+              [
+                0.2,
+                0.2
+              ]
+            ]
+          },
+          "baseSha256": "679f585146a95b1798f37d444df324e021163a4297d6a83cb5c7a86a8346bc05",
+          "sha256": "a837c903d0627f6aa53da495484887c23ed59dd6014ed3bfda99e46582777116"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Tanks/Jetpacks/blue.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Objects/Tanks/Jetpacks/blue.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at https://github.com/tgstation/tgstation/commit/8337d99a131ce67fcb53dff18af957eefc06bc5e. Dog states modified from base states by Sparlight (GitHub). Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/1592a112e3d33eec4a0704b518a138d5a976f455.",
+      "consumers": [
+        "ActionToggleJetpack",
+        "BaseJetpack",
+        "JetpackBlue",
+        "SpaceJetpack"
+      ],
+      "baseMetaSha256": "0aa666b3043d6343bd54977e2d20aa6b1a3c123e257b315282edf3088de13ca8",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "icon",
+          "baseState": {
+            "name": "icon",
+            "directions": 1
+          },
+          "baseSha256": "1e5d7e4a91603ef1efcc45246cd296f10c8d598b148b4101f17716d4c4260b18",
+          "sha256": "38b5a6c94ef1f6908f64dd310f20c58d1f7617d61a567198a19840a5d777d75a"
+        },
+        {
+          "name": "icon-on",
+          "baseState": {
+            "name": "icon-on",
+            "directions": 1,
+            "delays": [
+              [
+                0.2,
+                0.2
+              ]
+            ]
+          },
+          "baseSha256": "a96a1cde37573177922f45cd8609210ca41e1d8fe46a075a32b147ae919f9be9",
+          "sha256": "9fa49c7521ca190d14d21edbbb2aaeb2539a06bbf69a811cdd5d3d20cc25250e"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Tanks/Jetpacks/captain.rsi",
+      "source": "SS14_CorvaxGoob@ac1a461b21d69e213a1fc11e7c89cef514677333:Resources/Textures/Objects/Tanks/Jetpacks/captain.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/1592a112e3d33eec4a0704b518a138d5a976f455. Dog states modified from base states by Sparlight (GitHub).",
+      "consumers": [
+        "JetpackCaptain",
+        "JetpackCaptainFilled"
+      ],
+      "baseMetaSha256": "7134d4a6107d7297ee3759724be3d1a3870b18ad8f5cec69426d65019881a397",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-SUITSTORAGE-dog",
+          "add": true,
+          "state": {
+            "name": "equipped-SUITSTORAGE-dog",
+            "directions": 4
+          },
+          "sha256": "4c17bc96308aa6a1f48e29bb1f6435fe90375dabb35dc82f373ebcc270cd5ccb"
+        },
+        {
+          "name": "on-equipped-SUITSTORAGE-dog",
+          "add": true,
+          "state": {
+            "name": "on-equipped-SUITSTORAGE-dog",
+            "directions": 4
+          },
+          "sha256": "4f651028901a00dd9f229b0d404650d90b9f5266ea8a5f8dc81416fc749b5187"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Tanks/Jetpacks/captain.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Objects/Tanks/Jetpacks/captain.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at https://github.com/tgstation/tgstation/commit/8337d99a131ce67fcb53dff18af957eefc06bc5e. Dog states modified from base states by Sparlight (GitHub). Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/1592a112e3d33eec4a0704b518a138d5a976f455.",
+      "consumers": [
+        "JetpackCaptain",
+        "JetpackCaptainFilled"
+      ],
+      "baseMetaSha256": "7134d4a6107d7297ee3759724be3d1a3870b18ad8f5cec69426d65019881a397",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "icon",
+          "baseState": {
+            "name": "icon",
+            "directions": 1
+          },
+          "baseSha256": "17c98ebbc1f4a4c186448814afb7379d688ea2eb1bd55f7494c91a4c92041d39",
+          "sha256": "71c5b86f60d5e311acf2306682684c4e4cbbbeaf5165f06686e534fd072678e6"
+        },
+        {
+          "name": "icon-on",
+          "baseState": {
+            "name": "icon-on",
+            "directions": 1,
+            "delays": [
+              [
+                0.2,
+                0.2
+              ]
+            ]
+          },
+          "baseSha256": "843f1e1e5af89bf092956e91d64abd95597597981ca878558663622af2423c57",
+          "sha256": "0aa730d7c42f4889444d9f32228f273cd3ce0cea68918bfb19489fa804bb1a0f"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Tanks/Jetpacks/mini.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Objects/Tanks/Jetpacks/mini.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/1592a112e3d33eec4a0704b518a138d5a976f455, inhand-left and inhand-right by SlamBamActionman (Github). Dog states modified from base states by Sparlight (GitHub).",
+      "consumers": [
+        "JetpackMini",
+        "SpaceMiniJetpack"
+      ],
+      "baseMetaSha256": "30972772a0fb593839c5c45b19e9df89f1497b7db9b92b308fefa7d6e3901f1b",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-BELT",
+          "add": true,
+          "state": {
+            "name": "equipped-BELT",
+            "directions": 4
+          },
+          "sha256": "b6eadc53d1b0f2a4f5811b6327977bd4ff033846978173114184f9c0e8d529e0"
+        },
+        {
+          "name": "on-equipped-BELT",
+          "add": true,
+          "state": {
+            "name": "on-equipped-BELT",
+            "directions": 4,
+            "delays": [
+              [
+                0.5,
+                0.2,
+                0.1
+              ],
+              [
+                0.5,
+                0.2,
+                0.1
+              ],
+              [
+                0.5,
+                0.2,
+                0.1
+              ],
+              [
+                0.5,
+                0.2,
+                0.1
+              ]
+            ]
+          },
+          "sha256": "bc8861635695e0e182ca7560d002d606e881f4027805aab389609d5b2c3034c1"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Tanks/Jetpacks/security.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Objects/Tanks/Jetpacks/security.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/1592a112e3d33eec4a0704b518a138d5a976f455. Dog states modified from base states by Sparlight (GitHub). Resprite by pyfya (discord) for Space Station 14 server РњС‘СЂС‚РІС‹Р№ РљРѕСЃРјРѕСЃ.",
+      "consumers": [
+        "JetpackSecurity"
+      ],
+      "baseMetaSha256": "7134d4a6107d7297ee3759724be3d1a3870b18ad8f5cec69426d65019881a397",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "icon",
+          "baseState": {
+            "name": "icon",
+            "directions": 1
+          },
+          "baseSha256": "5cdce0e621bdec2fdd0d8b8908ab55075286b534d9e3d0f437e877d9b9fd8895",
+          "sha256": "07560a5ba1b07e92fe9717ae343cfeb92c3dcb5b234c0196576fa9d187179367"
+        },
+        {
+          "name": "icon-on",
+          "baseState": {
+            "name": "icon-on",
+            "directions": 1,
+            "delays": [
+              [
+                0.2,
+                0.2
+              ]
+            ]
+          },
+          "baseSha256": "7ec77a297171fbb45a67b9aca8970c7c33a873b89afb1dad355fa3045a10b0fb",
+          "sha256": "869701fe5d0a6af473c523da94ecfb7b20d0b37be693e5e04f8db48c2e40f173"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Tanks/Jetpacks/void.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Objects/Tanks/Jetpacks/void.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at https://github.com/tgstation/tgstation/commit/8337d99a131ce67fcb53dff18af957eefc06bc5e. Dog states modified from base states by Sparlight (GitHub). Drawn by Ubaser.",
+      "consumers": [
+        "CargoVoidJetpack",
+        "JetpackVoid"
+      ],
+      "baseMetaSha256": "622df0d961e1094741b6336ace492ea50ced00197190667fa2dfaa2bd53ba0e1",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-BELT",
+          "add": true,
+          "state": {
+            "name": "equipped-BELT",
+            "directions": 4
+          },
+          "sha256": "4af1693c633eed103d0972146c87194feb7a8dc834813af3a2f74f67df818610"
+        },
+        {
+          "name": "icon",
+          "baseState": {
+            "name": "icon",
+            "directions": 1
+          },
+          "baseSha256": "8259f40fa9957d8d4ea54da79f97b2e133b993867ebc9738f2ea438cc8fe0cfe",
+          "sha256": "7127cf1fe67ef1283c3cb2a759c1d2d2cc9e7e673c0414499f163a41c4ff7eb7"
+        },
+        {
+          "name": "icon-on",
+          "baseState": {
+            "name": "icon-on",
+            "directions": 1,
+            "delays": [
+              [
+                0.2,
+                0.2
+              ]
+            ]
+          },
+          "baseSha256": "a0e0885483d6e2346301b94dfc74735e3563665c73d736bd2148357a521f34f7",
+          "sha256": "7ae50aade322b6e712efb34132587b4f2f1ae4487047ba21e0f7c22fdb85ac2f"
+        },
+        {
+          "name": "on-equipped-BELT",
+          "add": true,
+          "state": {
+            "name": "on-equipped-BELT",
+            "directions": 4
+          },
+          "sha256": "4af1693c633eed103d0972146c87194feb7a8dc834813af3a2f74f67df818610"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Tanks/Jetpacks/void.rsi",
+      "source": "SS14_CorvaxGoob@ac1a461b21d69e213a1fc11e7c89cef514677333:Resources/Textures/Objects/Tanks/Jetpacks/void.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Drawn by Ubaser. Dog states modified from base states by Sparlight (GitHub).",
+      "consumers": [
+        "CargoVoidJetpack",
+        "JetpackVoid"
+      ],
+      "baseMetaSha256": "622df0d961e1094741b6336ace492ea50ced00197190667fa2dfaa2bd53ba0e1",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-SUITSTORAGE-dog",
+          "add": true,
+          "state": {
+            "name": "equipped-SUITSTORAGE-dog",
+            "directions": 4
+          },
+          "sha256": "8dc5f9ac63764efb9599467e926d481937e724d0457d7bc0fc28e4837d6bc69e"
+        },
+        {
+          "name": "on-equipped-SUITSTORAGE-dog",
+          "add": true,
+          "state": {
+            "name": "on-equipped-SUITSTORAGE-dog",
+            "directions": 4
+          },
+          "sha256": "34204abbc6cfddf78ff9e2808bd23a8e1d9fe5fd93f709684dd722649e1726ff"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Tiles/tile.rsi",
+      "source": "SS14_SS220@56ff814176b0b3a81f7600ad68e3df804f01ebd1:Resources/Textures/Objects/Tiles/tile.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/c6e3401f2e7e1e55c57060cdf956a98ef1fefc24, additional attributions available in the Resources/Textures/Tiles/attributions.yml file. Ice tile and Snow tile modifications, Astreroid tile and in-hands created by Southbridge-fur (github), Astro-asteroid by kosticia (Github),  astrodesert resprited by funny_mushroom (Discord) for SS220, Ironsands concrete variants modified from other concrete and inhands modified from generic inhands by SeaWyrm (github Aearo-Deepwater)",
+      "consumers": [
+        "BaseTileStack",
+        "FauxAstroTiles",
+        "FloorCarpetBlack",
+        "FloorCarpetBlue",
+        "FloorCarpetCyan",
+        "FloorCarpetGreen",
+        "FloorCarpetOrange",
+        "FloorCarpetPink",
+        "FloorCarpetPurple",
+        "FloorCarpetRed",
+        "FloorCarpetSkyBlue",
+        "FloorCarpetWhite",
+        "FloorTileItemBase"
+      ],
+      "baseMetaSha256": "dfe20718a0142ff843d493bd19ecb2ac02972a45474303c31bdc709c104cc782",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "bcircuit",
+          "baseState": {
+            "name": "bcircuit"
+          },
+          "baseSha256": "11ee74294a5ace9a1572ba89152539d83252a0756630e8188eb29dd92239381e",
+          "sha256": "c5a5f743bdf24b92b0ffb2aab04663c8c39a1bbfb4e7be4844e863b12412d9b2"
+        },
+        {
+          "name": "bcircuit-inhand-left",
+          "baseState": {
+            "name": "bcircuit-inhand-left",
+            "directions": 4
+          },
+          "baseSha256": "a7fb716d17c9c96613bcd762f917f322cf2d37b1d9149bb81112f44058ba53f7",
+          "sha256": "11c31f8d1649f3111209f324c10ced03c1ac5c2b1e075f387cc60e44af1458b7"
+        },
+        {
+          "name": "bcircuit-inhand-right",
+          "baseState": {
+            "name": "bcircuit-inhand-right",
+            "directions": 4
+          },
+          "baseSha256": "36f12643c1aa5adde44ad6e1ed0c1de57192a697446f1cc13cc192c9ea22582c",
+          "sha256": "8128f1e42f8eb9286683f0d3796de786731b35ba18161f0cf02bbe909e5b7ff3"
+        },
+        {
+          "name": "gcircuit",
+          "baseState": {
+            "name": "gcircuit"
+          },
+          "baseSha256": "e929582fada37b03c68ab0352927c46ce78db683f07ecd9016d81b1fd63f4251",
+          "sha256": "e01b9dbf11ef85a78c6f24f2ef105cba783ce19a78a8da391a556022cdaed99e"
+        },
+        {
+          "name": "gcircuit-inhand-left",
+          "baseState": {
+            "name": "gcircuit-inhand-left",
+            "directions": 4
+          },
+          "baseSha256": "acb462ec2478c83a5831f52c95745105e7fd8260c8a63de2fff34e281ad30476",
+          "sha256": "a7ee6c1a36f15704548d861952098bc8c862ad25d70c9e13186c13e65cb78cf0"
+        },
+        {
+          "name": "gcircuit-inhand-right",
+          "baseState": {
+            "name": "gcircuit-inhand-right",
+            "directions": 4
+          },
+          "baseSha256": "ca1c3947a8d7bc229217016359a93f84d1fb4b6d85d909066a5938702e1d68e2",
+          "sha256": "fb6c72e9295b0fb3e9c8f24c3fdf57e7b4d2fb9d23aca2995861efa451c5248e"
+        }
+      ]
     }
   ]
 }

@@ -2674,43 +2674,6 @@
       ]
     },
     {
-      "path": "Clothing/Head/Hardsuits/lingspacehelmet.rsi",
-      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Clothing/Head/Hardsuits/lingspacehelmet.rsi",
-      "license": "CC-BY-SA-3.0",
-      "copyright": "Taken from tg at https://github.com/tgstation/tgstation/blob/master/icons/mob/clothing/head.dmi",
-      "consumers": [
-        "ClothingHeadHelmetHardsuitLing"
-      ],
-      "baseMetaSha256": "eff076cac011914f1b90a5557308722d007ec4c59492a1b62e9d54f5e4313084",
-      "expectedHeader": {
-        "version": 1,
-        "size": {
-          "x": 32,
-          "y": 32
-        }
-      },
-      "states": [
-        {
-          "name": "equipped-HELMET-reptilian",
-          "add": true,
-          "state": {
-            "name": "equipped-HELMET-reptilian",
-            "directions": 4
-          },
-          "sha256": "b9b3e8ece4dcd87349bb965fc7afa8d467758b525078e4d203f8b197aa81109e"
-        },
-        {
-          "name": "equipped-HELMET-vulpkanin",
-          "add": true,
-          "state": {
-            "name": "equipped-HELMET-vulpkanin",
-            "directions": 4
-          },
-          "sha256": "ab9bdfda075b4b0382b47bd615907e1fb1a7d2a0050c06a5ace8abd362def407"
-        }
-      ]
-    },
-    {
       "path": "Clothing/Head/Hardsuits/luxury.rsi",
       "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Clothing/Head/Hardsuits/luxury.rsi",
       "license": "CC-BY-SA-3.0",
@@ -2921,62 +2884,6 @@
             "name": "light-overlay"
           },
           "sha256": "a836c70c317d828f632a7ad865750ca69f027bda2ae4bf6bdf79a59d66189433"
-        }
-      ]
-    },
-    {
-      "path": "Clothing/Head/Hardsuits/piratecaptainhelm.rsi",
-      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Clothing/Head/Hardsuits/piratecaptainhelm.rsi",
-      "license": "CC-BY-SA-3.0",
-      "copyright": "Made by brainfood1183 (github) for ss14. Vox states by Flareguy for Space Station 14. Flashlight and Reptilian state sprites by TiniestShark (github).",
-      "consumers": [
-        "ClothingHeadHelmetHardsuitPirateCap"
-      ],
-      "baseMetaSha256": "9d35f714cec0fb73a26fb8e1ce60d18f5792acae98bb69924bc16e95abdb7903",
-      "expectedHeader": {
-        "version": 1,
-        "size": {
-          "x": 32,
-          "y": 32
-        }
-      },
-      "states": [
-        {
-          "name": "equipped-HELMET-vulpkanin",
-          "add": true,
-          "state": {
-            "name": "equipped-HELMET-vulpkanin",
-            "directions": 4
-          },
-          "sha256": "2fedf41789c8e0cace9c90222a3392e21efdd40d312bfcb153ced1e235d8670e"
-        }
-      ]
-    },
-    {
-      "path": "Clothing/Head/Hardsuits/pirateeva.rsi",
-      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Clothing/Head/Hardsuits/pirateeva.rsi",
-      "license": "CC-BY-SA-3.0",
-      "copyright": "Made by brainfood1183 (github) for ss14. Vox state by Flareguy for Space Station 14",
-      "consumers": [
-        "ClothingHeadHelmetHardsuitPirateEVA"
-      ],
-      "baseMetaSha256": "9a715e905b79a79e2a794691cbe00830d70fe1c135111295ca98890f21cc335f",
-      "expectedHeader": {
-        "version": 1,
-        "size": {
-          "x": 32,
-          "y": 32
-        }
-      },
-      "states": [
-        {
-          "name": "equipped-HELMET-vulpkanin",
-          "add": true,
-          "state": {
-            "name": "equipped-HELMET-vulpkanin",
-            "directions": 4
-          },
-          "sha256": "75968a22e7be0d2e23e109fc4c8be8b2fbb6fffb484bab39587849ec70f63c2e"
         }
       ]
     },
@@ -4884,6 +4791,936 @@
             "directions": 4
           },
           "sha256": "4b30f863ebaa871f9bc719b213aa9e8129a9fc810762c1cda43185aa7145f477"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Head/Hardsuits/ERThelmets/ertengineer.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Clothing/Head/Hardsuits/ERThelmets/ertengineer.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from paradisestation at commit https://github.com/ParadiseSS13/Paradise/commit/f09526480788c2e18fff8c16c4318fd6b4272c10. Vox states by Flareguy for Space Station 14. Vulpkanin, Reptilian and Light states by TiniestShark (Github).\nCreated by discord:SOL(Артур)#8162. Vox states by Flareguy for Space Station 14",
+      "consumers": [
+        "ClothingHeadHelmetHardsuitERTEngineer"
+      ],
+      "baseMetaSha256": "a86e5f9b02ac7e3f158e99a81f3d94e729fb1cc7083433cc23fc0b6e055d1354",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-head-light",
+          "baseState": {
+            "name": "equipped-head-light",
+            "directions": 4
+          },
+          "baseSha256": "8e81eb4d20566a3f44551cda2ea0789483c61dfbae867107ed0d27eff95123d5",
+          "sha256": "db1e6908452ce1fcc1d2c52cd68d4e7578dce6adf185e6bed979e6177160c7d2"
+        },
+        {
+          "name": "equipped-head-light-vox",
+          "baseState": {
+            "name": "equipped-head-light-vox",
+            "directions": 4
+          },
+          "baseSha256": "2f295bd407f903e35d75d87d45b4de30d53300dd1a64fd4eca7aac578afadf01",
+          "sha256": "68af2f1bb95b570816dc1b7496add87cf3b248c775c72aa199d025bc29394808"
+        },
+        {
+          "name": "equipped-head-light-vulpkanin",
+          "baseState": {
+            "name": "equipped-head-light-vulpkanin",
+            "directions": 4
+          },
+          "baseSha256": "68ae9eed4b2cb34fd8dd4029c302ee3f6dbf99c6251d94bef93c16ee25f63066",
+          "sha256": "1a6ebca94eb5fe1a80e163211bcdaef5bb9a7603d38d21ebb3a77f4f9b4297b0"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Head/Hardsuits/ERThelmets/ertjanitor.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Clothing/Head/Hardsuits/ERThelmets/ertjanitor.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from paradisestation at commit https://github.com/ParadiseSS13/Paradise/commit/f09526480788c2e18fff8c16c4318fd6b4272c10. Vox states by Flareguy for Space Station 14. Vulpkanin, Reptilian & Light sprites by TiniestShark (Github).\nCreated by discord:SOL(Артур)#8162. Vox states by Flareguy for Space Station 14",
+      "consumers": [
+        "ClothingHeadHelmetHardsuitERTJanitor"
+      ],
+      "baseMetaSha256": "25c80e75c7b035aa9c722b115a13ea2017ad1654455b13d4e1169988bb6df763",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-head-light-vox",
+          "baseState": {
+            "name": "equipped-head-light-vox",
+            "directions": 4
+          },
+          "baseSha256": "2f295bd407f903e35d75d87d45b4de30d53300dd1a64fd4eca7aac578afadf01",
+          "sha256": "619dcf89100a5e492f2d2d54eefaa1b8018024d1954d86fade96f7a1d4dc9d0e"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Head/Hardsuits/ERThelmets/ertleader.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Clothing/Head/Hardsuits/ERThelmets/ertleader.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from paradisestation at commit https://github.com/ParadiseSS13/Paradise/commit/f09526480788c2e18fff8c16c4318fd6b4272c10. Vox states by Flareguy for Space Station 14. Vulpkanin, Reptilian & Light states by TiniestShark (Github)\nCreated by discord:SOL(Артур)#8162. Vox states by Flareguy for Space Station 14",
+      "consumers": [
+        "ClothingHeadHelmetHardsuitERTLeader"
+      ],
+      "baseMetaSha256": "04094c603965b8825e3eff6f31f493f5536e432f56ff564230d4c58aa7a852cc",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-head-unshaded",
+          "baseState": {
+            "name": "equipped-head-unshaded",
+            "directions": 4
+          },
+          "baseSha256": "a4115f43b6e3e36ed6fb5bc7499528b13b1d02022301cf29c0c5e0594824c411",
+          "sha256": "8b45c8594214f52e5abb58bab1c684f79dd91b881de329cd2632f50aab08fe7f"
+        },
+        {
+          "name": "equipped-head-unshaded-vox",
+          "baseState": {
+            "name": "equipped-head-unshaded-vox",
+            "directions": 4
+          },
+          "baseSha256": "2e5f9fe538aab5e72ce3b1ab89d01cfe3c7c114744ca34667ac019d05a79a740",
+          "sha256": "1a35a543ea36b46eddf6348116209793bf1405110afad977ddf85cfb7a6cda7a"
+        },
+        {
+          "name": "equipped-head-unshaded-vulpkanin",
+          "baseState": {
+            "name": "equipped-head-unshaded-vulpkanin",
+            "directions": 4
+          },
+          "baseSha256": "573b89ac943a5d5a4f23b90b607af046d205e955ba12fc4b30a140cf08892df4",
+          "sha256": "ceed1367d7f92c8618712591c222b4980591c7498e2a942f43cbfe26641f5c73"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Head/Hardsuits/ERThelmets/ertmedical.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Clothing/Head/Hardsuits/ERThelmets/ertmedical.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from paradisestation at commit https://github.com/ParadiseSS13/Paradise/commit/f09526480788c2e18fff8c16c4318fd6b4272c10. Vox states by Flareguy for Space Station 14. Vulpkanin, Reptilian & Light states by TiniestShark (Github).\nCreated by discord:SOL(Артур)#8162. Vox states by Flareguy for Space Station 14",
+      "consumers": [
+        "ClothingHeadHelmetHardsuitERTMedical"
+      ],
+      "baseMetaSha256": "9b6898ebb1b3564c3dc0ab0f312797902b7c9cdb1b5a0d75ad6b7be523b7124f",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-head-light",
+          "baseState": {
+            "name": "equipped-head-light",
+            "directions": 4
+          },
+          "baseSha256": "8e81eb4d20566a3f44551cda2ea0789483c61dfbae867107ed0d27eff95123d5",
+          "sha256": "329b2ac5936817bcabea59bf54ea494e26652b50eb727b272d2f8a4ac86c9d24"
+        },
+        {
+          "name": "equipped-head-light-vox",
+          "baseState": {
+            "name": "equipped-head-light-vox",
+            "directions": 4
+          },
+          "baseSha256": "2f295bd407f903e35d75d87d45b4de30d53300dd1a64fd4eca7aac578afadf01",
+          "sha256": "dd668cae54737df810c47f6ad71a5890b9ab0d4968d89b8f88a90dc2a224773e"
+        },
+        {
+          "name": "equipped-head-light-vulpkanin",
+          "baseState": {
+            "name": "equipped-head-light-vulpkanin",
+            "directions": 4
+          },
+          "baseSha256": "68ae9eed4b2cb34fd8dd4029c302ee3f6dbf99c6251d94bef93c16ee25f63066",
+          "sha256": "f0b937a943cce3d0e9ae13d3d8b3c902f51962a6ad5a8d23332f646b35a28034"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Head/Hardsuits/brigmedic.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Clothing/Head/Hardsuits/brigmedic.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Made by PuroSlavKing (github) for SS14",
+      "consumers": [
+        "ClothingHeadHelmetHardsuitBrigmedic"
+      ],
+      "baseMetaSha256": "752fcf2a3667e09f565fcc09c7751e312e25b11b67c4af216ef3fc2a471a1357",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-head-vox",
+          "add": true,
+          "state": {
+            "name": "equipped-head-vox",
+            "directions": 4
+          },
+          "sha256": "7f6917a2dac38cd84ec5206c431635fd7f1fd29e68bc91a861326c6a50098c4b"
+        },
+        {
+          "name": "equipped-head-vulpkanin",
+          "add": true,
+          "state": {
+            "name": "equipped-head-vulpkanin",
+            "directions": 4
+          },
+          "sha256": "7139256100042d31c467bc0f7f3d71d49401de7716228e41385f54c3e0282972"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Head/Hardsuits/capspace.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Clothing/Head/Hardsuits/capspace.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/4f6190e2895e09116663ef282d3ce1d8b35c032e, modified by Emisse for SS14. Vox states by Flareguy for SS14. Vulpkanin and Reptilian states by TiniestShark (Github).\nTaken from tgstation at commit https://github.com/tgstation/tgstation/commit/97ec5ed1a0fc8263df5df5a5afbb653d4684992e & light version made by github:Morb0. Vox resprite created by svarshiksatanist on discord. 'icon-flash' and 'on-equipped-HELMET' states resprited by kosticia (GitHub, Discord) for corvax.",
+      "consumers": [
+        "ClothingHeadHelmetHardsuitCap"
+      ],
+      "baseMetaSha256": "0638d5a39560c5d341e85eeeba4d7ad89e1e98f874270370c8d2508d69d17706",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-head-light",
+          "baseState": {
+            "name": "equipped-head-light",
+            "directions": 4
+          },
+          "baseSha256": "d49870a92a7197c94277cf3c9929785763deb8418caebc80e8b3f6c57b24bc43",
+          "sha256": "79247aa1d2da62ac38c0cdf954829d478f7f782382392f3b76f9111397c18ba6"
+        },
+        {
+          "name": "equipped-head-light-reptilian",
+          "baseState": {
+            "name": "equipped-head-light-reptilian",
+            "directions": 4
+          },
+          "baseSha256": "9e3e4fa31c628cf63ef9287a2cd282cce7df24da97e79627a845592e81eec3b6",
+          "sha256": "3cdc6f2288aedb2baed96648dea9cb417207f3f83d3ddb0d10fb737be9e821c3"
+        },
+        {
+          "name": "equipped-head-light-vox",
+          "baseState": {
+            "name": "equipped-head-light-vox",
+            "directions": 4
+          },
+          "baseSha256": "1f350922f11845efa3e618e1b73585a9f8f9424dbdba517cbcd556ec9c0c6886",
+          "sha256": "961478fdd4ac2e604e8bb07c1c4449cdd134251d4423e5d4b9d15de294014488"
+        },
+        {
+          "name": "equipped-head-light-vulpkanin",
+          "baseState": {
+            "name": "equipped-head-light-vulpkanin",
+            "directions": 4
+          },
+          "baseSha256": "69ea56a9d507f588263f155d20b3ec75ef62f19a80469180a7536af926ace45f",
+          "sha256": "3cdc6f2288aedb2baed96648dea9cb417207f3f83d3ddb0d10fb737be9e821c3"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Head/Hardsuits/cburn.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Clothing/Head/Hardsuits/cburn.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Made by EmoGarbage404. Vox states by Flareguy for SS14. Reptilian and Light states by TiniestShark (Github)\nMade by belay5(discord 677967153139548202)",
+      "consumers": [
+        "ClothingHeadHelmetCBURN"
+      ],
+      "baseMetaSha256": "445856d48d2a8c90febd43d0615ed2f0e8227d5d74d449d54dc2203634ca24c9",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-head-light-vulpkanin",
+          "add": true,
+          "state": {
+            "name": "equipped-head-light-vulpkanin",
+            "directions": 4
+          },
+          "sha256": "559e747cff62c6c5f64d872b703c7b17f6266851806cd8b4aa476daade1b4769"
+        },
+        {
+          "name": "equipped-head-unshaded-vulpkanin",
+          "add": true,
+          "state": {
+            "name": "equipped-head-unshaded-vulpkanin",
+            "directions": 4
+          },
+          "sha256": "83ef33e653089ebf2c9a46a56a5b8581ad6267762bb6d052cdfd7ba3844fe316"
+        },
+        {
+          "name": "equipped-head-vulpkanin",
+          "add": true,
+          "state": {
+            "name": "equipped-head-vulpkanin",
+            "directions": 4
+          },
+          "sha256": "38c31edfb3390924f50e04ab530e77ae0a47ec8d50620f505c196b6e1358b926"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Head/Hardsuits/cybersun.rsi",
+      "source": "SS14_CorvaxGoob@ac1a461b21d69e213a1fc11e7c89cef514677333:Resources/Textures/Clothing/Head/Hardsuits/cybersun.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from Paradise SS13 at commit https://github.com/ParadiseSS13/Paradise/commit/a67c929b7394f78e7787114457ba42f4df6cc3a1. Vox state by Flareguy for SS14. monkey state made by MercerBray for Ss14. equipped-HELMET-dog modified from equipped-HELMET by casiliuscestus (GitHub) for SS14., vulp version made by YERO, feroxi by RedTerror. Hydrakin sprites by bobbble (discord)\nequipped-head-vulpkanin <- equipped-HELMET-vulpkanin (copy)",
+      "consumers": [
+        "ClothingHeadHelmetHardsuitCybersun"
+      ],
+      "baseMetaSha256": "2a7483434c7c4f4f39cea27e0aa0e7f3e7dac45a8c8b69bba56f6814a341680c",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-head-vulpkanin",
+          "add": true,
+          "state": {
+            "name": "equipped-head-vulpkanin",
+            "directions": 4
+          },
+          "sha256": "9bca222224d834aef8f10867a4e9779f72bc9edcf5aa32daa4eabba8f18c8135"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Head/Hardsuits/engineering-white.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Clothing/Head/Hardsuits/engineering-white.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/4f6190e2895e09116663ef282d3ce1d8b35c032e. Vox states by Flareguy for Space Station 14. Vulpkanin and Reptilian states by TiniestShark (Github).\nTaken from tgstation at commit https://github.com/tgstation/tgstation/commit/97ec5ed1a0fc8263df5df5a5afbb653d4684992e & light version made by github:Morb0. Vox states by Flareguy for Space Station 14",
+      "consumers": [
+        "ClothingHeadHelmetHardsuitEngineeringWhite"
+      ],
+      "baseMetaSha256": "d21ae3839363834c3e9e3c8809a7bfb2d5721de107f2260ab730d75cb397cc44",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-head-light",
+          "baseState": {
+            "name": "equipped-head-light",
+            "directions": 4
+          },
+          "baseSha256": "e7d7d617a6440a1ea8c45d352a44d9bb6fe76184bd89d5e658908b5f08505036",
+          "sha256": "32ebcc09ba1a90bffe975e31f68318eb14999db6e9aa8837aee43378d83dd95a"
+        },
+        {
+          "name": "equipped-head-light-vox",
+          "baseState": {
+            "name": "equipped-head-light-vox",
+            "directions": 4
+          },
+          "baseSha256": "10bebbdf5a88673c8432eaae3342e1583a583d6910b6ad518e3f168ba63fec59",
+          "sha256": "32c7f070fc0ed5488b75fc8139b199385fdb43a9b02bcd2a196eae00f8234986"
+        },
+        {
+          "name": "equipped-head-light-vulpkanin",
+          "baseState": {
+            "name": "equipped-head-light-vulpkanin",
+            "directions": 4
+          },
+          "baseSha256": "d14d3ead94aef023fe9557eb131fae9ca500cbb4566841da567fc7f3a9f0f4e4",
+          "sha256": "5bc6f0fbd087b3aa54d44d93ffc29e14bbb653933d8913baf0e58517a398e2b2"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Head/Hardsuits/goliathhelm.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Clothing/Head/Hardsuits/goliathhelm.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Made by pyfya - yri_nouri (discord) for Space Station 14 server Мёртвый Космос",
+      "consumers": [
+        "ClothingHeadHelmetHardsuitGoliath"
+      ],
+      "baseMetaSha256": "20789ddbde3f768234ac780aa186780891a1dbcdecb04ff6c20320c63fa28031",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-head-light-vulpkanin",
+          "add": true,
+          "state": {
+            "name": "equipped-head-light-vulpkanin",
+            "directions": 4
+          },
+          "sha256": "7a437211caaa30d02b72afd048aeb81660aa98c36390a87259d128d46fac8f66"
+        },
+        {
+          "name": "equipped-head-unshaded-vulpkanin",
+          "add": true,
+          "state": {
+            "name": "equipped-head-unshaded-vulpkanin",
+            "directions": 4
+          },
+          "sha256": "b69800da1a1c2e3ab8c435160493895e592f5f12dbb25b627d23b3c756644ede"
+        },
+        {
+          "name": "equipped-head-vulpkanin",
+          "add": true,
+          "state": {
+            "name": "equipped-head-vulpkanin",
+            "directions": 4
+          },
+          "sha256": "993384787354aff0332d63c31f83b04357581c7710d289f5b4baa2149731406a"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Head/Hardsuits/mime.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Clothing/Head/Hardsuits/mime.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/4f6190e2895e09116663ef282d3ce1d8b35c032e, sprited by Fazansen(https://github.com/Fazansen), modified for Vox by TrixxedHeart. Left/Right sprite mirroring fixed by Dogbone10.\nTaken from tgstation at commit https://github.com/tgstation/tgstation/commit/4f6190e2895e09116663ef282d3ce1d8b35c032e, sprited by Fazansen(https://github.com/Fazansen), modified for Vox by TrixxedHeart",
+      "consumers": [
+        "ClothingHeadHelmetHardsuitMime"
+      ],
+      "baseMetaSha256": "af4fb2e9a2858bcca202c9a643c019ea2702c5a398d12030004d7bddb0df1be1",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-head-light-reptilian",
+          "add": true,
+          "state": {
+            "name": "equipped-head-light-reptilian",
+            "directions": 4
+          },
+          "sha256": "7e3ba6fec34e481bac358cade2092ca39eafb19ed0da6f42d8716d83d5afeb75"
+        },
+        {
+          "name": "equipped-head-reptilian",
+          "add": true,
+          "state": {
+            "name": "equipped-head-reptilian",
+            "directions": 4
+          },
+          "sha256": "e1d9e4c2cc1f815772923806147ea429791fb3185f507ce17fd0aacac65c33bb"
+        },
+        {
+          "name": "equipped-head-unshaded-reptilian",
+          "add": true,
+          "state": {
+            "name": "equipped-head-unshaded-reptilian",
+            "directions": 4
+          },
+          "sha256": "0bb224a86648aad2b9c3b63fcd15119367468e1db8978332c2eef8c89323c1ec"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Head/Hardsuits/paramedhelm.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Clothing/Head/Hardsuits/paramedhelm.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from paradise station at commit https://github.com/ParadiseSS13/Paradise/commit/e5e584804b4b0b373a6a69d23afb73fd3c094365, redrawn by Ubaser. vox state by Flareguy, light states by TiniestShark (Github).\nlight-overlay deleted, icon-flash and equipped-head-light resprited by inventor05(gh: inventor055, discord: qwerty05555)",
+      "consumers": [
+        "ClothingHeadHelmetVoidParamed"
+      ],
+      "baseMetaSha256": "dc4c3e62a0efbe358ba8fed5c2337b3857d520d628dbaedc17b2e44a93a3ea38",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-head-light-vulpkanin",
+          "add": true,
+          "state": {
+            "name": "equipped-head-light-vulpkanin",
+            "directions": 4
+          },
+          "sha256": "c639f7f07224a440185478366367918850e426c4fd43781ec074804c4e81f018"
+        },
+        {
+          "name": "equipped-head-vulpkanin",
+          "add": true,
+          "state": {
+            "name": "equipped-head-vulpkanin",
+            "directions": 4
+          },
+          "sha256": "eb34ba59c65d3bf3671fbc58461b9dd24aaf55480cf7d366969c566fee0fd397"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Head/Hardsuits/rd.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Clothing/Head/Hardsuits/rd.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/4f6190e2895e09116663ef282d3ce1d8b35c032e. Vox states made by Flareguy for SS14. Dog states modified from base states by Sparlight (GitHub)., microwave looking sprite made by YERO",
+      "consumers": [
+        "ClothingHeadHelmetHardsuitRd"
+      ],
+      "baseMetaSha256": "e0f3339056204a70b703440b8c09ae03088f4c214c5779f663eb4c12cd80c929",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-head-unshaded",
+          "baseState": {
+            "name": "equipped-head-unshaded",
+            "directions": 4
+          },
+          "baseSha256": "5a594b5f496824566bea5c6055628a13c1679e416d2350490a675dd0f316126d",
+          "sha256": "efefc76d61c0a8d45ec799c4b372487058abef5e8d5a848b9bc0be2ff94f7029"
+        },
+        {
+          "name": "equipped-head-unshaded-vulpkanin",
+          "baseState": {
+            "name": "equipped-head-unshaded-vulpkanin",
+            "directions": 4
+          },
+          "baseSha256": "7f66bdfb5f9ae66da4c1a76983ba83e1573647bb7c4b0aa6c41ed466d12a823c",
+          "sha256": "85f3eafc608664acfa7ae620347574bf2c2bbeb2697ed4831bcff8bc1e2ec2ae"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Head/Hardsuits/security-red.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Clothing/Head/Hardsuits/security-red.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/4f6190e2895e09116663ef282d3ce1d8b35c032e. Vox states by Flareguy for Space Station 14. Vulpkanin, Reptilian & Light states by TiniestShark (Github).\nTaken from tgstation at commit https://github.com/tgstation/tgstation/commit/97ec5ed1a0fc8263df5df5a5afbb653d4684992e & light version made by github:Morb0. Vox states by Flareguy for Space Station 14",
+      "consumers": [
+        "ClothingHeadHelmetHardsuitSecurityRed"
+      ],
+      "baseMetaSha256": "437075dbf8b26b7f0adb672692da24f6de6d4777bd2b3ff3f2608a07700e84cd",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-head-unshaded",
+          "baseState": {
+            "name": "equipped-head-unshaded",
+            "directions": 4
+          },
+          "baseSha256": "b7afa5aa006584eab1aaee0172420a6df3e5d07a4fec54f7c4381acaf31fbea5",
+          "sha256": "049ddc41384e20383702d80ffeeea4323a0e415c9d071e48c31e8dd6e363fc60"
+        },
+        {
+          "name": "equipped-head-unshaded-vulpkanin",
+          "baseState": {
+            "name": "equipped-head-unshaded-vulpkanin",
+            "directions": 4
+          },
+          "baseSha256": "b7afa5aa006584eab1aaee0172420a6df3e5d07a4fec54f7c4381acaf31fbea5",
+          "sha256": "049ddc41384e20383702d80ffeeea4323a0e415c9d071e48c31e8dd6e363fc60"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Head/Hardsuits/security.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Clothing/Head/Hardsuits/security.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Sprite made by Gtheglorious based on the sprite taken from tgstation at commit https://github.com/tgstation/tgstation/commit/4f6190e2895e09116663ef282d3ce1d8b35c032e. Vox states by Flareguy for Space Station 14. Dog states modified from base states by Sparlight (GitHub). Vulpkanin, Reptilian & Light states by TiniestShark (Github).\nSprite made by Gtheglorious based on the sprite taken from tgstation at commit https://github.com/tgstation/tgstation/commit/4f6190e2895e09116663ef282d3ce1d8b35c032e. Vox states by Flareguy for Space Station 14. Dog states modified from base states by Sparlight (GitHub)., vulp sprites made by YERO",
+      "consumers": [
+        "ClothingHeadHelmetHardsuitSecurity"
+      ],
+      "baseMetaSha256": "61e8a219aec8b0465e665c09a0cb993a39b2156baa652070c5247f43f4ead2db",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-head-light",
+          "baseState": {
+            "name": "equipped-head-light",
+            "directions": 4
+          },
+          "baseSha256": "8cf1990d4636a82b6b22ce7f0875bc577c5bb5079f91adbb60741d26bedbd948",
+          "sha256": "1cc3c4d230cc0a7a0dc9bf8240916d39ebcf5e12f1f14cf1618e8770ca196fb3"
+        },
+        {
+          "name": "equipped-head-light-vox",
+          "baseState": {
+            "name": "equipped-head-light-vox",
+            "directions": 4
+          },
+          "baseSha256": "2be684ee72da03639aa70b00e812ce663b7f08174e80982368f1b3bb23dfabe8",
+          "sha256": "4b94d19df0550c8cf0647a342ce1ad3249d848b01c7257225befd4092fdcd770"
+        },
+        {
+          "name": "equipped-head-light-vulpkanin",
+          "baseState": {
+            "name": "equipped-head-light-vulpkanin",
+            "directions": 4
+          },
+          "baseSha256": "52088841057e501ade7df97face368a93d67c479cbd81e2d016121127709006a",
+          "sha256": "c7823a0265a1f1dd219c7458ce5e943444c8837cb425f229bbfb73ae68b8dd65"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Head/Hardsuits/syndieelite.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Clothing/Head/Hardsuits/syndieelite.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from vg at commit https://github.com/vgstation-coders/vgstation13/commit/a16e41020a93479e9a7e2af343b1b74f7f2a61bd. Vox states by Flareguy for Space Station 14. Vulpkanin, Reptilian & Light states by TiniestShark (Github).\nTaken from vg at commit https://github.com/vgstation-coders/vgstation13/commit/a16e41020a93479e9a7e2af343b1b74f7f2a61bd. Vox states by Flareguy for Space Station 14. Dog states modified from base states by casiliuscestus for Space Station 14., vulp sprites made by YERO",
+      "consumers": [
+        "ClothingHeadHelmetHardsuitSyndieElite"
+      ],
+      "baseMetaSha256": "46da0aa21dee3270b92d2f617898e6438f489b9f3d249e4e67457c48702699be",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-head-light",
+          "baseState": {
+            "name": "equipped-head-light",
+            "directions": 4
+          },
+          "baseSha256": "e4df0c6f038bb7f25b67abcff3e9b524013738e913b13e56bb283206430ddd00",
+          "sha256": "eead5c2f11c74ada530cbe6ab2bb551308d9158f707d19dce42590cb74aceb85"
+        },
+        {
+          "name": "equipped-head-light-vulpkanin",
+          "baseState": {
+            "name": "equipped-head-light-vulpkanin",
+            "directions": 4
+          },
+          "baseSha256": "88b46767909f6a36af6bd413df3ea84c8a19c7c912abda450b4522bdf639ba6b",
+          "sha256": "018450ecbf4ebb27fef3a87dd62a05d83e1f3600c1742bfb98854628d3a97d3f"
+        },
+        {
+          "name": "equipped-head-unshaded",
+          "baseState": {
+            "name": "equipped-head-unshaded",
+            "directions": 4
+          },
+          "baseSha256": "ddd11e43248148b3be48f2282058a6a369856349d34ef0978e53358502da5dea",
+          "sha256": "3d893dabe0e4183c922b3100f360c3bd2eaa29e9f8269e8fe0faa9cda159041b"
+        },
+        {
+          "name": "equipped-head-unshaded-vulpkanin",
+          "baseState": {
+            "name": "equipped-head-unshaded-vulpkanin",
+            "directions": 4
+          },
+          "baseSha256": "ddd11e43248148b3be48f2282058a6a369856349d34ef0978e53358502da5dea",
+          "sha256": "3d893dabe0e4183c922b3100f360c3bd2eaa29e9f8269e8fe0faa9cda159041b"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Head/Helmets/spaceninja.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Clothing/Head/Helmets/spaceninja.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation ss13, resprite by yri_nouri (discord), new version sprited by pivo_3amopckoe (discord), pyfya (discord) for Space Station 14 server Мёртвый Космос",
+      "consumers": [
+        "ClothingHeadHelmetSpaceNinja"
+      ],
+      "baseMetaSha256": "37a0ebb9f401dd8b4c60a2373f614f8c8cbe37cd13f7684fc05a0e704e372acc",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-HELMET",
+          "baseState": {
+            "name": "equipped-HELMET",
+            "directions": 4
+          },
+          "baseSha256": "970b67c7c2e602493d60489a600503144508560dfc9de77121258a0ce2c52632",
+          "sha256": "0793c69fa2055c77d8cf1e9afa9b8791a98ff929d7ce6e6692d36d65d8c732fc"
+        },
+        {
+          "name": "equipped-HELMET-reptilian",
+          "baseState": {
+            "name": "equipped-HELMET-reptilian",
+            "directions": 4
+          },
+          "baseSha256": "170942c16c9a3bc424343c1ee819d1721867cd54f52f1f4c10f289573dacf6c6",
+          "sha256": "a3d3daddc90b792387dd3c4545a00b96c6130976b7dad73915acdf1ce0a5cb04"
+        },
+        {
+          "name": "equipped-HELMET-vox",
+          "baseState": {
+            "name": "equipped-HELMET-vox",
+            "directions": 4
+          },
+          "baseSha256": "ba5f17367f01ddf56616eec7a7295fd7e4ecbb4dcbcac563a5913535d41d9e76",
+          "sha256": "57045dba43b8569c96cac601d1bc5f4c7316e1a15debf7d4cb28d4e7d7e93f54"
+        },
+        {
+          "name": "equipped-HELMET-vulpkanin",
+          "baseState": {
+            "name": "equipped-HELMET-vulpkanin",
+            "directions": 4
+          },
+          "baseSha256": "ad2c5c9d1db39dc5a9965b0eb6e42e1254dcca3975c509082933c7f9f7fe65d5",
+          "sha256": "0528946d2d63d703515b10ee8a47304edd669e83609ebe4a9a9406faea9c56df"
+        },
+        {
+          "name": "icon",
+          "baseState": {
+            "name": "icon"
+          },
+          "baseSha256": "c5e15c52ffc5513cfa44cc6ea6623b0c9d3f31d7f058b30c5a8d9f8cb9e93d3d",
+          "sha256": "33dc805ea1153cfcf9014b2f63cd08fbf0a200e57dfd6b34572984ab01cc57ab"
+        },
+        {
+          "name": "inhand-left",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "baseSha256": "691a3b1dd792c90ff485a2ea66241d80904396c7b692f099f0db9569afb8a978",
+          "sha256": "806a870e51a5c05e627c008709f18e66282cc7cdcf66b4b569622d55f249e1a0"
+        },
+        {
+          "name": "inhand-right",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "baseSha256": "240a64c560a67ba252bb197aaa0171c39dcc3f8301a8883ca963e622ad63e98b",
+          "sha256": "5e9d645834c9afa1bfd366ed312670171c2a3f1ec9e7154ef9aef761a331e23e"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Head/Hardsuits/lingspacehelmet.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Clothing/Head/Hardsuits/lingspacehelmet.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tg at https://github.com/tgstation/tgstation/blob/master/icons/mob/clothing/head.dmi\nequipped-head-reptilian <- equipped-HELMET-reptilian (copy)\nequipped-head-vulpkanin <- equipped-HELMET-vulpkanin (copy)",
+      "consumers": [
+        "ClothingHeadHelmetHardsuitLing"
+      ],
+      "baseMetaSha256": "eff076cac011914f1b90a5557308722d007ec4c59492a1b62e9d54f5e4313084",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-head-reptilian",
+          "add": true,
+          "state": {
+            "name": "equipped-head-reptilian",
+            "directions": 4
+          },
+          "sha256": "b9b3e8ece4dcd87349bb965fc7afa8d467758b525078e4d203f8b197aa81109e"
+        },
+        {
+          "name": "equipped-head-vulpkanin",
+          "add": true,
+          "state": {
+            "name": "equipped-head-vulpkanin",
+            "directions": 4
+          },
+          "sha256": "ab9bdfda075b4b0382b47bd615907e1fb1a7d2a0050c06a5ace8abd362def407"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Head/Hardsuits/piratecaptainhelm.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Clothing/Head/Hardsuits/piratecaptainhelm.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Made by brainfood1183 (github) for ss14. Vox states by Flareguy for Space Station 14. Flashlight and Reptilian state sprites by TiniestShark (github).\nequipped-head-vulpkanin <- equipped-HELMET-vulpkanin (copy)\nequipped-head-unshaded-vulpkanin <- equipped-HELMET-unshaded (copy)",
+      "consumers": [
+        "ClothingHeadHelmetHardsuitPirateCap"
+      ],
+      "baseMetaSha256": "9d35f714cec0fb73a26fb8e1ce60d18f5792acae98bb69924bc16e95abdb7903",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-head-vulpkanin",
+          "add": true,
+          "state": {
+            "name": "equipped-head-vulpkanin",
+            "directions": 4
+          },
+          "sha256": "2fedf41789c8e0cace9c90222a3392e21efdd40d312bfcb153ced1e235d8670e"
+        },
+        {
+          "name": "equipped-head-unshaded-vulpkanin",
+          "add": true,
+          "state": {
+            "name": "equipped-head-unshaded-vulpkanin",
+            "directions": 4
+          },
+          "sha256": "fe0ea6b17b4ed094059d12f15bc2e32f8d133dee17c38d78bf6d769fac5d8b01"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Head/Hardsuits/pirateeva.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Clothing/Head/Hardsuits/pirateeva.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Made by brainfood1183 (github) for ss14. Vox state by Flareguy for Space Station 14\nequipped-head-vulpkanin <- equipped-HELMET-vulpkanin (copy)",
+      "consumers": [
+        "ClothingHeadHelmetHardsuitPirateEVA"
+      ],
+      "baseMetaSha256": "9a715e905b79a79e2a794691cbe00830d70fe1c135111295ca98890f21cc335f",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-head-vulpkanin",
+          "add": true,
+          "state": {
+            "name": "equipped-head-vulpkanin",
+            "directions": 4
+          },
+          "sha256": "75968a22e7be0d2e23e109fc4c8be8b2fbb6fffb484bab39587849ec70f63c2e"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Head/Hardsuits/lingspacehelmet.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Clothing/Head/Hardsuits/lingspacehelmet.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tg at https://github.com/tgstation/tgstation/blob/master/icons/mob/clothing/head.dmi\nequipped-head-unshaded-reptilian <- equipped-head-unshaded (copy)\nequipped-head-unshaded-vulpkanin <- equipped-head-unshaded (copy)",
+      "consumers": [
+        "ClothingHeadHelmetHardsuitLing"
+      ],
+      "baseMetaSha256": "eff076cac011914f1b90a5557308722d007ec4c59492a1b62e9d54f5e4313084",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-head-unshaded-reptilian",
+          "add": true,
+          "state": {
+            "name": "equipped-head-unshaded-reptilian",
+            "directions": 4
+          },
+          "sha256": "e80be4ac8fb8c229c0b46cbaf8f715be2dea331c68d0524b67297ed2bff19f89"
+        },
+        {
+          "name": "equipped-head-unshaded-vulpkanin",
+          "add": true,
+          "state": {
+            "name": "equipped-head-unshaded-vulpkanin",
+            "directions": 4
+          },
+          "sha256": "e80be4ac8fb8c229c0b46cbaf8f715be2dea331c68d0524b67297ed2bff19f89"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/Head/Hardsuits/cybersun.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Clothing/Head/Hardsuits/cybersun.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from Paradise SS13 at commit https://github.com/ParadiseSS13/Paradise/commit/a67c929b7394f78e7787114457ba42f4df6cc3a1. Vox state by Flareguy for SS14. monkey state made by MercerBray for Ss14. Reptilian state by TiniestShark (Github). icon-flash modified from icon; made by PAFFhassoocks (GitHub) for ss14, on-equipped-HELMET and species variations made by PAFFhassoocks (Github) for sS14\nCreated by discord:IAmRasputin#5242. Vox state by Flareguy for SS14\nequipped-head-unshaded-vulpkanin <- equipped-head-unshaded (copy)",
+      "consumers": [
+        "ClothingHeadHelmetHardsuitCybersun"
+      ],
+      "baseMetaSha256": "2a7483434c7c4f4f39cea27e0aa0e7f3e7dac45a8c8b69bba56f6814a341680c",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-head-unshaded-vulpkanin",
+          "add": true,
+          "state": {
+            "name": "equipped-head-unshaded-vulpkanin",
+            "directions": 4
+          },
+          "sha256": "1c3b3368fa567c7ee6b3a8f32de4d51851e2232da05bc0ab6fd2506b9088736b"
         }
       ]
     }

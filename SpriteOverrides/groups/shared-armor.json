@@ -1032,15 +1032,6 @@
           "sha256": "c75d1caad6e28d04b5eedb5a047b7561831b33cd30cbafa65d0aaaf6bee36d70"
         },
         {
-          "name": "equipped-OUTERCLOTHING-vox",
-          "baseSha256": "b77f79add1d778fb88844024f27e4acc2879945994dc58197817ada153477584",
-          "baseState": {
-            "name": "equipped-OUTERCLOTHING-vox",
-            "directions": 4
-          },
-          "sha256": "9d2fae6511653890592c05ad25ddbf55c189b416301c07131a8eb3ced5be9846"
-        },
-        {
           "name": "icon",
           "baseSha256": "37bde331af2bac83beedb541e0a09470673395f97df81bb3d710d1472ea22e23",
           "baseState": {
@@ -1102,15 +1093,6 @@
             "directions": 4
           },
           "sha256": "d03d1f8fa392bbccbf0b80af13a7e4d327609be715d5b605b504dd5d9faa430e"
-        },
-        {
-          "name": "equipped-OUTERCLOTHING-vox",
-          "baseSha256": "979d4d5d27cff8a4a929711e2d642cd9955d2418570203a6caf86624b5010725",
-          "baseState": {
-            "name": "equipped-OUTERCLOTHING-vox",
-            "directions": 4
-          },
-          "sha256": "0e122d406a720897cbf0e9c32321a037a001949408f5a4d5925b03d0470dec9b"
         },
         {
           "name": "icon",
@@ -1176,15 +1158,6 @@
           "sha256": "11b66094286a348e6888b9436999c589338420035051a8133c6e299a6da1a501"
         },
         {
-          "name": "equipped-OUTERCLOTHING-vox",
-          "baseSha256": "a45e69ad88e04d18879579ebe71c9e45f181bdcc013c1122220716a75ffb2fed",
-          "baseState": {
-            "name": "equipped-OUTERCLOTHING-vox",
-            "directions": 4
-          },
-          "sha256": "56ee7c2f6cff15623413bf6fd6fcf1f0040f86a06d4fd62875a07c519699f314"
-        },
-        {
           "name": "icon",
           "baseSha256": "261d85acfbbbc208d2de01da36168cbcaa992f5f1818cb9802ef717e0035e0e9",
           "baseState": {
@@ -1246,15 +1219,6 @@
             "directions": 4
           },
           "sha256": "4914a22ae0ac22a910bb168d95d12804bf9bba3d2c08045e1c6e20e5afb93bcd"
-        },
-        {
-          "name": "equipped-OUTERCLOTHING-vox",
-          "baseSha256": "2d5dc43e11fc8283dd3255e27e909eefae5be7c18717d3e0c73d8e7be69a5745",
-          "baseState": {
-            "name": "equipped-OUTERCLOTHING-vox",
-            "directions": 4
-          },
-          "sha256": "0c4db17bfbb5038afcaf6dc9ed603aa595050b48a1ad5b7a1a8de884d16c072d"
         },
         {
           "name": "icon",
@@ -1320,15 +1284,6 @@
           "sha256": "29f8df98aa5cd564e8577900d101fe1d5138bc2d0b5fe15fca28fd1dc8bc311e"
         },
         {
-          "name": "equipped-OUTERCLOTHING-vox",
-          "baseSha256": "9bc086ba9b3cdf3e336b55e8e1a7dc19453ebca9b34715e10e56ed815da5c371",
-          "baseState": {
-            "name": "equipped-OUTERCLOTHING-vox",
-            "directions": 4
-          },
-          "sha256": "6962723c5738463b0b401871aab3be8336feccaa23f4b6e1050e85dc22684474"
-        },
-        {
           "name": "icon",
           "baseSha256": "203aad608f5b1da5f0952157d41b5b5ab89959219f54509fa0e89d64bdd2a021",
           "baseState": {
@@ -1392,15 +1347,6 @@
           "sha256": "71f77879b4f0de0ac5de7b14d7628e9bad8e055235032f718b9317d6a0f040f6"
         },
         {
-          "name": "equipped-OUTERCLOTHING-vox",
-          "baseSha256": "a29c989b904faf71a8b44ee2108e0bfb60d7ee579032f05bfb9048fc2cef1213",
-          "baseState": {
-            "name": "equipped-OUTERCLOTHING-vox",
-            "directions": 4
-          },
-          "sha256": "822a0b6ff04c2cadd627c481087016cc95747af3131619f8a7de0bb34b7f78c0"
-        },
-        {
           "name": "icon",
           "baseSha256": "0f61479a4858f794d47c986e4e8511b3069330f5632ecfcef8b64ae06a5ee2b7",
           "baseState": {
@@ -1446,15 +1392,6 @@
           "sha256": "c88c278a2a6f61592b9c0df0656046e9ed32fc62ef58e8225c7d1dd60b8d081f"
         },
         {
-          "name": "equipped-OUTERCLOTHING-vox",
-          "add": true,
-          "state": {
-            "name": "equipped-OUTERCLOTHING-vox",
-            "directions": 4
-          },
-          "sha256": "25fe9642ca5087788cd80054490e67399a64117ec27fa3d8ab62a9a709d77258"
-        },
-        {
           "name": "icon",
           "baseSha256": "42349c14aa8354af570b77d5fb819a665eaabbb53ca0078f34c0baaf37fe42a7",
           "baseState": {
@@ -1498,15 +1435,6 @@
             "directions": 4
           },
           "sha256": "3e9c2263bbb967addc0ce91067de9dac2d1c560c53f3f0fc238f79f32ab1a954"
-        },
-        {
-          "name": "equipped-OUTERCLOTHING-vox",
-          "baseSha256": "f3ea4e3ac4416191e2a8c4e996a20b830f2b67d3ef4722967bb2d485d9e57ba4",
-          "baseState": {
-            "name": "equipped-OUTERCLOTHING-vox",
-            "directions": 4
-          },
-          "sha256": "3942913df73a797f1f32fc5334c7bfaf73a0663943cf18f1e69558e85e28755c"
         },
         {
           "name": "icon",
@@ -1570,15 +1498,6 @@
             "directions": 4
           },
           "sha256": "3931926bd3b48729f51223137cdb2007cf71ba16047783ff96c6687291f6f89f"
-        },
-        {
-          "name": "equipped-OUTERCLOTHING-vox",
-          "baseSha256": "2343cccc543de4b7abb769eb69ca045a6e31adc11be50d8f6defb0bb85ee71c8",
-          "baseState": {
-            "name": "equipped-OUTERCLOTHING-vox",
-            "directions": 4
-          },
-          "sha256": "42c9dc44f7c821c67494094385a9a6baf099c2fc17a88193b6c98e9cc79dd7d5"
         },
         {
           "name": "icon",
@@ -1771,15 +1690,6 @@
           "sha256": "cfabd4d5c1fc4b07e75d10513e42cde115c8ad31ad18dfd8707dbc7734cff501"
         },
         {
-          "name": "equipped-OUTERCLOTHING-vox",
-          "baseSha256": "8c7d816ed7e96258427c0017f86dc5049aca34ef6501a05e2b0a6f2c4302bf47",
-          "baseState": {
-            "name": "equipped-OUTERCLOTHING-vox",
-            "directions": 4
-          },
-          "sha256": "3a124f8e7c83f9763efbd49f8e2b4dad59d592c8d60b49d64c6be8b16979b06f"
-        },
-        {
           "name": "icon",
           "baseSha256": "2e96fe4d35c6c342347efa17c253bcf6b25278a870342b8815eebbb6f0a7bcf5",
           "baseState": {
@@ -1843,15 +1753,6 @@
           "sha256": "56fa7e33ed2f13a755aa379d55789ac0c96fb4dec62677c19b9db8c13b35c4f0"
         },
         {
-          "name": "equipped-OUTERCLOTHING-vox",
-          "baseSha256": "bd53cc0fcfb5f239fd7ae4095aa97a74417c896f5a0df40257fb7a5e11072ab8",
-          "baseState": {
-            "name": "equipped-OUTERCLOTHING-vox",
-            "directions": 4
-          },
-          "sha256": "bfd813f337bc29724365329a6f0125594653d1c3385434fc638d77395e00b457"
-        },
-        {
           "name": "icon",
           "baseSha256": "a244d7751f43cb722841fab34c8d3b07d64602960f2c7f8a27ad817f0b4d4c39",
           "baseState": {
@@ -1895,15 +1796,6 @@
             "directions": 4
           },
           "sha256": "5386d164a5795614ab26fdab82b3a13a3ef88415fdd9184a56ba2a8ee3984e11"
-        },
-        {
-          "name": "equipped-OUTERCLOTHING-vox",
-          "baseSha256": "588e8bbe0dbc34291c2a909409d610d858bb4aa978039c9b543692a43ce64763",
-          "baseState": {
-            "name": "equipped-OUTERCLOTHING-vox",
-            "directions": 4
-          },
-          "sha256": "4a16956eff921d2b35a8562ef829c272714c2ecf165a42b6cafca3f731d31eae"
         },
         {
           "name": "icon",
@@ -1987,15 +1879,6 @@
             "directions": 4
           },
           "sha256": "981ea85cb0d902ab465a6dd051bce057c68c65fcc1089e582feb89428496bab7"
-        },
-        {
-          "name": "equipped-OUTERCLOTHING-vox",
-          "baseSha256": "a26a81413297646e9b30668dd60c5a0e546afaf2dadb5d6583fb0d5735512a96",
-          "baseState": {
-            "name": "equipped-OUTERCLOTHING-vox",
-            "directions": 4
-          },
-          "sha256": "45283b8b9051e529082afec29371e6b518fdb7e0d8d08ee3f5ee2c79574a5ab4"
         },
         {
           "name": "icon",
@@ -2098,15 +1981,6 @@
           "sha256": "00a387e8bd9870640d909dfe952ec8b8fc7f2c3a9adb4dfe994f9674d837f5f7"
         },
         {
-          "name": "equipped-OUTERCLOTHING-vox",
-          "baseSha256": "6ba0b71b27046032c215308e5fcae706e1b05a1dd2a3e2053a5574cf78e5253d",
-          "baseState": {
-            "name": "equipped-OUTERCLOTHING-vox",
-            "directions": 4
-          },
-          "sha256": "c5d06545c32a625b4c0061f1bc98d3dd1cd4b2df3cd1a5aa05ccfdef3253b88b"
-        },
-        {
           "name": "icon",
           "baseSha256": "1a9ffa67b655dc82751cab77747e17f1c58d529f6861394ffb5cf7c0fbd13a99",
           "baseState": {
@@ -2196,15 +2070,6 @@
             "directions": 4
           },
           "sha256": "a4712aebff9b403fd7eeee9d2f21de1692021aa19e536e86f8a89ea21afae655"
-        },
-        {
-          "name": "equipped-OUTERCLOTHING-vox",
-          "baseSha256": "861f70285743b5cf6ad10ba90ff5ca12db7947435436a527286c9e06eddef967",
-          "baseState": {
-            "name": "equipped-OUTERCLOTHING-vox",
-            "directions": 4
-          },
-          "sha256": "394f8330367169ca6e1000064da835f23d2197c932476ecc1aca8d5ddb50a97b"
         },
         {
           "name": "icon",
@@ -2371,15 +2236,6 @@
           "sha256": "7e89b05f2ceee1a9e3270742cef3a5edab504b133170a56be92908a349769ccf"
         },
         {
-          "name": "equipped-OUTERCLOTHING-vox",
-          "baseSha256": "2954194eae8f89230fc8b7fd3ea96286cdb2ed5f79116a56866d739a734c8e24",
-          "baseState": {
-            "name": "equipped-OUTERCLOTHING-vox",
-            "directions": 4
-          },
-          "sha256": "1aed2182c4bfa17d1c451761234dd059d5b696c7aace2a66c73cd28fc1dd828c"
-        },
-        {
           "name": "icon",
           "baseSha256": "53596eeb22aa9d4b528d84ae8573b70835632faa3e00ff72ec42b9ca2f968cb1",
           "baseState": {
@@ -2526,15 +2382,6 @@
           "sha256": "7cf6621700c8d55471ec07a5d1b1152fff158063ca44fd2cfd34f069b0a4be5d"
         },
         {
-          "name": "equipped-OUTERCLOTHING-vox",
-          "baseSha256": "f957940215634f1e4550fc20605a7a7602dfc4d682a3c3c4500009b6cd4ed7c5",
-          "baseState": {
-            "name": "equipped-OUTERCLOTHING-vox",
-            "directions": 4
-          },
-          "sha256": "62d811bef3e65863268383efa34a412ddc4c4660fa0404d970b634c02af490c3"
-        },
-        {
           "name": "icon",
           "baseSha256": "46cf05d4a30c38b05ef825e023539cc78f50ce7c0a91d89fbc5ae8a52ef95c58",
           "baseState": {
@@ -2624,15 +2471,6 @@
             "directions": 4
           },
           "sha256": "5d682e465a5f890f26d0eebe546e1e479989663ac6ac4fbfe70b11e3af2df1e3"
-        },
-        {
-          "name": "equipped-OUTERCLOTHING-vox",
-          "baseSha256": "9c24436c205507b760fd80a92243c72dd6decbfbd287ebbfe13c24a86b0ae53a",
-          "baseState": {
-            "name": "equipped-OUTERCLOTHING-vox",
-            "directions": 4
-          },
-          "sha256": "f4fe48f4dbadf8ad74759c9b893dcf433798b6144fea3536a13e323cce8770fc"
         },
         {
           "name": "icon",
@@ -2842,15 +2680,6 @@
             "directions": 4
           },
           "sha256": "1d3e62d2dcd6d92f567506f26cdb7bf4272cc452bc00ef28f47c2321d76f50be"
-        },
-        {
-          "name": "equipped-OUTERCLOTHING-vox",
-          "baseSha256": "cd434557e0a04373bdff1e47b18a01ad8e1817fbe89f62f551642e941ea2ca31",
-          "baseState": {
-            "name": "equipped-OUTERCLOTHING-vox",
-            "directions": 4
-          },
-          "sha256": "199b0b1a994bd8a36ff14c4e29ac117bd407bd35ffd517d9a1464a06e67a7da6"
         },
         {
           "name": "icon",
@@ -3149,6 +2978,1083 @@
             "name": "icon"
           },
           "sha256": "c547bb6c9c1504d5622ff50b48f15e6319fd1dcf938d9dc0014eb88167981d31"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/OuterClothing/Armor/bone_armor.rsi",
+      "source": "SS14_CorvaxGoob@ac1a461b21d69e213a1fc11e7c89cef514677333:Resources/Textures/Clothing/OuterClothing/Armor/bone_armor.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/4f6190e2895e09116663ef282d3ce1d8b35c032e, equipped-OUTERCLOTHING-resomi made by svarshiksatanist (Discord), Vox refit by 10KE, Reptilian sprites by Sanyati",
+      "consumers": [
+        "ClothingOuterArmorBone"
+      ],
+      "baseMetaSha256": "7883b9e6a5b75f9ceb91509912d41da3fd71e95e358d1793d2714d6887a7b9bb",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-OUTERCLOTHING-reptilian",
+          "add": true,
+          "state": {
+            "name": "equipped-OUTERCLOTHING-reptilian",
+            "directions": 4
+          },
+          "sha256": "e6e7b5ad1fdd53fcec4d9746cae2dc52e428b41a7d56871793732d5b86776d55"
+        },
+        {
+          "name": "equipped-OUTERCLOTHING-vox",
+          "add": true,
+          "state": {
+            "name": "equipped-OUTERCLOTHING-vox",
+            "directions": 4
+          },
+          "sha256": "65dba469f714dbfd095ce214a4babfbf2ec7f7101818670ad9e9f929918a8949"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/OuterClothing/Armor/bulletproof.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Clothing/OuterClothing/Armor/bulletproof.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken/modified by Taral from tgstation at commit https://github.com/tgstation/tgstation/commit/dbc2435fa562f4ef130a7112d2a4cc9c80099894. Vox states by Flareguy for Space Station 14, resprite by pyfya (discord) for Space Station 14 server Мёртвый Космос",
+      "consumers": [
+        "ClothingOuterArmorBulletproof",
+        "SecurityArmor"
+      ],
+      "baseMetaSha256": "ff216ca281fa5861b5a151a90d72c9fd01ee243cc37d406c903ddbe6c6c9c006",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-OUTERCLOTHING-vox",
+          "baseState": {
+            "name": "equipped-OUTERCLOTHING-vox",
+            "directions": 4
+          },
+          "baseSha256": "a619b17c70efcb2f2a799f8e332cd02322bae746e9b1e41d84f96b6243c35bd1",
+          "sha256": "a91da9bf9c1cbad9d59afdad268db4b96482ccb32ebc2f51fe0fd53b3df7b481"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/OuterClothing/Armor/bulletproof.rsi",
+      "source": "SS14_SS220@56ff814176b0b3a81f7600ad68e3df804f01ebd1:Resources/Textures/Clothing/OuterClothing/Armor/bulletproof.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/2fea0a59470c476cf3f927833d3918d89cbe6af8. Vox states by Flareguy for Space Station 14",
+      "consumers": [
+        "ClothingOuterArmorBulletproof",
+        "SecurityArmor"
+      ],
+      "baseMetaSha256": "ff216ca281fa5861b5a151a90d72c9fd01ee243cc37d406c903ddbe6c6c9c006",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "inhand-left",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "baseSha256": "7507c869fe0993b230465c1620a13539b1de84f8b648145ac5493ee8e5e245f1",
+          "sha256": "fd0a5220ecc95bfbb0a868227549182adaf52f56878cc950488e8ae6c81d46cf"
+        },
+        {
+          "name": "inhand-right",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "baseSha256": "14c6008ae98b9847ebefebea6cfa15846a72b4789ad2ed69134b6c1c3e2ae83a",
+          "sha256": "f2628ea36e1a3a054df40058201aafe86e4832e8d599879d2cf8180a7a149e6c"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/OuterClothing/Armor/captain_carapace.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Clothing/OuterClothing/Armor/captain_carapace.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at https://github.com/tgstation/tgstation/pull/69842/commits/d8138946b0ed06fced522729ac8eaa0596864329 edited by Skarletto (github), edited by Emisse for ss14. Vox state by Flareguy for SS14.\nTaken from tgstation at commit https://github.com/tgstation/tgstation/commit/2fea0a59470c476cf3f927833d3918d89cbe6af8. Vox state by Flareguy for SS14, sprites inhand & Vox resprite created by svarshiksatanist on discord",
+      "consumers": [
+        "ClothingOuterArmorCaptainCarapace"
+      ],
+      "baseMetaSha256": "2014dc70f1309781c9182e68fc384650031d23f9d22e3e5abbf951ed6f513a66",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "inhand-left",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "baseSha256": "b29d23da73877eb6bb9bf14579b70742d2c0ffc06292f6a929b0b6c8716e2569",
+          "sha256": "81deb679665675529935f51d88bb25b73a37e7987d25ad677bf19ecef383ce1c"
+        },
+        {
+          "name": "inhand-right",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "baseSha256": "1c79fe939957f282ab707573e5bbccc2a3272ec0f2a79e8a95b6ccdda5c8d9e3",
+          "sha256": "529c5aab5dfa653cb9798592f0cf00d529dd32925d1fb82c7c0528089a10b790"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/OuterClothing/Armor/cult_armour.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Clothing/OuterClothing/Armor/cult_armour.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/4f6190e2895e09116663ef282d3ce1d8b35c032e, reptilian made by kuro(388673708753027083). equipped-OUTERCLOTHING-vox state taken from Paradise at https://github.com/ParadiseSS13/Paradise/blob/fce54deb01d465957691ba2907218d4af4830db2/icons/mob/clothing/species/vox/suit.dmi and north sprite modified",
+      "consumers": [
+        "ClothingOuterArmorCult",
+        "UplinkAcolyteArmor"
+      ],
+      "baseMetaSha256": "b000999d4bbc11116535086feac5cbc9dfb9a45e96457380c488d1d672b733c7",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-OUTERCLOTHING-reptilian",
+          "add": true,
+          "state": {
+            "name": "equipped-OUTERCLOTHING-reptilian",
+            "directions": 4
+          },
+          "sha256": "1d437712a88326f4d3c56b7b61ee650870efb26aeb3e9b5ea6585bbcaa670a27"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/OuterClothing/Armor/lingarmor.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Clothing/OuterClothing/Armor/lingarmor.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at https://github.com/tgstation/tgstation/blob/master/icons/mob/clothing/suit.dmi, reptilian made by kuro(388673708753027083)",
+      "consumers": [
+        "ClothingOuterArmorChangeling"
+      ],
+      "baseMetaSha256": "64bdc44c8f2d3bff53a1a920084fd682addbb7abb38ecc45af1ad26fa5a1c812",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-OUTERCLOTHING-reptilian",
+          "add": true,
+          "state": {
+            "name": "equipped-OUTERCLOTHING-reptilian",
+            "directions": 4
+          },
+          "sha256": "518217fda338680d75b2d92fa2a7c3ea57f0a7c3147f89b36be96d92ea446025"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/OuterClothing/Bio/cmo.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Clothing/OuterClothing/Bio/cmo.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/4f6190e2895e09116663ef282d3ce1d8b35c032e. equipped-OUTERCLOTHING-vox state taken from /vg/station at commit https://github.com/vgstation-coders/vgstation13/commit/31d6576ba8102135d058ef49c3cb6ecbe8db8a79. Tail sprite by Tiniest Shark (github)\nTaken from tgstation at commit https://github.com/tgstation/tgstation/commit/2fea0a59470c476cf3f927833d3918d89cbe6af8 & inhand by github:Morb0, reptilian made by kuro(388673708753027083). equipped-OUTERCLOTHING-vox state taken from /vg/station at commit https://github.com/vgstation-coders/vgstation13/commit/31d6576ba8102135d058ef49c3cb6ecbe8db8a79",
+      "consumers": [
+        "ClothingOuterBioCmo"
+      ],
+      "baseMetaSha256": "ae10d36d6834e643594ccf703520d4fb79042ac777444b6ace706baa2cc1ca3a",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-OUTERCLOTHING-reptilian",
+          "baseState": {
+            "name": "equipped-OUTERCLOTHING-reptilian",
+            "directions": 4
+          },
+          "baseSha256": "f8a726273354b18c1dfbace4e29df111ff5bf3850ce118a2bcb842be169726f0",
+          "sha256": "620c0dc76143ec39d89940cc4379fd6d194168aa822cc81c2db8c8bb3103b846"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/OuterClothing/Bio/general.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Clothing/OuterClothing/Bio/general.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/4f6190e2895e09116663ef282d3ce1d8b35c032e. equipped-OUTERCLOTHING-vox state taken from /vg/station at commit https://github.com/vgstation-coders/vgstation13/commit/31d6576ba8102135d058ef49c3cb6ecbe8db8a79. Tail sprite by Tiniest Shark (github)\nTaken from tgstation at commit https://github.com/tgstation/tgstation/commit/2fea0a59470c476cf3f927833d3918d89cbe6af8 & inhand by github:Morb0, reptilian made by kuro(388673708753027083). equipped-OUTERCLOTHING-vox state taken from /vg/station at commit https://github.com/vgstation-coders/vgstation13/commit/31d6576ba8102135d058ef49c3cb6ecbe8db8a79",
+      "consumers": [
+        "ClothingOuterBioGeneral"
+      ],
+      "baseMetaSha256": "89a7092bb7e6570c1c788c6be7b2625d583ba5e1c3535ac42ed640bd771d9553",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-OUTERCLOTHING-reptilian",
+          "baseState": {
+            "name": "equipped-OUTERCLOTHING-reptilian",
+            "directions": 4
+          },
+          "baseSha256": "e4ece707bec705c20042b5eab10872f5be1936912ae6b817952cf7b50c270a04",
+          "sha256": "2632a08f729f6746762708630992d97a717cb091dba9cec337500cf09affd4a6"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/OuterClothing/Bio/janitor.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Clothing/OuterClothing/Bio/janitor.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/4f6190e2895e09116663ef282d3ce1d8b35c032e. equipped-OUTERCLOTHING-vox state taken from /vg/station at commit https://github.com/vgstation-coders/vgstation13/commit/31d6576ba8102135d058ef49c3cb6ecbe8db8a79. Tail sprite by Tiniest Shark (github)\nTaken from tgstation at commit https://github.com/tgstation/tgstation/commit/2fea0a59470c476cf3f927833d3918d89cbe6af8 & inhand by github:Morb0, reptilian made by kuro(388673708753027083). equipped-OUTERCLOTHING-vox state taken from /vg/station at commit https://github.com/vgstation-coders/vgstation13/commit/31d6576ba8102135d058ef49c3cb6ecbe8db8a79",
+      "consumers": [
+        "ClothingOuterBioJanitor"
+      ],
+      "baseMetaSha256": "ae10d36d6834e643594ccf703520d4fb79042ac777444b6ace706baa2cc1ca3a",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-OUTERCLOTHING-reptilian",
+          "baseState": {
+            "name": "equipped-OUTERCLOTHING-reptilian",
+            "directions": 4
+          },
+          "baseSha256": "9b7ebaca64e3a3c542ede7dba9359d980cb4efa4b88d85fdc25e1b13562e6aa1",
+          "sha256": "ff818ded6b14bbfea24fcfe8b8f1b5bf92592d7a349b99f31687eec400aa6f06"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/OuterClothing/Bio/scientist.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Clothing/OuterClothing/Bio/scientist.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/4f6190e2895e09116663ef282d3ce1d8b35c032e. equipped-OUTERCLOTHING-vox state taken from /vg/station at commit https://github.com/vgstation-coders/vgstation13/commit/31d6576ba8102135d058ef49c3cb6ecbe8db8a79. Tail sprite by Tiniest Shark (github)\nTaken from tgstation at commit https://github.com/tgstation/tgstation/commit/2fea0a59470c476cf3f927833d3918d89cbe6af8 & inhand by github:Morb0, reptilian made by kuro(388673708753027083). equipped-OUTERCLOTHING-vox state taken from /vg/station at commit https://github.com/vgstation-coders/vgstation13/commit/31d6576ba8102135d058ef49c3cb6ecbe8db8a79",
+      "consumers": [
+        "ClothingOuterBioScientist"
+      ],
+      "baseMetaSha256": "ae10d36d6834e643594ccf703520d4fb79042ac777444b6ace706baa2cc1ca3a",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-OUTERCLOTHING-reptilian",
+          "baseState": {
+            "name": "equipped-OUTERCLOTHING-reptilian",
+            "directions": 4
+          },
+          "baseSha256": "c8c04571be86a636754c3a410a5b3e0d0a42ed45661a1e2c51a6b757a62c0950",
+          "sha256": "560fc29f24863833f45d614062a9bf786a41fdf587926267d0ec924b170c19ab"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/OuterClothing/Bio/security.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Clothing/OuterClothing/Bio/security.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from vgstation at https://github.com/vgstation-coders/vgstation13/blob/061f78db763863e1a3db13cbf2fd9be4cce75939/icons/mob/suit.dmi. inhands by Flareguy, modified from bio_suit in vgstation at commit https://github.com/vgstation-coders/vgstation13/commit/30f9caeb59b0dd9da1dbcd4c69307ae182033a74. Tail sprite by Tiniest Shark (github)\nTaken from tgstation at commit https://github.com/tgstation/tgstation/commit/2fea0a59470c476cf3f927833d3918d89cbe6af8 & inhand by github:Morb0, reptilian made by kuro(388673708753027083). equipped-OUTERCLOTHING-vox state taken from /vg/station at commit https://github.com/vgstation-coders/vgstation13/commit/31d6576ba8102135d058ef49c3cb6ecbe8db8a79. inhands by Flareguy, modified from bio_suit in vgstation at commit https://github.com/vgstation-coders/vgstation13/commit/30f9caeb59b0dd9da1dbcd4c69307ae182033a74",
+      "consumers": [
+        "ClothingOuterBioSecurity"
+      ],
+      "baseMetaSha256": "7c4a511642665ce86ecf3e5362bfd7417b0f16c6e841f1acf713647bcc2909bb",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-OUTERCLOTHING-reptilian",
+          "baseState": {
+            "name": "equipped-OUTERCLOTHING-reptilian",
+            "directions": 4
+          },
+          "baseSha256": "a2a566f829e6cd8665c0c4ee34ed0d8385800932373e4ba030c5204988f43521",
+          "sha256": "558d9f160159bca4b469b64bc8c48fd801bc07dc2efa8632c80e58e6a2f9a071"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/OuterClothing/Bio/security.rsi",
+      "source": "SS14_SS220@56ff814176b0b3a81f7600ad68e3df804f01ebd1:Resources/Textures/Clothing/OuterClothing/Bio/security.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/2fea0a59470c476cf3f927833d3918d89cbe6af8 & inhand by github:Morb0. equipped-OUTERCLOTHING-vox state sprited by Estkemran (Github) & equipped-OUTERCLOTHING-resomi state sprited by inksansik (Discord) for SS220. Tail sprite by Tiniest Shark (github)",
+      "consumers": [
+        "ClothingOuterBioSecurity"
+      ],
+      "baseMetaSha256": "7c4a511642665ce86ecf3e5362bfd7417b0f16c6e841f1acf713647bcc2909bb",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "inhand-left",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "baseSha256": "43fe4e3c27105c2ff28e9c02d1d8f88cce42e63e30525e4ed471c40a3bbd74bf",
+          "sha256": "30e5074f0b2a78f27e9d3e648d39a562bf7ebb52cc404b54c76836da8094a582"
+        },
+        {
+          "name": "inhand-right",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "baseSha256": "e4ec42425b71eed42980b1b78c177f0171eea0ee5ee851dcf08635c8de66b9fa",
+          "sha256": "6356c616d4e5f0e759b2170c42a52a6f193027d9929bc2b9dada460ced329db8"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/OuterClothing/Bio/virology.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Clothing/OuterClothing/Bio/virology.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/4f6190e2895e09116663ef282d3ce1d8b35c032e. equipped-OUTERCLOTHING-vox state taken from /vg/station at commit https://github.com/vgstation-coders/vgstation13/commit/31d6576ba8102135d058ef49c3cb6ecbe8db8a79. Tail sprite by Tiniest Shark (github)\nTaken from tgstation at commit https://github.com/tgstation/tgstation/commit/2fea0a59470c476cf3f927833d3918d89cbe6af8 & inhand by github:Morb0, reptilian made by kuro(388673708753027083). equipped-OUTERCLOTHING-vox state taken from /vg/station at commit https://github.com/vgstation-coders/vgstation13/commit/31d6576ba8102135d058ef49c3cb6ecbe8db8a79",
+      "consumers": [
+        "ClothingOuterBioVirology"
+      ],
+      "baseMetaSha256": "ae10d36d6834e643594ccf703520d4fb79042ac777444b6ace706baa2cc1ca3a",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-OUTERCLOTHING-reptilian",
+          "baseState": {
+            "name": "equipped-OUTERCLOTHING-reptilian",
+            "directions": 4
+          },
+          "baseSha256": "39ce726c02b02e09121c6c785a904901c5ba5700c3c7075b9f44b63e388972fe",
+          "sha256": "2615100d6476b836f5700724c2b525672c7b018b99d01cfde519dd239cabc2c8"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/OuterClothing/Hardsuits/atmospherics.rsi",
+      "source": "SS14_CorvaxGoob@ac1a461b21d69e213a1fc11e7c89cef514677333:Resources/Textures/Clothing/OuterClothing/Hardsuits/atmospherics.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/4f6190e2895e09116663ef282d3ce1d8b35c032e. Vox state made by Flareguy for SS14. equipped-OUTERCLOTHING-dog modified from equipped-OUTERCLOTHING by Sparlight (GitHub). Harpy made by VMSolidus, equipped-OUTERCLOTHING-resomi made by svarshiksatanist (Discord), inhand resprited by inventor05(gh: inventor055, discord: qwerty05555)",
+      "consumers": [
+        "ClothingOuterHardsuitAtmos"
+      ],
+      "baseMetaSha256": "ce06b02146f0bc976418e006307e4121d16d1bcf3de05cac3c825ec4a8e9c2ac",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "inhand-left",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "baseSha256": "a56729eaa7bfd040d415a513d75bfebb1986250029ca521b08431f473a0291c4",
+          "sha256": "c9e2072fcc40fc099136087044e5bbd45eb872fb55b70a59e45681905fb0cb05"
+        },
+        {
+          "name": "inhand-right",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "baseSha256": "82e9a9a9124692213d4e81588f8d4a701b518163150dc103df43cd201100c314",
+          "sha256": "63784e650ed00871481d0eb05d58083df1a3719880c98ab67c778e5ab8ebfc1e"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/OuterClothing/Hardsuits/brigmedic.rsi",
+      "source": "SS14_CorvaxGoob@ac1a461b21d69e213a1fc11e7c89cef514677333:Resources/Textures/Clothing/OuterClothing/Hardsuits/brigmedic.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Made by kuro(388673708753027083), harpy by VMSolidus, equipped-OUTERCLOTHING-resomi made by svarshiksatanist (Discord), reptilian made by kuro(388673708753027083), inhand resprited by inventor05(gh: inventor055, discord: qwerty05555)\ninhand-left <- inhand-left (fill-view)\ninhand-right <- inhand-right (fill-view)",
+      "consumers": [
+        "ClothingOuterHardsuitBrigmedic"
+      ],
+      "baseMetaSha256": "7ce82f77ca7b7598769bb31e5e9ef24dbae772a54bb807179d7984d1d406bebc",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "inhand-left",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "baseSha256": "5c319119f14effaeb7e6dc8362c19b608e3463464aae832c7a5837c1eb33e6cf",
+          "sha256": "3a4bf4868b1deb8ed2873c08d93404d33b2058321654b1ed3eb38c3f67f907c0"
+        },
+        {
+          "name": "inhand-right",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "baseSha256": "856f15444066ec35fe6019df25b7cc34f52ea71cad4665f2f154f70cc8cfaf37",
+          "sha256": "c3b169ecde8219c87fac2af6d2a09be0fd012144385139cbb8be53634e28d7fe"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/OuterClothing/Hardsuits/engineering-white.rsi",
+      "source": "SS14_CorvaxGoob@ac1a461b21d69e213a1fc11e7c89cef514677333:Resources/Textures/Clothing/OuterClothing/Hardsuits/engineering-white.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/4f6190e2895e09116663ef282d3ce1d8b35c032e. Vox state made by Flareguy for SS14. equipped-OUTERCLOTHING-dog modified from equipped-OUTERCLOTHING by Sparlight (GitHub). Harpy made by VMSolidus, equipped-OUTERCLOTHING-resomi made by svarshiksatanist (Discord). hydrakin sprite by Zethine / @synthetic_086 (discord). \nTaken from tgstation at commit https://github.com/tgstation/tgstation/commit/4f6190e2895e09116663ef282d3ce1d8b35c032e. Vox state made by Flareguy for SS14. equipped-OUTERCLOTHING-dog modified from equipped-OUTERCLOTHING by Sparlight (GitHub). Harpy made by VMSolidus, equipped-OUTERCLOTHING-resomi made by svarshiksatanist (Discord), inhand resprited by inventor05(gh: inventor055, discord: qwerty05555)",
+      "consumers": [
+        "ClothingOuterHardsuitEngineeringWhite"
+      ],
+      "baseMetaSha256": "ce06b02146f0bc976418e006307e4121d16d1bcf3de05cac3c825ec4a8e9c2ac",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "inhand-left",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "baseSha256": "9fceb5654945342fc91994516517e3f84d4a13a82a50db0a905bcb67b59180c9",
+          "sha256": "e2fc6eb9c0f16662613d91c3067513c327994bf36e0380a4a9bc2d55ff58e9e9"
+        },
+        {
+          "name": "inhand-right",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "baseSha256": "fa66ce38410731135a5bd38713ae1b54bc42741aeccc22a4c89259da09bd2b12",
+          "sha256": "af1a3ba59a263467998d7dfa2d1bec1a24d3ff6f64189258501a37a5cefacd4e"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/OuterClothing/Hardsuits/engineering.rsi",
+      "source": "SS14_CorvaxGoob@ac1a461b21d69e213a1fc11e7c89cef514677333:Resources/Textures/Clothing/OuterClothing/Hardsuits/engineering.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/4f6190e2895e09116663ef282d3ce1d8b35c032e. Vox state made by Flareguy for SS14. equipped-OUTERCLOTHING-dog modified from equipped-OUTERCLOTHING by Sparlight (GitHub). Harpy made by VMSolidus, equipped-OUTERCLOTHING-resomi made by svarshiksatanist (Discord). hydrakin sprite by Zethine / @synthetic_086 (discord). \nTaken from tgstation at commit https://github.com/tgstation/tgstation/commit/4f6190e2895e09116663ef282d3ce1d8b35c032e. Vox state made by Flareguy for SS14. equipped-OUTERCLOTHING-dog modified from equipped-OUTERCLOTHING by Sparlight (GitHub). Harpy made by VMSolidus, equipped-OUTERCLOTHING-resomi made by svarshiksatanist (Discord), inhand resprited by inventor05(gh: inventor055, discord: qwerty05555)",
+      "consumers": [
+        "ClothingOuterHardsuitEngineering"
+      ],
+      "baseMetaSha256": "ce06b02146f0bc976418e006307e4121d16d1bcf3de05cac3c825ec4a8e9c2ac",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "inhand-left",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "baseSha256": "40b8749bcdd5e2c65941f9c2e4a0b59d6af51a949a3580071efbbfe9c37e2811",
+          "sha256": "759367d999e2bad969c7263910dfddf5e608ba2a7153f2268d44542664347c61"
+        },
+        {
+          "name": "inhand-right",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "baseSha256": "0eb606ebf8def2de0b0c78e3963648a46752a53d42b7a3beab6c6eb7cf4ee7ba",
+          "sha256": "563df455fb64fd9f8e557b9f0bb68c9a92d6475109a996d66bf0a8a0df7b26cb"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/OuterClothing/Hardsuits/goliath.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Clothing/OuterClothing/Hardsuits/goliath.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Made by pyfya - yri_nouri (discord) for Space Station 14 server Мёртвый Космос",
+      "consumers": [
+        "ClothingOuterHardsuitGoliath"
+      ],
+      "baseMetaSha256": "ef488220a5756c69f840820537b14467da4722b2ec308e56646b3b3cfe76edb7",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-OUTERCLOTHING",
+          "baseState": {
+            "name": "equipped-OUTERCLOTHING",
+            "directions": 4
+          },
+          "baseSha256": "0edcf1083b0a20812a5389eebe614d01460b047fabd9b33c5c2d1c4cd817c128",
+          "sha256": "ec6a890af2b189abee95111374abdcb8921e18c56da1023fecbfa7cee9915967"
+        },
+        {
+          "name": "equipped-OUTERCLOTHING-reptilian",
+          "baseState": {
+            "name": "equipped-OUTERCLOTHING-reptilian",
+            "directions": 4
+          },
+          "baseSha256": "b863c8c4c482c7536758b4f1c50507bdb07d39a31144aee933d7139c36482756",
+          "sha256": "7bf97772bb91431a4519baecf48b983232dbed68802118fc1e74c6be5906db27"
+        },
+        {
+          "name": "icon",
+          "baseState": {
+            "name": "icon"
+          },
+          "baseSha256": "518a966a7cadeac350ad9e2ebf2ea176867a908ebee75674a1efcade432b65a8",
+          "sha256": "d2b3214f4f4091a3116b248406ef17e53dc91eace76aab038fb4350dae3921b3"
+        },
+        {
+          "name": "inhand-left",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "baseSha256": "e45a61e4e0ddce52431cc8421399d74c761a0b2f214a344567b9d49af9b5bfe7",
+          "sha256": "2acd7e6cb4339ce57aa0e470d06e9d54b6f29e5c33be3d2caabe21618481e740"
+        },
+        {
+          "name": "inhand-right",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "baseSha256": "30a02693ef2fb994251b914f83b37312bc8f505d7ddd1e01a3be8709341cfb7f",
+          "sha256": "7c49a91b031cd78cb2863cf101e2008b415d508210744b6506ecb2d6b8e49ccf"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/OuterClothing/Hardsuits/medical.rsi",
+      "source": "SS14_CorvaxGoob@ac1a461b21d69e213a1fc11e7c89cef514677333:Resources/Textures/Clothing/OuterClothing/Hardsuits/medical.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/4f6190e2895e09116663ef282d3ce1d8b35c032e. Vox state made by Flareguy for SS14. equipped-OUTERCLOTHING-dog modified from equipped-OUTERCLOTHING by Sparlight (GitHub). Harpy made by VMSolidus, equipped-OUTERCLOTHING-resomi made by svarshiksatanist (Discord). hydrakin sprite by Zethine / @synthetic_086 (discord). \nTaken from tgstation at commit https://github.com/tgstation/tgstation/commit/4f6190e2895e09116663ef282d3ce1d8b35c032e. Vox state made by Flareguy for SS14. equipped-OUTERCLOTHING-dog modified from equipped-OUTERCLOTHING by Sparlight (GitHub). Harpy made by VMSolidus, equipped-OUTERCLOTHING-resomi made by svarshiksatanist (Discord), inhand resprited by inventor05(gh: inventor055, discord: qwerty05555)",
+      "consumers": [
+        "ClothingOuterHardsuitMedical"
+      ],
+      "baseMetaSha256": "ce06b02146f0bc976418e006307e4121d16d1bcf3de05cac3c825ec4a8e9c2ac",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "inhand-left",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "baseSha256": "f6106e442c113ff447eeedd783db2e1314d9897bb5444a0717c0fc9686d1727f",
+          "sha256": "b252eb103a63721377043e9e7d87783662ba871e3ef3bd683a39d5ba7ceea55b"
+        },
+        {
+          "name": "inhand-right",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "baseSha256": "19038a20a8d086a76c80af47a76c094d5765886a0df37ee37e6fbcafa63a1035",
+          "sha256": "b947be32a710749b341dea7d4f93a4f78b21bf40fd711285f7aedac93f4de3cc"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/OuterClothing/Hardsuits/mime.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Clothing/OuterClothing/Hardsuits/mime.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Sprited by Roudenn(https://github.com/Roudenn), Harpy Variant By Adeinitas, reptilian made by kuro(388673708753027083)\ninhand-left <- inhand-left (fill-view)\ninhand-right <- inhand-right (fill-view)",
+      "consumers": [
+        "ClothingOuterHardsuitMime"
+      ],
+      "baseMetaSha256": "ff487317539cab7d7aa07f2a03e9f24e3836e91df56b3ff945435d1345b03c47",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "inhand-left",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "baseSha256": "0564dabde0b1abbd197eabbbe66a477ae9e951919be8cd2907af096cb6bc36ad",
+          "sha256": "bb14de32dd709a70a373a452cd2371f7f325395207a4cd9ca87e13f52978da87"
+        },
+        {
+          "name": "inhand-right",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "baseSha256": "940026ad50b0e7700834f6cdea37bc298960bed23a87842b2f2757635f4052db",
+          "sha256": "a32bfda651789a9f0e8dffad234a5a50ff655269b90e45a5b0773f44cdd24b96"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/OuterClothing/Hardsuits/paramed.rsi",
+      "source": "SS14_CorvaxGoob@ac1a461b21d69e213a1fc11e7c89cef514677333:Resources/Textures/Clothing/OuterClothing/Hardsuits/paramed.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/97ec5ed1a0fc8263df5df5a5afbb653d4684992e & icon made by github:Morb0, reptilian made by kuro(388673708753027083). Vox state made by Flareguy for SS14, harpy made by VMSolidus, equipped-OUTERCLOTHING-resomi made by svarshiksatanist (Discord), equipped-OUTERCLOTHING-hydrakin sprite by Zethine / @synthetic_086 (discord)\nTaken from tgstation at commit https://github.com/tgstation/tgstation/commit/97ec5ed1a0fc8263df5df5a5afbb653d4684992e & icon made by github:Morb0, reptilian made by kuro(388673708753027083). Vox state made by Flareguy for SS14, harpy made by VMSolidus, equipped-OUTERCLOTHING-resomi made by svarshiksatanist (Discord), inhand resprited by inventor05(gh: inventor055, discord: qwerty05555)\ninhand-left <- inhand-left (fill-view)\ninhand-right <- inhand-right (fill-view)",
+      "consumers": [
+        "ActionToggleParamedicSiren",
+        "ClothingOuterHardsuitVoidParamed"
+      ],
+      "baseMetaSha256": "534c2707f628ae86ca1d01404ef69eb549db2489f96f8eccd63b320bd860f30f",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "inhand-left",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "baseSha256": "70d21b1e057c2307ace3bb56b4704a48edc950f459461adf7db082960aea58a1",
+          "sha256": "290407a9872b566d695f877a56eab351ee4c4765164ebdce9eac123083e9b5fb"
+        },
+        {
+          "name": "inhand-right",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "baseSha256": "8d5d0bf761de15b6cc777378e369e2ed88ab3ba0e479d47d3ca99238f315f40b",
+          "sha256": "50f0fd882f33c30a7f3fc86d6f808763639cbf098ff0e83d86751a27c386e461"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/OuterClothing/Hardsuits/piratecaptain.rsi",
+      "source": "SS14_CorvaxGoob@ac1a461b21d69e213a1fc11e7c89cef514677333:Resources/Textures/Clothing/OuterClothing/Hardsuits/piratecaptain.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/97ec5ed1a0fc8263df5df5a5afbb653d4684992e & icon made by github:Morb0, reptilian made by kuro(388673708753027083). Vox state made by Flareguy for SS14, equipped-OUTERCLOTHING-resomi made by svarshiksatanist (Discord), inhand resprited by inventor05(gh: inventor055, discord: qwerty05555)",
+      "consumers": [
+        "ClothingOuterHardsuitPirateCap"
+      ],
+      "baseMetaSha256": "402058766b813c627d61c3d43410a86e7776606130a880f31f966cd264c3fcef",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "inhand-left",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "baseSha256": "f484dd99c1b735f6959d1aa51160b8e873c543f2e03ef8ba363caa63f8d09bd8",
+          "sha256": "ceb814737aa6066acced408a387e72113e33132a7f4633dcd6385feca6e7205a"
+        },
+        {
+          "name": "inhand-right",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "baseSha256": "8d501ab6ee82278ad6b54d179fef33ad534cd4241930bbe3236168028422c3f2",
+          "sha256": "356798bde2694c6fa254889aada3f124ce97a99e46fd5f190d32bdc30be4b920"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/OuterClothing/Hardsuits/pirateeva.rsi",
+      "source": "SS14_CorvaxGoob@ac1a461b21d69e213a1fc11e7c89cef514677333:Resources/Textures/Clothing/OuterClothing/Hardsuits/pirateeva.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Made by brainfood1183 (Github) for ss14, reptilian made by kuro(388673708753027083). Vox state made by Flareguy for SS14, equipped-OUTERCLOTHING-resomi made by svarshiksatanist (Discord), reptilian made by kuro(388673708753027083), inhand resprited by inventor05(gh: inventor055, discord: qwerty05555)\ninhand-left <- inhand-left (fill-view)\ninhand-right <- inhand-right (fill-view)",
+      "consumers": [
+        "ClothingOuterHardsuitPirateEVA"
+      ],
+      "baseMetaSha256": "402058766b813c627d61c3d43410a86e7776606130a880f31f966cd264c3fcef",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "inhand-left",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "baseSha256": "3161132a0057e493b22e7581071e7e99498884a25a4df2e5ce07e192df87fab6",
+          "sha256": "d7524fc27243e29a0fa749ea6c00206f9ea6a852dd108959019e75597a442dba"
+        },
+        {
+          "name": "inhand-right",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "baseSha256": "4b8d2aebd34c6afeb4a4476285ba69268aac27545329178309fd2ec438e21ebf",
+          "sha256": "5263ca20c3f8366e64cb425033fcb4405d5bebf2074190fafee84e96481a507c"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/OuterClothing/Hardsuits/rd.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Clothing/OuterClothing/Hardsuits/rd.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/4f6190e2895e09116663ef282d3ce1d8b35c032e. Vox state made by Flareguy for SS14. equipped-OUTERCLOTHING-dog modified from equipped-OUTERCLOTHING by Sparlight (GitHub).\ninhand-left <- inhand-left (fill-view)\ninhand-right <- inhand-right (fill-view)",
+      "consumers": [
+        "ClothingOuterHardsuitRd"
+      ],
+      "baseMetaSha256": "ce06b02146f0bc976418e006307e4121d16d1bcf3de05cac3c825ec4a8e9c2ac",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "inhand-left",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "baseSha256": "b7e980cc810fffcdf052fb7782b33518249a4035215f62f33b425f38095da310",
+          "sha256": "ed7fed4f61c4c08eb74e100a1253fdcd24d006977ab29bc17fcad52d6eb6cce1"
+        },
+        {
+          "name": "inhand-right",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "baseSha256": "6dfe7f1d96a80cea1cd671ef0e5523f31e01e62a55c21a1617cc565fa6f29393",
+          "sha256": "a33248e6e9f08a38df3f025065292bd3c90be14ccba9e8263c9ac46599cac1f2"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/OuterClothing/Hardsuits/security-red.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Clothing/OuterClothing/Hardsuits/security-red.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/97ec5ed1a0fc8263df5df5a5afbb653d4684992e & icon made by github:Morb0. Vox state made by Flareguy for SS14, reptilian made by kuro(388673708753027083)\ninhand-left <- inhand-left (fill-view)\ninhand-right <- inhand-right (fill-view)",
+      "consumers": [
+        "ClothingOuterHardsuitSecurityRed",
+        "HeadHardsuit"
+      ],
+      "baseMetaSha256": "cb2781b17ce3e4f73c73f96fbcc423926da27c0b90be2688be3e2ccf48b333d7",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "inhand-left",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "baseSha256": "297d23bb2804055532116df379e992c0d93a0eb3ee957854ae16cc4f6703ab59",
+          "sha256": "79f72d70512f7a19b23a3580595216435cb4d549d247026142ee791b2d780bb7"
+        },
+        {
+          "name": "inhand-right",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "baseSha256": "8460183a1da1a6c8ea25826b246e5d4021d94a4b35e586ca926f1dd8e11c3db0",
+          "sha256": "110a94d4fb6315890226eacb8ba0996ce202b5b64a47fdb7608bb3f0cf80d271"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/OuterClothing/Hardsuits/security-warden.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Clothing/OuterClothing/Hardsuits/security-warden.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/97ec5ed1a0fc8263df5df5a5afbb653d4684992e & icon made by github:Morb0. Vox state made by Flareguy for SS14, reptilian made by kuro(388673708753027083)\ninhand-left <- inhand-left (fill-view)\ninhand-right <- inhand-right (fill-view)",
+      "consumers": [
+        "ClothingOuterHardsuitWarden"
+      ],
+      "baseMetaSha256": "c452fccf95e595f7485f061f12a1bf8beea3ae503e90f3956cf9440941830d2b",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "inhand-left",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "baseSha256": "e3b66af277464badbb701594150992009f4ae6ada52cf04829343b872e912d1c",
+          "sha256": "08a72417e0d40f575023479c00c8cf827abe662f9d60d23a6cf955cd62199c34"
+        },
+        {
+          "name": "inhand-right",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "baseSha256": "883ac1120cc8693be925f24ce334ece1badd918ec7b02c11c63dc16dd30481a2",
+          "sha256": "21fa50ad851b2423cce2ec11c11cfdb724f61630b00c0dcd9c8a9d081f9fc0f8"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/OuterClothing/Hardsuits/security.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Clothing/OuterClothing/Hardsuits/security.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Sprite made by Gtheglorious based on the sprite taken from tgstation at commit https://github.com/tgstation/tgstation/commit/4f6190e2895e09116663ef282d3ce1d8b35c032e. Vox state made by Flareguy for SS14. equipped-OUTERCLOTHING-dog modified from equipped-OUTERCLOTHING by Sparlight (GitHub).\ninhand-left <- inhand-left (fill-view)\ninhand-right <- inhand-right (fill-view)",
+      "consumers": [
+        "ClothingOuterHardsuitSecurity"
+      ],
+      "baseMetaSha256": "7dc49c1857e6662bd7cf4c73eb2bcc04291ae3f2d8fd51bb4fc8fd767171d10a",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "inhand-left",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "baseSha256": "8b9da4f63fc4b7350465c590dd4e20f76206909795e34d7df26b1168003e6f98",
+          "sha256": "920a6a60fc5f50c0cd3b0cb053fc9011b250ccaa18946538a089ad2937c8cc92"
+        },
+        {
+          "name": "inhand-right",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "baseSha256": "c1d378108b256c2e63e016d55b4ad9964337c04966a47dcc05c97fe82dbee0aa",
+          "sha256": "e3d2d37721c501f982ab77264fb694c66549c40596b80c777091631c4dd9bb8b"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/OuterClothing/Vests/hazard.rsi",
+      "source": "SS14_SS220@56ff814176b0b3a81f7600ad68e3df804f01ebd1:Resources/Textures/Clothing/OuterClothing/Vests/hazard.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/2fea0a59470c476cf3f927833d3918d89cbe6af8. Vox states by Flareguy for Space Station 14. Modified and splited into shaded-unshaded states by kosticia, vox states resprited by Estkemran (Github) for SS220\nicon-unshaded <- icon (reflective)\nequipped-OUTERCLOTHING-unshaded <- equipped-OUTERCLOTHING (reflective)\nequipped-OUTERCLOTHING-unshaded-vox <- equipped-OUTERCLOTHING-vox (reflective)",
+      "consumers": [
+        "ClothingOuterVestHazard"
+      ],
+      "baseMetaSha256": "fe6275084f5216b1e7b6052f6574eeb12447ee1468770cefdbdfffc4785217ea",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-OUTERCLOTHING",
+          "baseState": {
+            "name": "equipped-OUTERCLOTHING",
+            "directions": 4
+          },
+          "baseSha256": "2d369e72caed6d5e63148a226f4437f9016518d2d2715f485142cf87196e06bd",
+          "sha256": "05e2060880948a3936968a4312fe2869628c1a3776cf64d701ba6e6e915ae54c"
+        },
+        {
+          "name": "equipped-OUTERCLOTHING-vox",
+          "baseState": {
+            "name": "equipped-OUTERCLOTHING-vox",
+            "directions": 4
+          },
+          "baseSha256": "7ca9022585ecacbe8f3be1d7bff4d6cfa9b061569c1f9614c84687701bd1921a",
+          "sha256": "3bcd5a7a72d88c522c37bd11748c1f428985f469a96e9f5da85b1dc85cd0c552"
+        },
+        {
+          "name": "icon-unshaded",
+          "baseState": {
+            "name": "icon-unshaded"
+          },
+          "baseSha256": "cd38796762614412b02bc400b2ceeb1aa9388f21deddbf14901dc69d8b5391f5",
+          "sha256": "f78b5a3ac7c2c9ef1a096230d4523d5d13b888361db967cc8838722dff32ffeb"
+        },
+        {
+          "name": "equipped-OUTERCLOTHING-unshaded",
+          "baseState": {
+            "name": "equipped-OUTERCLOTHING-unshaded",
+            "directions": 4
+          },
+          "baseSha256": "ab317cc8ec8590f2d07f0a737a1eb7e0614036b1f89bac3be2e5311c666b711e",
+          "sha256": "3a7584f923e02f0512ae0a4a1dcbd6a83a9781693137dc51ae1e806645bb3494"
+        },
+        {
+          "name": "equipped-OUTERCLOTHING-unshaded-vox",
+          "baseState": {
+            "name": "equipped-OUTERCLOTHING-unshaded-vox",
+            "directions": 4
+          },
+          "baseSha256": "80c7e4084dab6c595c463db02c4453e8e2243c8471666e76e054052e1f4a8e29",
+          "sha256": "a9501b8bc378bf745ddc197fcdab8852932cbbf8cbdd3da6b3193b77f21e6208"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/OuterClothing/Vests/mercwebvest.rsi",
+      "source": "SS14_SS220@56ff814176b0b3a81f7600ad68e3df804f01ebd1:Resources/Textures/Clothing/OuterClothing/Vests/mercwebvest.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/4f6190e2895e09116663ef282d3ce1d8b35c032e. Vox state by Flareguy for SS14, resprited by Estkemran (Github) for SS220\ninhand-left <- inhand-left (fill-view)\ninhand-right <- inhand-right (fill-view)",
+      "consumers": [
+        "ClothingOuterVestWebMerc"
+      ],
+      "baseMetaSha256": "7883b9e6a5b75f9ceb91509912d41da3fd71e95e358d1793d2714d6887a7b9bb",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "inhand-left",
+          "baseState": {
+            "name": "inhand-left",
+            "directions": 4
+          },
+          "baseSha256": "5af78a02ec8a74f98b4c5d16fca87fcd75255549bbd7da7eeed105556cc5c2df",
+          "sha256": "899bee4140a93b67fd35e1ca74f2670ff2908d284b6029825f86f6a701c9a6bd"
+        },
+        {
+          "name": "inhand-right",
+          "baseState": {
+            "name": "inhand-right",
+            "directions": 4
+          },
+          "baseSha256": "b7676727ab3011060356076d4395edafe60c07751d38471fdc455b35f40e93f9",
+          "sha256": "e25a6ad16042a06ca10c3cb48a36b5993a4b6518b3ae99c503004aa28646b042"
+        }
+      ]
+    },
+    {
+      "path": "Clothing/OuterClothing/Hardsuits/brigmedic.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Clothing/OuterClothing/Hardsuits/brigmedic.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Made by kuro(388673708753027083), reptilian made by kuro(388673708753027083)\nequipped-OUTERCLOTHING-vox <- equipped-OUTERCLOTHING-vox (vox-cover)\nTail cover from SS14_Workstation.Reforge@b463a8c08db96e7b7352a29f434b0455d7ebde5a:Resources/Textures/Clothing/OuterClothing/Hardsuits/security.rsi (equipped-OUTERCLOTHING-vox). Sprite made by Gtheglorious based on the sprite taken from tgstation at commit https://github.com/tgstation/tgstation/commit/4f6190e2895e09116663ef282d3ce1d8b35c032e. Vox state made by Flareguy for SS14. Tail sprites by Tiniest Shark (github).",
+      "consumers": [
+        "ClothingOuterHardsuitBrigmedic"
+      ],
+      "baseMetaSha256": "7ce82f77ca7b7598769bb31e5e9ef24dbae772a54bb807179d7984d1d406bebc",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-OUTERCLOTHING-vox",
+          "add": true,
+          "state": {
+            "name": "equipped-OUTERCLOTHING-vox",
+            "directions": 4
+          },
+          "sha256": "b47709c9bd16827c8ac5f0a3eaa825ff2948aec5a4f87345c8ba926ff377393c"
         }
       ]
     }

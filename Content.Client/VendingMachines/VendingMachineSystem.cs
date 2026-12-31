@@ -1,5 +1,6 @@
 using System.Diagnostics.CodeAnalysis;
 using System.Linq;
+using Content.Client.Localizations;
 using Content.Client.VendingMachines.Components;
 using Content.Shared.Power;
 using Content.Shared.Power.EntitySystems;
@@ -163,10 +164,17 @@ public sealed partial class VendingMachineSystem : SharedVendingMachineSystem
                 break;
 
             case VendingMachineVisualState.Deny:
+                // The optional dinnerware atlas supplies its own access-denied indicator.
+                var denyState = visuals.DenyState;
+                if (denyState == null && sprite.BaseRSI is { } rsi
+                    && rsi.Path.ToString() == "/Textures/Structures/Machines/VendingMachines/dinnerware.rsi"
+                    && rsi.TryGetState("deny-unshaded", out _))
+                    denyState = "deny-unshaded";
+
                 if (visuals.LoopDenyAnimation || eject == null)
-                    SetLayerState(VendingMachineVisualLayers.BaseUnshaded, visuals.DenyState, (uid, sprite));
+                    SetLayerState(VendingMachineVisualLayers.BaseUnshaded, denyState, (uid, sprite));
                 else
-                    PlayAnimation(uid, VendingMachineVisualLayers.BaseUnshaded, visuals.DenyState, (float)eject.DenyDelay.TotalSeconds, sprite);
+                    PlayAnimation(uid, VendingMachineVisualLayers.BaseUnshaded, denyState, (float)eject.DenyDelay.TotalSeconds, sprite);
 
                 SetLayerState(VendingMachineVisualLayers.Screen, visuals.ScreenState, (uid, sprite));
                 break;
@@ -196,6 +204,7 @@ public sealed partial class VendingMachineSystem : SharedVendingMachineSystem
         if (string.IsNullOrEmpty(state))
             return;
 
+        state = LocalizedSprite.State(sprite.Comp.BaseRSI, state);
         _sprite.LayerSetVisible(sprite.AsNullable(), layer, true);
         _sprite.LayerSetAutoAnimated(sprite.AsNullable(), layer, true);
         _sprite.LayerSetRsiState(sprite.AsNullable(), layer, state);
@@ -206,6 +215,7 @@ public sealed partial class VendingMachineSystem : SharedVendingMachineSystem
         if (string.IsNullOrEmpty(state))
             return;
 
+        state = LocalizedSprite.State(sprite.BaseRSI, state);
         if (_animationPlayer.HasRunningAnimation(uid, state)) return;
         var animation = GetAnimation(layer, state, animationTime);
         _sprite.LayerSetVisible((uid, sprite), layer, true);

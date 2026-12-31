@@ -1,4 +1,5 @@
 using Content.Client.Gameplay;
+using Content.Client.Localizations;
 using Content.Client.UserInterface.Controls;
 using Content.Shared.Chat;
 using Content.Shared.Chat.Prototypes;
@@ -6,6 +7,7 @@ using Content.Shared.Input;
 using Content.Shared.Speech;
 using Content.Shared.Whitelist;
 using JetBrains.Annotations;
+using Robust.Client.GameObjects;
 using Robust.Client.Player;
 using Robust.Client.UserInterface.Controllers;
 using Robust.Client.UserInterface.Controls;
@@ -135,6 +137,7 @@ public sealed partial class EmotesUIController : UIController, IOnStateChanged<G
     private IEnumerable<RadialMenuOptionBase> ConvertToButtons(IEnumerable<EmotePrototype> emotePrototypes)
     {
         var whitelistSystem = EntitySystemManager.GetEntitySystem<EntityWhitelistSystem>();
+        var sprites = EntitySystemManager.GetEntitySystem<SpriteSystem>();
         var player = _playerManager.LocalSession?.AttachedEntity;
 
         Dictionary<EmoteCategory, List<RadialMenuOptionBase>> emotesByCategory = new();
@@ -163,7 +166,7 @@ public sealed partial class EmotesUIController : UIController, IOnStateChanged<G
 
             var actionOption = new RadialMenuActionOption<EmotePrototype>(HandleRadialButtonClick, emote)
             {
-                IconSpecifier = RadialMenuIconSpecifier.With(emote.Icon),
+                IconSpecifier = RadialMenuIconSpecifier.With(sprites.Localize(emote.Icon)),
                 ToolTip = Loc.GetString(emote.Name)
             };
             list.Add(actionOption);

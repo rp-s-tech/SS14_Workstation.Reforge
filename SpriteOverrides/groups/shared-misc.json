@@ -3675,6 +3675,236 @@
           "sha256": "89a71e8a06903b0986fd91f2030870dbf67e3a945e1b82215271d0145c717e14"
         }
       ]
+    },
+    {
+      "path": "Objects/Misc/bedsheets.rsi",
+      "source": "SS14_SS220@56ff814176b0b3a81f7600ad68e3df804f01ebd1:Resources/Textures/Objects/Misc/bedsheets.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at https://github.com/tgstation/tgstation/commit/0ec86b44b11f5e2f45137d9f6c851b8942a26aa3, sheetbrigmedic sprited by RudeyCoolLeet#3875, sheetce sheethop sheethos sheetrd are adaptations of the original sprites and were created by Alpaccalypse, state sheetUSSP Created by VladIsLove and discord glek3197 for SS220",
+      "consumers": [
+        "BedsheetBase",
+        "BedsheetSpawner",
+        "HeadBedsheet"
+      ],
+      "baseMetaSha256": "583e91a23fb58b4aa7e41c4717f37a636916bf67bd923c6970e1b24617110124",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "sheetcentcom",
+          "baseState": {
+            "name": "sheetcentcom"
+          },
+          "baseSha256": "c5762bb7517047b5f10c21e4edb22714dbadddcf8616685213ee06f769f770dc",
+          "sha256": "d85f8f7d235699161fafa1ae7b37f367c66a2c52727a1f65b5fb2482ef2675b6"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Weapons/Grenades/modular.rsi",
+      "source": "SS14_SS220@56ff814176b0b3a81f7600ad68e3df804f01ebd1:Resources/Textures/Objects/Weapons/Grenades/modular.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/29c0ed1b000619cb5398ef921000a8d4502ba0b6 and modified by Swept & ElectroSR. Inhands by TiniestShark (Github)",
+      "consumers": [
+        "ModularGrenade"
+      ],
+      "baseMetaSha256": "a612315b323e98e42ac2e32c19f9b71d3940a606e25b36b2970c91095db18267",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "no-trigger",
+          "baseState": {
+            "name": "no-trigger",
+            "directions": 1
+          },
+          "baseSha256": "b161d5f46217b67fa26ecc61977b2e9e8380e7e2efa9cbbafc0e9dc5da95c2c9",
+          "sha256": "a03481020751e3e2a7a1d0d5e5bf8200086dad69f4464bca8a22bd582c9e1ac9"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Weapons/Melee/energykatana.rsi",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Objects/Weapons/Melee/energykatana.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation ss13, resprite by yri_nouri (discord), blue and red version sprited by sakent0 (discord) for Space Station 14 server Мёртвый Космос",
+      "consumers": [
+        "ActionRecallKatana",
+        "Content.Server/Administration/Systems/AdminVerbSystem.Antags.cs#L235",
+        "EnergyKatana",
+        "SpawnPointGhostSpaceNinja"
+      ],
+      "baseMetaSha256": "a3306e31994ed9359d8600a1195fda6b082e2ab7e36cf2fae78d7d0c7eef8662",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "icon-unshaded",
+          "add": true,
+          "state": {
+            "name": "icon-unshaded",
+            "delays": [
+              [
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2
+              ]
+            ]
+          },
+          "sha256": "dba1c09cffc0eb0e18ba205e5130d4b06e1ac31c53e2fb63040fee7a640912ac"
+        },
+        {
+          "name": "inhand-left-unshaded",
+          "add": true,
+          "state": {
+            "name": "inhand-left-unshaded",
+            "directions": 4,
+            "delays": [
+              [
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2
+              ],
+              [
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2
+              ],
+              [
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2
+              ],
+              [
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2
+              ]
+            ]
+          },
+          "sha256": "870b129c24f5dd1b930e28d6b7bdb2f800d0c01dbdda38b8353f64d06338092c"
+        },
+        {
+          "name": "inhand-right-unshaded",
+          "add": true,
+          "state": {
+            "name": "inhand-right-unshaded",
+            "directions": 4,
+            "delays": [
+              [
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2
+              ],
+              [
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2
+              ],
+              [
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2
+              ],
+              [
+                0.2,
+                0.2,
+                0.2,
+                0.2,
+                0.2
+              ]
+            ]
+          },
+          "sha256": "fac4a272d04fa363ce32072d6b1520ac7e5d93527b8c1c1a75da22a310ebd575"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Weapons/Melee/fireaxe.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Objects/Weapons/Melee/fireaxe.rsi",
+      "license": "CC-BY-NC-SA-3.0",
+      "copyright": "Taken and modified by Taral from goonstation at commit https://github.com/goonstation/goonstation/pull/2816/commits/b99c5dff45a6527bbf698bc00f7d24b8ca75a806\nCreated by discord:belay5(old Belay#7441)\nequipped-SUITSTORAGE <- equipped-BACKPACK (copy)",
+      "consumers": [
+        "FireAxe"
+      ],
+      "baseMetaSha256": "09ec060b0cc5cd6fc404794bfc60482c882d028030bc58283c9317738c37d1f8",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-SUITSTORAGE",
+          "baseState": {
+            "name": "equipped-SUITSTORAGE",
+            "directions": 4
+          },
+          "baseSha256": "2115f2a4d452157a164ae5e98a4f93a4c3de25c5b7fff5286542734a24f2a347",
+          "sha256": "f69c4b9fea0b1b4cd7183ec3603fcb52022fb17678ce1f0cab6ad5cec5dd6867"
+        }
+      ]
+    },
+    {
+      "path": "Objects/Weapons/Melee/fireaxeflaming.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Objects/Weapons/Melee/fireaxeflaming.rsi",
+      "license": "CC-BY-NC-SA-3.0",
+      "copyright": "Taken and modified by Taral from goonstation at commit https://github.com/goonstation/goonstation/pull/2816/commits/b99c5dff45a6527bbf698bc00f7d24b8ca75a806 and then further modified by EmoGarbage404\nCreated by discord:belay5(old Belay#7441)\nequipped-SUITSTORAGE <- equipped-BACKPACK (copy)",
+      "consumers": [
+        "FireAxeFlaming"
+      ],
+      "baseMetaSha256": "bb85d450a6958ce075945c9af59bef44b5e22a4146e4ca97268ab304abeb73cf",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "equipped-SUITSTORAGE",
+          "baseState": {
+            "name": "equipped-SUITSTORAGE",
+            "directions": 4
+          },
+          "baseSha256": "c3cfac479e856decc22beb9552fc35d2ca9535dc4a1e020f34e2a0090eb5fe59",
+          "sha256": "a76d2e00c6a8b95d02c771608ff94770485aed58156331fd951b02256bc87aca"
+        }
+      ]
     }
   ]
 }

@@ -1,5 +1,6 @@
 using System.Numerics;
 using Content.Client.Cooldown;
+using Content.Client.Localizations;
 using Content.Client.UserInterface.Systems.Inventory.Controls;
 using Robust.Client.GameObjects;
 using Robust.Client.UserInterface;
@@ -266,8 +267,22 @@ namespace Content.Client.UserInterface.Controls
             var fullTexture = Theme.ResolveTextureOrNull(_fullButtonTexturePath);
             var texture = Entity.HasValue && fullTexture != null
                 ? fullTexture.Texture
-                : Theme.ResolveTextureOrNull(_buttonTexturePath)?.Texture;
+                : Theme.ResolveTextureOrNull(GetButtonTexturePath())?.Texture;
             ButtonRect.Texture = texture;
+        }
+
+        private string? GetButtonTexturePath()
+        {
+            if (_buttonTexturePath is not ("Slots/hand_l" or "Slots/hand_r") || !LocalizedSprite.IsRussian)
+                return _buttonTexturePath;
+
+            // Trasen-Knox ships unlettered hands. Keep the upstream spelling of the left file.
+            if (Theme.ID == "SS14TrasenKnoxTheme")
+                return _buttonTexturePath == "Slots/hand_l" ? "Slots/hand_l_no_latter" : "Slots/hand_r_no_letter";
+
+            var original = Theme.Path / (_buttonTexturePath + ".png");
+            var localized = LocalizedSprite.Texture(original);
+            return localized == original ? _buttonTexturePath : localized.ToString();
         }
 
         private void OnButtonPressed(GUIBoundKeyEventArgs args)

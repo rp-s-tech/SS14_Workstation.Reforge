@@ -7776,6 +7776,1094 @@
           "sha256": "4143b745b7d1323d9872e2eddf396384cef18cfb077d2df249aa3cd2fa84b237"
         }
       ]
+    },
+    {
+      "path": "Structures/Doors/Windoors/windoor.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Structures/Doors/Windoors/windoor.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "assembly.png, closed.png, closing.png, open.png, opening.png taken from skyrat-tg at commit https://github.com/Skyrat-SS13/Skyrat-tg/commit/639e77f6e957bce88d9734b4b97b249738af42b1, other from tgstation at https://github.com/tgstation/tgstation/blob/3681006d7102045e334e8eddb23a8685fcdb258a/icons/obj/doors/windoor.dmi",
+      "consumers": [
+        "BaseWindoor",
+        "WindoorAssembly"
+      ],
+      "baseMetaSha256": "ce79f9addae0fc0f4555b3c9fa9202d2135ffaf7d4ad6a012cec859536e80272",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "bolted_open_unlit",
+          "add": true,
+          "state": {
+            "name": "bolted_open_unlit",
+            "directions": 4
+          },
+          "sha256": "1d72d619366e14fcce42eda430a162e7a0352fbdf58c0478307a72e4b474f176"
+        },
+        {
+          "name": "emergency_open_unlit",
+          "add": true,
+          "state": {
+            "name": "emergency_open_unlit",
+            "directions": 4
+          },
+          "sha256": "6a7740a6ca3784e7a59d3edf37ba1167c223e8b6c1d79a77990c1059a4a2231b"
+        }
+      ]
+    },
+    {
+      "path": "Structures/Doors/Windoors/plasma.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Structures/Doors/Windoors/windoor.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "assembly.png, closed.png, closing.png, open.png, opening.png taken from skyrat-tg at commit https://github.com/Skyrat-SS13/Skyrat-tg/commit/639e77f6e957bce88d9734b4b97b249738af42b1, other from tgstation at https://github.com/tgstation/tgstation/blob/3681006d7102045e334e8eddb23a8685fcdb258a/icons/obj/doors/windoor.dmi",
+      "consumers": [
+        "BasePlasmaWindoor",
+        "WindoorAssemblyPlasma"
+      ],
+      "baseMetaSha256": "93f92d557d65ebb4952a60eeca6a6877f031c60d0302699df09d1842ef2c7794",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "bolted_open_unlit",
+          "add": true,
+          "state": {
+            "name": "bolted_open_unlit",
+            "directions": 4
+          },
+          "sha256": "1d72d619366e14fcce42eda430a162e7a0352fbdf58c0478307a72e4b474f176"
+        },
+        {
+          "name": "emergency_open_unlit",
+          "add": true,
+          "state": {
+            "name": "emergency_open_unlit",
+            "directions": 4
+          },
+          "sha256": "6a7740a6ca3784e7a59d3edf37ba1167c223e8b6c1d79a77990c1059a4a2231b"
+        }
+      ]
+    },
+    {
+      "path": "Structures/Doors/Windoors/uranium.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Structures/Doors/Windoors/windoor.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "assembly.png, closed.png, closing.png, open.png, opening.png taken from skyrat-tg at commit https://github.com/Skyrat-SS13/Skyrat-tg/commit/639e77f6e957bce88d9734b4b97b249738af42b1, other from tgstation at https://github.com/tgstation/tgstation/blob/3681006d7102045e334e8eddb23a8685fcdb258a/icons/obj/doors/windoor.dmi",
+      "consumers": [
+        "BaseUraniumWindoor",
+        "WindoorAssemblyUranium"
+      ],
+      "baseMetaSha256": "93f92d557d65ebb4952a60eeca6a6877f031c60d0302699df09d1842ef2c7794",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "bolted_open_unlit",
+          "add": true,
+          "state": {
+            "name": "bolted_open_unlit",
+            "directions": 4
+          },
+          "sha256": "1d72d619366e14fcce42eda430a162e7a0352fbdf58c0478307a72e4b474f176"
+        },
+        {
+          "name": "emergency_open_unlit",
+          "add": true,
+          "state": {
+            "name": "emergency_open_unlit",
+            "directions": 4
+          },
+          "sha256": "6a7740a6ca3784e7a59d3edf37ba1167c223e8b6c1d79a77990c1059a4a2231b"
+        }
+      ]
+    },
+    {
+      "path": "Structures/Doors/Windoors/windoor.rsi",
+      "source": "SS14_Workstation.Reforge@b463a8c08db96e7b7352a29f434b0455d7ebde5a:Resources/Textures/Structures/Doors/Windoors/windoor.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at https://github.com/tgstation/tgstation/blob/3681006d7102045e334e8eddb23a8685fcdb258a/icons/obj/doors/windoor.dmi\nclosed_unlit <- closed_unlit (windoor-lamp)\nopen_unlit <- open_unlit (windoor-lamp)\nopening_unlit <- opening_unlit (windoor-lamp)\nclosing_unlit <- closing_unlit (windoor-lamp)\ndeny_unlit <- deny_unlit (windoor-lamp)",
+      "consumers": [
+        "BaseWindoor",
+        "WindoorAssembly"
+      ],
+      "baseMetaSha256": "ce79f9addae0fc0f4555b3c9fa9202d2135ffaf7d4ad6a012cec859536e80272",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "closed_unlit",
+          "baseState": {
+            "name": "closed_unlit",
+            "directions": 4
+          },
+          "baseSha256": "d73b9f795b0c30a17eb8c69e703c611b59033e0dd2cb442e05223e88fb1ec100",
+          "sha256": "bcfd0840d287dfcdfb407b053f35846cea70f88a1c38645bd07a6d6cbae4b0d0"
+        },
+        {
+          "name": "open_unlit",
+          "baseState": {
+            "name": "open_unlit",
+            "directions": 4
+          },
+          "baseSha256": "b81ba20781a25cfae3a2d8da3b94679d21a87e2e3a7ae7d529b398c6a824781b",
+          "sha256": "f0f071de373006b1f33672ec1285ce3d47bc512fe8ffa8ef5c5fb1fbd028a40a"
+        },
+        {
+          "name": "opening_unlit",
+          "baseState": {
+            "name": "opening_unlit",
+            "directions": 4,
+            "delays": [
+              [
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1
+              ],
+              [
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1
+              ],
+              [
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1
+              ],
+              [
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1
+              ]
+            ]
+          },
+          "baseSha256": "a56db3277c0abf6701e4b6bf6b8050391db77ce1b6e7530dd4240ebca76d4fb3",
+          "sha256": "c15f2502515ce30e8366d1f6f85250c2cbc216cec6a1b779f236f871a78f2b0a"
+        },
+        {
+          "name": "closing_unlit",
+          "baseState": {
+            "name": "closing_unlit",
+            "directions": 4,
+            "delays": [
+              [
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1
+              ],
+              [
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1
+              ],
+              [
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1
+              ],
+              [
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1
+              ]
+            ]
+          },
+          "baseSha256": "0b780766c8f9f95aa261c92b07bef7cce916b4175a600961b64b5a3bc41bff5e",
+          "sha256": "f35b2169dcb9b4c359bb068498141f70a550b547c7916757a900c2651ad0d0c8"
+        },
+        {
+          "name": "deny_unlit",
+          "baseState": {
+            "name": "deny_unlit",
+            "directions": 4,
+            "delays": [
+              [
+                0.1,
+                0.2,
+                0.1
+              ],
+              [
+                0.1,
+                0.2,
+                0.1
+              ],
+              [
+                0.1,
+                0.2,
+                0.1
+              ],
+              [
+                0.1,
+                0.2,
+                0.1
+              ]
+            ]
+          },
+          "baseSha256": "91f8ca24ac35bb9dd80b13d5fcec30855375ec11dbd9ce41349b80ec1da2cc7d",
+          "sha256": "64f0842b53449bea3e95df42b9bdc9804bdd5341629de184c8da31a2f7e7b66b"
+        }
+      ]
+    },
+    {
+      "path": "Structures/Doors/Windoors/plasma.rsi",
+      "source": "SS14_Workstation.Reforge@b463a8c08db96e7b7352a29f434b0455d7ebde5a:Resources/Textures/Structures/Doors/Windoors/plasma.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at https://github.com/tgstation/tgstation/blob/3681006d7102045e334e8eddb23a8685fcdb258a/icons/obj/doors/windoor.dmi, edited by SphiraI(github)\nclosed_unlit <- closed_unlit (windoor-lamp)\nopen_unlit <- open_unlit (windoor-lamp)\nopening_unlit <- opening_unlit (windoor-lamp)\nclosing_unlit <- closing_unlit (windoor-lamp)\ndeny_unlit <- deny_unlit (windoor-lamp)",
+      "consumers": [
+        "BasePlasmaWindoor",
+        "WindoorAssemblyPlasma"
+      ],
+      "baseMetaSha256": "93f92d557d65ebb4952a60eeca6a6877f031c60d0302699df09d1842ef2c7794",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "closed_unlit",
+          "baseState": {
+            "name": "closed_unlit",
+            "directions": 4
+          },
+          "baseSha256": "d73b9f795b0c30a17eb8c69e703c611b59033e0dd2cb442e05223e88fb1ec100",
+          "sha256": "bcfd0840d287dfcdfb407b053f35846cea70f88a1c38645bd07a6d6cbae4b0d0"
+        },
+        {
+          "name": "open_unlit",
+          "baseState": {
+            "name": "open_unlit",
+            "directions": 4
+          },
+          "baseSha256": "b81ba20781a25cfae3a2d8da3b94679d21a87e2e3a7ae7d529b398c6a824781b",
+          "sha256": "f0f071de373006b1f33672ec1285ce3d47bc512fe8ffa8ef5c5fb1fbd028a40a"
+        },
+        {
+          "name": "opening_unlit",
+          "baseState": {
+            "name": "opening_unlit",
+            "directions": 4,
+            "delays": [
+              [
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1
+              ],
+              [
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1
+              ],
+              [
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1
+              ],
+              [
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1
+              ]
+            ]
+          },
+          "baseSha256": "a56db3277c0abf6701e4b6bf6b8050391db77ce1b6e7530dd4240ebca76d4fb3",
+          "sha256": "c15f2502515ce30e8366d1f6f85250c2cbc216cec6a1b779f236f871a78f2b0a"
+        },
+        {
+          "name": "closing_unlit",
+          "baseState": {
+            "name": "closing_unlit",
+            "directions": 4,
+            "delays": [
+              [
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1
+              ],
+              [
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1
+              ],
+              [
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1
+              ],
+              [
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1
+              ]
+            ]
+          },
+          "baseSha256": "0b780766c8f9f95aa261c92b07bef7cce916b4175a600961b64b5a3bc41bff5e",
+          "sha256": "f35b2169dcb9b4c359bb068498141f70a550b547c7916757a900c2651ad0d0c8"
+        },
+        {
+          "name": "deny_unlit",
+          "baseState": {
+            "name": "deny_unlit",
+            "directions": 4,
+            "delays": [
+              [
+                0.1,
+                0.2,
+                0.1
+              ],
+              [
+                0.1,
+                0.2,
+                0.1
+              ],
+              [
+                0.1,
+                0.2,
+                0.1
+              ],
+              [
+                0.1,
+                0.2,
+                0.1
+              ]
+            ]
+          },
+          "baseSha256": "91f8ca24ac35bb9dd80b13d5fcec30855375ec11dbd9ce41349b80ec1da2cc7d",
+          "sha256": "64f0842b53449bea3e95df42b9bdc9804bdd5341629de184c8da31a2f7e7b66b"
+        }
+      ]
+    },
+    {
+      "path": "Structures/Doors/Windoors/uranium.rsi",
+      "source": "SS14_Workstation.Reforge@b463a8c08db96e7b7352a29f434b0455d7ebde5a:Resources/Textures/Structures/Doors/Windoors/uranium.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at https://github.com/tgstation/tgstation/blob/3681006d7102045e334e8eddb23a8685fcdb258a/icons/obj/doors/windoor.dmi, edited by SphiraI(github)\nclosed_unlit <- closed_unlit (windoor-lamp)\nopen_unlit <- open_unlit (windoor-lamp)\nopening_unlit <- opening_unlit (windoor-lamp)\nclosing_unlit <- closing_unlit (windoor-lamp)\ndeny_unlit <- deny_unlit (windoor-lamp)",
+      "consumers": [
+        "BaseUraniumWindoor",
+        "WindoorAssemblyUranium"
+      ],
+      "baseMetaSha256": "93f92d557d65ebb4952a60eeca6a6877f031c60d0302699df09d1842ef2c7794",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "closed_unlit",
+          "baseState": {
+            "name": "closed_unlit",
+            "directions": 4
+          },
+          "baseSha256": "d73b9f795b0c30a17eb8c69e703c611b59033e0dd2cb442e05223e88fb1ec100",
+          "sha256": "bcfd0840d287dfcdfb407b053f35846cea70f88a1c38645bd07a6d6cbae4b0d0"
+        },
+        {
+          "name": "open_unlit",
+          "baseState": {
+            "name": "open_unlit",
+            "directions": 4
+          },
+          "baseSha256": "b81ba20781a25cfae3a2d8da3b94679d21a87e2e3a7ae7d529b398c6a824781b",
+          "sha256": "f0f071de373006b1f33672ec1285ce3d47bc512fe8ffa8ef5c5fb1fbd028a40a"
+        },
+        {
+          "name": "opening_unlit",
+          "baseState": {
+            "name": "opening_unlit",
+            "directions": 4,
+            "delays": [
+              [
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1
+              ],
+              [
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1
+              ],
+              [
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1
+              ],
+              [
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1
+              ]
+            ]
+          },
+          "baseSha256": "a56db3277c0abf6701e4b6bf6b8050391db77ce1b6e7530dd4240ebca76d4fb3",
+          "sha256": "c15f2502515ce30e8366d1f6f85250c2cbc216cec6a1b779f236f871a78f2b0a"
+        },
+        {
+          "name": "closing_unlit",
+          "baseState": {
+            "name": "closing_unlit",
+            "directions": 4,
+            "delays": [
+              [
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1
+              ],
+              [
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1
+              ],
+              [
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1
+              ],
+              [
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1
+              ]
+            ]
+          },
+          "baseSha256": "0b780766c8f9f95aa261c92b07bef7cce916b4175a600961b64b5a3bc41bff5e",
+          "sha256": "f35b2169dcb9b4c359bb068498141f70a550b547c7916757a900c2651ad0d0c8"
+        },
+        {
+          "name": "deny_unlit",
+          "baseState": {
+            "name": "deny_unlit",
+            "directions": 4,
+            "delays": [
+              [
+                0.1,
+                0.2,
+                0.1
+              ],
+              [
+                0.1,
+                0.2,
+                0.1
+              ],
+              [
+                0.1,
+                0.2,
+                0.1
+              ],
+              [
+                0.1,
+                0.2,
+                0.1
+              ]
+            ]
+          },
+          "baseSha256": "91f8ca24ac35bb9dd80b13d5fcec30855375ec11dbd9ce41349b80ec1da2cc7d",
+          "sha256": "64f0842b53449bea3e95df42b9bdc9804bdd5341629de184c8da31a2f7e7b66b"
+        }
+      ]
+    },
+    {
+      "path": "Structures/Wallmounts/bell.rsi",
+      "source": "SS14_SS220@56ff814176b0b3a81f7600ad68e3df804f01ebd1:Resources/Textures/Structures/Wallmounts/bell.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "by MIXnikita for SS220",
+      "consumers": [
+        "BoxingBell"
+      ],
+      "baseMetaSha256": "fd9ce9631c85234f3ec9f05caac4268610b9cb597af3b3a5645f2b86de99fb4f",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "bell",
+          "baseState": {
+            "name": "bell"
+          },
+          "baseSha256": "e432a5d55238f74b7a6b4d1754a6f001dd84b3d833d9f07662b6e7a6079f1f9e",
+          "state": {
+            "name": "bell",
+            "directions": 4
+          },
+          "sha256": "53e90561e4a30415753a1094ffa58afe63c7b06ef98e7f4d1864ff6ddeb6fa2f"
+        }
+      ]
+    },
+    {
+      "path": "Structures/Wallmounts/fire-alarm.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Structures/Wallmounts/fire-alarm.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from TauCetiClassic at commit https://github.com/TauCetiStation/TauCetiClassic/commit/b7ac5798ae0d411b0cdeaf7efbc4ac86d24b4634, fire_emagged.png edited by github:Morb0, updated by SonicHDC, alert level states and changes by _Svist_. (Discord)",
+      "consumers": [
+        "FireAlarm",
+        "FireAlarmAssembly"
+      ],
+      "baseMetaSha256": "c000e8c287bafd8d38f374da0ccec8917ea427f3d22b8ef85e0b5ee6532f706e",
+      "expectedHeader": {
+        "version": 1,
+        "source": "https://github.com/QuantumBlueSS14/Quantum-Blue-New/tree/7408d3a02f6c4ead1dfeb900840918c2c773368a/Resources/Textures/_QB/Structures/Wallmounts/intercom.rsi",
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "alarm",
+          "add": true,
+          "state": {
+            "name": "alarm",
+            "directions": 4,
+            "delays": [
+              [
+                0.4,
+                0.4,
+                0.4
+              ],
+              [
+                0.4,
+                0.4,
+                0.4
+              ],
+              [
+                0.4,
+                0.4,
+                0.4
+              ],
+              [
+                0.4,
+                0.4,
+                0.4
+              ]
+            ]
+          },
+          "sha256": "bd9ffea56867f276ce12ac12453cf51fcc645acd22684ce86309e577e8b33d11"
+        },
+        {
+          "name": "fire_4",
+          "add": true,
+          "state": {
+            "name": "fire_4",
+            "directions": 4
+          },
+          "sha256": "cc0c26e1115ce7598c01c3da5e1081d0f088e71b681f9a5a082a101e4f947899"
+        },
+        {
+          "name": "fire_5",
+          "add": true,
+          "state": {
+            "name": "fire_5",
+            "directions": 4
+          },
+          "sha256": "e14718aa3eec7848872235d43489bab6b59eddc80429fff030de3bfda37a1c81"
+        },
+        {
+          "name": "fire_6",
+          "add": true,
+          "state": {
+            "name": "fire_6",
+            "directions": 4,
+            "delays": [
+              [
+                0.5,
+                0.05,
+                0.1,
+                0.05
+              ],
+              [
+                0.5,
+                0.05,
+                0.1,
+                0.05
+              ],
+              [
+                0.5,
+                0.05,
+                0.1,
+                0.05
+              ],
+              [
+                0.5,
+                0.05,
+                0.1,
+                0.05
+              ]
+            ]
+          },
+          "sha256": "04f38118de6fb235aae97dfd25f1977069f9db44aaf0753a8304d32ab5deee83"
+        }
+      ]
+    },
+    {
+      "path": "Structures/Wallmounts/posters.rsi",
+      "source": "SS14_CorvaxGoob@ac1a461b21d69e213a1fc11e7c89cef514677333:Resources/Textures/Structures/Wallmounts/posters.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from  at commit https://github.com/tgstation/tgstation/commit/f01de25493e2bd2706ef9b0303cb0d7b5e3e471b.     poster52_contraband, poster53_contraband and poster54_contraband taken from https://github.com/vgstation-coders/vgstation13/blob/435ed5f2a7926e91cc31abac3a0d47d7e9ad7ed4/icons/obj/posters.dmi.     originmap, poster55_contraband, poster56_contraband, poster57_contraband and poster39_legit by discord brainfood#7460,     poster63_contraband by discord foboscheshir_,     poster4_contraband edited, poster36_contraband and poster52_legit made by SlamBamActionman,     poster53_legit and the original version by @RCOI on discord, modified by Spessmann,     poster54_legit by hex_reject on Discord,     poster64_contraband, poster65_contraband, poster66_contraband by JuneSzalkowska (Discord), poster55_legit by FairlySadPanda (Github), based on art and a character owned by Vytian (Discord), poster56_legit by aksosotl (Discord).\nposter64_contraband-ru <- poster64_contraband (locale)\nposter65_contraband-ru <- poster65_contraband (locale)\nposter66_contraband-ru <- poster66_contraband (locale)",
+      "consumers": [
+        "HydratedScurret",
+        "PosterBase",
+        "PosterBroken",
+        "RandomPosterAny",
+        "RandomPosterContraband",
+        "RandomPosterLegit"
+      ],
+      "baseMetaSha256": "52bb9be98bc67b4cde6c42ab8c08654e7f428b2fe63f9a6c9f439a9e0543e9ee",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "poster64_contraband-ru",
+          "add": true,
+          "state": {
+            "name": "poster64_contraband-ru"
+          },
+          "sha256": "62d614d5f574b0da2be79f0509bf3756d4b7d05ce890ee1a176642ee2828b297"
+        },
+        {
+          "name": "poster65_contraband-ru",
+          "add": true,
+          "state": {
+            "name": "poster65_contraband-ru"
+          },
+          "sha256": "0fbb80beda6fcee71cf24bf528ac9cb431bed16e1bebbe8770fa93952dfce5c1"
+        },
+        {
+          "name": "poster66_contraband-ru",
+          "add": true,
+          "state": {
+            "name": "poster66_contraband-ru"
+          },
+          "sha256": "f268f2c8fc5c2baf5d0f2f7ab41ae537a421a7abc43e4ca83be534fdeaa11551"
+        }
+      ]
+    },
+    {
+      "path": "Structures/Wallmounts/signs.rsi",
+      "source": "SS14_SS220@56ff814176b0b3a81f7600ad68e3df804f01ebd1:Resources/Textures/Structures/Wallmounts/signs.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from https://github.com/discordia-space/CEV-Eris at commit 4e0bbe682d0a00192d24708fdb7031008aa03f18 and bee station at commit https://github.com/BeeStation/BeeStation-Hornet/commit/13dd5ac712385642574138f6d7b30eea7c2fab9c, Job signs by EmoGarbage404 (github) with inspiration from yogstation and tgstation, 'direction_exam' and 'direction_icu' made by rosieposieeee (github), 'direction_atmos' made by SlamBamActionman, 'vox' based on sprites taken from vgstation13 at https://github.com/vgstation-coders/vgstation13/blob/e7f005f8b8d3f7d89cbee3b87f76c23f9e951c27/icons/obj/decals.dmi, 'direction_pods' derived by WarPigeon from existing directional signs. 'detective' derived by Soupkilove from existing security sign. 'court', 'janitor', 'law' & 'psychology' changed for corvax by netwy (discord, 583844759429316618) and updated by github:lapatison; Job signs localized by kaiserGans (github), 'direction_atmos' made by SlamBamActionman. 'vox' based on sprites taken from vgstation13 at https://github.com/vgstation-coders/vgstation13/blob/e7f005f8b8d3f7d89cbee3b87f76c23f9e951c27/icons/obj/decals.dmi, 'direction_pods' derived by WarPigeon from existing directional signs, 'detective' derived by Soupkilove from existing security sign, direction_evac_glow made by moomoobeef based on existing direction_evac, 'arrivals' made by SlamBamActionman\narcade-ru <- arcade (locale)",
+      "consumers": [
+        "BaseSignIndestructible",
+        "EmergencyRadiation",
+        "PlaqueAtmos",
+        "SpawnPointGhostNukeOperative",
+        "SpawnPointLoneNukeOperative",
+        "UplinkZombieBundle",
+        "VirtualElectrocutionLoadBase"
+      ],
+      "baseMetaSha256": "9a7738fc99ca005ac1da4a2b4582da10ea64c492aea35da6a0cb7b1358e43218",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "arcade-ru",
+          "add": true,
+          "state": {
+            "name": "arcade-ru"
+          },
+          "sha256": "b8de958722796750d4a0d66fab4707dd1859edf914249024c2f2e58c8de47e97"
+        }
+      ]
+    },
+    {
+      "path": "Structures/Walls/meat.rsi",
+      "source": "SS14_SS220@56ff814176b0b3a81f7600ad68e3df804f01ebd1:Resources/Textures/Structures/Walls/meat.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "by MIXnikita for SS220 (source: CC0-1.0)",
+      "consumers": [
+        "WallMeat"
+      ],
+      "baseMetaSha256": "99d07b647a172dea63b7794c7657af3df87554ec422227fc8efba74e61a73d8e",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "full",
+          "baseState": {
+            "name": "full"
+          },
+          "baseSha256": "4f3fc1c8b0fcdd1cd909a14c3a86a8afd9642c998b179d260c44bfc9b67af010",
+          "sha256": "dda1ad189c8d453f1ba306e51be13da447a5fec983305e898980d06e6046fd35"
+        },
+        {
+          "name": "meat0",
+          "baseState": {
+            "name": "meat0",
+            "directions": 4
+          },
+          "baseSha256": "4d8f1f78079d8c4fe15c783b4de288e80c0ecf3449880efef7426d5c280dbd8a",
+          "sha256": "39a31f0ce693922db315ad347ac7356a949d799cb398fa52bf0db7d6eb7a8199"
+        },
+        {
+          "name": "meat1",
+          "baseState": {
+            "name": "meat1",
+            "directions": 4
+          },
+          "baseSha256": "c8c3714e2ef43d31c1ca5860749aea2d7d5c487a491e89a395d76184031f0932",
+          "sha256": "b27844b404e76d1ee528d56394bb9e9c9cd51a5a782445e10fdad59a79861ca8"
+        },
+        {
+          "name": "meat2",
+          "baseState": {
+            "name": "meat2",
+            "directions": 4
+          },
+          "baseSha256": "03bc2e2bf001a03c9893f59bf630abb02e3b0c8934394f8ba8e2550826b02036",
+          "sha256": "39a31f0ce693922db315ad347ac7356a949d799cb398fa52bf0db7d6eb7a8199"
+        },
+        {
+          "name": "meat3",
+          "baseState": {
+            "name": "meat3",
+            "directions": 4
+          },
+          "baseSha256": "88e38bea707ebdc5005702730ac4a12eee3b27233965e2e9613bd13c27bbfbfa",
+          "sha256": "b27844b404e76d1ee528d56394bb9e9c9cd51a5a782445e10fdad59a79861ca8"
+        },
+        {
+          "name": "meat4",
+          "baseState": {
+            "name": "meat4",
+            "directions": 4
+          },
+          "baseSha256": "080f0cdedf2da33a171d3b8738ec9778ff5d0c925b5b4836884f366731f3c584",
+          "sha256": "7428ea65510d1909eecd2c48db9e7e48eb430a7ae23dd3adcf36aad83342d537"
+        },
+        {
+          "name": "meat5",
+          "baseState": {
+            "name": "meat5",
+            "directions": 4
+          },
+          "baseSha256": "d5150de3c48f049d0198899e0d0114a5d1249e919b7dbd19d2f39a3701850206",
+          "sha256": "b4d3f1f53204514e33970d8fc06cd3a0de9a6850a0547cec1ec2e5a11392eb66"
+        },
+        {
+          "name": "meat6",
+          "baseState": {
+            "name": "meat6",
+            "directions": 4
+          },
+          "baseSha256": "15e13ac3b82cc267fe928223b20681e03d626d1b37b1153c3f1d24180b52a594",
+          "sha256": "7428ea65510d1909eecd2c48db9e7e48eb430a7ae23dd3adcf36aad83342d537"
+        },
+        {
+          "name": "meat7",
+          "baseState": {
+            "name": "meat7",
+            "directions": 4
+          },
+          "baseSha256": "274070a6ae89bd3d0863d23e366d013b50b9e6cb0f89d9dde86d9ade1e0081f7",
+          "sha256": "fce81427c5cbb32778f9a077d176de4af44ad4e98d01bec2df92cff9e2b13e4a"
+        }
+      ]
+    },
+    {
+      "path": "Structures/Windows/directional.rsi",
+      "source": "SS14_CorvaxGoob@ac1a461b21d69e213a1fc11e7c89cef514677333:Resources/Textures/Structures/Windows/directional.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from skyrat-tg at commit https://github.com/Skyrat-SS13/Skyrat-tg/commit/639e77f6e957bce88d9734b4b97b249738af42b1, uranium windows made via edit by SphiraI(github), clockwork windows from https://github.com/tgstation/tgstation/blob/21b42d49ecf2b87f665b5f122368f6a247676721/icons/obj/smooth_structures/structure_variations.dmi",
+      "consumers": [
+        "PlasmaReinforcedWindowDirectional",
+        "PlasmaReinforcedWindowDirectionalCorner",
+        "PlasmaWindowDirectional",
+        "PlasmaWindowDirectionalCorner",
+        "UraniumReinforcedWindowDirectional",
+        "UraniumReinforcedWindowDirectionalCorner",
+        "UraniumWindowDirectional",
+        "UraniumWindowDirectionalCorner",
+        "WindowDirectional",
+        "WindowDirectionalCorner",
+        "WindowFrostedDirectional",
+        "WindowFrostedDirectionalCorner",
+        "WindowReinforcedDirectional",
+        "WindowReinforcedDirectionalCorner"
+      ],
+      "baseMetaSha256": "911168289257341215109275c382d2d8d7f654b7850038d782f62d48f7e4dcad",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "frosted_window",
+          "baseState": {
+            "name": "frosted_window"
+          },
+          "baseSha256": "f5eb5c451bc4a8cb9958d89ce593f077dd0bdb571fbe2d8f5a54d4c2ce919302",
+          "state": {
+            "name": "frosted_window",
+            "directions": 4
+          },
+          "sha256": "3493067020fc89409caf6c80e59c65c743fdb1271b2aead21641665381f46967"
+        },
+        {
+          "name": "plasma_reinforced_window",
+          "baseState": {
+            "name": "plasma_reinforced_window"
+          },
+          "baseSha256": "27e8a434190960aa83c3c0bb5225d342334a02f7b59c584f68fca5c34daf8d98",
+          "state": {
+            "name": "plasma_reinforced_window",
+            "directions": 4
+          },
+          "sha256": "8b98d6d33ba9524d6d4028ad4aa44b9194384c4fa0031377a3bf4cf68df2bfd6"
+        },
+        {
+          "name": "plasma_window",
+          "baseState": {
+            "name": "plasma_window"
+          },
+          "baseSha256": "a177f524190b9467823b1e0d22638ed28377bafdf4dd45370663ea3b64b8b48d",
+          "state": {
+            "name": "plasma_window",
+            "directions": 4
+          },
+          "sha256": "cb17d7f18cc47dfa01cb2a0597fca9ebd46d85af491201f6abc6ffb02722b429"
+        },
+        {
+          "name": "reinforced_window",
+          "baseState": {
+            "name": "reinforced_window"
+          },
+          "baseSha256": "d37f6beb1120ad4548e51700d7ccddd9a2903ca6d5079869d93f51bb73b5a455",
+          "state": {
+            "name": "reinforced_window",
+            "directions": 4
+          },
+          "sha256": "ee8bb3b077170a92c5d0b19dbb1cf923d45db12c7bd4f7beda41f22f75b944a7"
+        },
+        {
+          "name": "tinted_window",
+          "baseState": {
+            "name": "tinted_window"
+          },
+          "baseSha256": "f5eb5c451bc4a8cb9958d89ce593f077dd0bdb571fbe2d8f5a54d4c2ce919302",
+          "state": {
+            "name": "tinted_window",
+            "directions": 4
+          },
+          "sha256": "3493067020fc89409caf6c80e59c65c743fdb1271b2aead21641665381f46967"
+        },
+        {
+          "name": "uranium_reinforced_window",
+          "baseState": {
+            "name": "uranium_reinforced_window"
+          },
+          "baseSha256": "2db37ac209c718b94de2d3e0848d263966c39ca5b441665d2ba465425a373af6",
+          "state": {
+            "name": "uranium_reinforced_window",
+            "directions": 4
+          },
+          "sha256": "6a2264e449c356f38d4023bdadee8f8d652a83f48f06bcfb607ed7c764619e3e"
+        },
+        {
+          "name": "uranium_window",
+          "baseState": {
+            "name": "uranium_window"
+          },
+          "baseSha256": "67056e60aafad02f009443706f1964c6c3ce0eb451db43dc278154e6ac230171",
+          "state": {
+            "name": "uranium_window",
+            "directions": 4
+          },
+          "sha256": "70c9b91aca5a3f38bd0f8e2d125b374836aa55e6d9bec342ca33f20a19b34717"
+        },
+        {
+          "name": "window",
+          "baseState": {
+            "name": "window"
+          },
+          "baseSha256": "6db50a7179cb268f6eff18d232a570cdaf68def934db646e6f6126f853ce3f19",
+          "state": {
+            "name": "window",
+            "directions": 4
+          },
+          "sha256": "f93d36f37a9f7c603deb25e6233ec142d2989d9414d3b25b474da97e4f6021d0"
+        }
+      ]
+    },
+    {
+      "path": "Structures/Windows/directional.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Structures/Windows/directional.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from skyrat-tg at commit https://github.com/Skyrat-SS13/Skyrat-tg/commit/639e77f6e957bce88d9734b4b97b249738af42b1, uranium windows made via edit by SphiraI(github), clockwork windows from https://github.com/tgstation/tgstation/blob/21b42d49ecf2b87f665b5f122368f6a247676721/icons/obj/smooth_structures/structure_variations.dmi",
+      "consumers": [
+        "PlasmaReinforcedWindowDirectional",
+        "PlasmaReinforcedWindowDirectionalCorner",
+        "PlasmaWindowDirectional",
+        "PlasmaWindowDirectionalCorner",
+        "UraniumReinforcedWindowDirectional",
+        "UraniumReinforcedWindowDirectionalCorner",
+        "UraniumWindowDirectional",
+        "UraniumWindowDirectionalCorner",
+        "WindowDirectional",
+        "WindowDirectionalCorner",
+        "WindowFrostedDirectional",
+        "WindowFrostedDirectionalCorner",
+        "WindowReinforcedDirectional",
+        "WindowReinforcedDirectionalCorner"
+      ],
+      "baseMetaSha256": "911168289257341215109275c382d2d8d7f654b7850038d782f62d48f7e4dcad",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "window_corner",
+          "baseState": {
+            "name": "window_corner",
+            "directions": 4
+          },
+          "baseSha256": "d33a1d6490a504ede12d1eb15ee7277c8d92b4831aa2515e23306b0d9f421e79",
+          "sha256": "33d603d5bff1059e9f825bc6003881064833b71a2711d8e7deab355dee317275"
+        }
+      ]
     }
   ]
 }

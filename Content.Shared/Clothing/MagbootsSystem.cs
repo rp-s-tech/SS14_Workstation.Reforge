@@ -51,7 +51,9 @@ public sealed partial class SharedMagbootsSystem : EntitySystem
         if (_movedByPressureQuery.TryComp(user, out var moved))
             moved.Enabled = !state;
 
-        _gravity.RefreshWeightless(user);
+        // Character previews can equip boots without simulating gravity.
+        if (TryComp<GravityAffectedComponent>(user, out var gravity))
+            _gravity.RefreshWeightless((user, gravity));
 
         if (state)
             _alerts.ShowAlert(user, ent.Comp.MagbootsAlert);

@@ -4183,6 +4183,2226 @@
       ],
       "baseSha256": "2b8022bf14d95d69f4ed73528f77a2e710fdcae74a1682b69c954d253a2cf994",
       "sha256": "c7530b7d496fa68a817f95e625ab6cff054595bceaea1ae23cf78df37eeb4508"
+    },
+    {
+      "path": "Decals/markings.rsi",
+      "source": "SS14_SS220@56ff814176b0b3a81f7600ad68e3df804f01ebd1:Resources/Textures/Decals/markings.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "tgstation at 606005645d3a14c4439e5ce14785650121b22678, greyscale recolored by Kit0vras (Github)",
+      "consumers": [
+        "Arrows",
+        "ArrowsGreyscale",
+        "Bot",
+        "BotGreyscale",
+        "BotLeft",
+        "BotLeftGreyscale",
+        "BotRight",
+        "BotRightGreyscale",
+        "Box",
+        "BoxGreyscale",
+        "Caution",
+        "CautionGreyscale",
+        "Delivery",
+        "DeliveryGreyscale",
+        "HatchSmall",
+        "LoadingArea",
+        "LoadingAreaGreyscale",
+        "StandClear",
+        "StandClearGreyscale",
+        "VentSmall",
+        "WarnBox",
+        "WarnBoxGreyscale",
+        "WarnCorner",
+        "WarnCornerFlipped",
+        "WarnCornerFlippedGreyscale",
+        "WarnCornerGreyscale",
+        "WarnCornerGreyscaleNE",
+        "WarnCornerGreyscaleNW",
+        "WarnCornerGreyscaleSE",
+        "WarnCornerGreyscaleSW",
+        "WarnCornerNE",
+        "WarnCornerNW",
+        "WarnCornerSE",
+        "WarnCornerSW",
+        "WarnCornerSmallGreyscaleNE",
+        "WarnCornerSmallGreyscaleNW",
+        "WarnCornerSmallGreyscaleSE",
+        "WarnCornerSmallGreyscaleSW",
+        "WarnCornerSmallNE",
+        "WarnCornerSmallNW",
+        "WarnCornerSmallSE",
+        "WarnCornerSmallSW",
+        "WarnEnd",
+        "WarnEndE",
+        "WarnEndGreyscale",
+        "WarnEndGreyscaleE",
+        "WarnEndGreyscaleN",
+        "WarnEndGreyscaleS",
+        "WarnEndGreyscaleW",
+        "WarnEndN",
+        "WarnEndS",
+        "WarnEndW",
+        "WarnFull",
+        "WarnFullGreyscale",
+        "WarnLineE",
+        "WarnLineGreyscaleE",
+        "WarnLineGreyscaleN",
+        "WarnLineGreyscaleS",
+        "WarnLineGreyscaleW",
+        "WarnLineN",
+        "WarnLineS",
+        "WarnLineW",
+        "WarningLine",
+        "WarningLineCorner",
+        "WarningLineCornerFlipped",
+        "WarningLineCornerFlippedGreyscale",
+        "WarningLineCornerGreyscale",
+        "WarningLineGreyscale"
+      ],
+      "baseMetaSha256": "8665cfa9ba85437321db5e9512f79564d6a0d88cc076c16774fa375c5a0f0013",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "arrows_greyscale",
+          "baseState": {
+            "name": "arrows_greyscale"
+          },
+          "baseSha256": "50911d688667e530b91610886b40fb500931f2f8dbcd9ce17cf7be88a9d12823",
+          "sha256": "c4f2c60214fea5de64f9881f1aeea2e8da0aeccba8f54640044bb4ab854bbb65"
+        },
+        {
+          "name": "bot_greyscale",
+          "baseState": {
+            "name": "bot_greyscale"
+          },
+          "baseSha256": "3873ae97821eda56556c7bfa90de009e3f4eb116dbc1620c0af9ff3bd01d6f3e",
+          "sha256": "29d5726b1a58d0960ed76142b036e0fe857bd92d7d8c7c5802532e349bd37633"
+        },
+        {
+          "name": "bot_left_greyscale",
+          "baseState": {
+            "name": "bot_left_greyscale"
+          },
+          "baseSha256": "e8485ef7df755f7e5e05936549d89ad7cd84ea9fbde28de3420dff9eb148838d",
+          "sha256": "82862b14d93ec466ab6ccc9a30df5b548d4cbb731ccaf3cefda23add354f6d7c"
+        },
+        {
+          "name": "bot_right_greyscale",
+          "baseState": {
+            "name": "bot_right_greyscale"
+          },
+          "baseSha256": "2da749ff2bb668023826f8d8c9b0682bcbfd1ea23930c3a68b7a0350f3251d03",
+          "sha256": "69ceb63c6214da6636b4cc2a48d9bf48da5a7f67cb9ad0188c38363038b2721e"
+        },
+        {
+          "name": "box_greyscale",
+          "baseState": {
+            "name": "box_greyscale"
+          },
+          "baseSha256": "c6ba84012a3a35b65e57dea1d8ded80d890710b61c86748240aefc975a82f553",
+          "sha256": "577c448e7c8eb8d85434ce00c9832f146ad20e9dd0803e0e66898a14000204f0"
+        },
+        {
+          "name": "delivery_greyscale",
+          "baseState": {
+            "name": "delivery_greyscale"
+          },
+          "baseSha256": "127e2dca20cdd563f74a2986f12d477d71ac3735dbea2ba087155e8e28ebfe10",
+          "sha256": "8b4486bea86c39a7a4088853a25c8abd8c657f5dc9101f71fa34b3554e7158e1"
+        },
+        {
+          "name": "loading_area_greyscale",
+          "baseState": {
+            "name": "loading_area_greyscale"
+          },
+          "baseSha256": "860724b9f36b6010991ccc9e0e31ff6a610ff3fb27fd88c524727669889158a5",
+          "sha256": "11c12fdd9ae002c4b14ee3d6a452a794a8d18ceb7cdaab2137df536bcb7afc1b"
+        },
+        {
+          "name": "warn_box_greyscale",
+          "baseState": {
+            "name": "warn_box_greyscale"
+          },
+          "baseSha256": "3618b6796587eb0b48770039d74076b4ab4da352408908485c959882587a070c",
+          "sha256": "75d98e8ea1f90d8b1c2f05752f39e34ae7a5405d254feedca8b007a225709d27"
+        },
+        {
+          "name": "warn_corner_flipped_greyscale",
+          "baseState": {
+            "name": "warn_corner_flipped_greyscale"
+          },
+          "baseSha256": "3cd0b1030ab814a161f7c8ff80517d0ca4dfc550c2f8c1335e2964b0b3b41cb0",
+          "sha256": "63121efc0b960149b0d3543c29a863dd4a228d013c3ee5ea53324362195ee54d"
+        },
+        {
+          "name": "warn_corner_greyscale",
+          "baseState": {
+            "name": "warn_corner_greyscale"
+          },
+          "baseSha256": "a265783e88ad95be71b659f513a5bf9167d8d1dad9d65fd6df05b8d5d5898a2b",
+          "sha256": "6d09def40e05ed3be26b7ac4bd312ec1ba43d8069b8a97039b266da6df333738"
+        },
+        {
+          "name": "warn_corner_greyscale_ne",
+          "baseState": {
+            "name": "warn_corner_greyscale_ne"
+          },
+          "baseSha256": "02c5b6d92294e8769231bf8f680959775f1a64705c52db8fc3b751f3825dcb55",
+          "sha256": "39c043a2e6fcd49805cb1c059fdf993d7d2822a84d0bc85b105866337621f225"
+        },
+        {
+          "name": "warn_corner_greyscale_nw",
+          "baseState": {
+            "name": "warn_corner_greyscale_nw"
+          },
+          "baseSha256": "e5b2c27ffae447b317d7ed486210600b2a3313a7cd8e2e88a065ac5b73bb21b4",
+          "sha256": "3c7531f1bb621c881c192a29a749d701fc0a9a263c1c6e32265a345430e6b89f"
+        },
+        {
+          "name": "warn_corner_greyscale_se",
+          "baseState": {
+            "name": "warn_corner_greyscale_se"
+          },
+          "baseSha256": "ee703d1f952a2424d2cfadbefa93dbc571f27789640d44b2619a9a2a13284baa",
+          "sha256": "318fc74d2f550fc340d47b890621b0f52e20046afe0d5de878559874283b39d0"
+        },
+        {
+          "name": "warn_corner_greyscale_sw",
+          "baseState": {
+            "name": "warn_corner_greyscale_sw"
+          },
+          "baseSha256": "4aef7c163e70e5a6ad1884094eb11b16fd587764b025f270b3996c93d3337d2a",
+          "sha256": "b7081db441909b7166f7b40e630d529d9b88cb0be287712965affb3d331e8ebe"
+        },
+        {
+          "name": "warn_corner_small_greyscale_ne",
+          "baseState": {
+            "name": "warn_corner_small_greyscale_ne"
+          },
+          "baseSha256": "8a12a924ea6a173f2463e7f169b315369e2ec8875dc1af2c9eac316a432686b0",
+          "sha256": "13b1cca2fb6d522dc40aaca739ef12a4df6b6ef2d71650a0a02ba35d241cb4c2"
+        },
+        {
+          "name": "warn_corner_small_greyscale_nw",
+          "baseState": {
+            "name": "warn_corner_small_greyscale_nw"
+          },
+          "baseSha256": "e52fbcd7591046720b9d4bbdebe6b332e58163e6f2794f293ee45ba6002ae8a7",
+          "sha256": "2b3bb5c4435215c5b95bdf4622a287ca30217f3fcebb8b941de81a2ae070c191"
+        },
+        {
+          "name": "warn_corner_small_greyscale_se",
+          "baseState": {
+            "name": "warn_corner_small_greyscale_se"
+          },
+          "baseSha256": "248ffe20d7ad63b5b047c26eed601b5c3ead5442198c3e6b2746f5b4151600fe",
+          "sha256": "e8afd837ddb6cd4fdf5e6bc9f773a55552956d528001136b4d70dade03f3e356"
+        },
+        {
+          "name": "warn_corner_small_greyscale_sw",
+          "baseState": {
+            "name": "warn_corner_small_greyscale_sw"
+          },
+          "baseSha256": "6b58dc839b106a969b0c93cf3ce1f4d31454392ccd9bc9fa91cd2191f6a7db68",
+          "sha256": "ce46623a103ab25c2a62464533f6007a9bb66185e9f446498deca9dc5ad8df1e"
+        },
+        {
+          "name": "warn_end_greyscale",
+          "baseState": {
+            "name": "warn_end_greyscale"
+          },
+          "baseSha256": "cdf9734c9ac4e3ed770fc761264f5a305e083a1299ddb3257a36526d7f9c83aa",
+          "sha256": "9d87504aad9d562d35e1149907cd4ffa63c3f4d08c7047ce00c5528ccd0f10d3"
+        },
+        {
+          "name": "warn_end_greyscale_e",
+          "baseState": {
+            "name": "warn_end_greyscale_e"
+          },
+          "baseSha256": "a97138e1516ef3d00fc1b4891e3775d442bb065ed6602b404bd7171d027b8400",
+          "sha256": "92ff1862ff5df626e0924de93fd1b65a47c0fa8d7a28bad90be73c9a93cec299"
+        },
+        {
+          "name": "warn_end_greyscale_n",
+          "baseState": {
+            "name": "warn_end_greyscale_n"
+          },
+          "baseSha256": "5a7bca294b988fc9f8504a1845ecce458872c4549237a2b6ca64afcdd842d9e4",
+          "sha256": "304e7827266ff5754cf3b941b87ced2da45350b1ab2448c981ad7bf354369f65"
+        },
+        {
+          "name": "warn_end_greyscale_s",
+          "baseState": {
+            "name": "warn_end_greyscale_s"
+          },
+          "baseSha256": "d8d44e45be8a70ebaa31996d05d41b16796dc372e98907e28e0848a1912591fc",
+          "sha256": "7ac750cc1e0017a7b223029902e95565ee29a6902d10d15b423feab659a8f149"
+        },
+        {
+          "name": "warn_end_greyscale_w",
+          "baseState": {
+            "name": "warn_end_greyscale_w"
+          },
+          "baseSha256": "5c0eeb56f02eddaaf9fbaaf7fa097e65b55e5fb7c040beed91f4fb78d1454ee9",
+          "sha256": "d06ec144de8502b9bc8d3af3615d4f17778649ffb7a063109879986ad12f7bba"
+        },
+        {
+          "name": "warn_full_greyscale",
+          "baseState": {
+            "name": "warn_full_greyscale"
+          },
+          "baseSha256": "e582ca3732f8808b6fc317dc24b58ed12b8f47ddf7e11ffb8ad8943082be378c",
+          "sha256": "cece42ec35cc605594dd82102043fc2da036fe4f731a38aebc5ebd1984085c93"
+        },
+        {
+          "name": "warn_line_greyscale_e",
+          "baseState": {
+            "name": "warn_line_greyscale_e"
+          },
+          "baseSha256": "4cc4ad6c2d4f4e078afe559f1c8b6896f2cbebfc8a6d946fc436ffcf01686356",
+          "sha256": "df08bacf58bea3ff1f9c83909ec14c2cf368dceed756035e0cceb7575ba132f6"
+        },
+        {
+          "name": "warn_line_greyscale_n",
+          "baseState": {
+            "name": "warn_line_greyscale_n"
+          },
+          "baseSha256": "159a5e5f8f12a3766e55acdbd6f7bcd860e8aff428c27dd7c8813dc480b63eb7",
+          "sha256": "f39c26266e25dec6248ca8d73f7611c92d6d39ecf97a4fa3017061caf606d6e4"
+        },
+        {
+          "name": "warn_line_greyscale_s",
+          "baseState": {
+            "name": "warn_line_greyscale_s"
+          },
+          "baseSha256": "0be7f9abe971b5f4331bdee42dc9324e2c6ad84d5fa5e0451099477f7205bd46",
+          "sha256": "20c269d1143c1d7dd1454d174658af94b5ce8ea56296d2d625a65a7320afbd0d"
+        },
+        {
+          "name": "warn_line_greyscale_w",
+          "baseState": {
+            "name": "warn_line_greyscale_w"
+          },
+          "baseSha256": "c897162ca0672361d1b8baf42f328c71b749e05fef50427f71e77be7ac029aef",
+          "sha256": "6158d8573e23ca81ac1195a370a339b6f1323d25c69bd48808dd87843e4f6497"
+        },
+        {
+          "name": "warningline_greyscale",
+          "baseState": {
+            "name": "warningline_greyscale"
+          },
+          "baseSha256": "e08d1754371a3b5fc702fd70c1fccdc327027900724b6d4034bdb14c11faacc3",
+          "sha256": "20c269d1143c1d7dd1454d174658af94b5ce8ea56296d2d625a65a7320afbd0d"
+        },
+        {
+          "name": "warninglinecorner_flipped_greyscale",
+          "baseState": {
+            "name": "warninglinecorner_flipped_greyscale"
+          },
+          "baseSha256": "bb5ada6ff7f988a584486fed51fba8ef3a4c7759cf3e4533698cf7bac5911994",
+          "sha256": "ce46623a103ab25c2a62464533f6007a9bb66185e9f446498deca9dc5ad8df1e"
+        },
+        {
+          "name": "warninglinecorner_greyscale",
+          "baseState": {
+            "name": "warninglinecorner_greyscale"
+          },
+          "baseSha256": "50a19c87c6ec19d93c228e0e6910d0d1617329053b63555c30c24254836f6a40",
+          "sha256": "e8afd837ddb6cd4fdf5e6bc9f773a55552956d528001136b4d70dade03f3e356"
+        }
+      ]
+    },
+    {
+      "path": "Decals/markings.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Decals/markings.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "tgstation at 606005645d3a14c4439e5ce14785650121b22678\ncaution, caution_greyscale, standclear, standclear_greyscale changed by lzk228\ncaution-ru <- caution (locale)\ncaution_greyscale-ru <- caution_greyscale (locale)\nstandclear-ru <- standclear (locale)\nstandclear_greyscale-ru <- standclear_greyscale (locale)",
+      "consumers": [
+        "Arrows",
+        "ArrowsGreyscale",
+        "Bot",
+        "BotGreyscale",
+        "BotLeft",
+        "BotLeftGreyscale",
+        "BotRight",
+        "BotRightGreyscale",
+        "Box",
+        "BoxGreyscale",
+        "Caution",
+        "CautionGreyscale",
+        "Delivery",
+        "DeliveryGreyscale",
+        "HatchSmall",
+        "LoadingArea",
+        "LoadingAreaGreyscale",
+        "StandClear",
+        "StandClearGreyscale",
+        "VentSmall",
+        "WarnBox",
+        "WarnBoxGreyscale",
+        "WarnCorner",
+        "WarnCornerFlipped",
+        "WarnCornerFlippedGreyscale",
+        "WarnCornerGreyscale",
+        "WarnCornerGreyscaleNE",
+        "WarnCornerGreyscaleNW",
+        "WarnCornerGreyscaleSE",
+        "WarnCornerGreyscaleSW",
+        "WarnCornerNE",
+        "WarnCornerNW",
+        "WarnCornerSE",
+        "WarnCornerSW",
+        "WarnCornerSmallGreyscaleNE",
+        "WarnCornerSmallGreyscaleNW",
+        "WarnCornerSmallGreyscaleSE",
+        "WarnCornerSmallGreyscaleSW",
+        "WarnCornerSmallNE",
+        "WarnCornerSmallNW",
+        "WarnCornerSmallSE",
+        "WarnCornerSmallSW",
+        "WarnEnd",
+        "WarnEndE",
+        "WarnEndGreyscale",
+        "WarnEndGreyscaleE",
+        "WarnEndGreyscaleN",
+        "WarnEndGreyscaleS",
+        "WarnEndGreyscaleW",
+        "WarnEndN",
+        "WarnEndS",
+        "WarnEndW",
+        "WarnFull",
+        "WarnFullGreyscale",
+        "WarnLineE",
+        "WarnLineGreyscaleE",
+        "WarnLineGreyscaleN",
+        "WarnLineGreyscaleS",
+        "WarnLineGreyscaleW",
+        "WarnLineN",
+        "WarnLineS",
+        "WarnLineW",
+        "WarningLine",
+        "WarningLineCorner",
+        "WarningLineCornerFlipped",
+        "WarningLineCornerFlippedGreyscale",
+        "WarningLineCornerGreyscale",
+        "WarningLineGreyscale"
+      ],
+      "baseMetaSha256": "8665cfa9ba85437321db5e9512f79564d6a0d88cc076c16774fa375c5a0f0013",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "caution-ru",
+          "add": true,
+          "state": {
+            "name": "caution-ru"
+          },
+          "sha256": "32d17fae9b46cf2d1a7e1435fae0d752627c2ed145dd8e7214e1cb30088b5e80"
+        },
+        {
+          "name": "caution_greyscale-ru",
+          "add": true,
+          "state": {
+            "name": "caution_greyscale-ru"
+          },
+          "sha256": "6d8f550b49cc8bd953c5890ceda256b5e64977625b4cb0257bf5af08379c93cb"
+        },
+        {
+          "name": "standclear-ru",
+          "add": true,
+          "state": {
+            "name": "standclear-ru"
+          },
+          "sha256": "363ec970e739a63b133ef3b0a8548c91b54376fecaa7037a75553042ada4b47c"
+        },
+        {
+          "name": "standclear_greyscale-ru",
+          "add": true,
+          "state": {
+            "name": "standclear_greyscale-ru"
+          },
+          "sha256": "67a25a26d2966a1652210aa606808cc4aac6a9e39eb151da1f6ba346e7e309c9"
+        }
+      ]
+    },
+    {
+      "path": "Effects/crayondecals.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Effects/crayondecals.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "From https://github.com/tgstation/tgstation/blob/master/icons/effects/crayondecal.dmi at c6803492ab2a5e523aae7b9b1a9e847ba155f1cf, prolizard.png resprited by kipdotnet (github)\nBlasto, Cyber, Diablo, Gene, North, Sleeping Carp, Tunnel, amyjon, antilizard, end, engie, evac, food, matt, med, prolizard, revolution, shop, space, trade changed by lzk228\nBlasto-ru <- Blasto (locale)\nCyber-ru <- Cyber (locale)\nDiablo-ru <- Diablo (locale)\nGene-ru <- Gene (locale)\nNorth-ru <- North (locale)\nTunnel-ru <- Tunnel (locale)\namyjon-ru <- amyjon (locale)\nend-ru <- end (locale)\nengie-ru <- engie (locale)\nevac-ru <- evac (locale)\nfood-ru <- food (locale)\nmatt-ru <- matt (locale)\nmed-ru <- med (locale)\nrevolution-ru <- revolution (locale)\nshop-ru <- shop (locale)\nspace-ru <- space (locale)\ntrade-ru <- trade (locale)",
+      "consumers": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "Blasto",
+        "Clandestine",
+        "Cyber",
+        "Diablo",
+        "Donk",
+        "Gene",
+        "Gib",
+        "Max",
+        "Newton",
+        "North",
+        "Omni",
+        "Osiron",
+        "Prima",
+        "Psyke",
+        "Sirius",
+        "Tunnel",
+        "Waffle",
+        "a",
+        "ampersand",
+        "amyjon",
+        "arrow",
+        "b",
+        "beepsky",
+        "biohazard",
+        "blueprint",
+        "body",
+        "bottle",
+        "brush",
+        "c",
+        "carp",
+        "cat",
+        "chevron",
+        "clawprint",
+        "clown",
+        "comma",
+        "corgi",
+        "credit",
+        "cyka",
+        "d",
+        "danger",
+        "disk",
+        "dot",
+        "dwarf",
+        "e",
+        "electricdanger",
+        "end",
+        "engie",
+        "equals",
+        "evac",
+        "exclamationmark",
+        "f",
+        "face",
+        "fireaxe",
+        "firedanger",
+        "food",
+        "footprint",
+        "g",
+        "ghost",
+        "guy",
+        "h",
+        "heart",
+        "i",
+        "j",
+        "k",
+        "l",
+        "largebrush",
+        "like",
+        "line",
+        "m",
+        "matt",
+        "med",
+        "minus",
+        "n",
+        "nay",
+        "o",
+        "p",
+        "pawprint",
+        "peace",
+        "percent",
+        "plus",
+        "pound",
+        "prolizard",
+        "q",
+        "questionmark",
+        "r",
+        "radiation",
+        "revolution",
+        "rune1",
+        "rune2",
+        "rune3",
+        "rune4",
+        "rune5",
+        "rune6",
+        "s",
+        "safe",
+        "scroll",
+        "shop",
+        "shortline",
+        "shotgun",
+        "skull",
+        "slash",
+        "smallbrush",
+        "snake",
+        "space",
+        "splatter",
+        "star",
+        "stickman",
+        "t",
+        "taser",
+        "thinline",
+        "toilet",
+        "toolbox",
+        "trade",
+        "u",
+        "uboa",
+        "v",
+        "w",
+        "x",
+        "y",
+        "z"
+      ],
+      "baseMetaSha256": "1fd1c213a89955aa7bea8950e71b8151c67d90d8b237ec3ed5d889269f2550d8",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "Blasto-ru",
+          "add": true,
+          "state": {
+            "name": "Blasto-ru"
+          },
+          "sha256": "aca5af741eaede6e4ae3d3ce90cba385270d0f1d9f02f4770edf6e7f1d915620"
+        },
+        {
+          "name": "Cyber-ru",
+          "add": true,
+          "state": {
+            "name": "Cyber-ru"
+          },
+          "sha256": "f7008bafac4e3cd5992e9887b5727bcaa58f4c0c38ecf63682fdaeb99709643f"
+        },
+        {
+          "name": "Diablo-ru",
+          "add": true,
+          "state": {
+            "name": "Diablo-ru"
+          },
+          "sha256": "52817994a5d634e60bc8dabeaeb536228d8db67d60fbea8739ac98bd26e1ae49"
+        },
+        {
+          "name": "Gene-ru",
+          "add": true,
+          "state": {
+            "name": "Gene-ru"
+          },
+          "sha256": "e41706f760fcbf72464f3ac09d781cd556c631e1c06372633bcca46793e2755a"
+        },
+        {
+          "name": "North-ru",
+          "add": true,
+          "state": {
+            "name": "North-ru"
+          },
+          "sha256": "3e465fa7d1f6c322d7b2f10a3172303cbb3c22796d0acd0929b08cc119e76c84"
+        },
+        {
+          "name": "Tunnel-ru",
+          "add": true,
+          "state": {
+            "name": "Tunnel-ru"
+          },
+          "sha256": "06cd5d4d58742b0736e4e370733368dfaaa234b6d86ac9858c26e976fa721edb"
+        },
+        {
+          "name": "amyjon-ru",
+          "add": true,
+          "state": {
+            "name": "amyjon-ru"
+          },
+          "sha256": "3e33970560b93ab9a61ccdaffe9f54afcef5ac46df869328b112dbbc9e7d0c8d"
+        },
+        {
+          "name": "end-ru",
+          "add": true,
+          "state": {
+            "name": "end-ru"
+          },
+          "sha256": "2e655f90134cfbfbf103e626447f86d87eddd93264c94028cd39b2da9244f7e2"
+        },
+        {
+          "name": "engie-ru",
+          "add": true,
+          "state": {
+            "name": "engie-ru"
+          },
+          "sha256": "7c7268aa637854c02b4722e9dcaa9e70d1d55fc9f3694221891f7f9ddb4d35f3"
+        },
+        {
+          "name": "evac-ru",
+          "add": true,
+          "state": {
+            "name": "evac-ru"
+          },
+          "sha256": "941f3d8c4dcd32ab4f52636ac49d0fe662894ad0a92e2a792a1399295656e400"
+        },
+        {
+          "name": "food-ru",
+          "add": true,
+          "state": {
+            "name": "food-ru"
+          },
+          "sha256": "e513ef7cf649351b9edd951554fcf457718eff6d1a85d4a3589517e4b3dfde19"
+        },
+        {
+          "name": "matt-ru",
+          "add": true,
+          "state": {
+            "name": "matt-ru"
+          },
+          "sha256": "dc3bfc568dcb16267ccaa61ef8d480dd53cb36b82495ce61464f70af9f00f907"
+        },
+        {
+          "name": "med-ru",
+          "add": true,
+          "state": {
+            "name": "med-ru"
+          },
+          "sha256": "9041b440fd6ed48f6291c3a1b48a5deb82c02010217df8b544722235e3a5a969"
+        },
+        {
+          "name": "revolution-ru",
+          "add": true,
+          "state": {
+            "name": "revolution-ru"
+          },
+          "sha256": "3bd09668bc1f25d131dafb8bfcb8fde68c44dd9a10677c08ab7388a3d5b8a3c9"
+        },
+        {
+          "name": "shop-ru",
+          "add": true,
+          "state": {
+            "name": "shop-ru"
+          },
+          "sha256": "d4adf10bbe09aee694e9fbcb85da176c644444fd1bb15dfcfba5874f6cada937"
+        },
+        {
+          "name": "space-ru",
+          "add": true,
+          "state": {
+            "name": "space-ru"
+          },
+          "sha256": "5a0b70c19414254cc7068f8635ef88f8c89eb791909297bd9ab6bca997a32822"
+        },
+        {
+          "name": "trade-ru",
+          "add": true,
+          "state": {
+            "name": "trade-ru"
+          },
+          "sha256": "80170a7dac77a66333b86bb2f1554c35561f2ac89231c7d80d3cd76c5099a415"
+        }
+      ]
+    },
+    {
+      "path": "Effects/text.rsi",
+      "source": "SS14_SS220@56ff814176b0b3a81f7600ad68e3df804f01ebd1:Resources/Textures/Effects/text.rsi",
+      "license": "CC0-1.0",
+      "copyright": "Created by rolfero (github) for Space Station 14 and cyrillic 778b (github) for Corvax",
+      "consumers": [
+        "Content.Client/TextScreen/TextScreenSystem.cs#L271",
+        "Content.Client/TextScreen/TextScreenSystem.cs#L74"
+      ],
+      "baseMetaSha256": "b2720258181b92a43ef0a7cd953141a9756cd2e75ef5db149f133ede18f28e2a",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 4,
+          "y": 6
+        }
+      },
+      "states": [
+        {
+          "name": "а",
+          "add": true,
+          "state": {
+            "name": "а"
+          },
+          "sha256": "1abba85b154c4d4bae73c4a54bf7a77f36f15efa212529afffa60fa205090312"
+        },
+        {
+          "name": "б",
+          "add": true,
+          "state": {
+            "name": "б"
+          },
+          "sha256": "452d1ddf8a7fe63475daffb012e94131d3c3b6d753c7baa4c2709e092785aa31"
+        },
+        {
+          "name": "в",
+          "add": true,
+          "state": {
+            "name": "в"
+          },
+          "sha256": "22dec9d8dff1ca687cc30e2170c817591858d51021caa174e6c50d40c6aa8ed7"
+        },
+        {
+          "name": "г",
+          "add": true,
+          "state": {
+            "name": "г"
+          },
+          "sha256": "b939563e783ae0d6e8c2e0ce573d77bfd355f403a53b5a77302d083b97788428"
+        },
+        {
+          "name": "д",
+          "add": true,
+          "state": {
+            "name": "д"
+          },
+          "sha256": "8de3231f6e7e706e6a78816a5dd758d74e21481530fb903628930bbe88e3679a"
+        },
+        {
+          "name": "е",
+          "add": true,
+          "state": {
+            "name": "е"
+          },
+          "sha256": "5e571cd285dc903ca608016b666efb9c2dde8e294b8c673353c37ea99fbdee57"
+        },
+        {
+          "name": "ж",
+          "add": true,
+          "state": {
+            "name": "ж"
+          },
+          "sha256": "3f25e0593dfa8e8a935903def4985856d9d587953beda18c886506fbbbef58d7"
+        },
+        {
+          "name": "з",
+          "add": true,
+          "state": {
+            "name": "з"
+          },
+          "sha256": "14effbd6ea12cf5ccffc8dc55a12455ccca0ae33fd9ddebb196127eb235de5a9"
+        },
+        {
+          "name": "и",
+          "add": true,
+          "state": {
+            "name": "и"
+          },
+          "sha256": "73f8430b25fbbd2479598edd827c232ad686d5e8be78fe7fa6ec5762423c62fb"
+        },
+        {
+          "name": "й",
+          "add": true,
+          "state": {
+            "name": "й"
+          },
+          "sha256": "73f8430b25fbbd2479598edd827c232ad686d5e8be78fe7fa6ec5762423c62fb"
+        },
+        {
+          "name": "к",
+          "add": true,
+          "state": {
+            "name": "к"
+          },
+          "sha256": "7425adb00e2f7498d634b078d9aa5060f87c7d2c3748492cbd71e5f14fac8e75"
+        },
+        {
+          "name": "л",
+          "add": true,
+          "state": {
+            "name": "л"
+          },
+          "sha256": "37847cd13ab387d0176808938255c758b98382d5f2c65368d08237b4478504cc"
+        },
+        {
+          "name": "м",
+          "add": true,
+          "state": {
+            "name": "м"
+          },
+          "sha256": "ee1e963021bd92b3ab7fb03dc7df510c5aad68ecd4e2801de7af95a58cce6bd4"
+        },
+        {
+          "name": "н",
+          "add": true,
+          "state": {
+            "name": "н"
+          },
+          "sha256": "6ec2dfc70ff8132dec2616299d1fcef223cfb23059e557fa980016c9c3919f56"
+        },
+        {
+          "name": "о",
+          "add": true,
+          "state": {
+            "name": "о"
+          },
+          "sha256": "24823f7f87975632e109385bdf47599b8a8a86fc7bb1023097d5493bdaa3dcb3"
+        },
+        {
+          "name": "п",
+          "add": true,
+          "state": {
+            "name": "п"
+          },
+          "sha256": "55d0d4c68bfca0e2b7875e7f5ae55030f2cb671b66f89fce5a52c1db0a948cbe"
+        },
+        {
+          "name": "р",
+          "add": true,
+          "state": {
+            "name": "р"
+          },
+          "sha256": "42ac127a1aa8faa8e4bd28add21a12661668a1468e1197b6b9f510ad3a8c38b9"
+        },
+        {
+          "name": "с",
+          "add": true,
+          "state": {
+            "name": "с"
+          },
+          "sha256": "682e0b3192abff511c6cb9d5b6e11ee100f5531800a786a0654e01b4b4895c68"
+        },
+        {
+          "name": "т",
+          "add": true,
+          "state": {
+            "name": "т"
+          },
+          "sha256": "2ddaf6bf52d344dc822d77d19b752b2073119554708a0c745999e74ca291c257"
+        },
+        {
+          "name": "у",
+          "add": true,
+          "state": {
+            "name": "у"
+          },
+          "sha256": "ce2b572b7d3541e5fbc6775450e0711cd6aa87118a102afa9ee60e8fe93b453f"
+        },
+        {
+          "name": "ф",
+          "add": true,
+          "state": {
+            "name": "ф"
+          },
+          "sha256": "66e3c23b0ea40e5ae93aee4130da2e23e7e136046c3d80003ad3dc83d2b2dd6e"
+        },
+        {
+          "name": "х",
+          "add": true,
+          "state": {
+            "name": "х"
+          },
+          "sha256": "5593a6e2ced5655e7a2200c45dd8304c9aef1ceb4ee18d8ab39636f9d815e021"
+        },
+        {
+          "name": "ц",
+          "add": true,
+          "state": {
+            "name": "ц"
+          },
+          "sha256": "541daa22e6c56f0f8cdb69d03ea588ddee58a5046c834f7cc602d0900e61eea4"
+        },
+        {
+          "name": "ч",
+          "add": true,
+          "state": {
+            "name": "ч"
+          },
+          "sha256": "334023e8aa4bd5b1fec0d214ef5fb6f760e72218076e624b9707b216b4886a6a"
+        },
+        {
+          "name": "ш",
+          "add": true,
+          "state": {
+            "name": "ш"
+          },
+          "sha256": "c2b231d8ed447738624782dd7f36deea00701696e90ba1f5e761750dbb1f337b"
+        },
+        {
+          "name": "щ",
+          "add": true,
+          "state": {
+            "name": "щ"
+          },
+          "sha256": "c2b231d8ed447738624782dd7f36deea00701696e90ba1f5e761750dbb1f337b"
+        },
+        {
+          "name": "ъ",
+          "add": true,
+          "state": {
+            "name": "ъ"
+          },
+          "sha256": "d90e7766cd3f19fc53511740a726e619458ea462165c23dfe9d71ddd5d8ee247"
+        },
+        {
+          "name": "ы",
+          "add": true,
+          "state": {
+            "name": "ы"
+          },
+          "sha256": "2a24c7a4f56e094f126c5b88a0c8063c93322a032e6f8a52c740e47ecdefe119"
+        },
+        {
+          "name": "ь",
+          "add": true,
+          "state": {
+            "name": "ь"
+          },
+          "sha256": "0ecb7fcaa6b75fcacb36584a05c43e6d10d8a012510d6ff95b95cbe3b57bf743"
+        },
+        {
+          "name": "э",
+          "add": true,
+          "state": {
+            "name": "э"
+          },
+          "sha256": "e2a0351d1f7786dc8c8339717011fe4c7f5af04e0cbc44ca398350ecb34e77f9"
+        },
+        {
+          "name": "ю",
+          "add": true,
+          "state": {
+            "name": "ю"
+          },
+          "sha256": "f68a0cf380a760c78a9df52cd42d9deab4e45b718a57ea252fe481cdac8fc357"
+        },
+        {
+          "name": "я",
+          "add": true,
+          "state": {
+            "name": "я"
+          },
+          "sha256": "39011cdc6f47adf292d9dfeccdcec1a1b030e53990e64dd27cc57cbd9fe1192f"
+        },
+        {
+          "name": "ё",
+          "add": true,
+          "state": {
+            "name": "ё"
+          },
+          "sha256": "5e571cd285dc903ca608016b666efb9c2dde8e294b8c673353c37ea99fbdee57"
+        }
+      ]
+    },
+    {
+      "path": "Markers/jobs.rsi",
+      "source": "SS14_SS220@56ff814176b0b3a81f7600ad68e3df804f01ebd1:Resources/Textures/Markers/jobs.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from https://github.com/vgstation-coders/vgstation13/blob/e71d6c4fba5a51f99b81c295dcaec4fc2f58fb19/icons/mob/screen1.dmi | cburn and cluwne made by brainfood1183 (github). brigmed made by PuroSlavKing (Github), janitor resprited by witarma (Discord) for SS220",
+      "consumers": [
+        "ImmovableRodClown",
+        "RandomHumanoidSpawnerCBURNUnit",
+        "RandomHumanoidSpawnerCentcomOfficial",
+        "RandomHumanoidSpawnerCluwne",
+        "RandomHumanoidSpawnerERTChaplain",
+        "RandomHumanoidSpawnerERTChaplainEVA",
+        "RandomHumanoidSpawnerERTEngineer",
+        "RandomHumanoidSpawnerERTEngineerEVA",
+        "RandomHumanoidSpawnerERTJanitor",
+        "RandomHumanoidSpawnerERTJanitorEVA",
+        "RandomHumanoidSpawnerERTLeader",
+        "RandomHumanoidSpawnerERTLeaderEVA",
+        "RandomHumanoidSpawnerERTMedical",
+        "RandomHumanoidSpawnerERTMedicalEVA",
+        "RandomHumanoidSpawnerERTSecurity",
+        "RandomHumanoidSpawnerERTSecurityEVA",
+        "RandomHumanoidVisitorAtmosTech",
+        "RandomHumanoidVisitorBartender",
+        "RandomHumanoidVisitorBotanist",
+        "RandomHumanoidVisitorBoxer",
+        "RandomHumanoidVisitorCE",
+        "RandomHumanoidVisitorCMO",
+        "RandomHumanoidVisitorCaptain",
+        "RandomHumanoidVisitorCargoTechnician",
+        "RandomHumanoidVisitorChaplain",
+        "RandomHumanoidVisitorChef",
+        "RandomHumanoidVisitorChemist",
+        "RandomHumanoidVisitorClown",
+        "RandomHumanoidVisitorDentist",
+        "RandomHumanoidVisitorDetective",
+        "RandomHumanoidVisitorEngineer",
+        "RandomHumanoidVisitorGeneticist",
+        "RandomHumanoidVisitorHOP",
+        "RandomHumanoidVisitorHOS",
+        "RandomHumanoidVisitorJanitor",
+        "RandomHumanoidVisitorLawyer",
+        "RandomHumanoidVisitorLawyerCentcom",
+        "RandomHumanoidVisitorLibrarian",
+        "RandomHumanoidVisitorMedicalDoctor",
+        "RandomHumanoidVisitorMedicalIntern",
+        "RandomHumanoidVisitorMime",
+        "RandomHumanoidVisitorMusician",
+        "RandomHumanoidVisitorMusicianFancy",
+        "RandomHumanoidVisitorMusicianRelaxed",
+        "RandomHumanoidVisitorParamedic",
+        "RandomHumanoidVisitorPsychologist",
+        "RandomHumanoidVisitorQM",
+        "RandomHumanoidVisitorRD",
+        "RandomHumanoidVisitorReporter",
+        "RandomHumanoidVisitorResearchAssistant",
+        "RandomHumanoidVisitorSalvageSpecialist",
+        "RandomHumanoidVisitorScientist",
+        "RandomHumanoidVisitorSecurityCadet",
+        "RandomHumanoidVisitorSecurityOfficer",
+        "RandomHumanoidVisitorServiceWorker",
+        "RandomHumanoidVisitorTechnicalAssistant",
+        "RandomHumanoidVisitorVirologist",
+        "RandomHumanoidVisitorWarden",
+        "RandomHumanoidVisitorZookeeper",
+        "SalvageHumanCorpseSpawner",
+        "SpawnPointGhostCerberus",
+        "SpawnPointGhostDerelictCyborg",
+        "SpawnPointGhostNukeOperative",
+        "SpawnPointGhostParadoxClone",
+        "SpawnPointGhostRatKing",
+        "SpawnPointGhostRemilia",
+        "SpawnPointGhostRoleMothershipCore",
+        "SpawnPointGhostRoleXenoborg",
+        "SpawnPointGhostSpaceChangeling",
+        "SpawnPointGhostSpaceNinja",
+        "SpawnPointGhostWizard",
+        "SpawnPointHeadOfSecurityWeapon",
+        "SpawnPointJobBase",
+        "SpawnPointLoneNukeOperative",
+        "SpawnPointObserver",
+        "SpawnPointWardenWeapon"
+      ],
+      "baseMetaSha256": "9ee00810e8219de1b65c1c3ab58f03b21c866ccc20cd0201c64d9dacdadeceac",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "janitor",
+          "baseState": {
+            "name": "janitor"
+          },
+          "baseSha256": "4a2efe59725c9b4a12ceb7279944517f0c8ebff29a4048a0b6df884c6172146b",
+          "sha256": "2a340910c95be37eaec1fd69e2f7619f1d817baf7bba0ee1d86063adbaf3aee2"
+        }
+      ]
+    },
+    {
+      "path": "Interface/Actions/actions_borg.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Interface/Actions/actions_borg.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from vgstation at commit https://github.com/vgstation-coders/vgstation13/commit/cdbcb1e858b11f083994a7a269ed67ef5b452ce9, inflatable module by FungiFellow (GitHub), Module actions by Scarky0. chem, adv-chem, and adv-mining by mubururu_, xenoborg actions by Samuka-C (github), advclown by ThatGuyUSA.  c20r and esword by RedBookcase on Github, artistry-module by Kittygyat, with help from TiniestShark, xenoborg-laser3-module and xenoborg-deflector-module by august-sun(GitHub), Xenoborg Nanite action and xenoborg-bio-knife by YoungThugSS14 (Gihutb), xenoborg-rocket-module by Beck Thompson and Samuka-C (github) and AftrLite (GitHub), xenoborg adv-tool & construction by ThatGuyUSA\nselect-type, clowning-module changed by lzk228\nclowning-module-ru <- clowning-module (locale)\nselect-type-ru <- select-type (locale)",
+      "consumers": [
+        "ActionJumpBoost",
+        "ActionSelectBorgType",
+        "ActionViewLaws",
+        "ActionXenoborgCameraMonitor",
+        "ActionXenoborgControlMonitor",
+        "AdminSmiteSiliconLawBound",
+        "BaseBorgModule",
+        "BorgModuleAdvancedCleaning",
+        "BorgModuleAdvancedClowning",
+        "BorgModuleAdvancedMining",
+        "BorgModuleAdvancedTool",
+        "BorgModuleAdvancedTopical",
+        "BorgModuleAnomaly",
+        "BorgModuleAppraisal",
+        "BorgModuleArtifact",
+        "BorgModuleArtistry",
+        "BorgModuleBotany",
+        "BorgModuleC20r",
+        "BorgModuleCable",
+        "BorgModuleChemical",
+        "BorgModuleCleaning",
+        "BorgModuleClowning",
+        "BorgModuleConstruction",
+        "BorgModuleCooking",
+        "BorgModuleCustodial",
+        "BorgModuleDiagnosis",
+        "BorgModuleDoubleEsword",
+        "BorgModuleEsword",
+        "BorgModuleFireExtinguisher",
+        "BorgModuleInflatable",
+        "BorgModuleL6C",
+        "BorgModuleMartyr",
+        "BorgModuleMining",
+        "BorgModuleMusique",
+        "BorgModuleOperative",
+        "BorgModuleRCD",
+        "BorgModuleRescue",
+        "BorgModuleService",
+        "BorgModuleSyndicateWeapon",
+        "BorgModuleTool",
+        "BorgModuleTopicals",
+        "BorgModuleTraversal",
+        "Content.Server/Administration/Systems/AdminVerbSystem.cs#L423",
+        "MothershipModule",
+        "XenoborgModuleAccessBreaker",
+        "XenoborgModuleAdvancedTool",
+        "XenoborgModuleBasic",
+        "XenoborgModuleBioKinfe",
+        "XenoborgModuleBurstFireLaser",
+        "XenoborgModuleChameleonProjector",
+        "XenoborgModuleCloakDevice",
+        "XenoborgModuleConstruction",
+        "XenoborgModuleDeflectorField",
+        "XenoborgModuleDoorControl",
+        "XenoborgModuleEnergySword",
+        "XenoborgModuleGuidedMissileLauncher",
+        "XenoborgModuleHeavyLaser",
+        "XenoborgModuleHypo",
+        "XenoborgModuleJammer",
+        "XenoborgModuleLaser",
+        "XenoborgModuleNaniteGun",
+        "XenoborgModuleOilGun",
+        "XenoborgModuleRocket",
+        "XenoborgModuleSpaceMovement",
+        "XenoborgModuleSuperCloakDevice",
+        "XenoborgModuleSword",
+        "XenoborgModuleTileGun",
+        "XenoborgModuleTool"
+      ],
+      "baseMetaSha256": "9e2b95788b5a9d76f461ab5410a706b07922a09e937114b795d6dbcd43aeaeb0",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "clowning-module-ru",
+          "add": true,
+          "state": {
+            "name": "clowning-module-ru"
+          },
+          "sha256": "198c5f4463b26a3d79fa982d58f803555f22062e09cb0a41c554e072e7ab5568"
+        },
+        {
+          "name": "select-type-ru",
+          "add": true,
+          "state": {
+            "name": "select-type-ru"
+          },
+          "sha256": "1148437fb69ab3d0e96467f28dd974b8eb31cb65631c3a4282b73885e07c70dd"
+        }
+      ]
+    },
+    {
+      "path": "Interface/Actions/actions_mecha.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Interface/Actions/actions_mecha.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from https://github.com/tgstation/tgstation at at https://github.com/tgstation/tgstation/commit/40d89d11ea4a5cb81d61dc1018b46f4e7d32c62a, mech_eject localized by discord:kuro_0001 (388673708753027083), mech_ivanov_cooldown, mech_savannah_cooldown, mech_view_stats localized by lzk228\nmech_eject-ru <- mech_eject (locale)\nmech_view_stats-ru <- mech_view_stats (locale)",
+      "consumers": [
+        "ActionMechCycleEquipment",
+        "ActionMechEject",
+        "ActionMechOpenUI"
+      ],
+      "baseMetaSha256": "bd7097e648ca3937d2c2d65340761bc5bd3341c5858f9f69d77fceb6b1adb5b5",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "mech_eject-ru",
+          "add": true,
+          "state": {
+            "name": "mech_eject-ru"
+          },
+          "sha256": "2021d2c1ad8201da376e3b17fce334784e523f1a0c26587239d211c1803ad935"
+        },
+        {
+          "name": "mech_view_stats-ru",
+          "add": true,
+          "state": {
+            "name": "mech_view_stats-ru"
+          },
+          "sha256": "910b84665dd9892543779a7292034568ff666bc945965cb97f1d5fa35a54e330"
+        }
+      ]
+    },
+    {
+      "path": "Interface/Actions/actions_rat_king.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Interface/Actions/actions_rat_king.rsi",
+      "license": "CC0-1.0",
+      "copyright": "Created by EmoGarbage404 (github). ratKingArmy and ratKingDomain taken from https://github.com/tgstation/tgstation/commit/3d049e69fe71a0be2133005e65ea469135d648c8. stay, stayOff, follow, followOff, loose, looseOff, attack, attackOff localized by discord: jerryimmouse(848188612293951506)\nattack-ru <- attack (locale)\nattackOff-ru <- attackOff (locale)\nfollow-ru <- follow (locale)\nfollowOff-ru <- followOff (locale)\nloose-ru <- loose (locale)\nlooseOff-ru <- looseOff (locale)\nstay-ru <- stay (locale)\nstayOff-ru <- stayOff (locale)",
+      "consumers": [
+        "ActionRatKingDomain",
+        "ActionRatKingOrderCheeseEm",
+        "ActionRatKingOrderFollow",
+        "ActionRatKingOrderLoose",
+        "ActionRatKingOrderStay",
+        "ActionRatKingRaiseArmy"
+      ],
+      "baseMetaSha256": "1563d6e907761d53b1439a7f89dea753869cdfd6c9665d8dcbd2359667571291",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "attack-ru",
+          "add": true,
+          "state": {
+            "name": "attack-ru"
+          },
+          "sha256": "4b562c4e04c8b976524c4b6cf819dc4ca8fab34d5369dddf5fb4dee0f8c6e7b6"
+        },
+        {
+          "name": "attackOff-ru",
+          "add": true,
+          "state": {
+            "name": "attackOff-ru"
+          },
+          "sha256": "de5f9fb81569a7c47393fd6643268d661b646bc3f2a605a95f04efe276e874b2"
+        },
+        {
+          "name": "follow-ru",
+          "add": true,
+          "state": {
+            "name": "follow-ru"
+          },
+          "sha256": "c50d50469213b26c211625f2c010d904ea21241ecfaaaa44b86dc5ed49339fea"
+        },
+        {
+          "name": "followOff-ru",
+          "add": true,
+          "state": {
+            "name": "followOff-ru"
+          },
+          "sha256": "77bb752f8e2b0b24f821f4f1e319975a8ee70163c9ea48e2dd77be7b1757fc6b"
+        },
+        {
+          "name": "loose-ru",
+          "add": true,
+          "state": {
+            "name": "loose-ru"
+          },
+          "sha256": "c0b7344d0de4344d2831b9061aadef8091db873b0e612320925c2eca0546c249"
+        },
+        {
+          "name": "looseOff-ru",
+          "add": true,
+          "state": {
+            "name": "looseOff-ru"
+          },
+          "sha256": "9f8a53a891dc78c31e4d64bb14e354d44625aae7525d41290212fd76ceeb6bf6"
+        },
+        {
+          "name": "stay-ru",
+          "add": true,
+          "state": {
+            "name": "stay-ru"
+          },
+          "sha256": "8b973b061eddcad2fe785d954fea66865db483812d7b1b7695e3378bcb0cae44"
+        },
+        {
+          "name": "stayOff-ru",
+          "add": true,
+          "state": {
+            "name": "stayOff-ru"
+          },
+          "sha256": "994681349252d65b4b353b07655ac575d6662d7562848e557c144329a3e7c033"
+        }
+      ]
+    },
+    {
+      "path": "Interface/Actions/devour.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Interface/Actions/devour.rsi",
+      "license": "CC0-1.0",
+      "copyright": "Created by EmoGarbage404 (github), localized by Dezzzix; Discord: dezzzix (651428903352795136)\nicon-ru <- icon (locale)\nicon-on-ru <- icon-on (locale)",
+      "consumers": [
+        "ActionDevour"
+      ],
+      "baseMetaSha256": "436c5b9501d2b01f8c1f958b178f69c37af07b166ecedbcc49facacfa008cdd1",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "icon-ru",
+          "add": true,
+          "state": {
+            "name": "icon-ru"
+          },
+          "sha256": "e7e38be38414fe6fd5d88a54ffdbdd632cdcd8077a7c8964a1b5adedeb3e101a"
+        },
+        {
+          "name": "icon-on-ru",
+          "add": true,
+          "state": {
+            "name": "icon-on-ru"
+          },
+          "sha256": "d52dfa06df3187ab2fd0d6b2de7980321c437cc5012af4ea16fd9499a2525265"
+        }
+      ]
+    },
+    {
+      "path": "Interface/Actions/pai-map.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Interface/Actions/pai-map.rsi",
+      "license": "CC0-1.0",
+      "copyright": "Made by UbaserB by overlaying Station Map sprites. Original sprites made by brainfood1183 (github) for ss14\nicon changed by lzk228\nicon-ru <- icon (locale)",
+      "consumers": [
+        "ActionPAIOpenMap"
+      ],
+      "baseMetaSha256": "bd10833cafa23b8d34e3ae82e6e5153b4467eecf49dff95ac931b27cad00b4c2",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "icon-ru",
+          "add": true,
+          "state": {
+            "name": "icon-ru",
+            "delays": [
+              [
+                2,
+                2,
+                2
+              ]
+            ]
+          },
+          "sha256": "40c9817e99a0e7d34fbc93f729092ae5133aec44d9de10185d0354c132f850f4"
+        }
+      ]
+    },
+    {
+      "path": "Interface/Alerts/Buckle/buckled-ru.png",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Interface/Alerts/Buckle/buckled.png",
+      "consumers": [
+        "Buckled"
+      ],
+      "license": "CC-BY-SA-3.0",
+      "copyright": "SS14 alerts by chairbender (5f788c33189c64d218afca4f3bc8308800d5808a). Russian localization by Morb (Corvax 67a469a82d6af1fd7d492575ab9cabeecea74207) and lzk (Corvax e357c9dee407062322b0ba82cb4010e3636e2b10).",
+      "sha256": "15a6f702068d25690d9efc77d341b0ae7cb678e8688d3df543d1a75c44207ac9",
+      "baseSha256": "34cd0d3a93be182afd0b3be9cbc753338fa49417d3bb730a5bb5edd2be08754e",
+      "localizedFrom": "Interface/Alerts/Buckle/buckled.png"
+    },
+    {
+      "path": "Interface/Alerts/Handcuffed/Handcuffed-ru.png",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Interface/Alerts/Handcuffed/Handcuffed.png",
+      "consumers": [
+        "Handcuffed"
+      ],
+      "license": "CC-BY-SA-3.0",
+      "copyright": "SS14 alerts by chairbender (5f788c33189c64d218afca4f3bc8308800d5808a). Russian localization by Morb (Corvax 67a469a82d6af1fd7d492575ab9cabeecea74207) and lzk (Corvax e357c9dee407062322b0ba82cb4010e3636e2b10).",
+      "sha256": "3865ecf6dd88085e416cb851d0d7af5272895628516efcf8918b6ea5e450806b",
+      "baseSha256": "664dc5ca0dab769b38e757e06a0a4a16349534c0993ee8ec5c2b2a2f9a65e465",
+      "localizedFrom": "Interface/Alerts/Handcuffed/Handcuffed.png"
+    },
+    {
+      "path": "Interface/Alerts/Pull/pulled-ru.png",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Interface/Alerts/Pull/pulled.png",
+      "consumers": [
+        "Pulled"
+      ],
+      "license": "CC-BY-SA-3.0",
+      "copyright": "SS14 alerts by chairbender (5f788c33189c64d218afca4f3bc8308800d5808a). Polished by DmitriyRubetskoy (0fa1208ec2ee6a42f919379aa58b3a9eec452530). Russian localization by Morb (Corvax 67a469a82d6af1fd7d492575ab9cabeecea74207) and lzk (Corvax e357c9dee407062322b0ba82cb4010e3636e2b10).",
+      "sha256": "fa4ccc5e060b310ed08638ea205caad32a81fb1250c16573915d82d83de73de1",
+      "baseSha256": "aa30e66be0271ac0e0dd4e178b7533b03b7d9c1f7a8dc808a103eca528fbddc0",
+      "localizedFrom": "Interface/Alerts/Pull/pulled.png"
+    },
+    {
+      "path": "Interface/Alerts/Pull/pulling-ru.png",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Interface/Alerts/Pull/pulling.png",
+      "consumers": [
+        "Pulling"
+      ],
+      "license": "CC-BY-SA-3.0",
+      "copyright": "SS14 alerts by chairbender (5f788c33189c64d218afca4f3bc8308800d5808a). Russian localization by Morb (Corvax 67a469a82d6af1fd7d492575ab9cabeecea74207).",
+      "sha256": "7a84a6b1d47f034efeabbc156b338f923f5302d0696921e6f5ec879ae96f07d8",
+      "baseSha256": "a1f296eacb8c69c001e2794a790a3343fd9a0172d43071164697f70fe0c45277",
+      "localizedFrom": "Interface/Alerts/Pull/pulling.png"
+    },
+    {
+      "path": "Interface/Alerts/Rooted/rooted-ru.png",
+      "source": "SS14_CorvaxGoob@ac1a461b21d69e213a1fc11e7c89cef514677333:Resources/Textures/Interface/Alerts/Rooted/rooted.png",
+      "consumers": [
+        "Rooted"
+      ],
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Rooted artwork introduced by gluesniffler (a4ea3db9a69a653c8e030820099a2545090ae7c7). Russian localization by Ko4ergaPunk (CorvaxGoob 0cf4eef898f7d0eb7f2afb0a089202e546d5953a).",
+      "sha256": "ca8a49e0a33c8ed858c198ba09c420a11d42aac959adcba0866c1f70a754bd46",
+      "baseSha256": "4d5a5cb6b534fb31573c1eacce4264628cf69e79af88e05c340a066312b8011e",
+      "localizedFrom": "Interface/Alerts/Rooted/rooted.png"
+    },
+    {
+      "path": "Interface/Alerts/battery.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Interface/Alerts/battery.rsi",
+      "license": "CC0-1.0",
+      "copyright": "Created by EmoGarbage404 (github) for Space Station 14.\nbattery0 changed by lzk228\nbattery0-ru <- battery0 (locale)",
+      "consumers": [
+        "BorgBattery",
+        "BorgBatteryNone"
+      ],
+      "baseMetaSha256": "453e8e582c884355445b642b0c7abb0a595e258b0c7aec9fa8741a3dc6e73bd9",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "battery0-ru",
+          "add": true,
+          "state": {
+            "name": "battery0-ru",
+            "delays": [
+              [
+                0.5,
+                0.5
+              ]
+            ]
+          },
+          "sha256": "3da11ac4e3a530ea892ec6228f6dc46c4ac0a23855dc9f015162a4e0162df1b6"
+        }
+      ]
+    },
+    {
+      "path": "Interface/Alerts/borg_alive.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Interface/Alerts/borg_alive.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Original from https://github.com/tgstation/tgstation/blob/42ebbb4202b472cf94561974a30e00a0b00e11bc/icons/mob/screen1_robot.dmi, edited by @Doru991, localized by Dezzzix; Discord: dezzzix (651428903352795136)\nhealth0-ru <- health0 (locale)\nhealth1-ru <- health1 (locale)\nhealth2-ru <- health2 (locale)\nhealth3-ru <- health3 (locale)\nhealth4-ru <- health4 (locale)",
+      "consumers": [
+        "BorgHealth"
+      ],
+      "baseMetaSha256": "2a7801d710a72fe24ed3ded0e67f43a86239059964190dbae68b22a7ab8ffe80",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "health0-ru",
+          "add": true,
+          "state": {
+            "name": "health0-ru"
+          },
+          "sha256": "d1b1b2b22f216a93a786382ae403e164b7a268290c30ddaa22398a2931ccfa4f"
+        },
+        {
+          "name": "health1-ru",
+          "add": true,
+          "state": {
+            "name": "health1-ru"
+          },
+          "sha256": "88d51cf494b5c4dccf722f2082dc4b4d1446cf4b8783df4a58bdebb3885a39f2"
+        },
+        {
+          "name": "health2-ru",
+          "add": true,
+          "state": {
+            "name": "health2-ru"
+          },
+          "sha256": "141c57639d65df238c1b1ef6e7bd807d2d57ba070eb9ad3c2ddc599c06c4132e"
+        },
+        {
+          "name": "health3-ru",
+          "add": true,
+          "state": {
+            "name": "health3-ru"
+          },
+          "sha256": "0a7da940146b97786ff70335ffbee3c1164aba7c7436d6e1faf6d3cb5aa104fb"
+        },
+        {
+          "name": "health4-ru",
+          "add": true,
+          "state": {
+            "name": "health4-ru"
+          },
+          "sha256": "cf839c9ff294cc6ed67cf5f05738501eafa7d93ce62ca882bab4ed13595591e5"
+        }
+      ]
+    },
+    {
+      "path": "Interface/Alerts/breathing.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Interface/Alerts/breathing.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "https://github.com/tgstation/tgstation/blob/2f18e6232ce5897554351194082469a043c5ab06/icons/hud/screen_alert.dmi, localized by lzk228\nnot_enough_tox-ru <- not_enough_tox (locale)\ntoo_much_tox-ru <- too_much_tox (locale)",
+      "consumers": [
+        "LowNitrogen",
+        "LowOxygen",
+        "Toxins"
+      ],
+      "baseMetaSha256": "20d480dcc30f61420267691caaf41ea085b37ee389d9ecc77f333e202d581c25",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "not_enough_tox-ru",
+          "add": true,
+          "state": {
+            "name": "not_enough_tox-ru",
+            "delays": [
+              [
+                0.5,
+                0.5
+              ]
+            ]
+          },
+          "sha256": "b5609194452e2c501b684fd47743a95930c14e29e9e5b0378d39c0a846858dee"
+        },
+        {
+          "name": "too_much_tox-ru",
+          "add": true,
+          "state": {
+            "name": "too_much_tox-ru",
+            "delays": [
+              [
+                0.5,
+                0.5
+              ]
+            ]
+          },
+          "sha256": "a899e608c238e503fea7c148def2a8ab631d3d8d28657ca8ca4765420336718d"
+        }
+      ]
+    },
+    {
+      "path": "Interface/Alerts/ensnared.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Interface/Alerts/ensnared.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Ensnared alert created by Hyenh. Bear Trap sprite taken from Citadel Station at https://github.com/Citadel-Station-13/Citadel-Station-13/commit/3cfea7eb92246d311de8b531347795bc76d6dab6, ensnared localized by lzk228\nensnared-ru <- ensnared (locale)",
+      "consumers": [
+        "Ensnared"
+      ],
+      "baseMetaSha256": "99d4a16dacbc53642ce0bf30184512b0f7293f796d9f7037fdcb9a34aedbec0c",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "ensnared-ru",
+          "add": true,
+          "state": {
+            "name": "ensnared-ru"
+          },
+          "sha256": "c7a0d4ee59c525a31155f26dd1df7b120662652b7d027b37832915c78b04688e"
+        }
+      ]
+    },
+    {
+      "path": "Interface/Alerts/human_critical.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Interface/Alerts/human_critical.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "https://github.com/tgstation/tgstation/commits/50689f89a40e5e7a2732a0c5fb38c787b69f7d28/icons/hud/screen_gen.dmi\ncritical-ru <- critical (locale)",
+      "consumers": [
+        "Debug6",
+        "HumanCrit"
+      ],
+      "baseMetaSha256": "6ca1f34201831a1db37ae7171b7e37f0084e7ebe685ce0bcf7fd8825fafa49c9",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "critical-ru",
+          "add": true,
+          "state": {
+            "name": "critical-ru",
+            "delays": [
+              [
+                0.05,
+                0.05,
+                0.05,
+                0.05,
+                0.05,
+                0.05,
+                0.05,
+                0.05,
+                0.05,
+                0.05,
+                0.05,
+                0.05,
+                0.05,
+                0.05,
+                0.05,
+                0.05,
+                0.05,
+                0.05,
+                0.05,
+                0.05,
+                0.05,
+                0.05,
+                0.05,
+                0.05,
+                0.05,
+                0.05,
+                0.05,
+                0.05
+              ]
+            ]
+          },
+          "sha256": "99fc345d92086629baa2de5ec9d0b93e6de29b1997ec2ee2f76710dceffef0fb"
+        }
+      ]
+    },
+    {
+      "path": "Interface/Alerts/human_dead.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Interface/Alerts/human_dead.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "https://github.com/tgstation/tgstation/commits/50689f89a40e5e7a2732a0c5fb38c787b69f7d28/icons/hud/screen_gen.dmi\ndead-ru <- dead (locale)",
+      "consumers": [
+        "HumanDead"
+      ],
+      "baseMetaSha256": "51cefb8fdfe5c12cbc2dcd9956d7c76570c0494f0922b655036cdcc551e1d659",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "dead-ru",
+          "add": true,
+          "state": {
+            "name": "dead-ru",
+            "delays": [
+              [
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1,
+                0.1
+              ]
+            ]
+          },
+          "sha256": "e0d525b9cd04340cb75beb1a2768151f00b7defa620c4d28aa0ad5f225cb6f19"
+        }
+      ]
+    },
+    {
+      "path": "Interface/Alerts/pressure.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Interface/Alerts/pressure.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from https://github.com/tgstation/tgstation at 04e43d8c1d5097fdb697addd4395fb849dd341bd\nhighpressure1-ru <- highpressure1 (locale)\nhighpressure2-ru <- highpressure2 (locale)\nlowpressure1-ru <- lowpressure1 (locale)\nlowpressure2-ru <- lowpressure2 (locale)",
+      "consumers": [
+        "HighPressure",
+        "LowPressure"
+      ],
+      "baseMetaSha256": "25cd07ac8657163c72ad64b4c5c90780481dfeed519f82469e815e8e6123eab4",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "highpressure1-ru",
+          "add": true,
+          "state": {
+            "name": "highpressure1-ru",
+            "directions": 1,
+            "delays": [
+              [
+                1.0
+              ]
+            ]
+          },
+          "sha256": "79601a77934c744a10a549129686e3ce5edf5f83d14218adac795de7f29d2cff"
+        },
+        {
+          "name": "highpressure2-ru",
+          "add": true,
+          "state": {
+            "name": "highpressure2-ru",
+            "directions": 1,
+            "delays": [
+              [
+                0.5,
+                0.5
+              ]
+            ]
+          },
+          "sha256": "30ed85d6826bc91930f36cb92f8ac83bd7eb90447deb572962247d666d9c8398"
+        },
+        {
+          "name": "lowpressure1-ru",
+          "add": true,
+          "state": {
+            "name": "lowpressure1-ru",
+            "directions": 1,
+            "delays": [
+              [
+                1.0
+              ]
+            ]
+          },
+          "sha256": "fa24afa6e4b6288a868939c04635e3fb75a2b42cc126f9f673ca2c0eb0c20688"
+        },
+        {
+          "name": "lowpressure2-ru",
+          "add": true,
+          "state": {
+            "name": "lowpressure2-ru",
+            "directions": 1,
+            "delays": [
+              [
+                0.5,
+                0.5
+              ]
+            ]
+          },
+          "sha256": "68dd473e5374ace947a7de5c45db224f9f4678473c65d1673b05ec263a59065c"
+        }
+      ]
+    },
+    {
+      "path": "Interface/Alerts/stealthy.rsi",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Interface/Alerts/stealthy.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/4f6190e2895e09116663ef282d3ce1d8b35c032e. Edited by DuckManZach (github) edited by lzk228\nstealthy-off-ru <- stealthy-off (locale)\nstealthy-on-ru <- stealthy-on (locale)",
+      "consumers": [
+        "Stealthy"
+      ],
+      "baseMetaSha256": "d2ab28f4460fb92052a3d2e727779493fab8380a993206063a2f2ce3fb0c436a",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "stealthy-off-ru",
+          "add": true,
+          "state": {
+            "name": "stealthy-off-ru"
+          },
+          "sha256": "3ec56ce328c3532857cff6c6fdb8210f8c6a0dfe2eb0d5cc91f2ef4f06722694"
+        },
+        {
+          "name": "stealthy-on-ru",
+          "add": true,
+          "state": {
+            "name": "stealthy-on-ru"
+          },
+          "sha256": "875b2cc92aec3e87863da457cac98df1194ae88832ebebe82bcadbf71b6f4d0c"
+        }
+      ]
+    },
+    {
+      "path": "Interface/Ashen/Slots/hand_l-ru.png",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Interface/Ashen/Slots/hand_l.png",
+      "consumers": [
+        "HandButton",
+        "SS14AshenTheme",
+        "SlotControl"
+      ],
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Ashen HUD by Ubaser (573f9a3b46c60b8587d4dbbbf52f453739837947). Russian localization by lzk (Corvax b2069aef98ad5916b92ffff34f805e0ea6355736).",
+      "sha256": "6e395dc4f3f1d31a09206f934bc071dc5162af1402bb1e2fe8b3d5661fc42269",
+      "baseSha256": "49e95240a65c496af3e34a1701ff5d9fe172288b9d81239a3dc1d069af3fb469",
+      "localizedFrom": "Interface/Ashen/Slots/hand_l.png"
+    },
+    {
+      "path": "Interface/Ashen/Slots/hand_r-ru.png",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Interface/Ashen/Slots/hand_r.png",
+      "consumers": [
+        "HandButton",
+        "SS14AshenTheme",
+        "SlotControl"
+      ],
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Ashen HUD by Ubaser (573f9a3b46c60b8587d4dbbbf52f453739837947). Russian localization by lzk (Corvax b2069aef98ad5916b92ffff34f805e0ea6355736).",
+      "sha256": "3819c36056b08a4dd4e7b9c609544960ebb5f90bf3593d1f243d80615c3d4bed",
+      "baseSha256": "52dd8b1a0cf99240d424502b84f343ba626b3c7c61b8166e6012ea575a0ccc52",
+      "localizedFrom": "Interface/Ashen/Slots/hand_r.png"
+    },
+    {
+      "path": "Interface/Clockwork/Slots/hand_l-ru.png",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Interface/Clockwork/Slots/hand_l.png",
+      "consumers": [
+        "HandButton",
+        "SS14ClockworkTheme",
+        "SlotControl"
+      ],
+      "license": "CC-BY-SA-3.0",
+      "copyright": "SS14 HUD themes adapted by Flareguy (d82312e329d7b7918815f0d374f8e747cb166456). Russian localization by lzk (Corvax b2069aef98ad5916b92ffff34f805e0ea6355736).",
+      "sha256": "bffbcf788c3deefe95f4dea00c94535db5b5a5e3a5f11e8d522a91e10215ca4f",
+      "baseSha256": "efae508bffd6b0584a2faf88ce310b942c6236f4c8988051ed5d39e97542cb36",
+      "localizedFrom": "Interface/Clockwork/Slots/hand_l.png"
+    },
+    {
+      "path": "Interface/Clockwork/Slots/hand_r-ru.png",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Interface/Clockwork/Slots/hand_r.png",
+      "consumers": [
+        "HandButton",
+        "SS14ClockworkTheme",
+        "SlotControl"
+      ],
+      "license": "CC-BY-SA-3.0",
+      "copyright": "SS14 HUD themes adapted by Flareguy (d82312e329d7b7918815f0d374f8e747cb166456). Russian localization by lzk (Corvax b2069aef98ad5916b92ffff34f805e0ea6355736).",
+      "sha256": "5ed2d870465b3f054f39ec41ebb2e61296c2dbd6ec627f85ac1da844657f09a2",
+      "baseSha256": "d79f4a765b656f47adfd1f76a4c1f81e07d5b80b9bcd767dfc5a4e7d454a1d92",
+      "localizedFrom": "Interface/Clockwork/Slots/hand_r.png"
+    },
+    {
+      "path": "Interface/Default/Slots/hand_l-ru.png",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Interface/Default/Slots/hand_l.png",
+      "consumers": [
+        "HandButton",
+        "SS14DefaultTheme",
+        "SlotControl"
+      ],
+      "license": "CC-BY-SA-3.0",
+      "copyright": "SS14 HUD themes adapted by Flareguy (d82312e329d7b7918815f0d374f8e747cb166456). Russian localization by lzk (Corvax b2069aef98ad5916b92ffff34f805e0ea6355736).",
+      "sha256": "86d700817af1cfbbee32068d3c5b473a176c2e252032a2f4a4379b0a7a1818f4",
+      "baseSha256": "bee66d7410ef57d4f2cb98229c14e5ff106ed0927200dee2aae1d93736ce42d7",
+      "localizedFrom": "Interface/Default/Slots/hand_l.png"
+    },
+    {
+      "path": "Interface/Default/Slots/hand_r-ru.png",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Interface/Default/Slots/hand_r.png",
+      "consumers": [
+        "HandButton",
+        "SS14DefaultTheme",
+        "SlotControl"
+      ],
+      "license": "CC-BY-SA-3.0",
+      "copyright": "SS14 HUD themes adapted by Flareguy (d82312e329d7b7918815f0d374f8e747cb166456). Russian localization by lzk (Corvax b2069aef98ad5916b92ffff34f805e0ea6355736).",
+      "sha256": "fd38d348fcc6cb65ab892c7cf98d78b57bbda58210434ca59ad99a07039cccd5",
+      "baseSha256": "4c50d42407b0950e973e156d864462d27d9187d7e268712408048a12aaab7256",
+      "localizedFrom": "Interface/Default/Slots/hand_r.png"
+    },
+    {
+      "path": "Interface/Emotes/whistle-ru.png",
+      "source": "SS14_DeadSpace14@bbb62d90a3f138cb3a7380d11492a963dbb05e44:Resources/Textures/Interface/Emotes/whistle.png",
+      "consumers": [
+        "Whistle"
+      ],
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Created by Sarahon (https://github.com/Sarahon) per Interface/Emotes/attributions.yml. Russian variant imported by qrtDaniil (DeadSpace14 682d66bc94d2965cb6417ac42093c1158f04e6ab).",
+      "sha256": "570da030f009bde2302e7174e9bc6c266a0db8d4bc535cc2874180b3f40ea9b6",
+      "baseSha256": "c92df8f722ae3efbe27990dc07136afb7d0816c82fef7f4b6760713939be816c",
+      "localizedFrom": "Interface/Emotes/whistle.png"
+    },
+    {
+      "path": "Interface/Minimalist/Slots/hand_l-ru.png",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Interface/Minimalist/Slots/hand_l.png",
+      "consumers": [
+        "HandButton",
+        "SS14MinimalistTheme",
+        "SlotControl"
+      ],
+      "license": "CC-BY-SA-3.0",
+      "copyright": "SS14 HUD themes adapted by Flareguy (d82312e329d7b7918815f0d374f8e747cb166456). Russian localization by lzk (Corvax b2069aef98ad5916b92ffff34f805e0ea6355736).",
+      "sha256": "6a13bed03632cc3e275c0e49f1cd6f3aa84e9afb71511dd74bc88462be6a9a41",
+      "baseSha256": "8ae5008a036c9fdc08273763a754b8026e256259b23f3091f3a3d60aa5d13afb",
+      "localizedFrom": "Interface/Minimalist/Slots/hand_l.png"
+    },
+    {
+      "path": "Interface/Minimalist/Slots/hand_r-ru.png",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Interface/Minimalist/Slots/hand_r.png",
+      "consumers": [
+        "HandButton",
+        "SS14MinimalistTheme",
+        "SlotControl"
+      ],
+      "license": "CC-BY-SA-3.0",
+      "copyright": "SS14 HUD themes adapted by Flareguy (d82312e329d7b7918815f0d374f8e747cb166456). Russian localization by lzk (Corvax b2069aef98ad5916b92ffff34f805e0ea6355736).",
+      "sha256": "710ac08573bb3808257d89e79e8b4b8f6ea904970e4b052bbc6b23f1486f586b",
+      "baseSha256": "8b18de353372e3d359cfa81d7bc3a8a678259fd4d46583985a40281e0d802623",
+      "localizedFrom": "Interface/Minimalist/Slots/hand_r.png"
+    },
+    {
+      "path": "Interface/Misc/health_analyzer_out_of_range-ru.png",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Interface/Misc/health_analyzer_out_of_range.png",
+      "consumers": [
+        "Content.Client/HealthAnalyzer/UI/HealthAnalyzerControl.xaml#L16"
+      ],
+      "license": "CC-BY-SA-3.0",
+      "copyright": "SS14 asset introduced by goet (24ed1f71f66e47c85c0c6721e1448813123bf0c8). Russian localization by lzk (Corvax 98d1bb5fa7a3d45b85c2a2a754abe4e52e052c29).",
+      "sha256": "20b4cbc25d0aab01db201e5c62f743bffd978c052f747555eecd99d1774b4edb",
+      "baseSha256": "83b6c2c5c2f3cd76568bf839693a339dbde6fb4f7cfdcf6bef567b531ad78332",
+      "localizedFrom": "Interface/Misc/health_analyzer_out_of_range.png"
+    },
+    {
+      "path": "Interface/Paper/AcquisitionSlips/cargo.svg.192dpi-ru.png",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Interface/Paper/AcquisitionSlips/cargo.svg.192dpi.png",
+      "consumers": [
+        "PaperAcquisitionSlipCargo"
+      ],
+      "license": "CC-BY-SA-3.0",
+      "copyright": "SS14 acquisition slips introduced by pathetic meowmeow (cfba56c2b43347b3c31be73c1f5c7e8ffcd7469b). Russian localization by lzk (Corvax c1282f2e5edd877f6ab03369e826c3b1ec68f0c0).",
+      "sha256": "2d5e771d6cb3d656ca59f3388b61b2d54127f89859f27af8cc3cdf231d8ebe4d",
+      "baseSha256": "d06b7207245db523f4f9c91d970d4d601fed575fdea408158e990b33e36e7bbe",
+      "localizedFrom": "Interface/Paper/AcquisitionSlips/cargo.svg.192dpi.png"
+    },
+    {
+      "path": "Interface/Paper/AcquisitionSlips/engineering.svg.192dpi-ru.png",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Interface/Paper/AcquisitionSlips/engineering.svg.192dpi.png",
+      "consumers": [
+        "PaperAcquisitionSlipEngineering"
+      ],
+      "license": "CC-BY-SA-3.0",
+      "copyright": "SS14 acquisition slips introduced by pathetic meowmeow (cfba56c2b43347b3c31be73c1f5c7e8ffcd7469b). Russian localization by lzk (Corvax c1282f2e5edd877f6ab03369e826c3b1ec68f0c0).",
+      "sha256": "01e72169a728908211b282ae7a79e106826835ee568f38ae8cb7393c94796d59",
+      "baseSha256": "db98f34eb139a250b637bed7d2592488115005ab385be2bd94be3bbe1cc2f679",
+      "localizedFrom": "Interface/Paper/AcquisitionSlips/engineering.svg.192dpi.png"
+    },
+    {
+      "path": "Interface/Paper/AcquisitionSlips/medical.svg.192dpi-ru.png",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Interface/Paper/AcquisitionSlips/medical.svg.192dpi.png",
+      "consumers": [
+        "PaperAcquisitionSlipMedical"
+      ],
+      "license": "CC-BY-SA-3.0",
+      "copyright": "SS14 acquisition slips introduced by pathetic meowmeow (cfba56c2b43347b3c31be73c1f5c7e8ffcd7469b). Russian localization by lzk (Corvax c1282f2e5edd877f6ab03369e826c3b1ec68f0c0).",
+      "sha256": "55f2423d79677743a3e60191951675140cf88519a01be0d52e9809e42a3fb1f2",
+      "baseSha256": "399282e2234d2ed55e544a6f423bf7d58a0ba220816f7107c38595fe47e6372c",
+      "localizedFrom": "Interface/Paper/AcquisitionSlips/medical.svg.192dpi.png"
+    },
+    {
+      "path": "Interface/Paper/AcquisitionSlips/science.svg.192dpi-ru.png",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Interface/Paper/AcquisitionSlips/science.svg.192dpi.png",
+      "consumers": [
+        "PaperAcquisitionSlipScience"
+      ],
+      "license": "CC-BY-SA-3.0",
+      "copyright": "SS14 acquisition slips introduced by pathetic meowmeow (cfba56c2b43347b3c31be73c1f5c7e8ffcd7469b). Russian localization by lzk (Corvax c1282f2e5edd877f6ab03369e826c3b1ec68f0c0).",
+      "sha256": "7b3b433e9b20a1bc57934a9425f94a52219dcfe5760fbb745cc9ef7be3a7180e",
+      "baseSha256": "57908bf6a994b7cc68a27766e9f6feaf6c1a6828be67f93c5ab64ab13dd9cbf3",
+      "localizedFrom": "Interface/Paper/AcquisitionSlips/science.svg.192dpi.png"
+    },
+    {
+      "path": "Interface/Paper/AcquisitionSlips/security.svg.192dpi-ru.png",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Interface/Paper/AcquisitionSlips/security.svg.192dpi.png",
+      "consumers": [
+        "PaperAcquisitionSlipSecurity"
+      ],
+      "license": "CC-BY-SA-3.0",
+      "copyright": "SS14 acquisition slips introduced by pathetic meowmeow (cfba56c2b43347b3c31be73c1f5c7e8ffcd7469b). Russian localization by lzk (Corvax c1282f2e5edd877f6ab03369e826c3b1ec68f0c0).",
+      "sha256": "ce1159aa113b51d514a55119155115288cced99da46dc64a1c2515b80986944a",
+      "baseSha256": "d9eb5e559af419da91fb13f49a14821c91bec23e5110b3f01c58e8a5ea2012f9",
+      "localizedFrom": "Interface/Paper/AcquisitionSlips/security.svg.192dpi.png"
+    },
+    {
+      "path": "Interface/Paper/AcquisitionSlips/service.svg.192dpi-ru.png",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Interface/Paper/AcquisitionSlips/service.svg.192dpi.png",
+      "consumers": [
+        "PaperAcquisitionSlipService"
+      ],
+      "license": "CC-BY-SA-3.0",
+      "copyright": "SS14 acquisition slips introduced by pathetic meowmeow (cfba56c2b43347b3c31be73c1f5c7e8ffcd7469b). Russian localization by lzk (Corvax c1282f2e5edd877f6ab03369e826c3b1ec68f0c0).",
+      "sha256": "aa1b8d8f7e1f6bbd318d88258ba9e8bc6d10ecb3a137543cdb32cfc8838e8cb6",
+      "baseSha256": "ce551c78e05149e4e1031f92615612f0edc6e60fe4541d0b4aa35379b4134bd4",
+      "localizedFrom": "Interface/Paper/AcquisitionSlips/service.svg.192dpi.png"
+    },
+    {
+      "path": "Interface/Paper/paper_heading_captains_thoughts.svg.96dpi-ru.png",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Interface/Paper/paper_heading_captains_thoughts.svg.96dpi.png",
+      "consumers": [
+        "PaperCaptainsThoughts"
+      ],
+      "license": "CC-BY-SA-3.0",
+      "copyright": "SS14 paper interface by eoineoineoin (bda5f8248fec17960c290e5e07ff2ccfa1666541). Russian localization by lzk (Corvax b931dae507f0c52cb481145f9ce4bc7f15da2fa4).",
+      "sha256": "df990436417942a87ab7cc6bc68a73442aa5a55967b7356db0e43490db8e0bda",
+      "baseSha256": "bcda841df964734fe87615f8a64f51066a5b406138eb94c5b1c416b611d1066b",
+      "localizedFrom": "Interface/Paper/paper_heading_captains_thoughts.svg.96dpi.png"
+    },
+    {
+      "path": "Interface/Paper/paper_heading_cargo_invoice.svg.96dpi-ru.png",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Interface/Paper/paper_heading_cargo_invoice.svg.96dpi.png",
+      "consumers": [
+        "PaperCargoBountyManifest",
+        "PaperCargoInvoice"
+      ],
+      "license": "CC-BY-SA-3.0",
+      "copyright": "SS14 paper interface by eoineoineoin (bda5f8248fec17960c290e5e07ff2ccfa1666541). Russian localization by lzk (Corvax b931dae507f0c52cb481145f9ce4bc7f15da2fa4).",
+      "sha256": "67c6a623761d2f284b364fbd4ce25a70d7b137f0639d43093ffe878510f24daa",
+      "baseSha256": "d3fdf277288a808c6bb19d12b21f38f917fbdad3d78b93071169d7ecdbe57cdb",
+      "localizedFrom": "Interface/Paper/paper_heading_cargo_invoice.svg.96dpi.png"
+    },
+    {
+      "path": "Interface/Paper/paper_heading_nanotask.svg.96dpi-ru.png",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Interface/Paper/paper_heading_nanotask.svg.96dpi.png",
+      "consumers": [
+        "PaperNanoTaskItem"
+      ],
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Created by moomoobeef (https://github.com/moomoobeef, 2184d38460f22cff3a4af84f367d246bcff34da9) per Interface/Paper/attributions.yml. Russian localization by lzk (Corvax c1282f2e5edd877f6ab03369e826c3b1ec68f0c0).",
+      "sha256": "0ef75298ecf105c2cd4bfb66c8e71c3f706747aa62a3229417215d5927073314",
+      "baseSha256": "23319da22d850490ab818737e56f93aeb931eb844328fbbc2c53204b6912fb99",
+      "localizedFrom": "Interface/Paper/paper_heading_nanotask.svg.96dpi.png"
+    },
+    {
+      "path": "Interface/Paper/paper_heading_virus.svg.96dpi-ru.png",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Interface/Paper/paper_heading_virus.svg.96dpi.png",
+      "consumers": [
+        "DiagnosisReportPaper"
+      ],
+      "license": "CC-BY-SA-3.0",
+      "copyright": "SS14 paper interface by eoineoineoin (bda5f8248fec17960c290e5e07ff2ccfa1666541). Russian localization by lzk (Corvax c1282f2e5edd877f6ab03369e826c3b1ec68f0c0).",
+      "sha256": "e28fe43c3a3e47fbad8a3817b3bd738385a6e26fefd3b506219035dc906eefea",
+      "baseSha256": "12f82b1d09b6257c8c9b88790430b229dc2f585d6c2b51cc5d8d14d3f528cfea",
+      "localizedFrom": "Interface/Paper/paper_heading_virus.svg.96dpi.png"
+    },
+    {
+      "path": "Interface/Plasmafire/Slots/hand_l-ru.png",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Interface/Plasmafire/Slots/hand_l.png",
+      "consumers": [
+        "HandButton",
+        "SS14PlasmafireTheme",
+        "SlotControl"
+      ],
+      "license": "CC-BY-SA-3.0",
+      "copyright": "SS14 HUD themes adapted by Flareguy (d82312e329d7b7918815f0d374f8e747cb166456). Russian localization by lzk (Corvax b2069aef98ad5916b92ffff34f805e0ea6355736).",
+      "sha256": "14e5c94c42c163c5a60985ac9e0a3061f696443f538cf04810df57e45f01c9ea",
+      "baseSha256": "3448e184c8d67d3a66df70ffc3a5547adce84225bc452c89ef663e6e78637fc2",
+      "localizedFrom": "Interface/Plasmafire/Slots/hand_l.png"
+    },
+    {
+      "path": "Interface/Plasmafire/Slots/hand_r-ru.png",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Interface/Plasmafire/Slots/hand_r.png",
+      "consumers": [
+        "HandButton",
+        "SS14PlasmafireTheme",
+        "SlotControl"
+      ],
+      "license": "CC-BY-SA-3.0",
+      "copyright": "SS14 HUD themes adapted by Flareguy (d82312e329d7b7918815f0d374f8e747cb166456). Russian localization by lzk (Corvax b2069aef98ad5916b92ffff34f805e0ea6355736).",
+      "sha256": "8ae0f9f8face750d70dfb95d06767e74241386254666ce9482769c0bca263ace",
+      "baseSha256": "8410b85eb2bfb755506f47d8b699e47d6bf81f49f0bb50176bb801a7f51204b9",
+      "localizedFrom": "Interface/Plasmafire/Slots/hand_r.png"
+    },
+    {
+      "path": "Interface/Retro/Slots/hand_l-ru.png",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Interface/Retro/Slots/hand_l.png",
+      "consumers": [
+        "HandButton",
+        "SS14RetroTheme",
+        "SlotControl"
+      ],
+      "license": "CC-BY-SA-3.0",
+      "copyright": "SS14 HUD themes adapted by Flareguy (d82312e329d7b7918815f0d374f8e747cb166456). Russian localization by lzk (Corvax b2069aef98ad5916b92ffff34f805e0ea6355736).",
+      "sha256": "32b48ff79d8424d3c106bb0c71f951146887862a80fdb31ccecee58516d7bd66",
+      "baseSha256": "a012051083075d2b481c218d60ee996b032b533e593127a49e0b2463ea087e63",
+      "localizedFrom": "Interface/Retro/Slots/hand_l.png"
+    },
+    {
+      "path": "Interface/Retro/Slots/hand_r-ru.png",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Interface/Retro/Slots/hand_r.png",
+      "consumers": [
+        "HandButton",
+        "SS14RetroTheme",
+        "SlotControl"
+      ],
+      "license": "CC-BY-SA-3.0",
+      "copyright": "SS14 HUD themes adapted by Flareguy (d82312e329d7b7918815f0d374f8e747cb166456). Russian localization by lzk (Corvax b2069aef98ad5916b92ffff34f805e0ea6355736).",
+      "sha256": "b0fc624b33c439508c5ffc7ea9316adff9ab099d3f972d7818cd93661315b39c",
+      "baseSha256": "a747c4aa874d02d4fab4285673041cf92edc6d92f0cf111f95a4ab51120c0014",
+      "localizedFrom": "Interface/Retro/Slots/hand_r.png"
+    },
+    {
+      "path": "Interface/Slimecore/Slots/hand_l-ru.png",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Interface/Slimecore/Slots/hand_l.png",
+      "consumers": [
+        "HandButton",
+        "SS14SlimecoreTheme",
+        "SlotControl"
+      ],
+      "license": "CC-BY-SA-3.0",
+      "copyright": "SS14 HUD themes adapted by Flareguy (d82312e329d7b7918815f0d374f8e747cb166456). Russian localization by lzk (Corvax b2069aef98ad5916b92ffff34f805e0ea6355736).",
+      "sha256": "84e2c1f0883add6f826289192edbc782aa01bedaae608462614e77bdc9cf47e6",
+      "baseSha256": "1f890826488ae204d85c1aa601a191b55fa058cc0717235057de0b81b5554582",
+      "localizedFrom": "Interface/Slimecore/Slots/hand_l.png"
+    },
+    {
+      "path": "Interface/Slimecore/Slots/hand_r-ru.png",
+      "source": "SS14_Corvax@e0edc109bd0512cbf9b8b51a1fd25d9c0182ac11:Resources/Textures/Interface/Slimecore/Slots/hand_r.png",
+      "consumers": [
+        "HandButton",
+        "SS14SlimecoreTheme",
+        "SlotControl"
+      ],
+      "license": "CC-BY-SA-3.0",
+      "copyright": "SS14 HUD themes adapted by Flareguy (d82312e329d7b7918815f0d374f8e747cb166456). Russian localization by lzk (Corvax b2069aef98ad5916b92ffff34f805e0ea6355736).",
+      "sha256": "591d08ef341a1567c576527aff31ef582b130990b9ad4eea96c80c804f9d5866",
+      "baseSha256": "0db99119cc6305fdfbfb58460c726b1ba07cfb24e27340056dcb754416e9b2c8",
+      "localizedFrom": "Interface/Slimecore/Slots/hand_r.png"
     }
   ]
 }

@@ -4,6 +4,7 @@ using Content.Shared.Doors.Systems;
 using Content.Shared.Power;
 using Robust.Client.Animations;
 using Robust.Client.GameObjects;
+using Robust.Client.ResourceManagement;
 
 namespace Content.Client.Doors;
 
@@ -11,6 +12,7 @@ namespace Content.Client.Doors;
 public sealed partial class AirlockSystem : SharedAirlockSystem
 {
     [Dependency] private SpriteSystem _sprite = default!;
+    [Dependency] private IResourceCache _cache = default!;
 
     [Dependency] private EntityQuery<DoorComponent> _doorQuery;
 
@@ -20,6 +22,21 @@ public sealed partial class AirlockSystem : SharedAirlockSystem
         // Has to be on component startup because we don't know what order components initialize in and running this before DoorComponent inits _will_ crash.
         if (!_doorQuery.TryComp(ent, out var door))
             return;
+
+        // The vault panel and sparks use the standard sheet. Only the lights
+        // follow its narrower, vertically moving door leaf.
+        if (TryComp<SpriteComponent>(ent, out var sprite)
+            && sprite.BaseRSI?.Path.ToString() == "/Textures/Structures/Doors/Airlocks/Standard/airlock-vault.rsi"
+            && _cache.TryGetResource<RSIResource>("/Textures/Structures/Doors/Airlocks/Effects/airlock-effects-vault.rsi", out var vault))
+        {
+            foreach (var key in new[] { DoorVisualLayers.BaseUnlit, DoorVisualLayers.BaseBolted, DoorVisualLayers.BaseEmergencyAccess })
+            {
+                if (_sprite.TryGetLayer((ent.Owner, sprite), key, out var layer, false)
+                    && layer.ActualRsi?.Path.CanonPath == "/Textures/Structures/Doors/Airlocks/Effects/airlock-effects.rsi"
+                    && vault.RSI.TryGetState(layer.State, out _))
+                    _sprite.LayerSetRsi(layer, vault.RSI);
+            }
+        }
 
         if (ent.Comp.OpenUnlitVisible) // Otherwise there are flashes of the fallback sprite between clicking on the door and the door closing animation starting.
         {
@@ -88,10 +105,24 @@ public sealed partial class AirlockSystem : SharedAirlockSystem
         var showBolted = false;
         var showEmergency = false;
 
+        // A windoor leaves its indicator on the opposite jamb while open.
+        // Switch back on every transition, even if power is currently off.
+        var openLights = false;
+        if (ent.Comp.EmergencyAccessLayer && args.Sprite.BaseRSI is { } sheet
+            && sheet.TryGetState("bolted_open_unlit", out _)
+            && sheet.TryGetState("emergency_open_unlit", out _))
+        {
+            openLights = state == DoorState.Open;
+            _sprite.LayerSetRsiState((ent.Owner, args.Sprite), DoorVisualLayers.BaseBolted,
+                openLights ? "bolted_open_unlit" : "bolted_unlit");
+            _sprite.LayerSetRsiState((ent.Owner, args.Sprite), DoorVisualLayers.BaseEmergencyAccess,
+                openLights ? "emergency_open_unlit" : "emergency_unlit");
+        }
+
         if (hasPower)
         {
             args.TryGetData<bool>(DoorVisuals.BoltLights, out var boltedVisible);
-            showBolted = boltedVisible && state == DoorState.Closed;
+            showBolted = boltedVisible && (state == DoorState.Closed || openLights);
 
             args.TryGetData<bool>(DoorVisuals.EmergencyLights, out var emergencyVisible);
             showEmergency = emergencyVisible;
@@ -116,7 +147,7 @@ public sealed partial class AirlockSystem : SharedAirlockSystem
         {
             var isDoorIdle = state != DoorState.Open && state != DoorState.Opening && state != DoorState.Closing;
             _sprite.LayerSetVisible((ent, args.Sprite), DoorVisualLayers.BaseEmergencyAccess,
-                showEmergency && isDoorIdle && !showBolted);
+                showEmergency && (isDoorIdle || openLights) && !showBolted);
         }
 
         if (ent.Comp.OpenUnlitVisible)

@@ -45,6 +45,10 @@ def audit(root, stage):
             if path.endswith(".png"):
                 check(path not in pngs, f"Duplicate PNG: {path}")
                 pngs[path] = sprite["sha256"]
+                if "localizedFrom" in sprite:
+                    source = sprite["localizedFrom"]
+                    check(sha(base / source) == sha(prepared / source) == sprite["baseSha256"],
+                          f"Changed fallback artwork: {source}")
                 continue
             credits.setdefault(path, []).extend([sprite["source"], sprite["copyright"]])
             states = edits.setdefault(path, {})

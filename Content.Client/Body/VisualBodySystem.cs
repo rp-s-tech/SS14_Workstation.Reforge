@@ -266,13 +266,27 @@ public sealed partial class VisualBodySystem : SharedVisualBodySystem
         ref int numDisplacements,
         DisplacementData? displacement = null)
     {
+        // Folded moth wings occupy Tail, but belong under backpacks. Keep the
+        // real Tail layer for visibility and refresh its shifted index on insertion.
+        int? beforeBack = null;
+        if (markingProto.BodyPart == HumanoidVisualLayers.Tail
+            && markingProto.GroupWhitelist is { Count: 1 } groups && groups[0] == "Moth"
+            && _sprite.LayerMapTryGet(target, "back", out var back, false)
+            && _sprite.LayerMapTryGet(target, markingProto.BodyPart, out var tail, false))
+        {
+            beforeBack = back;
+            baseLayerIndex = tail;
+        }
+
         if (!Resolve(target, ref target.Comp)
             || !markingProto.Sprites.TryGetValue(markingLayer, out var layerData)
             || !_sprite.TryGetLayer(target, baseLayerIndex, out var baseLayer, true))
             return;
 
         // - The +1 ensures that marking layers are added on top of the base organ.
-        var spriteLayerIndex = baseLayerIndex + markingLayer + 1;
+        var spriteLayerIndex = beforeBack.HasValue
+            ? beforeBack.Value - numDisplacements
+            : baseLayerIndex + markingLayer + 1;
 
         // Add the marking layer to the target entity, if the target doesn't have it yet
         var spriteLayer = EnsureTargetLayer(

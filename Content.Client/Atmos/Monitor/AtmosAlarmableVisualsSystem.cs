@@ -37,6 +37,13 @@ public sealed partial class AtmosAlarmableVisualsSystem : VisualizerSystem<Atmos
             && powered
             && component.AlarmStates.TryGetValue(alarmType, out var state))
         {
+            // The fire sensor and the station's red alert use separate lamps when available.
+            if (component.LayerMap == "fireAlarmState"
+                && alarmType == AtmosAlarmType.Danger
+                && state == "fire_2"
+                && SpriteSystem.LayerGetEffectiveRsi((uid, args.Sprite), layer)?.TryGetState("alarm", out _) == true)
+                state = "alarm";
+
             SpriteSystem.LayerSetRsiState((uid, args.Sprite), layer, new RSI.StateId(state));
         }
     }

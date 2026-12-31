@@ -1,6 +1,7 @@
 using System.Numerics;
 using Content.Client.Actions.UI;
 using Content.Client.Cooldown;
+using Content.Client.Localizations;
 using Content.Shared.Alert;
 using Robust.Client.GameObjects;
 using Robust.Client.UserInterface;
@@ -94,11 +95,17 @@ namespace Content.Client.UserInterface.Systems.Alerts.Controls
                 return;
             _severity = severity;
 
-            if (!_entityManager.TryGetComponent<SpriteComponent>(_spriteViewEntity, out var sprite))
-                return;
-            var icon = Alert.GetIcon(_severity);
-            if (_sprite.LayerMapTryGet((_spriteViewEntity, sprite), AlertVisualLayers.Base, out var layer, false))
+            UpdateIcon();
+        }
+
+        private void UpdateIcon()
+        {
+            if (_entityManager.TryGetComponent<SpriteComponent>(_spriteViewEntity, out var sprite)
+                && _sprite.LayerMapTryGet((_spriteViewEntity, sprite), AlertVisualLayers.Base, out var layer, false))
+            {
+                var icon = _sprite.Localize(Alert.GetIcon(_severity));
                 _sprite.LayerSetSprite((_spriteViewEntity, sprite), layer, icon);
+            }
         }
 
         protected override void FrameUpdate(FrameEventArgs args)
@@ -122,12 +129,7 @@ namespace Content.Client.UserInterface.Systems.Alerts.Controls
                 _entityManager.QueueDeleteEntity(_spriteViewEntity);
 
             _spriteViewEntity = _entityManager.Spawn(Alert.AlertViewEntity);
-            if (_entityManager.TryGetComponent<SpriteComponent>(_spriteViewEntity, out var sprite))
-            {
-                var icon = Alert.GetIcon(_severity);
-                if (_sprite.LayerMapTryGet((_spriteViewEntity, sprite), AlertVisualLayers.Base, out var layer, false))
-                    _sprite.LayerSetSprite((_spriteViewEntity, sprite), layer, icon);
-            }
+            UpdateIcon();
 
             _icon.SetEntity(_spriteViewEntity);
         }

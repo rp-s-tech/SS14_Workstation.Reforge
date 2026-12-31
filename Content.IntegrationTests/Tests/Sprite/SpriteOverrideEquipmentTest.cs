@@ -4,6 +4,10 @@ using System.Security.Cryptography;
 using System.Text.Json;
 using Content.IntegrationTests.Fixtures;
 using Content.Shared.Atmos.Visuals;
+using Content.Shared.Body;
+using Content.Shared.Preferences;
+using Content.Shared.Chemistry;
+using Content.Shared.Chemistry.Components;
 using Content.Shared.Clothing;
 using Content.Shared.Hands;
 using Content.Shared.Hands.Components;
@@ -17,7 +21,7 @@ using Robust.Shared.GameObjects;
 
 namespace Content.IntegrationTests.Tests.Sprite;
 
-public sealed class SpriteOverrideEquipmentTest : GameTest
+public sealed partial class SpriteOverrideEquipmentTest : GameTest
 {
     public override PoolSettings PoolSettings => new() { Connected = true, PreloadClientResources = true };
 
@@ -110,6 +114,19 @@ public sealed class SpriteOverrideEquipmentTest : GameTest
         Assert.That(rsi["equipped-BELT"].Icons, Has.Length.EqualTo(4));
     }
 
+    private void PreviewInventory()
+    {
+        var wearer = CSpawn("AppearanceMoth");
+        Client.System<SharedVisualBodySystem>().ApplyProfileTo(wearer, HumanoidCharacterProfile.DefaultWithSpecies("Moth"));
+        var inv = Client.System<InventorySystem>();
+        var sprites = Client.System<SpriteSystem>();
+        Assert.That(inv.TryEquip(wearer, CSpawn("ClothingShoesBootsMag"), "shoes", true, true), Is.True);
+        Assert.That(inv.TryEquip(wearer, CSpawn("ClothingBackpack"), "back", true, true), Is.True);
+        var wings = sprites.LayerMapGet(wearer, "MothWingsDefault-default");
+        Assert.That(wings, Is.LessThan(sprites.LayerMapGet(wearer, "back-0")));
+        CheckLayer(wearer, wings, "default", true);
+    }
+
     [Test]
     public async Task EquipmentVisuals()
     {
@@ -117,6 +134,10 @@ public sealed class SpriteOverrideEquipmentTest : GameTest
         await Client.WaitAssertion(() =>
         {
             CheckMountedSprites();
+            DoorLights();
+            PreviewInventory();
+            LanguageAndSlots();
+            SwabAndMagnetLayers();
             BagLayers("ChemBag", "Objects/Specific/Chemistry/chem_bag");
             BagLayers("PlantBag", "Objects/Specific/Hydroponics/Equipment/plant_bag");
 
@@ -137,6 +158,8 @@ public sealed class SpriteOverrideEquipmentTest : GameTest
             OperatingTableLayer();
 
             ScrubberLayers();
+            TankFillLayers("GenericTank", "generictank-1");
+            TankFillLayers("WaterTank", "watertank-2");
         });
     }
 
@@ -189,6 +212,26 @@ public sealed class SpriteOverrideEquipmentTest : GameTest
         var uid = CSpawn("OperatingTable");
         CheckRsi(uid, "Structures/Furniture/Tables/optable", "operating_table");
         CheckLayer(uid, 0, "operating_table", true);
+    }
+
+    private void TankFillLayers(string prototype, string body)
+    {
+        var uid = CSpawn(prototype);
+        var rsi = CheckRsi(uid, "Structures/Storage/tanks", body);
+        var appearance = Client.System<AppearanceSystem>();
+        for (var level = 1; level <= 5; level++)
+        {
+            var state = $"{body}-{level}";
+            Assert.That(rsi.TryGetState(state, out _), Is.True, state);
+            appearance.SetData(uid, SolutionContainerVisuals.FillFraction, level / 5f);
+            appearance.OnChangeData(uid, CComp<SpriteComponent>(uid));
+            CheckLayer(uid, 1, state, true);
+        }
+
+        appearance.SetData(uid, SolutionContainerVisuals.FillFraction, 0f);
+        appearance.OnChangeData(uid, CComp<SpriteComponent>(uid));
+        CheckLayer(uid, 1, $"{body}-5", false);
+        Assert.That(CComp<SolutionContainerVisualsComponent>(uid).FillBaseName, Is.EqualTo("watertank-2-"));
     }
 
     private void ScrubberLayers()
