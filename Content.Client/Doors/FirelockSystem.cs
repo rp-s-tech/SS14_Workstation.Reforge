@@ -1,6 +1,7 @@
 using Content.Client.Wires.Visualizers;
 using Content.Shared.Doors.Components;
 using Content.Shared.Doors.Systems;
+using Content.Shared.Power;
 using Robust.Client.Animations;
 using Robust.Client.GameObjects;
 
@@ -73,24 +74,19 @@ public sealed partial class FirelockSystem : SharedFirelockSystem
         if (!args.TryGetData<DoorState>(DoorVisuals.State, out var state))
             state = DoorState.Closed;
 
-        // The bolt strips are painted on the closed leaves, never on the frame.
-        var boltedVisible = state is DoorState.Closed or DoorState.Denying
+        // ClosedLights can still describe the last pressure check after the leaves retract.
+        var powered = args.TryGetData<bool>(PowerDeviceVisuals.Powered, out var power) && power;
+        var warningLightsVisible = powered && state is DoorState.Closed or DoorState.Denying;
+        var boltedVisible = warningLightsVisible
             && args.TryGetData<bool>(DoorVisuals.BoltLights, out var lights) && lights;
-        var unlitVisible =
-            state == DoorState.Closing
-            || state == DoorState.Opening
-            || state == DoorState.Denying
-            || args.TryGetData<bool>(DoorVisuals.ClosedLights, out var closedLights) && closedLights;
+        var unlitVisible = powered && (state is DoorState.Closing or DoorState.Opening or DoorState.Denying
+            || state == DoorState.Closed && args.TryGetData<bool>(DoorVisuals.ClosedLights, out var closedLights) && closedLights);
 
         if (_sprite.LayerMapTryGet((ent, args.Sprite), DoorVisualLayers.BaseUnlit, out var unlitLayer, logMissing: false))
             _sprite.LayerSetVisible((ent, args.Sprite), unlitLayer, unlitVisible && !boltedVisible);
 
         if (_sprite.LayerMapTryGet((ent, args.Sprite), DoorVisualLayers.BaseBolted, out var boltedLayer, logMissing: false))
             _sprite.LayerSetVisible((ent, args.Sprite), boltedLayer, boltedVisible);
-
-        var warningLightsVisible =
-            state == DoorState.Closed
-            || state == DoorState.Denying;
 
         if (_sprite.LayerMapTryGet((ent, args.Sprite), FirelockVisualLayersPressure.Base, out var pressureLayerIndex, logMissing: false))
         {

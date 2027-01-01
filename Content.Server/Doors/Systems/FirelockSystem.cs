@@ -7,6 +7,7 @@ using Content.Server.Shuttles.Components;
 using Content.Shared.Atmos;
 using Content.Shared.Atmos.Components;
 using Content.Shared.Atmos.Monitor;
+using Content.Shared.Doors;
 using Content.Shared.Doors.Components;
 using Content.Shared.Doors.Systems;
 using Content.Shared.Power;
@@ -37,12 +38,27 @@ namespace Content.Server.Doors.Systems
 
             SubscribeLocalEvent<FirelockComponent, AtmosAlarmEvent>(OnAtmosAlarm);
             SubscribeLocalEvent<FirelockComponent, PowerChangedEvent>(PowerChanged);
+            SubscribeLocalEvent<FirelockComponent, DoorStateChangedEvent>(OnStateChanged);
         }
 
         private void PowerChanged(EntityUid uid, FirelockComponent component, ref PowerChangedEvent args)
         {
             component.Powered = args.Powered;
             Dirty(uid, component);
+            if (!args.Powered)
+                ClearWarningLight(uid);
+        }
+
+        private void OnStateChanged(Entity<FirelockComponent> ent, ref DoorStateChangedEvent args)
+        {
+            if (args.State is not (DoorState.Closed or DoorState.Denying))
+                ClearWarningLight(ent.Owner);
+        }
+
+        private void ClearWarningLight(EntityUid uid)
+        {
+            if (_pointLightQuery.TryComp(uid, out var light))
+                _pointLight.SetEnabled(uid, false, light);
         }
 
         public override void Update(float frameTime)
@@ -85,7 +101,7 @@ namespace Content.Server.Doors.Systems
 
                     if (_pointLightQuery.TryComp(uid, out var pointLight))
                     {
-                        _pointLight.SetEnabled(uid, fire | pressure, pointLight);
+                        _pointLight.SetEnabled(uid, firelock.Powered && firelock.IsLocked, pointLight);
                     }
                 }
             }

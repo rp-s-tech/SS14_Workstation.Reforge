@@ -4,6 +4,7 @@ using Content.Client.Localizations;
 using Content.Shared.Clothing;
 using Content.Client.Computer.Visualizers;
 using Content.Shared.Doors.Components;
+using Content.Shared.Doors.Systems;
 using Content.Shared.Power;
 using Robust.Client.GameObjects;
 using Robust.Shared.Localization;
@@ -17,16 +18,33 @@ public sealed partial class SpriteOverrideEquipmentTest
     {
         var sprites = Client.System<SpriteSystem>();
         var appearance = Client.System<AppearanceSystem>();
-        foreach (var prototype in new[] { "Firelock", "FirelockGlass" })
+        foreach (var prototype in new[] { "Firelock", "FirelockGlass", "FirelockEdge" })
         {
             var uid = CSpawn(prototype);
-            var bolt = sprites.LayerMapGet(uid, DoorVisualLayers.BaseBolted);
-            appearance.SetData(uid, DoorVisuals.BoltLights, true);
+            var pressure = sprites.LayerMapGet(uid, FirelockVisualLayersPressure.Base);
+            var temperature = sprites.LayerMapGet(uid, FirelockVisualLayersTemperature.Base);
+            appearance.SetData(uid, FirelockVisuals.PressureWarning, true);
+            appearance.SetData(uid, FirelockVisuals.TemperatureWarning, true);
+            appearance.SetData(uid, DoorVisuals.ClosedLights, true);
+            foreach (var powered in new[] { true, false })
+            foreach (var bolted in new[] { true, false })
             foreach (var state in new[] { DoorState.Closed, DoorState.Opening, DoorState.Open, DoorState.Closing, DoorState.Closed })
             {
+                appearance.SetData(uid, PowerDeviceVisuals.Powered, powered);
+                appearance.SetData(uid, DoorVisuals.BoltLights, bolted);
                 appearance.SetData(uid, DoorVisuals.State, state);
                 appearance.OnChangeData(uid, CComp<SpriteComponent>(uid));
-                CheckLayer(uid, bolt, "bolted_unlit", state == DoorState.Closed);
+                var warning = powered && state == DoorState.Closed;
+                CheckLayer(uid, pressure, "pressure_unlit", warning);
+                CheckLayer(uid, temperature, "temperature_unlit", warning);
+                if (prototype == "FirelockEdge")
+                    continue;
+
+                CheckLayer(uid, sprites.LayerMapGet(uid, DoorVisualLayers.BaseBolted), "bolted_unlit", warning && bolted);
+                var light = sprites.LayerMapGet(uid, DoorVisualLayers.BaseUnlit);
+                Assert.That(sprites.TryGetLayer(uid, light, out var layer, false), Is.True);
+                Assert.That(layer!.Visible, Is.EqualTo(powered && state != DoorState.Open && !(warning && bolted)),
+                    $"{prototype} {state} powered={powered} bolted={bolted}");
             }
         }
 
@@ -44,6 +62,19 @@ public sealed partial class SpriteOverrideEquipmentTest
                 appearance.SetData(uid, DoorVisuals.BoltLights, locked);
                 appearance.SetData(uid, DoorVisuals.EmergencyLights, true);
                 appearance.OnChangeData(uid, sprite);
+            }
+
+            var access = sprites.LayerMapGet(uid, DoorVisualLayers.BaseUnlit);
+            foreach (var state in new[] { DoorState.Opening, DoorState.Closing })
+            {
+                foreach (var powered in new[] { true, false })
+                {
+                    Show(state, powered, false);
+                    Assert.That(sprites.TryGetLayer(uid, access, out var layer, false), Is.True);
+                    Assert.That(layer!.Visible, Is.EqualTo(powered), $"{prototype} {state} powered={powered}");
+                    CheckLayer(uid, bolt, "bolted_unlit", false);
+                    CheckLayer(uid, emergency, "emergency_unlit", false);
+                }
             }
 
             Show(DoorState.Open, true, true);
