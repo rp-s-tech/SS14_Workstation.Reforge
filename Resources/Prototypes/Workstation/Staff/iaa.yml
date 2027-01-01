@@ -1,0 +1,110 @@
+- type: playTimeTracker
+  id: JobIAA
+
+- type: job
+  id: IAA
+  name: job-name-iaa
+  description: job-description-iaa
+  playTimeTracker: JobIAA
+  requirements:
+  - !type:DepartmentTimeRequirement
+    department: Command
+    time: 10h
+  - !type:DepartmentTimeRequirement
+    department: Security
+    time: 10h
+  startingGear: IAAGear
+  icon: JobIconIAA
+  supervisors: job-supervisors-centcom
+  guides: [ SpaceLaw ]
+  access:
+  - Service
+  - Lawyer
+  - Brig
+  - Maintenance
+  special:
+  - !type:AddImplantSpecial
+    implants: [ MindShieldImplant ]
+
+- type: startingGear
+  id: IAAGear
+  equipment:
+    shoes: ClothingShoesBootsLaceup
+    id: IAAPDA
+    ears: ClothingHeadsetService
+  inhand:
+  - BriefcaseBrownFilled
+  storage:
+    back:
+    - RubberStampIAA
+    - BookSpaceLaw
+
+- type: roleLoadout
+  id: JobIAA
+  groups:
+  - GroupTankHarness
+  - IAAUniform
+  - CommonBackpack
+  - Glasses
+  - AssistiveItems
+  - Survival
+  - Trinkets
+  - GroupSpeciesBreathTool
+
+- type: loadoutGroup
+  id: IAAUniform
+  name: ws-iaa-uniform
+  loadouts:
+  - LawyerJumpsuit
+  - LawyerJumpskirt
+  - LawyerJumpsuitBlue
+  - LawyerJumpskirtBlue
+
+- type: chameleonOutfit
+  id: IAAChameleonOutfit
+  job: IAA
+  hasMindShield: true
+  equipment:
+    head: ClothingHeadHatBowlerHat
+    eyes: ClothingEyesGlassesCheapSunglasses
+    mask: ClothingMaskBreath
+    outerClothing: ClothingOuterWinterColorBlack
+    gloves: ClothingHandsGlovesColorBlack
+
+- type: jobIcon
+  parent: JobIcon
+  id: JobIconIAA
+  icon:
+    sprite: /Textures/Interface/Misc/job_icons.rsi
+    state: Lawyer
+  jobName: job-name-iaa
+
+- type: entity
+  parent: LawyerIDCard
+  id: IAAIDCard
+  name: internal affairs agent ID card
+  components:
+  - type: PresetIdCard
+    job: IAA
+
+- type: entity
+  parent: LawyerPDA
+  id: IAAPDA
+  name: internal affairs agent PDA
+  description: For recording complaints and taking witness statements.
+  components:
+  - type: Pda
+    id: IAAIDCard
+  - type: PdaBorderColor
+    borderColor: "#233D57"
+
+- type: entity
+  parent: RubberStampLawyer
+  id: RubberStampIAA
+  name: internal affairs agent rubber stamp
+  description: For certifying internal affairs reports.
+  components:
+  - type: Stamp
+    stampedName: stamp-component-stamped-name-iaa
+    stampedColor: "#30496B"
+    stampState: paper_stamp-lawyer

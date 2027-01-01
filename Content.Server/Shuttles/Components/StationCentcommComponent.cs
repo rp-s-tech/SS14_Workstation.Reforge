@@ -15,8 +15,13 @@ public sealed partial class StationCentcommComponent : Component
     [DataField]
     public float ShuttleIndex;
 
+    public static readonly ResPath DefaultMap = new("/Maps/centcomm.yml");
+
     [DataField]
-    public ResPath Map = new("/Maps/centcomm.yml");
+    public ResPath Map = DefaultMap;
+
+    /// <summary>The layout selected for this round, independent of later configuration changes.</summary>
+    public ResPath? LoadedMapPath;
 
     /// <summary>
     /// Centcomm entity that was loaded.

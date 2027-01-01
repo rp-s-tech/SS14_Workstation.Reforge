@@ -106,12 +106,26 @@ public abstract partial class SharedXenoArtifactSystem
 
         var nodeComponent = nodeEnt.Value.Comp;
         nodeComponent.Depth = depth;
-        nodeComponent.TriggerTip = trigger.Name;
+        nodeComponent.TriggerTip = $"ent-{trigger.ID}";
 
         EntityManager.AddComponents(nodeEnt.Value, trigger.Components);
 
         Dirty(nodeEnt.Value);
         return nodeEnt.Value;
+    }
+
+    // Older maps store the already translated name. Resolve new nodes in the reader's
+    // locale, including prototypes whose English name only exists in YAML.
+    public string GetTriggerTip(XenoArtifactNodeComponent node)
+    {
+        if (node.TriggerTip is not { } tip)
+            return Loc.GetString("ws-toolshed-xenoartifact-trigger-unknown");
+
+        if (tip.Id.StartsWith("ent-", StringComparison.Ordinal) &&
+            ProtoMan.TryIndex<EntityPrototype>(tip.Id[4..], out var trigger))
+            return trigger.Name;
+
+        return Loc.TryGetString(tip.Id, out var text) ? text : tip.Id;
     }
 
     /// <summary> Checks if all predecessor nodes are marked as 'unlocked'. </summary>

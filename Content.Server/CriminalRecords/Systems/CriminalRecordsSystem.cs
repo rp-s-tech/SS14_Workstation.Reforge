@@ -12,6 +12,8 @@ using Content.Shared.StationRecords.Systems;
 
 namespace Content.Server.CriminalRecords.Systems;
 
+public sealed record CriminalStatusChangedEvent(StationRecordKey Key);
+
 /// <summary>
 ///     Criminal records
 ///
@@ -69,10 +71,11 @@ public sealed partial class CriminalRecordsSystem : SharedCriminalRecordsSystem
         record.Status = status;
         record.Reason = reason;
         record.InitiatorName = initiatorName;
+        RaiseLocalEvent(new CriminalStatusChangedEvent(key));
 
         var name = _records.RecordName(key);
         if (name != string.Empty)
-            UpdateCriminalIdentity(name, status);
+            UpdateCriminalIdentity(name);
 
         _records.Synchronize(key);
 

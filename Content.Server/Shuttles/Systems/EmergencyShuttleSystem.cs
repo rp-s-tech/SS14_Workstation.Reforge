@@ -16,6 +16,7 @@ using Content.Server.Shuttles.Components;
 using Content.Server.Shuttles.Events;
 using Content.Server.Station.Events;
 using Content.Server.Station.Systems;
+using Content.Server.Workstation.CentCom;
 using Content.Shared.Access.Systems;
 using Content.Shared.CCVar;
 using Content.Shared.Database;
@@ -115,10 +116,23 @@ public sealed partial class EmergencyShuttleSystem : SharedEmergencyShuttleSyste
 
     private void ClearCentcomm(StationCentcommComponent component)
     {
-        QueueDel(component.Entity);
-        QueueDel(component.MapEntity);
+        var grid = component.Entity;
+        var map = component.MapEntity;
         component.Entity = null;
         component.MapEntity = null;
+        component.LoadedMapPath = null;
+        component.ShuttleIndex = 0;
+
+        // A station can be removed while another station still evacuates to the same grid.
+        var query = AllEntityQuery<StationCentcommComponent>();
+        while (query.MoveNext(out var other))
+        {
+            if (map != null && other.MapEntity == map)
+                return;
+        }
+
+        QueueDel(grid);
+        QueueDel(map);
     }
 
     private void SetEmergencyShuttleEnabled(bool value)
@@ -499,11 +513,19 @@ public sealed partial class EmergencyShuttleSystem : SharedEmergencyShuttleSyste
             return;
         }
 
-        // Check for existing centcomms and just point to that
+        if (string.IsNullOrEmpty(component.Map.ToString()))
+        {
+            Log.Warning("No CentComm map found, skipping setup.");
+            return;
+        }
+
+        // Share the first station's destination even if the setting changes mid-round.
+        // A station with an explicit alternative route keeps its own layout.
         var query = AllEntityQuery<StationCentcommComponent>();
         while (query.MoveNext(out var otherComp))
         {
-            if (otherComp == component)
+            if (otherComp == component || otherComp.Map != component.Map ||
+                otherComp.MapEntity == null && otherComp.Entity == null)
                 continue;
 
             if (!Exists(otherComp.MapEntity) || !Exists(otherComp.Entity))
@@ -515,20 +537,20 @@ public sealed partial class EmergencyShuttleSystem : SharedEmergencyShuttleSyste
 
             component.MapEntity = otherComp.MapEntity;
             component.Entity = otherComp.Entity;
+            component.LoadedMapPath = otherComp.LoadedMapPath;
             component.ShuttleIndex = otherComp.ShuttleIndex;
             return;
         }
 
-        if (string.IsNullOrEmpty(component.Map.ToString()))
-        {
-            Log.Warning("No CentComm map found, skipping setup.");
-            return;
-        }
-
+        var path = component.Map == StationCentcommComponent.DefaultMap &&
+                   ConfigManager.GetCVar(WorkstationCentComCVars.Enabled)
+            ? WorkstationCentComCVars.MapPath
+            : component.Map;
         var map = _mapSystem.CreateMap(out var mapId);
-        if (!_loader.TryLoadGrid(mapId, component.Map, out var grid))
+        if (!_loader.TryLoadGrid(mapId, path, out var grid))
         {
-            Log.Error($"Failed to set up centcomm grid!");
+            Log.Error($"Failed to set up centcomm grid from {path}!");
+            QueueDel(map);
             return;
         }
 
@@ -556,10 +578,25 @@ public sealed partial class EmergencyShuttleSystem : SharedEmergencyShuttleSyste
         }
 
         component.MapEntity = map;
+        component.LoadedMapPath = path;
         _metaData.SetEntityName(map, Loc.GetString("map-name-centcomm"));
         component.Entity = grid;
         _shuttle.TryAddFTLDestination(mapId, true, out _);
-        Log.Info($"Created centcomm grid {ToPrettyString(grid)} on map {ToPrettyString(map)} for station {ToPrettyString(station)}");
+        Log.Info($"Created centcomm grid {ToPrettyString(grid)} from {path} on map {ToPrettyString(map)} for station {ToPrettyString(station)}");
+    }
+
+    /// <summary>Returns the active Central Command grid for this station only.</summary>
+    public EntityUid? GetCentcommGrid(EntityUid station)
+    {
+        if (!TryComp<StationCentcommComponent>(station, out var destination) ||
+            destination.Entity is not { } grid || destination.MapEntity is not { } map ||
+            TerminatingOrDeleted(station) || TerminatingOrDeleted(grid) || TerminatingOrDeleted(map) ||
+            EntityManager.IsQueuedForDeletion(station) || EntityManager.IsQueuedForDeletion(grid) ||
+            EntityManager.IsQueuedForDeletion(map) || !HasComp<MapGridComponent>(grid) ||
+            Transform(grid).MapUid != map)
+            return null;
+
+        return grid;
     }
 
     public HashSet<EntityUid> GetCentcommMaps()

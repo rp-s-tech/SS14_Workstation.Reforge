@@ -172,7 +172,9 @@ public abstract partial class SharedRoleSystem : EntitySystem
 
         // RoleType refresh, Role time tracking, Update Admin playerlist
 
-        var message = new RoleAddedEvent(mindId, mind, update, silent);
+        // A ghost takeover adds the job before the supplementary mind roles.
+        // Only the job itself should introduce the player to their department.
+        var message = new RoleAddedEvent(mindId, mind, update, silent || !HasComp<JobRoleComponent>(mindRoleId.Value));
         RaiseLocalEvent(mindId, message, true);
 
         var name = Loc.GetString(protoEnt.Name);

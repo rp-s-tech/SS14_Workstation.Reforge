@@ -25,6 +25,9 @@ public struct NewsArticle
 
     [ViewVariables]
     public TimeSpan ShareTime;
+
+    // Station orders and operator bulletins are in-game communications, not press releases.
+    public bool StationOnly;
 }
 
 [ByRefEvent]

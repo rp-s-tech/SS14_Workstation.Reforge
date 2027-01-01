@@ -15,6 +15,8 @@ using Robust.Shared.Random;
 
 namespace Content.Server.Access.Systems;
 
+public sealed record IdCardExpiredEvent;
+
 public sealed partial class IdCardSystem : SharedIdCardSystem
 {
     [Dependency] private PopupSystem _popupSystem = default!;
@@ -101,6 +103,7 @@ public sealed partial class IdCardSystem : SharedIdCardSystem
         if (!base.ExpireId(ent))
             return false;
 
+        RaiseLocalEvent(ent.Owner, new IdCardExpiredEvent());
         if (ent.Comp.ExpireMessage != null)
         {
             _chat.TrySendInGameICMessage(

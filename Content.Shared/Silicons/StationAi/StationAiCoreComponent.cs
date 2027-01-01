@@ -26,6 +26,10 @@ public sealed partial class StationAiCoreComponent : Component
     [DataField, AutoNetworkedField]
     public EntityUid? RemoteEntity;
 
+    /// <summary>Server-side limit on nav map visibility queries, including rejected jumps.</summary>
+    [ViewVariables]
+    public TimeSpan NextNavigationRequest;
+
     /// <summary>
     /// Prototype that represents the 'eye' of the AI
     /// </summary>

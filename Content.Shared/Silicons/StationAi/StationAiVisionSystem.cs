@@ -62,7 +62,8 @@ public sealed partial class StationAiVisionSystem : EntitySystem
     /// <summary>
     /// Returns whether a tile is accessible based on vision.
     /// </summary>
-    public bool IsAccessible(Entity<BroadphaseComponent, MapGridComponent> grid, Vector2i tile, float expansionSize = 8.5f, bool fastPath = false)
+    public bool IsAccessible(Entity<BroadphaseComponent, MapGridComponent> grid, Vector2i tile,
+        float expansionSize = 8.5f, bool fastPath = false, Func<EntityUid, bool>? includeSource = null)
     {
         _viewportTiles.Clear();
         _opaque.Clear();
@@ -79,7 +80,7 @@ public sealed partial class StationAiVisionSystem : EntitySystem
 
         foreach (var seed in _seeds)
         {
-            if (!seed.Comp.Enabled)
+            if (!seed.Comp.Enabled || includeSource != null && !includeSource(seed.Owner))
                 continue;
 
             if (seed.Comp.NeedsPower && !_power.IsPowered(seed.Owner))
@@ -91,7 +92,7 @@ public sealed partial class StationAiVisionSystem : EntitySystem
             _job.Data.Add(seed);
         }
 
-        if (_seeds.Count == 0)
+        if (_job.Data.Count == 0)
             return false;
 
         // Skip occluders step if we're just doing range checks.

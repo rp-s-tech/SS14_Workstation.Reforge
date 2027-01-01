@@ -82,6 +82,8 @@ public sealed partial class ServerStationJobsSystem : StationJobsSystem
     [SubscribeLocalEvent]
     private void OnStationPostInit(ref StationPostInitEvent ev)
     {
+        AddWorkstationJobs(ev.Station.Owner);
+
         // Station data receives the game map's job-weight profile during station initialization.
         UpdateJobsAvailable();
     }

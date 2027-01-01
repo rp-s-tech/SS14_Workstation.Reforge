@@ -1,0 +1,106 @@
+- type: playTimeTracker
+  id: JobSeniorOfficer
+
+- type: job
+  id: SeniorOfficer
+  name: job-name-senior-officer
+  description: job-description-senior-officer
+  playTimeTracker: JobSeniorOfficer
+  requirements:
+  - !type:RoleTimeRequirement
+    role: JobWarden
+    time: 6h
+  - !type:RoleTimeRequirement
+    role: JobDetective
+    time: 3h
+  - !type:RoleTimeRequirement
+    role: JobSecurityOfficer
+    time: 6h
+  startingGear: SeniorOfficerGear
+  icon: JobIconSeniorOfficer
+  supervisors: job-supervisors-hos
+  guides: [ Security ]
+  access:
+  - Security
+  - Brig
+  - Maintenance
+  - Service
+  - External
+  - Cryogenics
+  special:
+  - !type:AddImplantSpecial
+    implants: [ MindShieldImplant ]
+
+# PresetIdCard reapplies the configured job when extended access is enabled.
+# Vanilla senior cards inherit the ordinary employee's job.
+- type: entity
+  parent: SeniorOfficerIDCard
+  id: WorkstationSeniorOfficerIDCard
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: PresetIdCard
+    job: SeniorOfficer
+
+- type: entity
+  parent: SeniorOfficerPDA
+  id: WorkstationSeniorOfficerPDA
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Pda
+    id: WorkstationSeniorOfficerIDCard
+
+- type: startingGear
+  id: SeniorOfficerGear
+  equipment:
+    id: WorkstationSeniorOfficerPDA
+    ears: ClothingHeadsetSecurity
+    eyes: ClothingEyesGlassesSecurity
+    pocket1: WeaponPistolMk58
+  storage:
+    back:
+    - Flash
+    - MagazinePistol
+
+- type: roleLoadout
+  id: JobSeniorOfficer
+  groups:
+  - SecurityHead
+  - WorkstationSeniorOfficerUniform
+  - SecurityBackpack
+  - SecurityOuterClothing
+  - SecurityShoes
+  - SecurityBelt
+  - AssistiveItems
+  - SurvivalSecurity
+  - Trinkets
+  - SecurityJobTrinkets
+  - GroupSpeciesBreathToolSecurity
+
+# The ordinary job's senior uniforms have a separate playtime unlock.
+# Mentors already qualify through their job requirements.
+- type: loadoutGroup
+  id: WorkstationSeniorOfficerUniform
+  name: ws-mentor-uniform
+  loadouts:
+  - WorkstationSeniorOfficerJumpsuit
+  - WorkstationSeniorOfficerJumpskirt
+
+- type: loadout
+  id: WorkstationSeniorOfficerJumpsuit
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitSeniorOfficer
+
+- type: loadout
+  id: WorkstationSeniorOfficerJumpskirt
+  equipment:
+    jumpsuit: ClothingUniformJumpskirtSeniorOfficer
+
+- type: chameleonOutfit
+  id: SeniorOfficerChameleonOutfit
+  job: SeniorOfficer
+  hasMindShield: true
+  equipment:
+    head: ClothingHeadHatBeretSecurity
+    mask: ClothingMaskGasSecurity
+    neck: Dinkystar
+    gloves: ClothingHandsGlovesColorBlack

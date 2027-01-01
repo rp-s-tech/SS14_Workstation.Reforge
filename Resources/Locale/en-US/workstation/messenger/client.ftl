@@ -1,0 +1,14 @@
+ws-messenger-refresh = Refresh
+ws-messenger-search = Search by name, job or number
+ws-messenger-back = Contacts
+ws-messenger-compose = Write a message…
+ws-messenger-send = Send
+ws-messenger-you = You
+ws-messenger-no-card = No address assigned
+ws-messenger-online = Online
+ws-messenger-offline = Offline
+ws-messenger-empty = No contacts found.
+ws-messenger-first = No messages yet.
+ws-messenger-unavailable = This contact is offline. Refresh your contacts.
+ws-messenger-sending = Sending…
+ws-messenger-timeout = No confirmation received. Refresh the conversation before trying again.

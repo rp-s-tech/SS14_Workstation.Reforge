@@ -1,0 +1,24 @@
+ent-WorkstationCentComConsole = Central Command operator console
+    .desc = Select a station to review reports, issue replies and publish announcements.
+ent-WorkstationCentComConsoleCircuitboard = Central Command operator console board
+    .desc = A printed circuit board for a Central Command operator console.
+
+ws-cc-console-open = Central Command correspondence
+ws-cc-console-restricted = Only Central Command operators wearing their ID can use this console.
+ws-cc-console-no-route = Station unavailable. Refresh the station list.
+ws-cc-console-stale = The station or order has changed. Check the recipient and text before sending.
+ws-cc-console-accepted = Request accepted.
+ws-cc-console-response-rejected = Enter the reason on one line. Allow two minutes between requests.
+ws-cc-console-rejected = Request denied. Check the document and try again later.
+ws-cc-console-history = { $time } · #{ $id } · Order #{ $order } · { $action }
+ws-cc-console-history-unassigned = { $time } · #{ $id } · { $action }
+ws-cc-console-event-issued = Order issued
+ws-cc-console-event-reprinted = Copy requested
+ws-cc-console-event-printed = Document printed
+ws-cc-console-event-report = Captain's report
+ws-cc-console-event-reply = Central Command reply
+ws-cc-console-event-cancelled = Order cancelled
+ws-cc-console-event-form = Report form
+ws-cc-console-event-incomingfax = Incoming fax with unverified signature
+ws-cc-console-delivery = Delivery · Printed { $printed } · Queued { $queued } · Unavailable { $missing }
+ws-cc-console-copy = Central Command copy · Printed { $printed } · Queued { $queued } · Unavailable { $missing }

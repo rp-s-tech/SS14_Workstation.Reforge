@@ -37,6 +37,8 @@ public sealed partial class CrewMonitoringWindow : FancyWindow
     {
         RobustXamlLoader.Load(this);
         IoCManager.InjectDependencies(this);
+        SetSize = Vector2.Clamp(UserInterfaceManager.WindowRoot.Size - new Vector2(16),
+            MinSize, new Vector2(1210, 700));
 
         _transformSystem = _entManager.System<SharedTransformSystem>();
         _spriteSystem = _entManager.System<SpriteSystem>();

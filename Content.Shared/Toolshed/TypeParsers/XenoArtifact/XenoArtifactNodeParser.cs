@@ -32,9 +32,7 @@ public sealed partial class XenoArtifactNodeParser : CustomCompletionParser<(Ent
                 {
                     var metadata = _entityManager.GetComponent<MetaDataComponent>(node);
                     var effect = metadata.EntityDescription;
-                    var trigger = node.Comp.TriggerTip.HasValue
-                        ? Loc.GetString(node.Comp.TriggerTip)
-                        : Loc.GetString("ws-toolshed-xenoartifact-trigger-unknown");
+                    var trigger = artifact.GetTriggerTip(node.Comp);
                     return new CompletionOption(
                         node.Owner.ToString(),
                         Loc.GetString(

@@ -1,0 +1,16 @@
+- type: entity
+  parent: BasePDACartridge
+  id: WorkstationMessengerCartridge
+  name: station messenger cartridge
+  description: Exchange private messages over the station's telecommunications network.
+  components:
+  - type: Sprite
+    state: cart-y
+  - type: UIFragment
+    ui: !type:MessengerUi
+  - type: Cartridge
+    programName: ws-messenger-server-program
+    icon:
+      sprite: Structures/mailbox.rsi
+      state: icon
+  - type: MessengerCartridge

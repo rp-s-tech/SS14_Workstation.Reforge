@@ -45,7 +45,8 @@ namespace Content.Client.LateJoin
 
         public LateJoinGui()
         {
-            MinSize = SetSize = new Vector2(360, 560);
+            MinSize = new Vector2(360, 560);
+            SetSize = new Vector2(500, 560);
             IoCManager.InjectDependencies(this);
             _sprites = _entitySystem.GetEntitySystem<SpriteSystem>();
             _crewManifest = _entitySystem.GetEntitySystem<CrewManifestSystem>();
@@ -238,6 +239,8 @@ namespace Content.Client.LateJoin
 
                         var jobLabel = new Label
                         {
+                            HorizontalExpand = true,
+                            ClipText = true,
                             Margin = new Thickness(5f, 0, 0, 0)
                         };
 
@@ -372,6 +375,7 @@ namespace Content.Client.LateJoin
             JobLabel.Text = Amount != null ?
                 Loc.GetString("late-join-gui-job-slot-capped", ("jobName", JobLocalisedName), ("amount", Amount)) :
                 Loc.GetString("late-join-gui-job-slot-uncapped", ("jobName", JobLocalisedName));
+            JobLabel.ToolTip = JobLabel.Text;
         }
     }
 }

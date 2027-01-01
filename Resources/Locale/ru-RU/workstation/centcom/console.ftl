@@ -1,0 +1,24 @@
+ent-WorkstationCentComConsole = консоль оператора ЦК
+    .desc = Позволяет выбрать станцию, прочитать отчёты, отправить ответ и опубликовать объявление.
+ent-WorkstationCentComConsoleCircuitboard = плата консоли оператора ЦК
+    .desc = Печатная плата для консоли оператора Центрального командования.
+
+ws-cc-console-open = Переписка с ЦК
+ws-cc-console-restricted = Консоль доступна только оператору ЦК с надетой ID-картой.
+ws-cc-console-no-route = Связь со станцией недоступна. Обновите список станций.
+ws-cc-console-stale = Станция или приказ изменились. Проверьте адресата и текст перед отправкой.
+ws-cc-console-accepted = Запрос принят.
+ws-cc-console-response-rejected = Укажите причину в одну строку. Между заявками должно пройти две минуты.
+ws-cc-console-rejected = Запрос отклонён. Проверьте документ и повторите попытку позже.
+ws-cc-console-history = { $time } · №{ $id } · Приказ №{ $order } · { $action }
+ws-cc-console-history-unassigned = { $time } · №{ $id } · { $action }
+ws-cc-console-event-issued = Приказ выдан
+ws-cc-console-event-reprinted = Запрошена копия
+ws-cc-console-event-printed = Документ распечатан
+ws-cc-console-event-report = Отчёт капитана
+ws-cc-console-event-reply = Ответ ЦК
+ws-cc-console-event-cancelled = Приказ отменён
+ws-cc-console-event-form = Бланк отчёта
+ws-cc-console-event-incomingfax = Входящий факс без подтверждения подписи
+ws-cc-console-delivery = Печать · Готово { $printed } · В очереди { $queued } · Недоступно { $missing }
+ws-cc-console-copy = Копия для ЦК · Готово { $printed } · В очереди { $queued } · Недоступно { $missing }

@@ -1,0 +1,98 @@
+- type: playTimeTracker
+  id: JobSeniorResearcher
+
+- type: job
+  id: SeniorResearcher
+  name: job-name-senior-researcher
+  description: job-description-senior-researcher
+  playTimeTracker: JobSeniorResearcher
+  requirements:
+  - !type:RoleTimeRequirement
+    role: JobResearchDirector
+    time: 12h
+  - !type:DepartmentTimeRequirement
+    department: Science
+    time: 30h
+  - !type:OverallPlaytimeRequirement
+    time: 70h
+  startingGear: SeniorResearcherGear
+  icon: JobIconSeniorResearcher
+  supervisors: job-supervisors-rd
+  guides: [ Science ]
+  access:
+  - Research
+  - Maintenance
+  special:
+  - !type:AddImplantSpecial
+    implants: [ MindShieldImplant ]
+
+# PresetIdCard reapplies the configured job when extended access is enabled.
+# Vanilla senior cards inherit the ordinary employee's job.
+- type: entity
+  parent: SeniorResearcherIDCard
+  id: WorkstationSeniorResearcherIDCard
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: PresetIdCard
+    job: SeniorResearcher
+
+- type: entity
+  parent: SeniorResearcherPDA
+  id: WorkstationSeniorResearcherPDA
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Pda
+    id: WorkstationSeniorResearcherIDCard
+
+- type: startingGear
+  id: SeniorResearcherGear
+  equipment:
+    id: WorkstationSeniorResearcherPDA
+    head: ClothingHeadHatBeretRND
+    outerClothing: ClothingOuterCoatLabSeniorResearcher
+    belt: ClothingBeltUtilityEngineering
+    ears: ClothingHeadsetScience
+
+- type: roleLoadout
+  id: JobSeniorResearcher
+  groups:
+  - GroupTankHarness
+  - ScientistNeck
+  - WorkstationSeniorResearcherUniform
+  - ScientistBackpack
+  - ScientistGloves
+  - ScientistShoes
+  - Glasses
+  - AssistiveItems
+  - Survival
+  - Trinkets
+  - GroupSpeciesBreathTool
+
+# The ordinary job's senior uniforms have a separate playtime unlock.
+# Mentors already qualify through their job requirements.
+- type: loadoutGroup
+  id: WorkstationSeniorResearcherUniform
+  name: ws-mentor-uniform
+  loadouts:
+  - WorkstationSeniorResearcherJumpsuit
+  - WorkstationSeniorResearcherJumpskirt
+
+- type: loadout
+  id: WorkstationSeniorResearcherJumpsuit
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitSeniorResearcher
+
+- type: loadout
+  id: WorkstationSeniorResearcherJumpskirt
+  equipment:
+    jumpsuit: ClothingUniformJumpskirtSeniorResearcher
+
+- type: chameleonOutfit
+  id: SeniorResearcherChameleonOutfit
+  job: SeniorResearcher
+  hasMindShield: true
+  equipment:
+    eyes: ClothingEyesGlassesCheapSunglasses
+    mask: ClothingMaskGas
+    neck: ClothingNeckTieSci
+    gloves: ClothingHandsGlovesLatex

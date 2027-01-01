@@ -73,6 +73,7 @@ public sealed partial class NewsSystem : SharedNewsSystem
 
         _cfg.OnValueChanged(CCVars.DiscordNewsWebhookSendDuringRound, value => _webhookSendDuringRound = value, true);
         SubscribeLocalEvent<RoundEndMessageEvent>(OnRoundEndMessageEvent);
+        SubscribeLocalEvent<RoundRestartCleanupEvent>(OnRoundRestart);
 
         // News writer
         SubscribeLocalEvent<NewsWriterComponent, MapInitEvent>(OnMapInit);
@@ -122,10 +123,10 @@ public sealed partial class NewsSystem : SharedNewsSystem
 
     private void OnWriteUiDeleteMessage(Entity<NewsWriterComponent> ent, ref NewsWriterDeleteMessage msg)
     {
-        if (!TryGetArticles(ent, out var articles))
+        if (!TryGetArticles(ent, out var articles, out var station))
             return;
 
-        if (msg.ArticleNum >= articles.Count)
+        if (msg.ArticleNum < 0 || msg.ArticleNum >= articles.Count)
             return;
 
         var article = articles[msg.ArticleNum];
@@ -143,16 +144,18 @@ public sealed partial class NewsSystem : SharedNewsSystem
         {
             _popup.PopupEntity(Loc.GetString("news-write-no-access-popup"), ent, PopupType.SmallCaution);
             _audio.PlayPvs(ent.Comp.NoAccessSound, ent);
+            return;
         }
 
         var args = new NewsArticleDeletedEvent();
         var query = EntityQueryEnumerator<NewsReaderCartridgeComponent>();
         while (query.MoveNext(out var readerUid, out _))
         {
-            RaiseLocalEvent(readerUid, ref args);
+            if (IsReaderAtStation(readerUid, station))
+                RaiseLocalEvent(readerUid, ref args);
         }
 
-        UpdateWriterDevices();
+        UpdateWriterDevices(station);
     }
 
     private void OnRequestArticlesUiMessage(Entity<NewsWriterComponent> ent, ref NewsWriterArticlesRequestMessage msg)
@@ -189,16 +192,18 @@ public sealed partial class NewsSystem : SharedNewsSystem
     }
 
     /// <summary>
-    /// Set the alert level based on the station's entity ID.
+    /// Publish an article to the station that owns the supplied entity.
     /// </summary>
     /// <param name="uid">Entity on the station to which news will be added.</param>
     /// <param name="title">Title of the news article.</param>
     /// <param name="content">Content of the news article.</param>
     /// <param name="author">Author of the news article.</param>
     /// <param name="actor">Entity which caused the news article to publish. Used for admin logs.</param>
-    public bool TryAddNews(EntityUid uid, string title, string content, [NotNullWhen(true)] out NewsArticle? article, string? author = null, EntityUid? actor = null)
+    /// <param name="stationOnly">Keep the article out of live and end-of-round webhooks.</param>
+    public bool TryAddNews(EntityUid uid, string title, string content, [NotNullWhen(true)] out NewsArticle? article,
+        string? author = null, EntityUid? actor = null, bool stationOnly = false)
     {
-        if (!TryGetArticles(uid, out var articles))
+        if (!TryGetArticles(uid, out var articles, out var station))
         {
             article = null;
             return false;
@@ -209,7 +214,8 @@ public sealed partial class NewsSystem : SharedNewsSystem
             Title = title.Length <= MaxTitleLength ? title : $"{title[..MaxTitleLength]}...",
             Content = content.Length <= MaxContentLength ? content : $"{content[..MaxContentLength]}...",
             Author = author,
-            ShareTime = _ticker.RoundDuration()
+            ShareTime = _ticker.RoundDuration(),
+            StationOnly = stationOnly,
         };
 
         articles.Add(article.Value);
@@ -234,13 +240,14 @@ public sealed partial class NewsSystem : SharedNewsSystem
 
         while (query.MoveNext(out var readerUid, out _))
         {
-            RaiseLocalEvent(readerUid, ref args);
+            if (IsReaderAtStation(readerUid, station))
+                RaiseLocalEvent(readerUid, ref args);
         }
 
-        if (_webhookSendDuringRound)
+        if (_webhookSendDuringRound && !stationOnly)
             AddNewsSendWebhook(article.Value);
 
-        UpdateWriterDevices();
+        UpdateWriterDevices(station);
 
         return true;
     }
@@ -253,6 +260,14 @@ public sealed partial class NewsSystem : SharedNewsSystem
     #endregion
 
     #region Reader Event Handlers
+
+    private bool IsReaderAtStation(EntityUid reader, EntityUid station)
+    {
+        return TryComp<CartridgeComponent>(reader, out var cartridge)
+            && cartridge.LoaderUid is { } loader
+            && !TerminatingOrDeleted(loader)
+            && _station.GetOwningStation(loader) == station;
+    }
 
     private void OnArticlePublished(Entity<NewsReaderCartridgeComponent> ent, ref NewsArticlePublishedEvent args)
     {
@@ -283,20 +298,16 @@ public sealed partial class NewsSystem : SharedNewsSystem
         if (args is not NewsReaderUiMessageEvent message)
             return;
 
-        switch (message.Action)
-        {
-            case NewsReaderUiAction.Next:
-                NewsReaderLeafArticle(ent, 1);
-                break;
-            case NewsReaderUiAction.Prev:
-                NewsReaderLeafArticle(ent, -1);
-                break;
-            case NewsReaderUiAction.NotificationSwitch:
-                ent.Comp.NotificationOn = !ent.Comp.NotificationOn;
-                break;
-        }
+        if (message.Action == NewsReaderUiAction.NotificationSwitch)
+            ent.Comp.NotificationOn = !ent.Comp.NotificationOn;
 
-        UpdateReaderUi(ent, GetEntity(args.LoaderUid));
+        var offset = message.Action switch
+        {
+            NewsReaderUiAction.Next => 1,
+            NewsReaderUiAction.Prev => -1,
+            _ => 0,
+        };
+        UpdateReaderUi(ent, GetEntity(args.LoaderUid), offset);
     }
 
     private void OnReaderUiReady(Entity<NewsReaderCartridgeComponent> ent, ref CartridgeUiReadyEvent args)
@@ -305,15 +316,17 @@ public sealed partial class NewsSystem : SharedNewsSystem
     }
     #endregion
 
-    private bool TryGetArticles(EntityUid uid, [NotNullWhen(true)] out List<NewsArticle>? articles)
+    private bool TryGetArticles(EntityUid uid, [NotNullWhen(true)] out List<NewsArticle>? articles, out EntityUid station)
     {
-        if (_station.GetOwningStation(uid) is not { } station ||
-            !TryComp<StationNewsComponent>(station, out var stationNews))
+        if (_station.GetOwningStation(uid) is not { } owner ||
+            !TryComp<StationNewsComponent>(owner, out var stationNews))
         {
+            station = default;
             articles = null;
             return false;
         }
 
+        station = owner;
         articles = stationNews.Articles;
         return true;
     }
@@ -323,25 +336,32 @@ public sealed partial class NewsSystem : SharedNewsSystem
         if (!_ui.HasUi(ent, NewsWriterUiKey.Key))
             return;
 
-        if (!TryGetArticles(ent, out var articles))
+        if (!TryGetArticles(ent, out var articles, out _))
             return;
 
         var state = new NewsWriterBoundUserInterfaceState(articles.ToArray(), ent.Comp.PublishEnabled, ent.Comp.NextPublish, ent.Comp.DraftTitle, ent.Comp.DraftContent);
         _ui.SetUiState(ent.Owner, NewsWriterUiKey.Key, state);
     }
 
-    private void UpdateReaderUi(Entity<NewsReaderCartridgeComponent> ent, EntityUid loaderUid)
+    private void UpdateReaderUi(Entity<NewsReaderCartridgeComponent> ent, EntityUid loaderUid, int offset = 0)
     {
-        if (!TryGetArticles(ent, out var articles))
+        // The PDA has one UI state shared by all programs. Notifications must
+        // not replace the state of another program running in the foreground.
+        if (!TryComp<CartridgeLoaderComponent>(loaderUid, out var loader) || loader.ActiveProgram != ent.Owner)
             return;
 
-        NewsReaderLeafArticle(ent, 0);
-
-        if (articles.Count == 0)
+        if (!TryGetArticles(loaderUid, out var articles, out _) || articles.Count == 0)
         {
+            ent.Comp.ArticleNumber = 0;
             _cartridgeLoaderSystem.UpdateCartridgeUiState(loaderUid, new NewsReaderEmptyBoundUserInterfaceState(ent.Comp.NotificationOn));
             return;
         }
+
+        ent.Comp.ArticleNumber += offset;
+        if (ent.Comp.ArticleNumber >= articles.Count)
+            ent.Comp.ArticleNumber = 0;
+        if (ent.Comp.ArticleNumber < 0)
+            ent.Comp.ArticleNumber = articles.Count - 1;
 
         var state = new NewsReaderBoundUserInterfaceState(
             articles[ent.Comp.ArticleNumber],
@@ -352,26 +372,13 @@ public sealed partial class NewsSystem : SharedNewsSystem
         _cartridgeLoaderSystem.UpdateCartridgeUiState(loaderUid, state);
     }
 
-    private void NewsReaderLeafArticle(Entity<NewsReaderCartridgeComponent> ent, int leafDir)
-    {
-        if (!TryGetArticles(ent, out var articles))
-            return;
-
-        ent.Comp.ArticleNumber += leafDir;
-
-        if (ent.Comp.ArticleNumber >= articles.Count)
-            ent.Comp.ArticleNumber = 0;
-
-        if (ent.Comp.ArticleNumber < 0)
-            ent.Comp.ArticleNumber = articles.Count - 1;
-    }
-
-    private void UpdateWriterDevices()
+    private void UpdateWriterDevices(EntityUid station)
     {
         var query = EntityQueryEnumerator<NewsWriterComponent>();
         while (query.MoveNext(out var owner, out var comp))
         {
-            UpdateWriterUi((owner, comp));
+            if (_station.GetOwningStation(owner) == station)
+                UpdateWriterUi((owner, comp));
         }
     }
 
@@ -396,6 +403,13 @@ public sealed partial class NewsSystem : SharedNewsSystem
         UpdateWriterUi(ent);
     }
 
+    private void OnRoundRestart(RoundRestartCleanupEvent ev)
+    {
+        var query = EntityQueryEnumerator<StationNewsComponent>();
+        while (query.MoveNext(out _, out var news))
+            news.Articles.RemoveAll(article => article.StationOnly);
+    }
+
     #region Discord Hook
 
     private void OnRoundEndMessageEvent(RoundEndMessageEvent ev)
@@ -407,7 +421,8 @@ public sealed partial class NewsSystem : SharedNewsSystem
 
         while (query.MoveNext(out _, out var comp))
         {
-            SendArticlesListToDiscordWebhook(comp.Articles.OrderBy(article => article.ShareTime));
+            SendArticlesListToDiscordWebhook(comp.Articles.Where(article => !article.StationOnly)
+                .OrderBy(article => article.ShareTime));
         }
     }
 

@@ -1,0 +1,116 @@
+- type: playTimeTracker
+  id: JobBrigmedic
+
+- type: job
+  id: Brigmedic
+  name: job-name-brigmedic
+  description: job-description-brigmedic
+  playTimeTracker: JobBrigmedic
+  requirements:
+  - !type:DepartmentTimeRequirement
+    department: Medical
+    time: 4h
+  - !type:DepartmentTimeRequirement
+    department: Security
+    time: 3h
+  startingGear: WorkstationBrigmedicGear
+  icon: JobIconBrigmedic
+  supervisors: job-supervisors-hos
+  guides: [ Security, Medical ]
+  access:
+  - Security
+  - Brig
+  - Medical
+  - Maintenance
+  special:
+  - !type:AddImplantSpecial
+    implants: [ MindShieldImplant ]
+
+# The pre-existing BrigmedicGear is a fixed costume. Leave uniform, backpack
+# and species-specific breathing equipment to the player's loadout.
+- type: startingGear
+  id: WorkstationBrigmedicGear
+  equipment:
+    outerClothing: ClothingOuterCoatAMG
+    shoes: ClothingShoesColorRed
+    gloves: ClothingHandsGlovesNitrile
+    eyes: ClothingEyesHudMedical
+    head: ClothingHeadHatBeretBrigmedic
+    id: WorkstationBrigmedicPDA
+    ears: ClothingHeadsetBrigmedic
+    belt: ClothingBeltMedicalFilled
+
+- type: roleLoadout
+  id: JobBrigmedic
+  groups:
+  - BrigmedicUniform
+  - BrigmedicBackpack
+  - AssistiveItems
+  - SurvivalSecurity
+  - Trinkets
+  - GroupSpeciesBreathToolSecurity
+
+- type: loadoutGroup
+  id: BrigmedicUniform
+  name: ws-brigmedic-uniform
+  loadouts:
+  - BrigmedicJumpsuit
+  - BrigmedicJumpskirt
+
+- type: loadout
+  id: BrigmedicJumpsuit
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitBrigmedic
+
+- type: loadout
+  id: BrigmedicJumpskirt
+  equipment:
+    jumpsuit: ClothingUniformJumpskirtBrigmedic
+
+- type: loadoutGroup
+  id: BrigmedicBackpack
+  name: ws-brigmedic-backpack
+  loadouts:
+  - BrigmedicBackpack
+  - BrigmedicSatchel
+  - BrigmedicDuffel
+
+- type: loadout
+  id: BrigmedicBackpack
+  equipment:
+    back: ClothingBackpackBrigmedic
+
+- type: loadout
+  id: BrigmedicSatchel
+  equipment:
+    back: ClothingBackpackSatchelBrigmedic
+
+- type: loadout
+  id: BrigmedicDuffel
+  equipment:
+    back: ClothingBackpackDuffelBrigmedic
+
+- type: chameleonOutfit
+  id: BrigmedicChameleonOutfit
+  job: Brigmedic
+  hasMindShield: true
+  equipment:
+    mask: ClothingMaskBreathMedicalSecurity
+    neck: Dinkystar
+
+# The costume card has no preset, so it would not record the job's department.
+- type: entity
+  parent: BrigmedicIDCard
+  id: WorkstationBrigmedicIDCard
+  suffix: Crew
+  components:
+  - type: PresetIdCard
+    job: Brigmedic
+
+- type: entity
+  parent: BrigmedicPDA
+  id: WorkstationBrigmedicPDA
+  suffix: Crew
+  components:
+  - type: Pda
+    id: WorkstationBrigmedicIDCard

@@ -289,6 +289,11 @@ public sealed partial class FaxSystem : EntitySystem
     private void OnPrintPayload(Entity<FaxMachineComponent> ent, ref DeviceNetworkPacketEvent<FaxPrintPayload> args)
     {
         Receive(ent, args.Data.Data, args.SenderAddress);
+        if (args.Address != null)
+        {
+            var received = new FaxReceivedEvent(args.Data.Data, args.Sender.Owner);
+            RaiseLocalEvent(ent.Owner, ref received);
+        }
     }
 
     private void OnToggleInterface(EntityUid uid, FaxMachineComponent component, AfterActivatableUIOpenEvent args)
@@ -559,7 +564,8 @@ public sealed partial class FaxSystem : EntitySystem
     ///     Accepts a new message and adds it to the queue to print
     ///     If has parameter "notifyAdmins" also output a special message to admin chat.
     /// </summary>
-    public void Receive(EntityUid uid, FaxPrintout printout, DeviceAddress? fromAddress = null, FaxMachineComponent? component = null)
+    public void Receive(EntityUid uid, FaxPrintout printout, DeviceAddress? fromAddress = null,
+        FaxMachineComponent? component = null, bool notifyAdmins = true)
     {
         if (!Resolve(uid, ref component))
             return;
@@ -569,7 +575,7 @@ public sealed partial class FaxSystem : EntitySystem
         _popupSystem.PopupEntity(Loc.GetString("fax-machine-popup-received", ("from", faxName)), uid);
         _appearanceSystem.SetData(uid, FaxMachineVisuals.VisualState, FaxMachineVisualState.Printing);
 
-        if (component.NotifyAdmins)
+        if (notifyAdmins && component.NotifyAdmins)
             NotifyAdmins(faxName);
 
         component.PrintingQueue.Enqueue(printout);

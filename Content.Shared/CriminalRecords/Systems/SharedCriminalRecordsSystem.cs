@@ -13,7 +13,7 @@ public abstract class SharedCriminalRecordsSystem : EntitySystem
     /// Any entity that has a the name of the record that was just changed as their visible name will get their icon
     /// updated with the new status, if the record got removed their icon will be removed too.
     /// </summary>
-    public void UpdateCriminalIdentity(string name, SecurityStatus status)
+    public void UpdateCriminalIdentity(string name)
     {
         var query = EntityQueryEnumerator<IdentityComponent>();
 
@@ -22,10 +22,8 @@ public abstract class SharedCriminalRecordsSystem : EntitySystem
             if (!Identity.Name(uid, EntityManager).Equals(name))
                 continue;
 
-            if (status == SecurityStatus.None)
-                RemComp<CriminalRecordComponent>(uid);
-            else
-                SetCriminalIcon(name, status, uid);
+            // Same display name does not imply the same station or the same record.
+            EntityManager.System<SharedCriminalRecordsConsoleSystem>().CheckNewIdentity(uid);
         }
     }
 

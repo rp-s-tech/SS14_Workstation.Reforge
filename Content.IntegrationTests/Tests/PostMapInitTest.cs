@@ -71,6 +71,12 @@ namespace Content.IntegrationTests.Tests
             {"/Maps/Shuttles/ShuttleEvent/cruiser.yml", ["ShuttleGunPerforator"]},
             {"/Maps/Shuttles/ShuttleEvent/instigator.yml", ["ShuttleGunFriendship"]},
             {"/Maps/Nonstations/wizardsden.yml", ["RubberStampWizard"]},
+            // Only the existing administrative props on the Workstation CentCom grid.
+            // Keep the rest of the map subject to DoNotMap, including future additions.
+            {"/Maps/Workstation/centcomm.yml", [
+                "BoxFolderCentCom", "ClosetJanitorBomb", "ClothingHeadHelmetJanitorBombSuit",
+                "ClothingOuterSuitJanitorBomb", "RubberStampCentcom", "RubberStampLawyer", "RubberStampSyndicate"
+            ]},
         };
 
         /// <summary>

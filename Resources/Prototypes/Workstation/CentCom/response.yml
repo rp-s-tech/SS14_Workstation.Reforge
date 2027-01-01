@@ -1,0 +1,87 @@
+# Passive positions. The station operator cannot spawn responders.
+- type: entity
+  parent: MarkerBase
+  id: ERTSpawnerLeader
+  name: ERT leader deployment point
+  components:
+  - type: Sprite
+    state: red
+  - type: ResponseMarker
+    spawner: RandomHumanoidSpawnerERTLeader
+
+- type: entity
+  parent: MarkerBase
+  id: ERTSpawnerEngineering
+  name: ERT engineer deployment point
+  components:
+  - type: Sprite
+    state: red
+  - type: ResponseMarker
+    spawner: RandomHumanoidSpawnerERTEngineer
+
+- type: entity
+  parent: MarkerBase
+  id: ERTSpawnerJanitor
+  name: ERT janitor deployment point
+  components:
+  - type: Sprite
+    state: red
+  - type: ResponseMarker
+    spawner: RandomHumanoidSpawnerERTJanitor
+
+- type: entity
+  parent: MarkerBase
+  id: ERTSpawnerMedical
+  name: ERT medic deployment point
+  components:
+  - type: Sprite
+    state: red
+  - type: ResponseMarker
+    spawner: RandomHumanoidSpawnerERTMedical
+
+- type: entity
+  parent: MarkerBase
+  id: ERTSpawnerSrcurity
+  name: ERT security officer deployment point
+  components:
+  - type: Sprite
+    state: red
+  - type: ResponseMarker
+    spawner: RandomHumanoidSpawnerERTSecurity
+
+- type: entity
+  parent: MarkerBase
+  id: ERTSpawnerCBURN
+  name: CBURN agent deployment point
+  components:
+  - type: Sprite
+    state: green
+  - type: ResponseMarker
+    spawner: RandomHumanoidSpawnerCBURNUnit
+    cburn: true
+
+- type: entity
+  parent: BaseStructure
+  id: WorkstationArtifactIntake
+  name: artifact receiving terminal
+  description: Place closed artifact containers with attached reports within two tiles and activate the terminal.
+  components:
+  - type: InteractionOutline
+  - type: Sprite
+    sprite: Structures/Machines/computers.rsi
+    layers:
+    - state: computer
+    - state: artifact
+      shader: unshaded
+    - state: rd_key
+      shader: unshaded
+  - type: ResponseIntake
+
+# Manual only. The return flight is reviewed and authorized by an administrator.
+- type: stationGoal
+  id: StationGoalMultiOne
+  automatic: false
+  announcement: ws-artifact-order
+  pages:
+  - ws-artifact-page-research
+  - ws-artifact-page-return

@@ -36,7 +36,8 @@ public sealed partial class StationGoalSystem : EntitySystem
     {
         public readonly StationGoalPrototype Goal = goal;
         // Keep the actual issued pages for reprints, even if the station is renamed.
-        public string[]? IssuedPages;
+        public StationGoalEntry? IssuedEntry;
+        public readonly Dictionary<(EntityUid Author, StationGoalEntryKind Action), TimeSpan> Cooldowns = new();
     }
 
     public override void Initialize()
@@ -46,6 +47,8 @@ public sealed partial class StationGoalSystem : EntitySystem
         SubscribeLocalEvent<GameRunLevelChangedEvent>(OnRunLevelChanged);
         SubscribeLocalEvent<RoundRestartCleanupEvent>(OnRestart);
         SubscribeLocalEvent<StationDataComponent, ComponentRemove>(OnStationDeleted);
+        SubscribeLocalEvent<StationGoalPrintedEvent>(OnGoalPrinted);
+        SubscribeLocalEvent<StationGoalIncomingFaxEvent>(OnIncomingFax);
     }
 
     private void OnMapLoaded(PostGameMapLoad args)
@@ -60,6 +63,8 @@ public sealed partial class StationGoalSystem : EntitySystem
     private void OnStationDeleted(Entity<StationDataComponent> station, ref ComponentRemove args)
     {
         _fax.Clear(station.Owner);
+        _fax.ClearDocuments(station.Owner);
+        _history.Remove(station.Owner);
         _maps.Remove(station.Owner);
         _orders.Remove(station.Owner);
     }
@@ -67,8 +72,7 @@ public sealed partial class StationGoalSystem : EntitySystem
     private void OnRestart(RoundRestartCleanupEvent args)
     {
         _maps.Clear();
-        _orders.Clear();
-        _warnAt = _sendAt = null;
+        ClearRound();
     }
 
     public bool IsEligibleStation(EntityUid station)
@@ -87,10 +91,7 @@ public sealed partial class StationGoalSystem : EntitySystem
 
         if (args.New != GameRunLevel.InRound)
         {
-            _warnAt = _sendAt = null;
-            foreach (var station in _orders.Keys)
-                _fax.Clear(station);
-            _orders.Clear();
+            ClearRound();
             return;
         }
 
@@ -144,7 +145,7 @@ public sealed partial class StationGoalSystem : EntitySystem
 
         foreach (var (station, order) in _orders)
         {
-            if (order.IssuedPages != null || !IsEligibleStation(station))
+            if (order.IssuedEntry != null || !IsEligibleStation(station))
                 continue;
 
             if (send)
@@ -163,10 +164,10 @@ public sealed partial class StationGoalSystem : EntitySystem
             return false;
 
         if (_orders.TryGetValue(station, out var current)
-            && current.Goal.ID == goalId && current.IssuedPages != null)
+            && current.Goal.ID == goalId && current.IssuedEntry != null)
             return true;
 
-        _fax.Clear(station);
+        CancelOrder(station);
         var order = new Order(goal);
         _orders[station] = order;
         Issue(station, order);
@@ -178,18 +179,20 @@ public sealed partial class StationGoalSystem : EntitySystem
         if (!IsEligibleStation(station))
             return false;
 
-        _orders.Remove(station);
-        _fax.Clear(station);
+        CancelOrder(station);
+        RaiseLocalEvent(new StationGoalChangedEvent(station, null));
         return true;
     }
 
     public bool ReprintGoal(EntityUid station)
     {
         if (!IsEligibleStation(station) || !_orders.TryGetValue(station, out var order)
-            || order.IssuedPages == null)
+            || order.IssuedEntry is not { } entry)
             return false;
 
-        _fax.Deliver(station, order.IssuedPages, reprint: true);
+        _fax.Deliver(station, entry.Pages, reprint: true);
+        _fax.DeliverDocument(station, entry, reprint: true);
+        Record(station, StationGoalEntryKind.Reprinted, reportId: entry.Id);
         return true;
     }
 
@@ -205,20 +208,27 @@ public sealed partial class StationGoalSystem : EntitySystem
 
         id = order.Goal.ID;
         status = _fax.GetStatus(station);
-        sent = order.IssuedPages != null;
+        sent = order.IssuedEntry != null;
         return true;
     }
 
     private void Issue(EntityUid station, Order order)
     {
         var name = Name(station);
-        order.IssuedPages = order.Goal.Pages.Select(key => Loc.GetString(key, ("station", name))).ToArray();
+        var pages = order.Goal.Pages.Select(key => Loc.GetString(key, ("station", name))).ToArray();
+        order.IssuedEntry = Record(station, StationGoalEntryKind.Issued,
+            Loc.GetString(order.Goal.Announcement, ("station", name)),
+            Loc.GetString("ws-station-goal-sender"), pages: pages);
         Announce(station, order.Goal.Announcement);
-        if (_fax.Deliver(station, order.IssuedPages) == 0)
+        PublishGoalNews(station, order.Goal);
+        if (_fax.Deliver(station, pages) == 0)
         {
             _chatManager.SendAdminAnnouncement(Loc.GetString("ws-station-goal-no-fax",
                 ("station", name), ("goal", order.Goal.ID)));
         }
+
+        _fax.DeliverDocument(station, order.IssuedEntry);
+        RaiseLocalEvent(new StationGoalChangedEvent(station, order.Goal.ID));
     }
 
     private void Announce(EntityUid station, string message)

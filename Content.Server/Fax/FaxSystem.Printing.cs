@@ -39,3 +39,7 @@ public record struct FaxPrintAttemptEvent(FaxPrintout Job)
 /// <summary>Raised once a printout has been physically created and stamped.</summary>
 [ByRefEvent]
 public readonly record struct FaxPrintedEvent(FaxPrintout Job, EntityUid Printed);
+
+/// <summary>Raised after a directed network fax is accepted, excluding local copies and generated mail.</summary>
+[ByRefEvent]
+public readonly record struct FaxReceivedEvent(FaxPrintout Job, EntityUid Sender);

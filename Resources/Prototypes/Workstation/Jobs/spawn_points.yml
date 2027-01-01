@@ -1,0 +1,13 @@
+# Configured by ServerStationJobsSystem after the station owns its grids.
+# An unconfigured marker must never be treated as an any-job spawn.
+- type: entity
+  id: SpawnPointWorkstationJob
+  parent: SpawnPointJobBase
+  name: additional job spawn point
+  save: false
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: SpawnPoint
+    spawn_type: Unset
+  - type: Sprite
+    state: green

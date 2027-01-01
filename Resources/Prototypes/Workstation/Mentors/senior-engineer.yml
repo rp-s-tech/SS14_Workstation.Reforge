@@ -1,0 +1,105 @@
+- type: playTimeTracker
+  id: JobSeniorEngineer
+
+- type: job
+  id: SeniorEngineer
+  name: job-name-senior-engineer
+  description: job-description-senior-engineer
+  playTimeTracker: JobSeniorEngineer
+  requirements:
+  - !type:RoleTimeRequirement
+    role: JobStationEngineer
+    time: 12h
+  - !type:RoleTimeRequirement
+    role: JobAtmosphericTechnician
+    time: 12h
+  - !type:RoleTimeRequirement
+    role: JobChiefEngineer
+    time: 12h
+  - !type:DepartmentTimeRequirement
+    department: Engineering
+    time: 30h
+  - !type:OverallPlaytimeRequirement
+    time: 70h
+  startingGear: SeniorEngineerGear
+  icon: JobIconSeniorEngineer
+  supervisors: job-supervisors-ce
+  guides: [ Engineering ]
+  access:
+  - Maintenance
+  - Engineering
+  - External
+  - Atmospherics
+  special:
+  - !type:AddImplantSpecial
+    implants: [ MindShieldImplant ]
+
+# PresetIdCard reapplies the configured job when extended access is enabled.
+# Vanilla senior cards inherit the ordinary employee's job.
+- type: entity
+  parent: SeniorEngineerIDCard
+  id: WorkstationSeniorEngineerIDCard
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: PresetIdCard
+    job: SeniorEngineer
+
+- type: entity
+  parent: SeniorEngineerPDA
+  id: WorkstationSeniorEngineerPDA
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Pda
+    id: WorkstationSeniorEngineerIDCard
+
+- type: startingGear
+  id: SeniorEngineerGear
+  equipment:
+    id: WorkstationSeniorEngineerPDA
+    head: ClothingHeadHatBeretEngineering
+    eyes: ClothingEyesGlassesMeson
+    belt: ClothingBeltUtilityEngineering
+    ears: ClothingHeadsetEngineering
+    gloves: ClothingHandsGlovesColorYellow
+
+- type: roleLoadout
+  id: JobSeniorEngineer
+  groups:
+  - GroupTankHarness
+  - WorkstationSeniorEngineerUniform
+  - StationEngineerBackpack
+  - StationEngineerOuterClothing
+  - StationEngineerShoes
+  - AssistiveItems
+  - SurvivalExtended
+  - Trinkets
+  - GroupSpeciesBreathTool
+
+# The ordinary job's senior uniforms have a separate playtime unlock.
+# Mentors already qualify through their job requirements.
+- type: loadoutGroup
+  id: WorkstationSeniorEngineerUniform
+  name: ws-mentor-uniform
+  loadouts:
+  - WorkstationSeniorEngineerJumpsuit
+  - WorkstationSeniorEngineerJumpskirt
+
+- type: loadout
+  id: WorkstationSeniorEngineerJumpsuit
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitSeniorEngineer
+
+- type: loadout
+  id: WorkstationSeniorEngineerJumpskirt
+  equipment:
+    jumpsuit: ClothingUniformJumpskirtSeniorEngineer
+
+- type: chameleonOutfit
+  id: SeniorEngineerChameleonOutfit
+  job: SeniorEngineer
+  hasMindShield: true
+  equipment:
+    mask: ClothingMaskBreath
+    neck: ClothingNeckScarfStripedOrange
+    outerClothing: ClothingOuterWinterEngi
+    shoes: ClothingShoesBootsMag

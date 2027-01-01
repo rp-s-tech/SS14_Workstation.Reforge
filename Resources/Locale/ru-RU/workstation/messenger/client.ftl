@@ -1,0 +1,14 @@
+ws-messenger-refresh = Обновить
+ws-messenger-search = Поиск по имени, должности или номеру
+ws-messenger-back = К контактам
+ws-messenger-compose = Напишите сообщение…
+ws-messenger-send = Отправить
+ws-messenger-you = Вы
+ws-messenger-no-card = Адрес не назначен
+ws-messenger-online = В сети
+ws-messenger-offline = Нет связи
+ws-messenger-empty = Контакты не найдены.
+ws-messenger-first = Здесь пока нет сообщений.
+ws-messenger-unavailable = Нет связи с абонентом. Обновите список контактов.
+ws-messenger-sending = Отправка…
+ws-messenger-timeout = Нет подтверждения. Прежде чем отправить ещё раз, обновите переписку.

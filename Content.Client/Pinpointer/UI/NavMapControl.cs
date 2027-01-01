@@ -1,8 +1,10 @@
+using Content.Client.Silicons.StationAi;
 using Content.Client.Stylesheets;
 using Content.Client.UserInterface.Controls;
 using Content.Shared.Input;
 using Content.Shared.Pinpointer;
 using Robust.Client.Graphics;
+using Robust.Client.Input;
 using Robust.Client.ResourceManagement;
 using Robust.Client.UserInterface;
 using Robust.Client.UserInterface.Controls;
@@ -31,6 +33,7 @@ public partial class NavMapControl : MapGridControl
     [Dependency] private IResourceCache _cache = default!;
     private readonly SharedTransformSystem _transformSystem;
     private readonly NavMapSystem _navMapSystem;
+    private readonly StationAiSystem _stationAi;
 
     public EntityUid? Owner;
     public EntityUid? MapUid;
@@ -95,6 +98,12 @@ public partial class NavMapControl : MapGridControl
 
     private readonly PanelContainer _topPanel;
 
+    private readonly Label _navigationHint = new()
+    {
+        HorizontalAlignment = HAlignment.Center,
+        Visible = false,
+    };
+
     private readonly Button _recenter = new()
     {
         Text = Loc.GetString("navmap-recenter"),
@@ -123,6 +132,7 @@ public partial class NavMapControl : MapGridControl
 
         _transformSystem = EntManager.System<SharedTransformSystem>();
         _navMapSystem = EntManager.System<NavMapSystem>();
+        _stationAi = EntManager.System<StationAiSystem>();
 
         BackgroundColor = Color.FromSrgb(TileColor.WithAlpha(BackgroundOpacity));
 
@@ -158,6 +168,7 @@ public partial class NavMapControl : MapGridControl
             Children =
             {
                 _topPanel,
+                _navigationHint,
                 new Control()
                 {
                     Name = "DrawingControl",
@@ -206,6 +217,15 @@ public partial class NavMapControl : MapGridControl
     protected override void KeyBindUp(GUIBoundKeyEventArgs args)
     {
         base.KeyBindUp(args);
+
+        if (args.Function == ContentKeyFunctions.AltActivateItemInWorld &&
+            MapUid is { } grid && _physics != null && MinimapScale > 0 && _stationAi.CanNavigate)
+        {
+            var position = InverseMapPosition(args.PointerLocation.Position - GlobalPixelPosition);
+            _stationAi.RequestNavigation(grid, position + _physics.LocalCenter);
+            args.Handle();
+            return;
+        }
 
         if (args.Function == EngineKeyFunctions.UIClick)
         {
@@ -476,6 +496,14 @@ public partial class NavMapControl : MapGridControl
         if (_updateTimer >= UpdateTime)
         {
             _updateTimer -= UpdateTime;
+
+            var canNavigate = MapUid != null && _stationAi.CanNavigate;
+            if (canNavigate && !_navigationHint.Visible)
+            {
+                var key = IoCManager.Resolve<IInputManager>().GetKeyFunctionButtonString(ContentKeyFunctions.AltActivateItemInWorld);
+                _navigationHint.Text = Loc.GetString("ws-station-ai-navigation-hint", ("key", key));
+            }
+            _navigationHint.Visible = canNavigate;
 
             UpdateNavMap();
         }

@@ -256,7 +256,13 @@ def main():
             for name in sorted(changed):
                 print(f"  {name}")
             if declared:
-                same_paths(declared, changed, "Changes vs. override groups")
+                # New Workstation art has no upstream file to override. Require each
+                # source sheet once in the package, then check its frames below.
+                new_sheets = {
+                    manifest.parent.relative_to(args.resources).as_posix() + "c"
+                    for manifest in (args.resources / "Textures/Workstation").rglob("*.rsi/meta.json")
+                }
+                same_paths(declared | (new_sheets - previous.keys()), changed, "Changes vs. groups and new RSIs")
         check_stage(args.resources, archive, actual, changed, args.all_pixels)
     if args.server:
         check_server(args.server, False, actual)

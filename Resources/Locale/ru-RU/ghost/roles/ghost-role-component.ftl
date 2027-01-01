@@ -4,10 +4,10 @@ ghost-role-component-default-rules =
                                      Вам разрешается помнить знания об игре в целом, например, как готовить, как использовать предметы и т.д.
                                      Вам [color=red]НЕ[/color] разрешается помнить, имя, внешность и т.д. вашего предыдущего персонажа.
 ghost-role-information-nonantagonist-rules =
-    Вы - [color=green][bold]Неантагонист[/bold][/color]. Поэтому вы не должны стремиться причинить вред станции и её экипажу.
-    Вы не помните ничего из своей предыдущей жизни и не помните ничего из того, что узнали, будучи призраком.
-    Вам разрешено помнить знания об игре в целом, например, как готовить, как использовать предметы и т. д.
-    Вам абсолютно [color=red]НЕ[/color] разрешено помнить, скажем, имя, внешность и т. д. вашего предыдущего персонажа..
+    Вы играете [color=green][bold]мирную роль[/bold][/color]. Не стремитесь навредить станции или её экипажу.
+    Ваш персонаж не помнит прошлую жизнь и то, что вы узнали в роли призрака.
+    Можно пользоваться общими знаниями об игре, например рецептами и навыками работы с инструментами.
+    Вам [color=red]нельзя[/color] использовать сведения о предыдущем персонаже, включая имя и внешность.
 ghost-role-information-freeagent-rules =
     Вы - [color=yellow][bold]Свободный агент[/bold][/color]. Вы вольны действовать как антагонист или неантагонист.
     Вы не помните ничего из своей предыдущей жизни и не помните ничего из того, что узнали, будучи призраком.
@@ -124,17 +124,17 @@ ghost-role-information-remilia-name = Ремилия, фамильяр свящ�
 ghost-role-information-remilia-description = Слушайтесь и повинуйтесь священнику. Ешьте фрукты. Громко кричите людям в уши и списывайте это на эхолокацию.
 ghost-role-information-cerberus-name = Цербер, злой фамильяр
 ghost-role-information-cerberus-description = Слушайте своего хозяина. Сейте хаос.
-ghost-role-information-ert-leader-name = ОБР Лидер
+ghost-role-information-ert-leader-name = Командир ОБР
 ghost-role-information-ert-leader-description = Руководите командой специалистов для решения проблем станции.
-ghost-role-information-ert-chaplain-name = ОБР Священник
+ghost-role-information-ert-chaplain-name = Священник ОБР
 ghost-role-information-ert-chaplain-description = Оказывайте помощь в разрешении моральных проблем экипажа станции.
-ghost-role-information-ert-janitor-name = ОБР Уборщик
+ghost-role-information-ert-janitor-name = Уборщик ОБР
 ghost-role-information-ert-janitor-description = Оказывайте содействие в попытках навести чистоту для решения проблем станции.
-ghost-role-information-ert-engineer-name = ОБР Инженер
+ghost-role-information-ert-engineer-name = Инженер ОБР
 ghost-role-information-ert-engineer-description = Оказывайте содействие в инженерных работах для решения проблем станции.
-ghost-role-information-ert-security-name = ОБР Офицер безопасности
+ghost-role-information-ert-security-name = Офицер безопасности ОБР
 ghost-role-information-ert-security-description = Оказывайте содействие в обеспечении безопасности для решения проблем станции.
-ghost-role-information-ert-medical-name = ОБР Медик
+ghost-role-information-ert-medical-name = Медик ОБР
 ghost-role-information-ert-medical-description = Оказывайте содействие в медицинской помощи для решения проблем станции.
 ghost-role-information-cburn-agent-name = Агент РХБЗЗ
 ghost-role-information-cburn-agent-description = Высококвалифицированный агент Центком, способный справиться с любыми угрозами.

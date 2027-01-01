@@ -2,6 +2,7 @@ using Content.Client.CartridgeLoader;
 using Content.Shared.CartridgeLoader;
 using Content.Shared.Containers.ItemSlots;
 using Content.Shared.PDA;
+using Content.Shared.Workstation.Messenger;
 using JetBrains.Annotations;
 using Robust.Client.UserInterface;
 
@@ -84,6 +85,13 @@ namespace Content.Client.PDA
             _menu.BorderColor = borderColorComponent.BorderColor;
             _menu.AccentHColor = borderColorComponent.AccentHColor;
             _menu.AccentVColor = borderColorComponent.AccentVColor;
+        }
+
+        protected override void ReceiveMessage(BoundUserInterfaceMessage message)
+        {
+            base.ReceiveMessage(message);
+            if (message is MessengerDeliveryMessage delivery)
+                UpdateState(delivery.State);
         }
 
         protected override void UpdateState(BoundUserInterfaceState state)

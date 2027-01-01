@@ -31,6 +31,8 @@ public sealed class GenpopLockerIdConfiguredMessage : BoundUserInterfaceMessage
     public string Name;
     public float Sentence;
     public string Crime;
+    // Optional snapshot from when the window opened, never a trusted record selector.
+    public (NetEntity Card, NetEntity Station, uint Id)? Record;
 
     public GenpopLockerIdConfiguredMessage(string name, float sentence, string crime)
     {

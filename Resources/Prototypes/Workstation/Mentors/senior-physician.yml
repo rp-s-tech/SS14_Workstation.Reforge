@@ -1,0 +1,110 @@
+- type: playTimeTracker
+  id: JobSeniorPhysician
+
+- type: job
+  id: SeniorPhysician
+  name: job-name-senior-physician
+  description: job-description-senior-physician
+  playTimeTracker: JobSeniorPhysician
+  requirements:
+  - !type:RoleTimeRequirement
+    role: JobChemist
+    time: 6h
+  - !type:RoleTimeRequirement
+    role: JobMedicalDoctor
+    time: 12h
+  - !type:RoleTimeRequirement
+    role: JobParamedic
+    time: 12h
+  - !type:RoleTimeRequirement
+    role: JobChiefMedicalOfficer
+    time: 12h
+  - !type:DepartmentTimeRequirement
+    department: Medical
+    time: 30h
+  - !type:OverallPlaytimeRequirement
+    time: 70h
+  startingGear: SeniorPhysicianGear
+  icon: JobIconSeniorPhysician
+  supervisors: job-supervisors-cmo
+  guides: [ Medical ]
+  access:
+  - Medical
+  - Maintenance
+  - Chemistry
+  special:
+  - !type:AddImplantSpecial
+    implants: [ MindShieldImplant ]
+
+# PresetIdCard reapplies the configured job when extended access is enabled.
+# Vanilla senior cards inherit the ordinary employee's job.
+- type: entity
+  parent: SeniorPhysicianIDCard
+  id: WorkstationSeniorPhysicianIDCard
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: PresetIdCard
+    job: SeniorPhysician
+
+- type: entity
+  parent: SeniorPhysicianPDA
+  id: WorkstationSeniorPhysicianPDA
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Pda
+    id: WorkstationSeniorPhysicianIDCard
+
+- type: startingGear
+  id: SeniorPhysicianGear
+  equipment:
+    id: WorkstationSeniorPhysicianPDA
+    head: ClothingHeadHatBeretSeniorPhysician
+    outerClothing: ClothingOuterCoatLabSeniorPhysician
+    belt: ClothingBeltMedicalFilled
+    ears: ClothingHeadsetMedical
+  storage:
+    back:
+    - DefibrillatorCompact
+
+- type: roleLoadout
+  id: JobSeniorPhysician
+  groups:
+  - GroupTankHarness
+  - MedicalMask
+  - WorkstationSeniorPhysicianUniform
+  - MedicalBackpack
+  - MedicalShoes
+  - Glasses
+  - AssistiveItems
+  - SurvivalMedical
+  - Trinkets
+  - GroupSpeciesBreathToolMedical
+
+# The ordinary job's senior uniforms have a separate playtime unlock.
+# Mentors already qualify through their job requirements.
+- type: loadoutGroup
+  id: WorkstationSeniorPhysicianUniform
+  name: ws-mentor-uniform
+  loadouts:
+  - WorkstationSeniorPhysicianJumpsuit
+  - WorkstationSeniorPhysicianJumpskirt
+
+- type: loadout
+  id: WorkstationSeniorPhysicianJumpsuit
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitSeniorPhysician
+
+- type: loadout
+  id: WorkstationSeniorPhysicianJumpskirt
+  equipment:
+    jumpsuit: ClothingUniformJumpskirtSeniorPhysician
+
+- type: chameleonOutfit
+  id: SeniorPhysicianChameleonOutfit
+  job: SeniorPhysician
+  hasMindShield: true
+  equipment:
+    eyes: ClothingEyesHudMedical
+    mask: ClothingMaskSterile
+    neck: ClothingNeckStethoscope
+    gloves: ClothingHandsGlovesLatex

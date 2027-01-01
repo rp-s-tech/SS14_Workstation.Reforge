@@ -1,0 +1,104 @@
+# Adapted from Workstation DarkStation/MainGame/Recipes/Crafting.
+- type: construction
+  id: BeerBox
+  graph: BeerBox
+  targetNode: beerbox
+  category: construction-category-storage
+  objectType: Item
+
+- type: constructionGraph
+  id: BeerBox
+  start: start
+  graph:
+  - node: start
+    edges:
+    - to: beerbox
+      steps:
+      - material: WoodPlank
+        amount: 5
+        doAfter: 2
+  - node: beerbox
+    entity: BeerBoxEmpty
+
+- type: entity
+  parent: BaseItem
+  id: BeerBoxEmpty
+  name: wooden beer crate
+  description: A two-handed crate for bottles, cans and empties.
+  components:
+  - type: Sprite
+    sprite: Workstation/Crafting/beerbox.rsi
+    layers:
+    - state: empty_icon
+      map: ["enum.ToggleableVisuals.Layer"]
+  - type: ContainerHeld
+  - type: Item
+    heldPrefix: empty
+    size: Huge
+  - type: Appearance
+  - type: GenericVisualizer
+    visuals:
+      enum.ToggleableVisuals.Enabled:
+        enum.ToggleableVisuals.Layer:
+          True: { state: full_icon }
+          False: { state: empty_icon }
+  - type: Storage
+    maxItemSize: Small
+    grid:
+    - 0,0,4,3
+    whitelist:
+      tags:
+      - DrinkBottle
+      - DrinkCan
+      - Beer
+      - Trash
+  - type: ContainerContainer
+    containers:
+      storagebase: !type:Container
+        ents: []
+  - type: UserInterface
+    interfaces:
+      enum.StorageUiKey.Key:
+        type: StorageBoundUserInterface
+  - type: Construction
+    graph: BeerBox
+    node: beerbox
+  - type: MultiHandedItem
+  - type: UseDelay
+    delay: 0.3
+
+- type: construction
+  parent: BaseClothing
+  id: ChaplainCross
+  graph: ChaplainCross
+  targetNode: cross
+
+- type: constructionGraph
+  id: ChaplainCross
+  start: start
+  graph:
+  - node: start
+    edges:
+    - to: cross
+      steps:
+      - material: WoodPlank
+        amount: 5
+        doAfter: 4
+  - node: cross
+    entity: ChaplainCross
+
+- type: entity
+  parent: ClothingNeckBase
+  id: ChaplainCross
+  name: wooden cross
+  description: A simple wooden cross on a cord. It has yet to be blessed.
+  components:
+  - type: Sprite
+    sprite: Workstation/Crafting/cross.rsi
+  - type: Clothing
+    sprite: Workstation/Crafting/cross.rsi
+  - type: Item
+    size: Tiny
+  - type: Construction
+    graph: ChaplainCross
+    node: cross

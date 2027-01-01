@@ -1,0 +1,36 @@
+- type: entity
+  parent: BaseComputer
+  id: WorkstationCentComConsole
+  name: Central Command operator console
+  description: Select a station to review reports, issue replies and publish announcements.
+  components:
+  - type: ComputerVisuals
+    stateScreen: comm_logs
+  - type: AccessReader
+    access: [[ "WorkstationCentComOperator" ]]
+  - type: WorkstationCentComConsole
+    operator: true
+  - type: ActivatableUI
+    key: enum.WorkstationCentComUiKey.Key
+    blockSpectators: true
+  - type: UserInterface
+    interfaces:
+      enum.WorkstationCentComUiKey.Key:
+        type: WorkstationCentComBoundUserInterface
+      enum.WiresUiKey.Key:
+        type: WiresBoundUserInterface
+  - type: Computer
+    board: WorkstationCentComConsoleCircuitboard
+  - type: PointLight
+    radius: 1.5
+    energy: 4.0
+    color: "#00FF00"
+
+- type: entity
+  parent: CentcommCommsComputerCircuitboard
+  id: WorkstationCentComConsoleCircuitboard
+  name: Central Command operator console board
+  description: A printed circuit board for a Central Command operator console.
+  components:
+  - type: ComputerBoard
+    prototype: WorkstationCentComConsole

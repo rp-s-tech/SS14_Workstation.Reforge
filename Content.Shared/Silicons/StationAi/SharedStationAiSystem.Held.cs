@@ -46,6 +46,24 @@ public abstract partial class SharedStationAiSystem
         _xforms.DropNextTo(core.Comp.RemoteEntity.Value, core.Owner);
     }
 
+    protected bool TryGetNavigationEye(EntityUid actor, out EntityUid eye, out EntityUid coreUid)
+    {
+        eye = default;
+        coreUid = default;
+        if (!ValidateAi(actor) || !_mobState.IsAlive(actor) ||
+            !TryGetCore(actor, out var core) ||
+            core.Comp is not { Remote: true, RemoteEntity: { } remote } ||
+            !TryGetHeld(core, out var held) || held != actor ||
+            remote == actor || TerminatingOrDeleted(remote) ||
+            !TryComp<EyeComponent>(actor, out var view) || view.Target != remote ||
+            _mover.GetEffectiveMover(actor) != remote)
+            return false;
+
+        eye = remote;
+        coreUid = core.Owner;
+        return true;
+    }
+
     /// <summary>
     /// Tries to find an AI being held in by an entity using <see cref="StationAiHolderComponent"/>.
     /// </summary>

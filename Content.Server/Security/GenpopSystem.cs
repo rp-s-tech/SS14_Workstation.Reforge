@@ -7,8 +7,11 @@ namespace Content.Server.Security;
 public sealed partial class GenpopSystem : SharedGenpopSystem
 {
     private const float GenpopIDEjectDistanceFromWall = 1f;
-    protected override void CreateId(Entity<GenpopLockerComponent> ent, string name, float sentence, string crime)
+    protected override void CreateId(Entity<GenpopLockerComponent> ent, EntityUid actor, GenpopLockerIdConfiguredMessage args)
     {
+        var name = args.Name;
+        var sentence = args.Sentence;
+        var crime = args.Crime;
         // Default to prisoner locker coordinates for ID spawn
         var xform = Transform(ent);
         var spawnCoordinates = xform.Coordinates;
@@ -30,6 +33,9 @@ public sealed partial class GenpopSystem : SharedGenpopSystem
         }
         if (sentence > 0)
             IdCard.SetExpireTime(uid, TimeSpan.FromMinutes(sentence) + Timing.CurTime);
+
+        if (args.Record is { } record)
+            RegisterSentence(uid, actor, args, new(record.Id, GetEntity(record.Station)));
 
         var metaData = MetaData(ent);
         MetaDataSystem.SetEntityName(ent, Loc.GetString("genpop-locker-name-used", ("name", name)), metaData);

@@ -1,0 +1,52 @@
+<controls:FancyWindow xmlns="https://spacestation14.io"
+                      xmlns:controls="clr-namespace:Content.Client.UserInterface.Controls"
+                      Title="{Loc 'ws-centcom-ui-title'}" SetSize="580 540" MinSize="480 440">
+    <BoxContainer Orientation="Vertical" Margin="10" SeparationOverride="8">
+        <BoxContainer SeparationOverride="8">
+            <OptionButton Name="Stations" HorizontalExpand="True" Disabled="True" />
+            <Label Name="Crew" VerticalAlignment="Center" />
+            <Button Name="Refresh" Text="{Loc 'ws-centcom-ui-refresh'}" />
+        </BoxContainer>
+
+        <TabContainer VerticalExpand="True" MinHeight="115">
+            <ScrollContainer Name="OrderScroll" TabContainer.TabTitle="{Loc 'ws-centcom-ui-order'}"
+                             HScrollEnabled="False">
+                <RichTextLabel Name="Order" Margin="8" VerticalAlignment="Top"
+                               Text="{Loc 'ws-centcom-ui-wait'}" />
+            </ScrollContainer>
+            <ScrollContainer Name="InboxScroll" TabContainer.TabTitle="{Loc 'ws-centcom-ui-inbox'}"
+                             HScrollEnabled="False">
+                <RichTextLabel Name="Inbox" Margin="8" VerticalAlignment="Top" />
+            </ScrollContainer>
+            <ScrollContainer Name="LogScroll" TabContainer.TabTitle="{Loc 'ws-centcom-ui-history'}"
+                             HScrollEnabled="False">
+                <RichTextLabel Name="History" Margin="8" VerticalAlignment="Top" />
+            </ScrollContainer>
+        </TabContainer>
+
+        <BoxContainer Name="Printing" SeparationOverride="6" Visible="False">
+            <OptionButton Name="Documents" HorizontalExpand="True" />
+            <Button Name="Reprint" Text="{Loc 'ws-centcom-ui-reprint'}" />
+            <Button Name="Form" Text="{Loc 'ws-centcom-ui-form'}" />
+        </BoxContainer>
+
+        <controls:Separator StyleClasses="LowDivider" />
+
+        <BoxContainer Name="Composer" Orientation="Vertical" SeparationOverride="6" Visible="False">
+            <BoxContainer SeparationOverride="6">
+                <OptionButton Name="Actions" HorizontalExpand="True" />
+                <OptionButton Name="Reports" HorizontalExpand="True" />
+            </BoxContainer>
+            <PanelContainer StyleClasses="BackgroundDark" SetHeight="116">
+                <TextEdit Name="Body" Margin="5" />
+            </PanelContainer>
+            <RichTextLabel Name="InputError" Visible="False" />
+            <BoxContainer SeparationOverride="6">
+                <Label Name="Length" VerticalAlignment="Center" />
+                <Control HorizontalExpand="True" />
+                <Button Name="Send" Disabled="True" />
+            </BoxContainer>
+        </BoxContainer>
+        <RichTextLabel Name="Status" MinHeight="24" />
+    </BoxContainer>
+</controls:FancyWindow>

@@ -31,6 +31,7 @@ def selected_textures(groups, names):
                 selected.update(path + "/" + s["name"] + ".png" for s in sprite["states"] if "sha256" in s)
     if not selected or not selected <= names:
         raise ValueError(f"No overrides or missing assets for {groups}: {sorted(selected - names)}")
+    selected.update(path for path in names if path.startswith("Textures/Workstation/"))
     return sorted(selected)
 
 

@@ -39,7 +39,7 @@ namespace Content.Shared.Silicons.StationAi;
 public abstract partial class SharedStationAiSystem : EntitySystem
 {
     [Dependency] private ISharedAdminManager _admin = default!;
-    [Dependency] private IGameTiming _timing = default!;
+    [Dependency] protected IGameTiming _timing = default!;
     [Dependency] private INetManager _net = default!;
     [Dependency] private ItemSlotsSystem _slots = default!;
     [Dependency] private ItemToggleSystem _toggles = default!;
@@ -61,7 +61,7 @@ public abstract partial class SharedStationAiSystem : EntitySystem
     [Dependency] private SharedPowerReceiverSystem PowerReceiver = default!;
     [Dependency] private SharedTransformSystem _xforms = default!;
     [Dependency] private SharedUserInterfaceSystem _uiSystem = default!;
-    [Dependency] private StationAiVisionSystem _vision = default!;
+    [Dependency] protected StationAiVisionSystem _vision = default!;
     [Dependency] private MobStateSystem _mobState = default!;
 
     // StationAiHeld is added to anything inside of an AI core.

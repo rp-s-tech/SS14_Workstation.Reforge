@@ -79,6 +79,7 @@ public sealed partial class StationAiSystem : SharedStationAiSystem
     {
         base.Initialize();
 
+        SubscribeNetworkEvent<StationAiNavigationEvent>(OnNavigationRequest);
         SubscribeLocalEvent<StationAiCoreComponent, AfterConstructionChangeEntityEvent>(AfterConstructionChangeEntity);
         SubscribeLocalEvent<StationAiCoreComponent, ContainerSpawnEvent>(OnContainerSpawn);
         SubscribeLocalEvent<StationAiCoreComponent, ApcPowerReceiverBatteryChangedEvent>(OnApcBatteryChanged);

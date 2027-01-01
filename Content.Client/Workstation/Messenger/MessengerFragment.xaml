@@ -1,0 +1,32 @@
+<ws:MessengerFragment xmlns="https://spacestation14.io"
+                      xmlns:ws="clr-namespace:Content.Client.Workstation.Messenger"
+                      Orientation="Vertical" HorizontalExpand="True" VerticalExpand="True"
+                      Margin="5 2 6 3" SeparationOverride="4">
+    <BoxContainer SeparationOverride="8">
+        <Label Name="Account" HorizontalExpand="True" ClipText="True" VerticalAlignment="Center"/>
+        <Label Name="Connection" MinWidth="94" VerticalAlignment="Center"/>
+        <Button Name="RefreshButton" Text="{Loc 'ws-messenger-refresh'}"/>
+    </BoxContainer>
+    <BoxContainer Name="Directory" Orientation="Vertical" VerticalExpand="True">
+        <LineEdit Name="Search" PlaceHolder="{Loc 'ws-messenger-search'}"/>
+        <ScrollContainer Name="ContactScroll" VerticalExpand="True" HScrollEnabled="False">
+            <BoxContainer Name="Contacts" Orientation="Vertical" HorizontalExpand="True" SeparationOverride="3"/>
+        </ScrollContainer>
+    </BoxContainer>
+    <BoxContainer Name="Conversation" Orientation="Vertical" VerticalExpand="True" Visible="False">
+        <BoxContainer SeparationOverride="8">
+            <Button Name="BackButton" Text="{Loc 'ws-messenger-back'}"/>
+            <Label Name="Recipient" StyleClasses="LabelHeading" HorizontalExpand="True"
+                   VerticalAlignment="Center" ClipText="True"/>
+        </BoxContainer>
+        <PanelContainer StyleClasses="BackgroundDark" VerticalExpand="True">
+            <OutputPanel Name="Transcript" Margin="6 4" ShowScrollDownButton="True"/>
+        </PanelContainer>
+        <BoxContainer>
+            <LineEdit Name="Draft" HorizontalExpand="True" PlaceHolder="{Loc 'ws-messenger-compose'}"/>
+            <Label Name="LengthLabel" VerticalAlignment="Center" Margin="4 0"/>
+            <Button Name="SendButton" Text="{Loc 'ws-messenger-send'}" Disabled="True"/>
+        </BoxContainer>
+    </BoxContainer>
+    <RichTextLabel Name="StatusLabel" Visible="False"/>
+</ws:MessengerFragment>

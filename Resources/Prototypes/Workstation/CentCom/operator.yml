@@ -1,0 +1,81 @@
+- type: accessLevel
+  id: WorkstationCentComOperator
+  name: id-card-access-level-workstation-centcom-operator
+  canAddToIdCard: false
+
+- type: playTimeTracker
+  id: JobWorkstationCentComOperator
+
+# No station slots, preference, ID console entry or public ghost role.
+- type: job
+  id: WorkstationCentComOperator
+  name: job-name-workstation-centcom-operator
+  description: job-description-workstation-centcom-operator
+  playTimeTracker: JobWorkstationCentComOperator
+  setPreference: false
+  overrideConsoleVisibility: false
+  applyTraits: false
+  startingGear: WorkstationCentComOperatorGear
+  icon: JobIconNanotrasen
+  supervisors: job-supervisors-centcom
+  access:
+  - CentralCommand
+  - WorkstationCentComOperator
+
+- type: roleLoadout
+  id: JobWorkstationCentComOperator
+  groups:
+  - GroupTankHarness
+  - CommonBackpack
+  - Survival
+  - GroupSpeciesBreathTool
+
+# Cosmetic only. Neither a copied uniform nor a changed job title grants console authority.
+- type: chameleonOutfit
+  id: WorkstationCentComOperatorOutfit
+  job: WorkstationCentComOperator
+  departments: [CentralCommand]
+
+- type: startingGear
+  id: WorkstationCentComOperatorGear
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitCentcomOfficial
+    shoes: ClothingShoesColorBlack
+    head: ClothingHeadHatCentcom
+    eyes: ClothingEyesGlassesCommand
+    gloves: ClothingHandsGlovesColorBlack
+    id: WorkstationCentComOperatorPDA
+    ears: ClothingHeadsetAltCentCom
+    pocket1: BoxFolderCentComClipboardThreePapers
+    pocket2: RubberStampCentcom
+
+- type: entity
+  parent: CentcomIDCard
+  id: WorkstationCentComOperatorIDCard
+  name: Central Command operator ID card
+  description: Grants access to the Central Command operator console.
+  components:
+  - type: PresetIdCard
+    job: WorkstationCentComOperator
+
+- type: entity
+  parent: CentcomPDA
+  id: WorkstationCentComOperatorPDA
+  name: Central Command operator PDA
+  description: A green PDA for handling station correspondence.
+  components:
+  - type: Pda
+    id: WorkstationCentComOperatorIDCard
+
+# Deliberately separate from SpawnPoint so ordinary crew cannot use it as a fallback.
+- type: entity
+  parent: MarkerBase
+  id: SpawnPointWorkstationCentComOperator
+  name: Central Command operator spawn point
+  components:
+  - type: OperatorSpawnPoint
+  - type: Sprite
+    sprite: Markers/jobs.rsi
+    layers:
+    - state: green
+    - state: captain

@@ -14,9 +14,12 @@ public sealed class GenpopLockerBoundUserInterface(EntityUid owner, Enum uiKey) 
 
         _menu = new(Owner, EntMan);
 
-        _menu.OnConfigurationComplete += (name, time, crime) =>
+        _menu.OnConfigurationComplete += message =>
         {
-            SendPredictedMessage(new GenpopLockerIdConfiguredMessage(name, time, crime));
+            if (message.Record == null)
+                SendPredictedMessage(message);
+            else
+                SendMessage(message);
             Close();
         };
 

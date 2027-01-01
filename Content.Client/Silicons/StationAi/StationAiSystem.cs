@@ -1,3 +1,4 @@
+using System.Numerics;
 using Content.Shared.Silicons.StationAi;
 using Robust.Client.GameObjects;
 using Robust.Client.Graphics;
@@ -14,6 +15,14 @@ public sealed partial class StationAiSystem : SharedStationAiSystem
     [Dependency] private SpriteSystem _sprite = default!;
 
     private StationAiOverlay? _overlay;
+
+    public bool CanNavigate => _player.LocalEntity is { } actor && TryGetNavigationEye(actor, out _, out _);
+
+    public void RequestNavigation(EntityUid grid, Vector2 position)
+    {
+        if (CanNavigate)
+            RaiseNetworkEvent(new StationAiNavigationEvent(GetNetEntity(grid), position));
+    }
 
     public override void Initialize()
     {

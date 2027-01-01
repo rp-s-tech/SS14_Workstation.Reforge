@@ -18,7 +18,7 @@ public abstract partial class SharedGenpopSystem : EntitySystem
 {
     [Dependency] private IConfigurationManager _cfgManager = default!;
     [Dependency] protected IGameTiming Timing = default!;
-    [Dependency] private AccessReaderSystem _accessReader = default!;
+    [Dependency] protected AccessReaderSystem AccessReader = default!;
     [Dependency] private SharedEntityStorageSystem _entityStorage = default!;
     [Dependency] protected SharedIdCardSystem IdCard = default!;
     [Dependency] private LockSystem _lock = default!;
@@ -27,7 +27,7 @@ public abstract partial class SharedGenpopSystem : EntitySystem
     [Dependency] private SharedUserInterfaceSystem _userInterface = default!;
 
     // CCvar.
-    private int _maxIdJobLength;
+    private int _maxNameLength;
 
     /// <inheritdoc/>
     public override void Initialize()
@@ -39,30 +39,37 @@ public abstract partial class SharedGenpopSystem : EntitySystem
         SubscribeLocalEvent<GenpopLockerComponent, GetVerbsEvent<Verb>>(OnGetVerbs);
         SubscribeLocalEvent<GenpopIdCardComponent, ExaminedEvent>(OnExamine);
 
-        Subs.CVar(_cfgManager, CCVars.MaxIdJobLength, value => _maxIdJobLength = value, true);
+        Subs.CVar(_cfgManager, CCVars.MaxNameLength, value => _maxNameLength = value, true);
     }
 
     private void OnIdConfigured(Entity<GenpopLockerComponent> ent, ref GenpopLockerIdConfiguredMessage args)
     {
-        // validation.
-        if (string.IsNullOrWhiteSpace(args.Name) || args.Name.Length > _maxIdJobLength ||
-            args.Sentence < 0 ||
+        if (!TryConfigure(ent, args.Actor, args) && args.Record != null)
+            _popup.PopupEntity(Loc.GetString("ws-genpop-rejected"), ent.Owner, args.Actor);
+    }
+
+    public bool TryConfigure(Entity<GenpopLockerComponent> ent, EntityUid actor, GenpopLockerIdConfiguredMessage args)
+    {
+        if (ent.Comp.LinkedId != null || EntityManager.IsQueuedForDeletion(ent.Owner) ||
+            string.IsNullOrWhiteSpace(args.Name) || args.Name.Length > _maxNameLength ||
+            !float.IsFinite(args.Sentence) || args.Sentence < 0 || args.Sentence > TimeSpan.MaxValue.TotalMinutes / 2 ||
             string.IsNullOrWhiteSpace(args.Crime) || args.Crime.Length > GenpopLockerComponent.MaxCrimeLength)
         {
-            return;
+            return false;
         }
 
-        if (!_accessReader.IsAllowed(args.Actor, ent))
-            return;
+        if (!AccessReader.IsAllowed(actor, ent) || args.Record != null && !ValidateRecord(ent, actor, args))
+            return false;
 
         // We don't spawn the actual ID now because then the locker would eat it.
         // Instead, we just fill in the spot temporarily til the checks pass.
         ent.Comp.LinkedId = EntityUid.Invalid;
 
-        _lock.Lock(ent.Owner, args.Actor);
-        _entityStorage.CloseStorage(ent.Owner, args.Actor);
+        _lock.Lock(ent.Owner, actor);
+        _entityStorage.CloseStorage(ent.Owner, actor);
 
-        CreateId(ent, args.Name, args.Sentence, args.Crime);
+        CreateId(ent, actor, args);
+        return true;
     }
 
     private void OnCloseAttempt(Entity<GenpopLockerComponent> ent, ref StorageCloseAttemptEvent args)
@@ -79,7 +86,7 @@ public abstract partial class SharedGenpopSystem : EntitySystem
         if (args.User is not { } user)
             return;
 
-        if (!_accessReader.IsAllowed(user, ent))
+        if (!AccessReader.IsAllowed(user, ent))
         {
             _popup.PopupEntity(Loc.GetString("lock-comp-has-user-access-fail"), user, user);
             return;
@@ -103,7 +110,7 @@ public abstract partial class SharedGenpopSystem : EntitySystem
 
         // Make sure that we both have the linked ID on our person AND the ID has actually expired.
         // That way, even if someone escapes early, they can't get ahold of their things.
-        if (!_accessReader.FindPotentialAccessItems(args.User).Contains(ent.Comp.LinkedId.Value))
+        if (!AccessReader.FindPotentialAccessItems(args.User).Contains(ent.Comp.LinkedId.Value))
         {
             if (!args.Silent)
                 _popup.PopupEntity(Loc.GetString("lock-comp-has-user-access-fail"), ent, args.User);
@@ -142,12 +149,18 @@ public abstract partial class SharedGenpopSystem : EntitySystem
             return;
 
         var user = args.User;
-        var hasAccess = _accessReader.IsAllowed(args.User, ent);
+        var card = ent.Comp.LinkedId.Value;
+        bool CanManage() => ent.Comp.LinkedId == card && AccessReader.IsAllowed(user, ent)
+            && CanManageSentence(card, user);
+        var hasAccess = CanManage();
         args.Verbs.Add(new Verb // End sentence early.
         {
             Act = () =>
             {
-                IdCard.ExpireId((ent.Comp.LinkedId.Value, expire));
+                if (!CanManage() || expire.Expired)
+                    return;
+                OnSentenceAction(card, user, "ws-genpop-early");
+                IdCard.ExpireId((card, expire));
             },
             Priority = 13,
             Text = Loc.GetString("genpop-locker-action-end-early"),
@@ -160,6 +173,9 @@ public abstract partial class SharedGenpopSystem : EntitySystem
         {
             Act = () =>
             {
+                if (!CanManage())
+                    return;
+                OnSentenceAction(card, user, "ws-genpop-cancel");
                 CancelIdCard(ent, user);
             },
             Priority = 12,
@@ -183,8 +199,11 @@ public abstract partial class SharedGenpopSystem : EntitySystem
         {
             Act = () =>
             {
-                var pauseTime = MetaDataSystem.GetPauseTime(ent.Comp.LinkedId.Value);
-                IdCard.SetExpireTime((ent.Comp.LinkedId.Value, expire), Timing.CurTime - pauseTime + genpopId.SentenceDuration);
+                if (!CanManage() || expire.Expired)
+                    return;
+                var pauseTime = MetaDataSystem.GetPauseTime(card);
+                IdCard.SetExpireTime((card, expire), Timing.CurTime - pauseTime + genpopId.SentenceDuration);
+                OnSentenceAction(card, user, "ws-genpop-reset");
             },
             Priority = 11,
             Text = Loc.GetString("genpop-locker-action-reset-sentence", ("percent", Math.Clamp(servedTime, 0, 1) * 100)),
@@ -203,12 +222,14 @@ public abstract partial class SharedGenpopSystem : EntitySystem
         MetaDataSystem.SetEntityName(ent, Loc.GetString("genpop-locker-name-default"), metaData);
         MetaDataSystem.SetEntityDescription(ent, Loc.GetString("genpop-locker-desc-default"), metaData);
 
+        var linked = ent.Comp.LinkedId.Value;
         ent.Comp.LinkedId = null;
         _lock.Unlock(ent.Owner, user);
         _entityStorage.OpenStorage(ent.Owner, user);
 
-        if (TryComp<ExpireIdCardComponent>(ent.Comp.LinkedId, out var expire))
-            IdCard.ExpireId((ent.Comp.LinkedId.Value, expire));
+        // A forced unlock does not confer authority to discharge a prisoner.
+        if (user != null && TryComp<ExpireIdCardComponent>(linked, out var expire))
+            IdCard.ExpireId((linked, expire));
 
         Dirty(ent);
     }
@@ -253,7 +274,14 @@ public abstract partial class SharedGenpopSystem : EntitySystem
         return expireTime + MetaDataSystem.GetPauseTime(ent.Owner) - Timing.CurTime;
     }
 
-    protected virtual void CreateId(Entity<GenpopLockerComponent> ent, string name, float sentence, string crime)
+    protected virtual bool ValidateRecord(Entity<GenpopLockerComponent> ent, EntityUid actor,
+        GenpopLockerIdConfiguredMessage args) => true;
+
+    protected virtual bool CanManageSentence(EntityUid card, EntityUid actor) => true;
+
+    protected virtual void OnSentenceAction(EntityUid card, EntityUid actor, string action) { }
+
+    protected virtual void CreateId(Entity<GenpopLockerComponent> ent, EntityUid actor, GenpopLockerIdConfiguredMessage args)
     {
 
     }
