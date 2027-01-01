@@ -3,7 +3,6 @@ using Content.Server.Power.Components;
 using Content.Server.Station.Systems;
 using Content.Shared.Access.Components;
 using Content.Shared.CartridgeLoader;
-using Content.Shared.Containers;
 using Content.Shared.GameTicking;
 using Content.Shared.Interaction;
 using Content.Shared.PDA;
@@ -67,7 +66,6 @@ public sealed partial class MessengerSystem : EntitySystem
     public override void Initialize()
     {
         base.Initialize();
-        SubscribeLocalEvent<PdaComponent, MapInitEvent>(OnPdaInit, after: new[] { typeof(ContainerFillSystem) });
         SubscribeLocalEvent<MessengerCartridgeComponent, CartridgeUiReadyEvent>(OnReady);
         SubscribeLocalEvent<MessengerCartridgeComponent, CartridgeMessageEvent>(OnMessage);
         SubscribeLocalEvent<IdCardComponent, EntityRenamedEvent>(OnCardRenamed);
@@ -77,12 +75,6 @@ public sealed partial class MessengerSystem : EntitySystem
             _cards.Clear();
             _viewers.Clear();
         });
-    }
-
-    private void OnPdaInit(EntityUid uid, PdaComponent component, MapInitEvent args)
-    {
-        if (TryComp<CartridgeLoaderComponent>(uid, out var loader))
-            _loader.InstallMessenger((uid, loader));
     }
 
     private void OnCardRenamed(Entity<IdCardComponent> ent, ref EntityRenamedEvent args)

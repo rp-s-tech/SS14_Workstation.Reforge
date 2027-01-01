@@ -1,0 +1,40 @@
+<ws:CrewBankFragment xmlns="https://spacestation14.io"
+                     xmlns:ws="clr-namespace:Content.Client.Workstation.CrewBank"
+                     Orientation="Vertical" HorizontalExpand="True" VerticalExpand="True"
+                     Margin="5 2 6 3" SeparationOverride="6">
+    <BoxContainer SeparationOverride="8">
+        <Label Name="Account" HorizontalExpand="True" ClipText="True" VerticalAlignment="Center"/>
+        <Button Name="RefreshButton" Text="{Loc 'ws-crew-bank-refresh'}"/>
+    </BoxContainer>
+    <BoxContainer Name="Details" Orientation="Vertical" Visible="False" VerticalExpand="True" SeparationOverride="6">
+        <PanelContainer StyleClasses="BackgroundDark">
+            <BoxContainer Margin="8 5" SeparationOverride="8">
+                <Label Name="Balance" StyleClasses="LabelHeading" FontColorOverride="#85DAAA" VerticalAlignment="Center"/>
+                <Label Name="Salary" HorizontalExpand="True" ClipText="True" VerticalAlignment="Center"/>
+            </BoxContainer>
+        </PanelContainer>
+        <BoxContainer Name="Statement" Orientation="Vertical" VerticalExpand="True">
+            <Label Text="{Loc 'ws-crew-bank-history'}" StyleClasses="LabelHeading"/>
+            <ScrollContainer VerticalExpand="True" HScrollEnabled="False">
+                <BoxContainer Name="History" Orientation="Vertical" HorizontalExpand="True" SeparationOverride="4"/>
+            </ScrollContainer>
+            <BoxContainer SeparationOverride="6">
+                <ContainerButton Name="ChooseButton" HorizontalExpand="True">
+                    <Label Name="Recipient" ClipText="True" VerticalAlignment="Center"/>
+                </ContainerButton>
+                <LineEdit Name="Amount" SetWidth="112" PlaceHolder="{Loc 'ws-crew-bank-amount'}"/>
+                <Button Name="SendButton" Text="{Loc 'ws-crew-bank-send'}" Disabled="True"/>
+            </BoxContainer>
+        </BoxContainer>
+        <BoxContainer Name="Directory" Orientation="Vertical" VerticalExpand="True" Visible="False">
+            <BoxContainer>
+                <LineEdit Name="Search" HorizontalExpand="True" PlaceHolder="{Loc 'ws-crew-bank-search'}"/>
+                <Button Name="BackButton" Text="{Loc 'ws-crew-bank-back'}"/>
+            </BoxContainer>
+            <ScrollContainer Name="ContactScroll" VerticalExpand="True" HScrollEnabled="False">
+                <BoxContainer Name="Contacts" Orientation="Vertical" HorizontalExpand="True"/>
+            </ScrollContainer>
+        </BoxContainer>
+    </BoxContainer>
+    <RichTextLabel Name="StatusLabel" Visible="False"/>
+</ws:CrewBankFragment>

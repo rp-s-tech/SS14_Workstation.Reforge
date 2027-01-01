@@ -1,20 +1,26 @@
+using Content.Shared.Workstation.CrewBank;
 using Content.Shared.Workstation.Messenger;
+using Robust.Shared.Prototypes;
 
 namespace Content.Shared.CartridgeLoader;
 
 public sealed partial class CartridgeLoaderSystem
 {
-    /// <summary>
-    /// Some PDAs ship with all eight slots occupied. Reserve a slot only for
-    /// the preinstalled messenger, preserving the original free disk space.
-    /// </summary>
     public bool InstallMessenger(Entity<CartridgeLoaderComponent> ent)
+        => InstallWorkstationProgram<MessengerCartridgeComponent>(ent, "WorkstationMessengerCartridge");
+
+    public bool InstallCrewBank(Entity<CartridgeLoaderComponent> ent)
+        => InstallWorkstationProgram<CrewBankCartridgeComponent>(ent, "WorkstationCrewBank");
+
+    // Some PDAs ship full. Each bundled application reserves exactly its own slot.
+    private bool InstallWorkstationProgram<T>(Entity<CartridgeLoaderComponent> ent, EntProtoId prototype)
+        where T : IComponent
     {
-        if (HasProgram<MessengerCartridgeComponent>((ent.Owner, ent.Comp)))
+        if (HasProgram<T>((ent.Owner, ent.Comp)))
             return false;
 
         ent.Comp.DiskSpace++;
-        if (!InstallProgram(ent, "WorkstationMessengerCartridge", deinstallable: false))
+        if (!InstallProgram(ent, prototype, deinstallable: false))
         {
             ent.Comp.DiskSpace--;
             return false;

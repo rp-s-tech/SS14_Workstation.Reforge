@@ -1,0 +1,45 @@
+<controls:FancyWindow xmlns="https://spacestation14.io"
+                      xmlns:controls="clr-namespace:Content.Client.UserInterface.Controls"
+                      Title="{Loc 'ws-medical-ui-title'}" SetSize="780 530" MinSize="680 420">
+    <BoxContainer Orientation="Vertical" Margin="10" SeparationOverride="8">
+        <BoxContainer VerticalExpand="True" SeparationOverride="12">
+            <BoxContainer Orientation="Vertical" SetWidth="220" SeparationOverride="6">
+                <LineEdit Name="Search" PlaceHolder="{Loc 'ws-medical-ui-search'}" />
+                <Button Name="Refresh" Text="{Loc 'ws-medical-ui-refresh'}" />
+                <ItemList Name="Patients" VerticalExpand="True" />
+                <Label Name="NoResults" Text="{Loc 'ws-medical-ui-empty'}"
+                       HorizontalAlignment="Center" Visible="False" />
+            </BoxContainer>
+            <Label Name="Prompt" Text="{Loc 'ws-medical-ui-select'}" HorizontalExpand="True"
+                   Align="Center" VerticalAlignment="Center" FontColorOverride="DarkGray" />
+            <BoxContainer Name="Chart" Orientation="Vertical" HorizontalExpand="True"
+                          Visible="False" SeparationOverride="6">
+                <Label Name="PatientName" StyleClasses="LabelBig" ClipText="True" />
+                <RichTextLabel Name="Details" />
+                <controls:Separator StyleClasses="LowDivider" />
+                <Label Name="HistoryTitle" />
+                <PanelContainer StyleClasses="BackgroundDark" VerticalExpand="True">
+                    <ScrollContainer Name="HistoryScroll" HScrollEnabled="False">
+                        <RichTextLabel Name="History" Margin="8" VerticalAlignment="Top" />
+                    </ScrollContainer>
+                </PanelContainer>
+                <PanelContainer StyleClasses="BackgroundDark" SetHeight="84">
+                    <TextEdit Name="Body" Margin="5" />
+                </PanelContainer>
+                <BoxContainer SeparationOverride="6">
+                    <Label Name="Length" VerticalAlignment="Center" />
+                    <Control HorizontalExpand="True" />
+                    <Button Name="Save" Text="{Loc 'ws-medical-ui-add'}" Disabled="True" />
+                </BoxContainer>
+                <RichTextLabel Name="ErrorHint" Visible="False" />
+            </BoxContainer>
+        </BoxContainer>
+        <controls:Separator StyleClasses="LowDivider" />
+        <Label Name="PrintStatus" Visible="False" />
+        <BoxContainer SeparationOverride="6">
+            <OptionButton Name="Forms" HorizontalExpand="True" />
+            <Button Name="Blank" Text="{Loc 'ws-medical-ui-blank'}" Disabled="True" />
+            <Button Name="Print" Text="{Loc 'ws-medical-ui-print'}" Disabled="True" />
+        </BoxContainer>
+    </BoxContainer>
+</controls:FancyWindow>

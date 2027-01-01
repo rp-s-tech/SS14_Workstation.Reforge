@@ -11,6 +11,7 @@ using Content.Shared.CartridgeLoader;
 using Content.Shared.Containers.ItemSlots;
 using Content.Shared.PDA;
 using Content.Shared.Station.Components;
+using Content.Shared.Workstation.CrewBank;
 using Content.Shared.Workstation.Messenger;
 using Robust.Client.UserInterface;
 using Robust.Shared.GameObjects;
@@ -93,13 +94,15 @@ public sealed class MessengerTest : GameTest
             var uid = SSpawnAtPosition(prototype, TestMap!.GridCoords);
             var loader = Server.System<CartridgeLoaderSystem>();
             var disk = SComp<CartridgeLoaderComponent>(uid);
-            Assert.That(disk.DiskSpace, Is.EqualTo(9));
+            Assert.That(disk.DiskSpace, Is.EqualTo(10));
             Assert.That(loader.InstallMessenger((uid, disk)), Is.False);
-            Assert.That(disk.DiskSpace, Is.EqualTo(9));
+            Assert.That(loader.InstallCrewBank((uid, disk)), Is.False);
+            Assert.That(disk.DiskSpace, Is.EqualTo(10));
             var programs = loader.GetPreinstalledPrograms(uid);
             Assert.That(programs.Count(p => SEntMan.HasComponent<MessengerCartridgeComponent>(p)), Is.EqualTo(1));
+            Assert.That(programs.Count(p => SEntMan.HasComponent<CrewBankCartridgeComponent>(p)), Is.EqualTo(1));
             if (prototype == "WorkstationCentComOperatorPDA")
-                Assert.That(loader.UsedDiskSpace(uid), Is.EqualTo(9));
+                Assert.That(loader.UsedDiskSpace(uid), Is.EqualTo(10));
         });
     }
 

@@ -1,0 +1,35 @@
+- type: entity
+  parent: PaperOffice
+  id: WorkstationMedicalFormRecord
+  name: medical record
+  description: A medical department form for recording examinations and treatment.
+  components:
+  - type: Paper
+    content: ws-medical-blank-record
+
+- type: entity
+  parent: PaperOffice
+  id: WorkstationMedicalFormReferral
+  name: medical referral
+  description: A referral to another specialist for a consultation or procedure.
+  components:
+  - type: Paper
+    content: ws-medical-blank-referral
+
+- type: entity
+  parent: PaperOffice
+  id: WorkstationMedicalFormPrescription
+  name: prescription
+  description: A prescription form for the station pharmacy.
+  components:
+  - type: Paper
+    content: ws-medical-blank-prescription
+
+- type: entity
+  parent: PaperOffice
+  id: WorkstationMedicalFormDischarge
+  name: discharge summary
+  description: A summary of treatment and follow-up instructions for the patient.
+  components:
+  - type: Paper
+    content: ws-medical-blank-discharge

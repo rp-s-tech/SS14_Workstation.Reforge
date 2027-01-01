@@ -62,11 +62,7 @@ public abstract partial class SharedDefibrillatorSystem : EntitySystem
         if (args.Target is not { } target)
             return;
 
-        if (!CanZap(ent.AsNullable(), target, args.User))
-            return;
-
-        args.Handled = true;
-        Zap(ent.AsNullable(), target, args.User);
+        args.Handled = TryZap(ent.AsNullable(), target, args.User);
     }
 
     /// <summary>
@@ -80,6 +76,9 @@ public abstract partial class SharedDefibrillatorSystem : EntitySystem
     /// </returns>
     public bool CanZap(Entity<DefibrillatorComponent?> ent, EntityUid target, EntityUid? user = null)
     {
+        if (TerminatingOrDeleted(target) || EntityManager.IsQueuedForDeletion(target))
+            return false;
+
         if (!Resolve(ent, ref ent.Comp))
             return false;
 
@@ -134,21 +133,21 @@ public abstract partial class SharedDefibrillatorSystem : EntitySystem
     /// <param name="target">Uid of the target getting defibbed.</param>
     /// <param name="user">Uid of the entity using the defibrillator.</param>
     public void Zap(Entity<DefibrillatorComponent?> ent, EntityUid target, EntityUid user)
-    {
-        if (!Resolve(ent, ref ent.Comp))
-            return;
+        => TryZap(ent, target, user);
 
-        if (!_powerCell.TryUseActivatableCharge(ent.Owner, user: user))
-            return;
+    // A delivered shock counts even if the patient cannot be revived.
+    private bool TryZap(Entity<DefibrillatorComponent?> ent, EntityUid target, EntityUid user)
+    {
+        if (!Resolve(ent, ref ent.Comp) || !CanZap(ent, target, user))
+            return false;
 
         var selfEvent = new SelfBeforeDefibrillatorZapsEvent(user, ent.Owner, target);
         RaiseLocalEvent(user, selfEvent);
 
         target = selfEvent.DefibTarget;
 
-        // Ensure thet new target is still valid.
         if (selfEvent.Cancelled || !CanZap(ent, target, user))
-            return;
+            return false;
 
         var targetEvent = new TargetBeforeDefibrillatorZapsEvent(user, ent.Owner, target);
         RaiseLocalEvent(target, targetEvent);
@@ -156,7 +155,12 @@ public abstract partial class SharedDefibrillatorSystem : EntitySystem
         target = targetEvent.DefibTarget;
 
         if (targetEvent.Cancelled || !CanZap(ent, target, user))
-            return;
+            return false;
+
+        // Both events can cancel or redirect the shock. Spending the last charge
+        // may turn the device off, so finish all readiness checks before paying.
+        if (!_powerCell.TryUseActivatableCharge(ent.Owner, user: user))
+            return false;
 
         if (TryComp<UseDelayComponent>(ent, out var useDelay))
         {
@@ -185,6 +189,8 @@ public abstract partial class SharedDefibrillatorSystem : EntitySystem
         // if we don't have enough power left for another shot, turn it off
         if (!_powerCell.HasActivatableCharge(ent.Owner))
             _toggle.TryDeactivate(ent.Owner);
+
+        return true;
     }
 
     private bool TryRevive(Entity<DefibrillatorComponent> ent, EntityUid user, EntityUid target, bool isOriginal)
@@ -218,7 +224,7 @@ public abstract partial class SharedDefibrillatorSystem : EntitySystem
                 _player.TryGetSessionById(mindComp.UserId, out var playerSession))
             {
                 // notify them they're being revived.
-                if (mindComp.CurrentEntity != target)
+                if (!failedRevive && mindComp.CurrentEntity != target)
                     OpenReturnToBodyEui((mindUid, mindComp), playerSession);
             }
             else

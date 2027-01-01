@@ -1,0 +1,19 @@
+ws-medical-ui-title = Медицинские карты экипажа
+ws-medical-ui-search = Поиск по имени
+ws-medical-ui-refresh = Обновить
+ws-medical-ui-empty = Никого не найдено
+ws-medical-ui-select = Выберите пациента в списке слева.
+ws-medical-ui-details = { $job } · { $species } · Возраст: { $age }
+ws-medical-ui-history = История лечения ({ $count } из { $limit })
+ws-medical-ui-no-history = В карте пока нет записей.
+ws-medical-ui-length = { $count } / { $limit }
+ws-medical-ui-add = Добавить запись
+ws-medical-ui-blank = Пустой бланк
+ws-medical-ui-print = Печать для пациента
+ws-medical-ui-printed = Документ напечатан. Заберите его у консоли.
+ws-medical-ui-print-failed = Не удалось напечатать документ. Обновите список пациентов.
+
+medical-records-denied = Нет доступа к медицинским картам.
+medical-records-full = В медицинской карте больше нет места для записей.
+medical-records-invalid-note = Введите одну строку текста без управляющих символов в пределах лимита.
+medical-records-print-cooldown = Принтер занят. Повторите попытку через несколько секунд.

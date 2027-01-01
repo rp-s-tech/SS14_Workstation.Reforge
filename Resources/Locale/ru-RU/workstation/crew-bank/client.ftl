@@ -1,0 +1,16 @@
+ws-crew-bank-refresh = Обновить
+ws-crew-bank-no-card = Счёт недоступен
+ws-crew-bank-balance = Баланс { $amount } кр.
+ws-crew-bank-payday = Зарплата { $amount } кр. через { $time }
+ws-crew-bank-no-salary = Зарплата не назначена
+ws-crew-bank-history = Последние операции
+ws-crew-bank-empty = Операций пока нет.
+ws-crew-bank-choose = Выбрать получателя
+ws-crew-bank-search = Имя или номер счёта
+ws-crew-bank-back = Назад
+ws-crew-bank-no-contacts = Получатели не найдены.
+ws-crew-bank-amount = Сумма, кр.
+ws-crew-bank-send = Перевести
+ws-crew-bank-check-amount = Сумма должна быть целой, больше нуля и не превышать баланс.
+ws-crew-bank-pending = Ожидаем подтверждения перевода…
+ws-crew-bank-timeout = Подтверждение не получено. Обновите историю операций перед повторным переводом.

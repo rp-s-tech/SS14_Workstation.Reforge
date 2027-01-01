@@ -1,0 +1,19 @@
+ws-medical-ui-title = Crew medical records
+ws-medical-ui-search = Search by name
+ws-medical-ui-refresh = Refresh
+ws-medical-ui-empty = No patients found
+ws-medical-ui-select = Select a patient from the list on the left.
+ws-medical-ui-details = { $job } · { $species } · Age: { $age }
+ws-medical-ui-history = Treatment history ({ $count } of { $limit })
+ws-medical-ui-no-history = This record has no entries yet.
+ws-medical-ui-length = { $count } / { $limit }
+ws-medical-ui-add = Add entry
+ws-medical-ui-blank = Print blank form
+ws-medical-ui-print = Print for patient
+ws-medical-ui-printed = Document printed. Collect it at the console.
+ws-medical-ui-print-failed = Could not print the document. Refresh the patient list.
+
+medical-records-denied = You do not have access to medical records.
+medical-records-full = This medical record has reached its entry limit.
+medical-records-invalid-note = Enter a single line of text within the character limit, without control characters.
+medical-records-print-cooldown = The printer is busy. Try again in a few seconds.

@@ -95,22 +95,30 @@ public sealed partial class StationGoalSystem : EntitySystem
             return;
         }
 
-        // RoundStartingEvent precedes the preset check and player spawning.
-        if (!_config.GetCVar(StationGoalCVars.Enabled)
-            || _ticker.CurrentPreset?.ID is "Sandbox" or "Deathmatch")
-            return;
-
+        // Use the active preset after fallback and spawning. Secret stays one preset
+        // so the presence of an order cannot reveal the hidden rules.
+        var presetId = _ticker.CurrentPreset?.ID;
         var query = EntityQueryEnumerator<StationJobsComponent, StationDataComponent>();
         while (query.MoveNext(out var station, out var jobs, out _))
         {
             var crew = _players.Sessions.Count(player => _jobs.TryGetPlayerJobs(station, player.UserId, out _, jobs));
-            TryScheduleGoal(station, _maps.GetValueOrDefault(station), crew);
+            TryScheduleAutomaticGoal(station, _maps.GetValueOrDefault(station), crew, presetId);
         }
+    }
+
+    internal bool TryScheduleAutomaticGoal(EntityUid station, string? mapId, int crew, string? presetId)
+    {
+        return _config.GetCVar(StationGoalCVars.Enabled)
+            && StationGoalModePolicy.Allows(presetId, crew,
+                _config.GetCVar(StationGoalCVars.AllowedPresets),
+                _config.GetCVar(StationGoalCVars.MinPlayers),
+                _config.GetCVar(StationGoalCVars.MaxPlayers))
+            && TryScheduleGoal(station, mapId, crew);
     }
 
     internal bool TryScheduleGoal(EntityUid station, string? mapId, int crew)
     {
-        if (crew == 0 || !IsEligibleStation(station) || _orders.ContainsKey(station))
+        if (crew <= 0 || !IsEligibleStation(station) || _orders.ContainsKey(station))
             return false;
 
         var pool = ProtoMan.EnumeratePrototypes<StationGoalPrototype>()

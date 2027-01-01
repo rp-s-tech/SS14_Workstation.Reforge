@@ -1,0 +1,16 @@
+- type: entity
+  parent: BasePDACartridge
+  id: WorkstationCrewBank
+  name: crew bank cartridge
+  description: Check your balance, view recent payments and transfer funds to crewmates.
+  components:
+  - type: Sprite
+    state: cart-y
+  - type: UIFragment
+    ui: !type:CrewBankUi
+  - type: Cartridge
+    programName: ws-crew-bank-program
+    icon:
+      sprite: Objects/Economy/cash.rsi
+      state: cash_100
+  - type: CrewBankCartridge

@@ -2,6 +2,7 @@ using Content.Client.CartridgeLoader;
 using Content.Shared.CartridgeLoader;
 using Content.Shared.Containers.ItemSlots;
 using Content.Shared.PDA;
+using Content.Shared.Workstation.CrewBank;
 using Content.Shared.Workstation.Messenger;
 using JetBrains.Annotations;
 using Robust.Client.UserInterface;
@@ -92,6 +93,8 @@ namespace Content.Client.PDA
             base.ReceiveMessage(message);
             if (message is MessengerDeliveryMessage delivery)
                 UpdateState(delivery.State);
+            else if (message is CrewBankDeliveryMessage bank)
+                UpdateState(bank.State);
         }
 
         protected override void UpdateState(BoundUserInterfaceState state)

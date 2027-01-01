@@ -1,0 +1,65 @@
+# Credits per pay cycle. Unlisted jobs receive no salary.
+- type: workstationSalaries
+  id: WorkstationStandardSalaries
+  rates:
+    # Cargo
+    CargoTechnician: 500
+    SalvageSpecialist: 1000
+    Quartermaster: 2000
+
+    # Civilian and service
+    Passenger: 0
+    Visitor: 0
+    Mime: 300
+    Musician: 300
+    Clown: 300
+    Librarian: 300
+    Reporter: 350
+    ServiceWorker: 400
+    Bartender: 500
+    Botanist: 500
+    TramDriver: 500
+    Chaplain: 700
+    Chef: 700
+    Lawyer: 700
+    Janitor: 1000
+    IAA: 2000
+
+    # Command
+    HeadOfPersonnel: 2000
+    Captain: 3000
+
+    # Engineering
+    TechnicalAssistant: 500
+    StationEngineer: 1000
+    AtmosphericTechnician: 1300
+    SeniorEngineer: 1700
+    ChiefEngineer: 2000
+
+    # Medical
+    MedicalIntern: 500
+    MedicalDoctor: 750
+    Paramedic: 750
+    Psychologist: 750
+    Chemist: 1100
+    SeniorPhysician: 1500
+    ChiefMedicalOfficer: 2000
+
+    # Science
+    ResearchAssistant: 600
+    Scientist: 1000
+    SeniorResearcher: 1200
+    ResearchDirector: 2000
+
+    # Security
+    SecurityCadet: 750
+    Brigmedic: 1000
+    SecurityOfficer: 1250
+    Detective: 1500
+    SeniorOfficer: 2000
+    Warden: 2500
+    HeadOfSecurity: 2500
+
+    # Silicon
+    Borg: 500
+    StationAi: 0

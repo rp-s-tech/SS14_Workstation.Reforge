@@ -1,0 +1,16 @@
+ws-crew-bank-refresh = Refresh
+ws-crew-bank-no-card = Account unavailable
+ws-crew-bank-balance = Balance { $amount } cr
+ws-crew-bank-payday = Next pay { $amount } cr in { $time }
+ws-crew-bank-no-salary = No salary assigned
+ws-crew-bank-history = Recent transactions
+ws-crew-bank-empty = No transactions yet.
+ws-crew-bank-choose = Choose recipient
+ws-crew-bank-search = Name or account number
+ws-crew-bank-back = Back
+ws-crew-bank-no-contacts = No recipients found.
+ws-crew-bank-amount = Amount, cr
+ws-crew-bank-send = Transfer
+ws-crew-bank-check-amount = Enter a positive whole number of credits within your available balance.
+ws-crew-bank-pending = Waiting for transfer confirmation…
+ws-crew-bank-timeout = No confirmation received. Refresh your transaction history before trying again.
