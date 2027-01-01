@@ -1,0 +1,3973 @@
+{
+  "version": 1,
+  "id": "classic-structures",
+  "dependsOn": [],
+  "sprites": [
+    {
+      "path": "Structures/Walls/solid.rsi",
+      "source": "SS14_CorvaxGoob@ac1a461b21d69e213a1fc11e7c89cef514677333:Resources/Textures/Structures/Walls/solid.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from https://github.com/TauCetiStation/TauCetiClassic/commit/e02e5c2e8d458d9aeeb6828cfe8bc55d72d3ad01 and recolored to old style by Morb0 Reforge: wall0..13 use solid0,4,1,4,1,5,7,7,5,5,5,7,7,7 (full: full).",
+      "consumers": [
+        "Girder",
+        "WallSolid"
+      ],
+      "baseMetaSha256": "45322b9d4a37acfb25966f0d377a398af20e76fcbfd13136a3c79935e326ba1e",
+      "expectedHeader": {
+        "version": 1,
+        "source": "https://github.com/rye-rice/Shiptest/blob/30760c66503e00e13c20c6cc714e9c7df1a52565/icons/turf/walls/wall.dmi, https://github.com/rye-rice/Shiptest/blob/30760c66503e00e13c20c6cc714e9c7df1a52565/icons/turf/walls/rwalls/reinforced_wall.dmi, https://github.com/rye-rice/Shiptest/blob/30760c66503e00e13c20c6cc714e9c7df1a52565/icons/turf/walls/rwalls/reinforced_wall_2.dmi, https://github.com/rye-rice/Shiptest/blob/30760c66503e00e13c20c6cc714e9c7df1a52565/icons/turf/walls/rwalls/reinforced_wall_3.dmi, https://github.com/rye-rice/Shiptest/blob/30760c66503e00e13c20c6cc714e9c7df1a52565/icons/turf/walls/rwalls/reinforced_wall_4.dmi, https://github.com/rye-rice/Shiptest/blob/30760c66503e00e13c20c6cc714e9c7df1a52565/icons/turf/walls/rwalls/reinforced_wall_5.dmi",
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "full",
+          "baseSha256": "08f1c4947895112a34e4fbda3c8be1b101405c7c5160a09a84de9799064afd03",
+          "baseState": {
+            "name": "full"
+          },
+          "sha256": "cf386bf529c3e433eccbdc547b965b8ed863a0348649ecdfa5f22a49ee80451b"
+        },
+        {
+          "name": "wall0",
+          "baseSha256": "c85563e630e3b6a3c87f9f206c4b228a4d128dbcad990a8cdc99f240ae91e647",
+          "baseState": {
+            "name": "wall0",
+            "directions": 4
+          },
+          "sha256": "86cc4af1654c5fa8319c60f4be1fccfc0f0d0ea402709c3a9eea06a0e9d82807"
+        },
+        {
+          "name": "wall1",
+          "baseSha256": "5a4cf773b07d51249319295e0fe66e97ab8bcf1e76351464c66d6774d190d7bb",
+          "baseState": {
+            "name": "wall1",
+            "directions": 4
+          },
+          "sha256": "0e4d37a06f5e648aa2cf8b3501ba98551cf728676c123f5e920c3c2335827893"
+        },
+        {
+          "name": "wall2",
+          "baseSha256": "59a3b2c22b21d13e5ccedb44b740546ffbb06c9928e5ee70c9928265b857cf48",
+          "baseState": {
+            "name": "wall2",
+            "directions": 4
+          },
+          "sha256": "797f5d2e717f9d88056e9f132274a861fa0b54399c58e85e16ff60e44c0e23dd"
+        },
+        {
+          "name": "wall3",
+          "baseSha256": "a08a5d57bd553038755f0c7c0e7b40e29f8b3010571c78dc819dffad0ce7cfb2",
+          "baseState": {
+            "name": "wall3",
+            "directions": 4
+          },
+          "sha256": "0e4d37a06f5e648aa2cf8b3501ba98551cf728676c123f5e920c3c2335827893"
+        },
+        {
+          "name": "wall4",
+          "baseSha256": "8bb209ceb830c8bc70457076e4757f365c362a7c6c7c72aab126a4aa967038e4",
+          "baseState": {
+            "name": "wall4",
+            "directions": 4
+          },
+          "sha256": "797f5d2e717f9d88056e9f132274a861fa0b54399c58e85e16ff60e44c0e23dd"
+        },
+        {
+          "name": "wall5",
+          "baseSha256": "1b13e401b5b042bc84c0af3994d52616cfd1e7ac61f43c81766fdeef7554a99c",
+          "baseState": {
+            "name": "wall5",
+            "directions": 4
+          },
+          "sha256": "d8ab5f13a06a89299501f0969fafa6b1e82ff36195488f743100f2217f94e278"
+        },
+        {
+          "name": "wall6",
+          "baseSha256": "e7e10587fc5f0aa3c9bb64c8d32bf77d86ee4b13d9366dbe3324ffa8b43e0d63",
+          "baseState": {
+            "name": "wall6",
+            "directions": 4
+          },
+          "sha256": "0c63d7a6fb9c9f7da93e2e3f1565982ef197bc666d40c866d0c49d5b1530bbd0"
+        },
+        {
+          "name": "wall7",
+          "baseSha256": "b533d3a2c8e715efdd75efb1b77a18e7bf23329295590621dce1b150adacdfc3",
+          "baseState": {
+            "name": "wall7",
+            "directions": 4
+          },
+          "sha256": "0c63d7a6fb9c9f7da93e2e3f1565982ef197bc666d40c866d0c49d5b1530bbd0"
+        },
+        {
+          "name": "wall8",
+          "baseSha256": "caf3fa06381c4347e05477877db6e059588eaf24dfc4f167fb7723742e3764a5",
+          "baseState": {
+            "name": "wall8",
+            "directions": 4
+          },
+          "sha256": "d8ab5f13a06a89299501f0969fafa6b1e82ff36195488f743100f2217f94e278"
+        },
+        {
+          "name": "wall9",
+          "baseSha256": "b555e34b94d7ef0aacb68a004a2f1bce4c0f309f60200a7c9e066d01afa34b07",
+          "baseState": {
+            "name": "wall9",
+            "directions": 4
+          },
+          "sha256": "d8ab5f13a06a89299501f0969fafa6b1e82ff36195488f743100f2217f94e278"
+        },
+        {
+          "name": "wall10",
+          "baseSha256": "642e58ae30867c6e6c4e4e96bdb0c8cbd4accc8933d224515d6ba733a9f290d4",
+          "baseState": {
+            "name": "wall10",
+            "directions": 4
+          },
+          "sha256": "d8ab5f13a06a89299501f0969fafa6b1e82ff36195488f743100f2217f94e278"
+        },
+        {
+          "name": "wall11",
+          "baseSha256": "07d8bee39f3a8968d6d6d60d34418df26f57594ce7b80a95c4e881a6e601ac03",
+          "baseState": {
+            "name": "wall11",
+            "directions": 4
+          },
+          "sha256": "0c63d7a6fb9c9f7da93e2e3f1565982ef197bc666d40c866d0c49d5b1530bbd0"
+        },
+        {
+          "name": "wall12",
+          "baseSha256": "9f16f10e3e56e5fcb4dcb68bd8b438d0670a1e0bcbdef451f7bc977016d32c09",
+          "baseState": {
+            "name": "wall12",
+            "directions": 4
+          },
+          "sha256": "0c63d7a6fb9c9f7da93e2e3f1565982ef197bc666d40c866d0c49d5b1530bbd0"
+        },
+        {
+          "name": "wall13",
+          "baseSha256": "e8a7a79c576b1989f53e0947852fd07afca771e0741ff02b5adf0ddc2506b90b",
+          "baseState": {
+            "name": "wall13",
+            "directions": 4
+          },
+          "sha256": "0c63d7a6fb9c9f7da93e2e3f1565982ef197bc666d40c866d0c49d5b1530bbd0"
+        },
+        {
+          "name": "wall_girder",
+          "baseSha256": "873f2a8be4a8339888d02071f3380476663d680266d9946332c9200f27f6ee6c",
+          "baseState": {
+            "name": "wall_girder"
+          },
+          "sha256": "73293afc237dcbca81d504e3687e169439370c88f6d702010406dcf5491b920c"
+        }
+      ]
+    },
+    {
+      "path": "Structures/Walls/solid-reinforced.rsi",
+      "source": "SS14_CorvaxGoob@ac1a461b21d69e213a1fc11e7c89cef514677333:Resources/Textures/Structures/Walls/solid.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from https://github.com/TauCetiStation/TauCetiClassic/commit/e02e5c2e8d458d9aeeb6828cfe8bc55d72d3ad01 and recolored to old style by Morb0 Reforge: wall0..13 use reinf_over0,4,1,4,1,5,7,7,5,5,5,7,7,7 (full: rgeneric).",
+      "consumers": [
+        "ReinforcedGirder",
+        "WallReinforced"
+      ],
+      "baseMetaSha256": "34b0c66f7304aa530e69c6672a9f86c910c2cac4b00eb92604f542550b64d06b",
+      "expectedHeader": {
+        "version": 1,
+        "source": "https://github.com/rye-rice/Shiptest/blob/30760c66503e00e13c20c6cc714e9c7df1a52565/icons/turf/walls/wall.dmi, https://github.com/rye-rice/Shiptest/blob/30760c66503e00e13c20c6cc714e9c7df1a52565/icons/turf/walls/rwalls/reinforced_wall.dmi, https://github.com/rye-rice/Shiptest/blob/30760c66503e00e13c20c6cc714e9c7df1a52565/icons/turf/walls/rwalls/reinforced_wall_2.dmi, https://github.com/rye-rice/Shiptest/blob/30760c66503e00e13c20c6cc714e9c7df1a52565/icons/turf/walls/rwalls/reinforced_wall_3.dmi, https://github.com/rye-rice/Shiptest/blob/30760c66503e00e13c20c6cc714e9c7df1a52565/icons/turf/walls/rwalls/reinforced_wall_4.dmi, https://github.com/rye-rice/Shiptest/blob/30760c66503e00e13c20c6cc714e9c7df1a52565/icons/turf/walls/rwalls/reinforced_wall_5.dmi",
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "full",
+          "baseSha256": "ee354f6529e6dbd95bb06ae9c5dbba7ebd6e31985b853204779f57eff7b15ebf",
+          "baseState": {
+            "name": "full"
+          },
+          "sha256": "e56d3b724f7c5fb0211fe07b418b2532a74ba149fc61a893a65901fddcdfb961"
+        },
+        {
+          "name": "wall0",
+          "baseSha256": "09621758d31e035e19a7ef704aac49be47714a434c7cc208758c3d677828e1a5",
+          "baseState": {
+            "name": "wall0",
+            "directions": 4
+          },
+          "sha256": "d84cd0e454f9f56ab78e4ba52979fe3a92126a9beeaaaf52a3a83fbce6ef16dd"
+        },
+        {
+          "name": "wall1",
+          "baseSha256": "17004c6369dee0cbb318cfd6c38089f01c3e8eec1e04abd28a6fb74e945d7051",
+          "baseState": {
+            "name": "wall1",
+            "directions": 4
+          },
+          "sha256": "ca843f1c88119e8f612633fcd442cb7875bd74bfe02c2475df49e1bccec769be"
+        },
+        {
+          "name": "wall2",
+          "baseSha256": "930e328cad044bd8e810da5e2ed4a57b147721f980b7d23c7851b32cba4487bc",
+          "baseState": {
+            "name": "wall2",
+            "directions": 4
+          },
+          "sha256": "bae71ac28d97bad2d7278027c37304e86d9d1191885b81ac1538e61752516715"
+        },
+        {
+          "name": "wall3",
+          "baseSha256": "4fc194349801a3eebe512485327665832fb1b0e564bf04e63007b6a9cfc47ba1",
+          "baseState": {
+            "name": "wall3",
+            "directions": 4
+          },
+          "sha256": "ca843f1c88119e8f612633fcd442cb7875bd74bfe02c2475df49e1bccec769be"
+        },
+        {
+          "name": "wall4",
+          "baseSha256": "5fde365817b931d32710afdfd6ec77b36e833a54e59292b253e223dffa8362e6",
+          "baseState": {
+            "name": "wall4",
+            "directions": 4
+          },
+          "sha256": "bae71ac28d97bad2d7278027c37304e86d9d1191885b81ac1538e61752516715"
+        },
+        {
+          "name": "wall5",
+          "baseSha256": "1b13e401b5b042bc84c0af3994d52616cfd1e7ac61f43c81766fdeef7554a99c",
+          "baseState": {
+            "name": "wall5",
+            "directions": 4
+          },
+          "sha256": "fb3d2d43f76fe6f60badaeae6fecd5c20563253723e143945bbbe1411a75b740"
+        },
+        {
+          "name": "wall6",
+          "baseSha256": "e7e10587fc5f0aa3c9bb64c8d32bf77d86ee4b13d9366dbe3324ffa8b43e0d63",
+          "baseState": {
+            "name": "wall6",
+            "directions": 4
+          },
+          "sha256": "9cef8fbf569e05b7a3a2da3ac05ee50d8f38f31d42243d7e679b4059094e716c"
+        },
+        {
+          "name": "wall7",
+          "baseSha256": "b533d3a2c8e715efdd75efb1b77a18e7bf23329295590621dce1b150adacdfc3",
+          "baseState": {
+            "name": "wall7",
+            "directions": 4
+          },
+          "sha256": "9cef8fbf569e05b7a3a2da3ac05ee50d8f38f31d42243d7e679b4059094e716c"
+        },
+        {
+          "name": "wall8",
+          "baseSha256": "caf3fa06381c4347e05477877db6e059588eaf24dfc4f167fb7723742e3764a5",
+          "baseState": {
+            "name": "wall8",
+            "directions": 4
+          },
+          "sha256": "fb3d2d43f76fe6f60badaeae6fecd5c20563253723e143945bbbe1411a75b740"
+        },
+        {
+          "name": "wall9",
+          "baseSha256": "b555e34b94d7ef0aacb68a004a2f1bce4c0f309f60200a7c9e066d01afa34b07",
+          "baseState": {
+            "name": "wall9",
+            "directions": 4
+          },
+          "sha256": "fb3d2d43f76fe6f60badaeae6fecd5c20563253723e143945bbbe1411a75b740"
+        },
+        {
+          "name": "wall10",
+          "baseSha256": "642e58ae30867c6e6c4e4e96bdb0c8cbd4accc8933d224515d6ba733a9f290d4",
+          "baseState": {
+            "name": "wall10",
+            "directions": 4
+          },
+          "sha256": "fb3d2d43f76fe6f60badaeae6fecd5c20563253723e143945bbbe1411a75b740"
+        },
+        {
+          "name": "wall11",
+          "baseSha256": "07d8bee39f3a8968d6d6d60d34418df26f57594ce7b80a95c4e881a6e601ac03",
+          "baseState": {
+            "name": "wall11",
+            "directions": 4
+          },
+          "sha256": "9cef8fbf569e05b7a3a2da3ac05ee50d8f38f31d42243d7e679b4059094e716c"
+        },
+        {
+          "name": "wall12",
+          "baseSha256": "9f16f10e3e56e5fcb4dcb68bd8b438d0670a1e0bcbdef451f7bc977016d32c09",
+          "baseState": {
+            "name": "wall12",
+            "directions": 4
+          },
+          "sha256": "9cef8fbf569e05b7a3a2da3ac05ee50d8f38f31d42243d7e679b4059094e716c"
+        },
+        {
+          "name": "wall13",
+          "baseSha256": "e8a7a79c576b1989f53e0947852fd07afca771e0741ff02b5adf0ddc2506b90b",
+          "baseState": {
+            "name": "wall13",
+            "directions": 4
+          },
+          "sha256": "9cef8fbf569e05b7a3a2da3ac05ee50d8f38f31d42243d7e679b4059094e716c"
+        },
+        {
+          "name": "reinf_construct-0",
+          "baseSha256": "3e67fbef9316e9722ec2d642e7eeb3fa8504546f7be5d06d3e4c9e6540d0e817",
+          "baseState": {
+            "name": "reinf_construct-0"
+          },
+          "sha256": "15b218106bbe602d0f716cdc29147ca4976486bb635d8491cce55aaa9cdc7378"
+        },
+        {
+          "name": "reinf_construct-1",
+          "baseSha256": "9d42a9e42a781211286202fc587dc93f7f63f036b0295318930f47f7e7c48700",
+          "baseState": {
+            "name": "reinf_construct-1"
+          },
+          "sha256": "0e3f24aee4ac84507f69e4f999043e16d74c72859343d3bef27202d9e1685c5c"
+        },
+        {
+          "name": "reinf_construct-2",
+          "baseSha256": "065c2ed6790ac37673b62e40875e1eb4a70219cb4c9df5dbe02fd07316198a74",
+          "baseState": {
+            "name": "reinf_construct-2"
+          },
+          "sha256": "c5398b3e1c799c48218ec04e01eee75ccb61dc7098f20e411f66c74416edfd31"
+        },
+        {
+          "name": "reinf_construct-3",
+          "baseSha256": "d816876d9f67cdc1137b6c5eb0e1e87ae241fedac906e7c45d6dd900aca5621b",
+          "baseState": {
+            "name": "reinf_construct-3"
+          },
+          "sha256": "4379be5bc45394c0032e05ed32d6ebd0bb15d8f275523da9e60d8166b01defb6"
+        },
+        {
+          "name": "reinf_construct-4",
+          "baseSha256": "9031e5c50a7b7136592da152e19c468293271f3dff6c32b8500ca800b8c9f064",
+          "baseState": {
+            "name": "reinf_construct-4"
+          },
+          "sha256": "50aaeceba23b50a358b0dd27c588104c623e530ca0e79180c66f79b390aa3ee6"
+        },
+        {
+          "name": "reinf_construct-5",
+          "baseSha256": "80f9aff0c542ef5c103780dddc6184453908c6bc1002c9be43d021d8adfa652e",
+          "baseState": {
+            "name": "reinf_construct-5"
+          },
+          "sha256": "ba7361579da6ecc2b9e312a01937d48719e9b16d8ca1402c2a3160ad8a6991bb"
+        },
+        {
+          "name": "reinforced_wall_girder",
+          "baseSha256": "b84e6f920f37c49eb3e3ebd1561a09fdcd775a3e2216eead2ffcf43ad1106e21",
+          "baseState": {
+            "name": "reinforced_wall_girder"
+          },
+          "sha256": "d07455394590cd9cea387db83f95d164cd3422a44ee2994c385e0c388ccf839a"
+        }
+      ]
+    },
+    {
+      "path": "Structures/Walls/solid-rust.rsi",
+      "source": "SS14_CorvaxGoob@ac1a461b21d69e213a1fc11e7c89cef514677333:Resources/Textures/Structures/Walls/solid_rust.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from https://github.com/tgstation/tgstation/commit/67a5373b4649937dd63dd94153e05e8506f40a5d and modified. Reforge: wall0..13 use solid0,4,1,4,1,5,7,7,5,5,5,7,7,7 (full: full).",
+      "consumers": [
+        "WallSolidRust"
+      ],
+      "baseMetaSha256": "88eefde7485a99ab7aaf2f4f7bab733bf3906420eaec6173b69b51fce63ad88f",
+      "expectedHeader": {
+        "version": 1,
+        "source": "https://github.com/rye-rice/Shiptest/blob/30760c66503e00e13c20c6cc714e9c7df1a52565/icons/turf/walls/wall.dmi, https://github.com/rye-rice/Shiptest/blob/30760c66503e00e13c20c6cc714e9c7df1a52565/icons/turf/walls/rwalls/reinforced_wall.dmi, https://github.com/rye-rice/Shiptest/blob/30760c66503e00e13c20c6cc714e9c7df1a52565/icons/turf/walls/rwalls/reinforced_wall_2.dmi, https://github.com/rye-rice/Shiptest/blob/30760c66503e00e13c20c6cc714e9c7df1a52565/icons/turf/walls/rwalls/reinforced_wall_3.dmi, https://github.com/rye-rice/Shiptest/blob/30760c66503e00e13c20c6cc714e9c7df1a52565/icons/turf/walls/rwalls/reinforced_wall_4.dmi, https://github.com/rye-rice/Shiptest/blob/30760c66503e00e13c20c6cc714e9c7df1a52565/icons/turf/walls/rwalls/reinforced_wall_5.dmi",
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "full",
+          "baseSha256": "cae731291a7333ddeab7f7ccec98279a4e97e7890273ee8e822b105ec3d8b394",
+          "baseState": {
+            "name": "full"
+          },
+          "sha256": "67b8e63492c70737f7e84d3826fa8a3b7b5da1540b8d849771035246d482082d"
+        },
+        {
+          "name": "wall0",
+          "baseSha256": "36b4bf1c17e749c00d28b6dd513c4eff79ecd3e836223993a864db1d1cf39441",
+          "baseState": {
+            "name": "wall0",
+            "directions": 4
+          },
+          "sha256": "58c1079d960f35b89a9c6961b8713d8d200c0715d3acb3010071ab2f002a3c1c"
+        },
+        {
+          "name": "wall1",
+          "baseSha256": "4a2d6b8a6242711f508753c3b487ba354e748bd8f36765218e222b021f974757",
+          "baseState": {
+            "name": "wall1",
+            "directions": 4
+          },
+          "sha256": "a51175a2b9f5a62a2bd4fcefaedf5c1d91f114070c1d52ec06e9809cc595a7a1"
+        },
+        {
+          "name": "wall2",
+          "baseSha256": "f3c5c4d34d577048b5a57ae44b58743f38bfe2e246173b14b63674744030d8b3",
+          "baseState": {
+            "name": "wall2",
+            "directions": 4
+          },
+          "sha256": "b0c751f3eb5477c39e93dc9ad24a1f7fc3c9e9928a4e90a832148be3e05c9416"
+        },
+        {
+          "name": "wall3",
+          "baseSha256": "e052dc3f5a60be4503fce70cc73bf3975211cbfe427f9cbf81730c88ec557d3b",
+          "baseState": {
+            "name": "wall3",
+            "directions": 4
+          },
+          "sha256": "a51175a2b9f5a62a2bd4fcefaedf5c1d91f114070c1d52ec06e9809cc595a7a1"
+        },
+        {
+          "name": "wall4",
+          "baseSha256": "e1f60e66db4ec641c8eb883d30770f4527ae38e72b45ea14d760924797ccdc35",
+          "baseState": {
+            "name": "wall4",
+            "directions": 4
+          },
+          "sha256": "b0c751f3eb5477c39e93dc9ad24a1f7fc3c9e9928a4e90a832148be3e05c9416"
+        },
+        {
+          "name": "wall5",
+          "baseSha256": "b8c073f16bfad4b3ed30a8b72b0dda8e558a08db5a0a0dd68c90838f597b0f75",
+          "baseState": {
+            "name": "wall5",
+            "directions": 4
+          },
+          "sha256": "602496967c1fb5a1b7cbd8d8d55f3c8190b598f461b72b09fdfcaeb99403dc10"
+        },
+        {
+          "name": "wall6",
+          "baseSha256": "e7e10587fc5f0aa3c9bb64c8d32bf77d86ee4b13d9366dbe3324ffa8b43e0d63",
+          "baseState": {
+            "name": "wall6",
+            "directions": 4
+          },
+          "sha256": "b1d6962820d07fdcc6ad626759110a1fe1ba65a5fbfdf51cb022fc83684b20d5"
+        },
+        {
+          "name": "wall7",
+          "baseSha256": "b533d3a2c8e715efdd75efb1b77a18e7bf23329295590621dce1b150adacdfc3",
+          "baseState": {
+            "name": "wall7",
+            "directions": 4
+          },
+          "sha256": "b1d6962820d07fdcc6ad626759110a1fe1ba65a5fbfdf51cb022fc83684b20d5"
+        },
+        {
+          "name": "wall8",
+          "baseSha256": "fd1e548b29a214208c07d0f5d4aa079dd40ea75b5e3838add35fa5cb0296e145",
+          "baseState": {
+            "name": "wall8",
+            "directions": 4
+          },
+          "sha256": "602496967c1fb5a1b7cbd8d8d55f3c8190b598f461b72b09fdfcaeb99403dc10"
+        },
+        {
+          "name": "wall9",
+          "baseSha256": "ade872c7df0c740e2e03f972e9f632b1a984df78b0ae57951535dc06dbe5c219",
+          "baseState": {
+            "name": "wall9",
+            "directions": 4
+          },
+          "sha256": "602496967c1fb5a1b7cbd8d8d55f3c8190b598f461b72b09fdfcaeb99403dc10"
+        },
+        {
+          "name": "wall10",
+          "baseSha256": "fc595ffea89f9887a022ce0922a6ca6f157b7d0aa286254d6bbfc9d2895bbfbc",
+          "baseState": {
+            "name": "wall10",
+            "directions": 4
+          },
+          "sha256": "602496967c1fb5a1b7cbd8d8d55f3c8190b598f461b72b09fdfcaeb99403dc10"
+        },
+        {
+          "name": "wall11",
+          "baseSha256": "522b5f1b7e288ee6c61d2388f34f267da7cb660f1fc6c5e80e40ba370b8d3910",
+          "baseState": {
+            "name": "wall11",
+            "directions": 4
+          },
+          "sha256": "b1d6962820d07fdcc6ad626759110a1fe1ba65a5fbfdf51cb022fc83684b20d5"
+        },
+        {
+          "name": "wall12",
+          "baseSha256": "db9b71ec9847e965a07f85f0fae0c26622ae644628d3c43ba93804ce8ef6e176",
+          "baseState": {
+            "name": "wall12",
+            "directions": 4
+          },
+          "sha256": "b1d6962820d07fdcc6ad626759110a1fe1ba65a5fbfdf51cb022fc83684b20d5"
+        },
+        {
+          "name": "wall13",
+          "baseSha256": "479177fbc972e4881e7cf941fbe3e07711eef77f71d3f73dd3b98865d5149b6c",
+          "baseState": {
+            "name": "wall13",
+            "directions": 4
+          },
+          "sha256": "b1d6962820d07fdcc6ad626759110a1fe1ba65a5fbfdf51cb022fc83684b20d5"
+        }
+      ]
+    },
+    {
+      "path": "Structures/Walls/solid-reinforced-rust.rsi",
+      "source": "SS14_CorvaxGoob@ac1a461b21d69e213a1fc11e7c89cef514677333:Resources/Textures/Structures/Walls/solid_rust.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from https://github.com/tgstation/tgstation/commit/67a5373b4649937dd63dd94153e05e8506f40a5d and modified. Reforge: wall0..13 use reinf_over0,4,1,4,1,5,7,7,5,5,5,7,7,7 (full: rgeneric).",
+      "consumers": [
+        "WallReinforcedRust"
+      ],
+      "baseMetaSha256": "c9357cf03d3acf929fd55bde765e2418b1a5dd2fba8e48b46c0af17fe13f8a72",
+      "expectedHeader": {
+        "version": 1,
+        "source": "https://github.com/rye-rice/Shiptest/blob/30760c66503e00e13c20c6cc714e9c7df1a52565/icons/turf/walls/wall.dmi, https://github.com/rye-rice/Shiptest/blob/30760c66503e00e13c20c6cc714e9c7df1a52565/icons/turf/walls/rwalls/reinforced_wall.dmi, https://github.com/rye-rice/Shiptest/blob/30760c66503e00e13c20c6cc714e9c7df1a52565/icons/turf/walls/rwalls/reinforced_wall_2.dmi, https://github.com/rye-rice/Shiptest/blob/30760c66503e00e13c20c6cc714e9c7df1a52565/icons/turf/walls/rwalls/reinforced_wall_3.dmi, https://github.com/rye-rice/Shiptest/blob/30760c66503e00e13c20c6cc714e9c7df1a52565/icons/turf/walls/rwalls/reinforced_wall_4.dmi, https://github.com/rye-rice/Shiptest/blob/30760c66503e00e13c20c6cc714e9c7df1a52565/icons/turf/walls/rwalls/reinforced_wall_5.dmi",
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "full",
+          "baseSha256": "e9e20c06d498d463bdc76679bab988b1b4ffcf3c46022db3d99df32dadf7232e",
+          "baseState": {
+            "name": "full"
+          },
+          "sha256": "4352cd480e6f52a5fd1105633fcc8037db9eae3d3a5dfc8dce2c1fbfc84727ca"
+        },
+        {
+          "name": "wall0",
+          "baseSha256": "a7f05e84534ce042a7924e45f2a0d3af2b1059accecee8d1dfdcff4c7cdfde66",
+          "baseState": {
+            "name": "wall0",
+            "directions": 4
+          },
+          "sha256": "b683390982c490de1422d3c86262777f304e3b74c6d8c93c0a3ab3b47c48117e"
+        },
+        {
+          "name": "wall1",
+          "baseSha256": "a2c1dd65d4729103657dae7aea4a72e30bbed25123ff81496ce7ca7085bd8062",
+          "baseState": {
+            "name": "wall1",
+            "directions": 4
+          },
+          "sha256": "08166c3d042428d08944a44fa087b15c9a605b659480e4bae8c80f764c28b0b0"
+        },
+        {
+          "name": "wall2",
+          "baseSha256": "a39c4d0be85bdd241dacb5fe389a1a9c7b455db96d50cf3452205d7eb96f54bf",
+          "baseState": {
+            "name": "wall2",
+            "directions": 4
+          },
+          "sha256": "f3276525756f2a67589cdd34caa6ffa7c4a6c062bc1d3a9600a40b79547b674d"
+        },
+        {
+          "name": "wall3",
+          "baseSha256": "bf93c1b821d4ae4a90b988691e95dd0b4fdfc167ca6cd0f1861cae58c93f0e99",
+          "baseState": {
+            "name": "wall3",
+            "directions": 4
+          },
+          "sha256": "08166c3d042428d08944a44fa087b15c9a605b659480e4bae8c80f764c28b0b0"
+        },
+        {
+          "name": "wall4",
+          "baseSha256": "4ac66d22d65b8467e16897b1d02616c6f8334f563b49c40b43ac5183f12f2450",
+          "baseState": {
+            "name": "wall4",
+            "directions": 4
+          },
+          "sha256": "f3276525756f2a67589cdd34caa6ffa7c4a6c062bc1d3a9600a40b79547b674d"
+        },
+        {
+          "name": "wall5",
+          "baseSha256": "b8c073f16bfad4b3ed30a8b72b0dda8e558a08db5a0a0dd68c90838f597b0f75",
+          "baseState": {
+            "name": "wall5",
+            "directions": 4
+          },
+          "sha256": "4be8eb619fac0c86ffff71137d9b4b26890266d6bea72aff15f7da29dcfc05ad"
+        },
+        {
+          "name": "wall6",
+          "baseSha256": "e7e10587fc5f0aa3c9bb64c8d32bf77d86ee4b13d9366dbe3324ffa8b43e0d63",
+          "baseState": {
+            "name": "wall6",
+            "directions": 4
+          },
+          "sha256": "19c9a141f88ecced35f0a59376312970f76fa15297029b5c2684fb9eed8cec8b"
+        },
+        {
+          "name": "wall7",
+          "baseSha256": "b533d3a2c8e715efdd75efb1b77a18e7bf23329295590621dce1b150adacdfc3",
+          "baseState": {
+            "name": "wall7",
+            "directions": 4
+          },
+          "sha256": "19c9a141f88ecced35f0a59376312970f76fa15297029b5c2684fb9eed8cec8b"
+        },
+        {
+          "name": "wall8",
+          "baseSha256": "fd1e548b29a214208c07d0f5d4aa079dd40ea75b5e3838add35fa5cb0296e145",
+          "baseState": {
+            "name": "wall8",
+            "directions": 4
+          },
+          "sha256": "4be8eb619fac0c86ffff71137d9b4b26890266d6bea72aff15f7da29dcfc05ad"
+        },
+        {
+          "name": "wall9",
+          "baseSha256": "ade872c7df0c740e2e03f972e9f632b1a984df78b0ae57951535dc06dbe5c219",
+          "baseState": {
+            "name": "wall9",
+            "directions": 4
+          },
+          "sha256": "4be8eb619fac0c86ffff71137d9b4b26890266d6bea72aff15f7da29dcfc05ad"
+        },
+        {
+          "name": "wall10",
+          "baseSha256": "fc595ffea89f9887a022ce0922a6ca6f157b7d0aa286254d6bbfc9d2895bbfbc",
+          "baseState": {
+            "name": "wall10",
+            "directions": 4
+          },
+          "sha256": "4be8eb619fac0c86ffff71137d9b4b26890266d6bea72aff15f7da29dcfc05ad"
+        },
+        {
+          "name": "wall11",
+          "baseSha256": "522b5f1b7e288ee6c61d2388f34f267da7cb660f1fc6c5e80e40ba370b8d3910",
+          "baseState": {
+            "name": "wall11",
+            "directions": 4
+          },
+          "sha256": "19c9a141f88ecced35f0a59376312970f76fa15297029b5c2684fb9eed8cec8b"
+        },
+        {
+          "name": "wall12",
+          "baseSha256": "db9b71ec9847e965a07f85f0fae0c26622ae644628d3c43ba93804ce8ef6e176",
+          "baseState": {
+            "name": "wall12",
+            "directions": 4
+          },
+          "sha256": "19c9a141f88ecced35f0a59376312970f76fa15297029b5c2684fb9eed8cec8b"
+        },
+        {
+          "name": "wall13",
+          "baseSha256": "479177fbc972e4881e7cf941fbe3e07711eef77f71d3f73dd3b98865d5149b6c",
+          "baseState": {
+            "name": "wall13",
+            "directions": 4
+          },
+          "sha256": "19c9a141f88ecced35f0a59376312970f76fa15297029b5c2684fb9eed8cec8b"
+        },
+        {
+          "name": "reinf_construct-0",
+          "baseSha256": "3e67fbef9316e9722ec2d642e7eeb3fa8504546f7be5d06d3e4c9e6540d0e817",
+          "baseState": {
+            "name": "reinf_construct-0"
+          },
+          "sha256": "8aee9450728f08c563c9226f10c3cf5ad153e64c8c9a8eceaa84ca85437afc9a"
+        },
+        {
+          "name": "reinf_construct-1",
+          "baseSha256": "9d42a9e42a781211286202fc587dc93f7f63f036b0295318930f47f7e7c48700",
+          "baseState": {
+            "name": "reinf_construct-1"
+          },
+          "sha256": "afcfa4493b51e54562c3a08b76f8e3e3f6da11708f7f7895ff0a2bbbf73d2499"
+        },
+        {
+          "name": "reinf_construct-2",
+          "baseSha256": "065c2ed6790ac37673b62e40875e1eb4a70219cb4c9df5dbe02fd07316198a74",
+          "baseState": {
+            "name": "reinf_construct-2"
+          },
+          "sha256": "bc630ee078b1491e4d157c3134dfecb9f79ac7483cd29d3bdae69a214d022985"
+        },
+        {
+          "name": "reinf_construct-3",
+          "baseSha256": "d816876d9f67cdc1137b6c5eb0e1e87ae241fedac906e7c45d6dd900aca5621b",
+          "baseState": {
+            "name": "reinf_construct-3"
+          },
+          "sha256": "828103c8bd6e28ad91d429e8cf76f76ff204e3cfc6338f260526eb59fd65cd0a"
+        },
+        {
+          "name": "reinf_construct-4",
+          "baseSha256": "9031e5c50a7b7136592da152e19c468293271f3dff6c32b8500ca800b8c9f064",
+          "baseState": {
+            "name": "reinf_construct-4"
+          },
+          "sha256": "5d1f363692deb8e1ed6c722e7b37f15e883fbbfcdcc3e6fa598727980ebd8f7f"
+        },
+        {
+          "name": "reinf_construct-5",
+          "baseSha256": "98c5b1bb285d7d7398606fa63a5bd6673c2673d91c0d1fe2af58d3288c26ee90",
+          "baseState": {
+            "name": "reinf_construct-5"
+          },
+          "sha256": "30a831b33af860685b5913c2ec1983876c3eb3e80310e66c4d57dc2c3d3c7263"
+        }
+      ]
+    },
+    {
+      "path": "Structures/Walls/shuttle.rsi",
+      "source": "SS14_CorvaxGoob@ac1a461b21d69e213a1fc11e7c89cef514677333:Resources/Textures/Structures/Walls/shuttle.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "https://github.com/tgstation/tgstation/blob/9ddb8cf084e292571d4e9c79745db25befbd82fe/icons/turf/walls/shuttle_wall.dmi Reforge: wall0..13 use state0,4,1,4,1,5,7,7,5,5,5,7,7,7 (full: full).",
+      "consumers": [
+        "WallShuttle"
+      ],
+      "baseMetaSha256": "37b09c47d19aa80feb7d75ed85ba94f6f14a89bcfd565439ec594293b754b16d",
+      "expectedHeader": {
+        "version": 1,
+        "source": "https://github.com/rye-rice/Shiptest/blob/30760c66503e00e13c20c6cc714e9c7df1a52565/icons/turf/walls/shuttle_wall.dmi, https://github.com/rye-rice/Shiptest/blob/30760c66503e00e13c20c6cc714e9c7df1a52565/icons/turf/walls/rwalls/reinforced_wall_2.dmi, https://github.com/rye-rice/Shiptest/blob/30760c66503e00e13c20c6cc714e9c7df1a52565/icons/turf/walls/rwalls/reinforced_wall_3.dmi, https://github.com/rye-rice/Shiptest/blob/30760c66503e00e13c20c6cc714e9c7df1a52565/icons/turf/walls/rwalls/reinforced_wall_4.dmi, https://github.com/rye-rice/Shiptest/blob/30760c66503e00e13c20c6cc714e9c7df1a52565/icons/turf/walls/rwalls/reinforced_wall_5.dmi",
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "full",
+          "baseSha256": "e6e0d7af581c5eb7b8939488ab9275d25a8328ab82b7d89267043bb1b6b679e3",
+          "baseState": {
+            "name": "full"
+          },
+          "sha256": "f004b405ca080d61dd8d0823c9e7a7173ba0b0364b421dae2996cb5aed4a7593"
+        },
+        {
+          "name": "wall0",
+          "baseSha256": "35ca4f9e89d2147d9f6fc8d7b4dfa5033e39caaa597cc8673f3d18c61ec17a64",
+          "baseState": {
+            "name": "wall0",
+            "directions": 4
+          },
+          "sha256": "9b93586d2d5aa3f0b4d0e5acc9f6beeb0fe3d807b6d883e4c5c940ebcb6be6e2"
+        },
+        {
+          "name": "wall1",
+          "baseSha256": "e843644a6342f3a5071cdb98b8a603b7ae7b543819ac3cfe13c3f1216232324e",
+          "baseState": {
+            "name": "wall1",
+            "directions": 4
+          },
+          "sha256": "e894feb352ced98fa80c4e09f37bd9e2dc8815802bd2ada8eaded8cffced25b3"
+        },
+        {
+          "name": "wall2",
+          "baseSha256": "2185a26a3c95e1659643be006e7f807281589bad1b0cedcb9634a0363e82e651",
+          "baseState": {
+            "name": "wall2",
+            "directions": 4
+          },
+          "sha256": "490ce2fae6d1ef054a839670aaf42d86ad0e96b514342f291feca0feb943b048"
+        },
+        {
+          "name": "wall3",
+          "baseSha256": "903dcf7e91795b1c6bb74c832f8c6aafa72b6358e3401efa5b74a88357b5e164",
+          "baseState": {
+            "name": "wall3",
+            "directions": 4
+          },
+          "sha256": "e894feb352ced98fa80c4e09f37bd9e2dc8815802bd2ada8eaded8cffced25b3"
+        },
+        {
+          "name": "wall4",
+          "baseSha256": "8e0f4233fd5778152feca8c37c521b567bdfc700aa7a330d8b852d690c8934e1",
+          "baseState": {
+            "name": "wall4",
+            "directions": 4
+          },
+          "sha256": "490ce2fae6d1ef054a839670aaf42d86ad0e96b514342f291feca0feb943b048"
+        },
+        {
+          "name": "wall5",
+          "baseSha256": "40a39419a76aa13a5f58146d20a9210fedbe73a8f0b0b77000bbc29541f7d17d",
+          "baseState": {
+            "name": "wall5",
+            "directions": 4
+          },
+          "sha256": "375ec11adbf23718a2667c63c9e4da5689b90040cb3283dcd2d20afbe198c95b"
+        },
+        {
+          "name": "wall6",
+          "baseSha256": "ff5627675f816312b07d0e5d34fba32636481529428f276c218692c80784ec3f",
+          "baseState": {
+            "name": "wall6",
+            "directions": 4
+          },
+          "sha256": "f41abe10d1e7c4ecb8d273c63b02520fb049b770be0be7ece767764e174661cf"
+        },
+        {
+          "name": "wall7",
+          "baseSha256": "5ec5d953990d89cf064b7855057f598a796ab3105b8490e075866026ec2da542",
+          "baseState": {
+            "name": "wall7",
+            "directions": 4
+          },
+          "sha256": "f41abe10d1e7c4ecb8d273c63b02520fb049b770be0be7ece767764e174661cf"
+        },
+        {
+          "name": "wall8",
+          "baseSha256": "8ba6e3a96d6416e19b35fab2b07de92a5421c6e36ba7ffa980630bb2fc6c6841",
+          "baseState": {
+            "name": "wall8",
+            "directions": 4
+          },
+          "sha256": "375ec11adbf23718a2667c63c9e4da5689b90040cb3283dcd2d20afbe198c95b"
+        },
+        {
+          "name": "wall9",
+          "baseSha256": "d068ac1a25e9b6b80f875ec90f9d665aff23e3018a1939e0d31b9b2abc36b663",
+          "baseState": {
+            "name": "wall9",
+            "directions": 4
+          },
+          "sha256": "375ec11adbf23718a2667c63c9e4da5689b90040cb3283dcd2d20afbe198c95b"
+        },
+        {
+          "name": "wall10",
+          "baseSha256": "133222859a8db7747c99f2f20fc551cd184f475b2a63602c33959d7c9c2507a1",
+          "baseState": {
+            "name": "wall10",
+            "directions": 4
+          },
+          "sha256": "375ec11adbf23718a2667c63c9e4da5689b90040cb3283dcd2d20afbe198c95b"
+        },
+        {
+          "name": "wall11",
+          "baseSha256": "18c2156cc4778f2e6c582c251f9c382e29339793a8d3d538abe727f6a2b39e61",
+          "baseState": {
+            "name": "wall11",
+            "directions": 4
+          },
+          "sha256": "f41abe10d1e7c4ecb8d273c63b02520fb049b770be0be7ece767764e174661cf"
+        },
+        {
+          "name": "wall12",
+          "baseSha256": "c29e0926831e5af9a19b94373245c3259311ea867d59196840cb0f07a6f253bb",
+          "baseState": {
+            "name": "wall12",
+            "directions": 4
+          },
+          "sha256": "f41abe10d1e7c4ecb8d273c63b02520fb049b770be0be7ece767764e174661cf"
+        },
+        {
+          "name": "wall13",
+          "baseSha256": "166a56e68bad329ccbee3b196d8833d6149a807e9a3be6fd0ffc6287f768ea7f",
+          "baseState": {
+            "name": "wall13",
+            "directions": 4
+          },
+          "sha256": "f41abe10d1e7c4ecb8d273c63b02520fb049b770be0be7ece767764e174661cf"
+        },
+        {
+          "name": "shuttle_construct-0",
+          "baseSha256": "c7f387a6c98d43d894486235409d362e842989ac804fda268f65b917e51764cf",
+          "baseState": {
+            "name": "shuttle_construct-0"
+          },
+          "sha256": "bb6bc7c2cc2f707659dcd85dab5028d873009927837cee6312638db0c2eac306"
+        },
+        {
+          "name": "shuttle_construct-1",
+          "baseSha256": "ac35b1c212c3163aca6398ec2ede4cf4697f59001b46fe4a78b7098df74fcd61",
+          "baseState": {
+            "name": "shuttle_construct-1"
+          },
+          "sha256": "c224f1d878d89d586c7fc6206ce3e35517f635029a999b2f3018b4e1770ee6ee"
+        },
+        {
+          "name": "shuttle_construct-2",
+          "baseSha256": "a5ebafe0cad9b6490b73b84d0402aa82882ebc758251089fbd81183ceb8e56d8",
+          "baseState": {
+            "name": "shuttle_construct-2"
+          },
+          "sha256": "38e87175c5621ed355ecc27778775f6e1ad6506cb68f45d2bdc873ed4fbbd13f"
+        },
+        {
+          "name": "shuttle_construct-3",
+          "baseSha256": "690f732109a3e08835b276a5a39240cbd524046ae8112118b902074199a0c068",
+          "baseState": {
+            "name": "shuttle_construct-3"
+          },
+          "sha256": "050b99eef2bc6eb4175d571817720924936313f47b6c549eb03ac38dc1259fdb"
+        },
+        {
+          "name": "shuttle_construct-4",
+          "baseSha256": "ec2783a81df3453880a8ace28218f193cf545b2624b25c43627cc284c8f44de4",
+          "baseState": {
+            "name": "shuttle_construct-4"
+          },
+          "sha256": "f5a9812d2ac7e68dca9c468c6202df3989a82514b3799af496299ec6f66cda72"
+        },
+        {
+          "name": "shuttle_construct-5",
+          "baseSha256": "30075b1bf5bfe57ab55b29fd59447ebadc1d3941b9074859dc2223f80a64827e",
+          "baseState": {
+            "name": "shuttle_construct-5"
+          },
+          "sha256": "e109351425167a811735b4cc5e9ab31be8aa9d69f8a78e71ad34ab8df88e6abf"
+        }
+      ]
+    },
+    {
+      "path": "Structures/Walls/plastitanium.rsi",
+      "source": "SS14_CorvaxGoob@ac1a461b21d69e213a1fc11e7c89cef514677333:Resources/Textures/Structures/Walls/plastitanium.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Made by KREKS Reforge: wall0..13 use plastitanium0,4,1,4,1,5,7,7,5,5,5,7,7,7 (full: full).",
+      "consumers": [
+        "WallPlastitaniumIndestructible"
+      ],
+      "baseMetaSha256": "fb20649df8f026fc700128006e1bc1ecd9c6792aaf9ee20b25f36fd8c087700b",
+      "expectedHeader": {
+        "version": 1,
+        "source": "https://github.com/rye-rice/Shiptest/blob/30760c66503e00e13c20c6cc714e9c7df1a52565/icons/turf/walls/shuttle_wall.dmi, https://github.com/rye-rice/Shiptest/blob/30760c66503e00e13c20c6cc714e9c7df1a52565/icons/turf/walls/rwalls/reinforced_wall_2.dmi, https://github.com/rye-rice/Shiptest/blob/30760c66503e00e13c20c6cc714e9c7df1a52565/icons/turf/walls/rwalls/reinforced_wall_3.dmi, https://github.com/rye-rice/Shiptest/blob/30760c66503e00e13c20c6cc714e9c7df1a52565/icons/turf/walls/rwalls/reinforced_wall_4.dmi, https://github.com/rye-rice/Shiptest/blob/30760c66503e00e13c20c6cc714e9c7df1a52565/icons/turf/walls/rwalls/reinforced_wall_5.dmi",
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "full",
+          "baseSha256": "6d6963988217694463cbc9ef2aec2fc0efdc5e9f88df56d0308e26485b6cd732",
+          "baseState": {
+            "name": "full"
+          },
+          "sha256": "fda868b9a2b759378d2b0e558729f9ecc599a4c9574b9731108dae47d7c27948"
+        },
+        {
+          "name": "wall0",
+          "baseSha256": "3bf62e462cc8b961ba68951031014158ded5af1891b3acd22bf54634acae79bd",
+          "baseState": {
+            "name": "wall0",
+            "directions": 4
+          },
+          "sha256": "d42183fc2fd477343695d7fd6a1e879b719004cebf1490507a7a1dcb6c086e4f"
+        },
+        {
+          "name": "wall1",
+          "baseSha256": "3afc870b0cf2ee267cdf803bd37eea430b626ebcfbbb1e2a0411bb8c4d565639",
+          "baseState": {
+            "name": "wall1",
+            "directions": 4
+          },
+          "sha256": "bc513d539338b02b71a09d8e8436805bf92dacce00f26f8187d5c92efc8d5443"
+        },
+        {
+          "name": "wall2",
+          "baseSha256": "fc928e23ba7f997e94e87929bd9201073de6ca1c8beae18e5d631e74d6ceffaa",
+          "baseState": {
+            "name": "wall2",
+            "directions": 4
+          },
+          "sha256": "774b60b02d0a750d453cad79e0a123c53e16650ad3089fa3f1c9807c5adc1547"
+        },
+        {
+          "name": "wall3",
+          "baseSha256": "b315dbdf7895c9037a64d68ff6ad0aeeef1dce1c4d8a185de9c704eeb669b0c2",
+          "baseState": {
+            "name": "wall3",
+            "directions": 4
+          },
+          "sha256": "bc513d539338b02b71a09d8e8436805bf92dacce00f26f8187d5c92efc8d5443"
+        },
+        {
+          "name": "wall4",
+          "baseSha256": "66f726f4d77e1beaeafe8174ee3aea2e755b66ea97f7d2059a9a0218d044f32e",
+          "baseState": {
+            "name": "wall4",
+            "directions": 4
+          },
+          "sha256": "774b60b02d0a750d453cad79e0a123c53e16650ad3089fa3f1c9807c5adc1547"
+        },
+        {
+          "name": "wall5",
+          "baseSha256": "8f6495690167b6f65f0ccd27523856a4bc0149b56568926c9efb84c2d2f2c78a",
+          "baseState": {
+            "name": "wall5",
+            "directions": 4
+          },
+          "sha256": "179007904117f6cc549e45e97deeb412f5c0f8995a8f5afac33699aec8942155"
+        },
+        {
+          "name": "wall6",
+          "baseSha256": "04de7aa871272db2cc25cd77054e6ba2b997edaf5cfeb3a58e8f4fe376bba250",
+          "baseState": {
+            "name": "wall6",
+            "directions": 4
+          },
+          "sha256": "362b5b8b3cb3438bf5620821ad2610e74f0f4cb94e100e48696a765fb1a9ecab"
+        },
+        {
+          "name": "wall7",
+          "baseSha256": "6e8bd256d93c987d7c413d15969a493a8d62f470a0721eddc899ee6a2268e81b",
+          "baseState": {
+            "name": "wall7",
+            "directions": 4
+          },
+          "sha256": "362b5b8b3cb3438bf5620821ad2610e74f0f4cb94e100e48696a765fb1a9ecab"
+        },
+        {
+          "name": "wall8",
+          "baseSha256": "41e3d35be6c405ffcff513d9ffc98f873043323463da75065a46aaab27eed792",
+          "baseState": {
+            "name": "wall8",
+            "directions": 4
+          },
+          "sha256": "179007904117f6cc549e45e97deeb412f5c0f8995a8f5afac33699aec8942155"
+        },
+        {
+          "name": "wall9",
+          "baseSha256": "3e205a84bbab97d584424d7664d7128825267378a01874c5024f70a1ba86a844",
+          "baseState": {
+            "name": "wall9",
+            "directions": 4
+          },
+          "sha256": "179007904117f6cc549e45e97deeb412f5c0f8995a8f5afac33699aec8942155"
+        },
+        {
+          "name": "wall10",
+          "baseSha256": "90398c151a1d6c27f3e94faafd2020c751053ca6ebab708f84294170400cb95e",
+          "baseState": {
+            "name": "wall10",
+            "directions": 4
+          },
+          "sha256": "179007904117f6cc549e45e97deeb412f5c0f8995a8f5afac33699aec8942155"
+        },
+        {
+          "name": "wall11",
+          "baseSha256": "dff8d0f00bbf91bf6f436d3d017d5d91bcc6c9692c5c8f838c4c298f2d0612b9",
+          "baseState": {
+            "name": "wall11",
+            "directions": 4
+          },
+          "sha256": "362b5b8b3cb3438bf5620821ad2610e74f0f4cb94e100e48696a765fb1a9ecab"
+        },
+        {
+          "name": "wall12",
+          "baseSha256": "6835496619a6e7f7302936952cf7024f04251f7ec1fb56c0c52487bd1c56a057",
+          "baseState": {
+            "name": "wall12",
+            "directions": 4
+          },
+          "sha256": "362b5b8b3cb3438bf5620821ad2610e74f0f4cb94e100e48696a765fb1a9ecab"
+        },
+        {
+          "name": "wall13",
+          "baseSha256": "f61c0b714565baa239d276750cb1cc57807f5c2031135406e9d77ec00af9e3a0",
+          "baseState": {
+            "name": "wall13",
+            "directions": 4
+          },
+          "sha256": "362b5b8b3cb3438bf5620821ad2610e74f0f4cb94e100e48696a765fb1a9ecab"
+        }
+      ]
+    },
+    {
+      "path": "Structures/Walls/solid-diagonal.rsi",
+      "source": "SS14_CorvaxGoob@ac1a461b21d69e213a1fc11e7c89cef514677333:Resources/Textures/Structures/Walls/solid_diagonal.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Sprited by PuroSlavKing (Github) for Space Station 14, Resprited by SonicHDC (GitHub)",
+      "consumers": [
+        "WallSolidDiagonal"
+      ],
+      "baseMetaSha256": "e42e0e2bb062234fc16f2db8e797281c55dca138c78a30bcbf151d90017888cc",
+      "expectedHeader": {
+        "version": 1,
+        "source": "https://github.com/rye-rice/Shiptest/blob/30760c66503e00e13c20c6cc714e9c7df1a52565/icons/turf/walls/wall.dmi",
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "state0",
+          "baseSha256": "aaaedc53ed932f7d1f75008bf473e418c205f7a83866985cbfdb2c9b164b3809",
+          "baseState": {
+            "name": "state0",
+            "directions": 4
+          },
+          "state": {
+            "name": "state0"
+          },
+          "sha256": "75c9a6ed8d473daad621193a652e492978ee0428aa6a2b78c71f17c6a423821c"
+        },
+        {
+          "name": "state1",
+          "baseSha256": "1cdcdfb85b2237ee7da27cac6e831b77c628e88fe94d23fe8e587e5aa712ac24",
+          "baseState": {
+            "name": "state1",
+            "directions": 4
+          },
+          "state": {
+            "name": "state1"
+          },
+          "sha256": "66518295a6951d9993ef2cf1989070d043f9a60cedef70dbcb9046f9a78bb059"
+        }
+      ]
+    },
+    {
+      "path": "Structures/Walls/reinforced-diagonal.rsi",
+      "source": "SS14_CorvaxGoob@ac1a461b21d69e213a1fc11e7c89cef514677333:Resources/Textures/Structures/Walls/reinforced_diagonal.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Sprited by SonicHDC (Github) for Space Station 14",
+      "consumers": [
+        "WallReinforcedDiagonal"
+      ],
+      "baseMetaSha256": "628af3f9a2c5f204931e822ef0d97b3faa68a0cd6536b71726e9a511f5adfdde",
+      "expectedHeader": {
+        "version": 1,
+        "source": "https://github.com/rye-rice/Shiptest/blob/30760c66503e00e13c20c6cc714e9c7df1a52565/icons/turf/walls/rwalls/reinforced_wall.dmi",
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "state0",
+          "baseSha256": "c9d108c3d3b95a766458b3bd348193e6ad471e748b33d629408d532a53b0b92d",
+          "baseState": {
+            "name": "state0",
+            "directions": 4
+          },
+          "state": {
+            "name": "state0"
+          },
+          "sha256": "656841718a8cb3970895ccd81376e46d235f18490815a6560a170a89556ea61d"
+        },
+        {
+          "name": "state1",
+          "baseSha256": "880cdfc4214ac2753911674ff23337f89684f72993290e516ef28c8b170ccb71",
+          "baseState": {
+            "name": "state1",
+            "directions": 4
+          },
+          "state": {
+            "name": "state1"
+          },
+          "sha256": "97d12922bc471f280ae45ed3793075094c43a65c2e34f5c698d31c0ad6738673"
+        }
+      ]
+    },
+    {
+      "path": "Structures/Walls/shuttle-diagonal.rsi",
+      "source": "SS14_CorvaxGoob@ac1a461b21d69e213a1fc11e7c89cef514677333:Resources/Textures/Structures/Walls/shuttle_diagonal.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "https://github.com/tgstation/tgstation/blob/9ddb8cf084e292571d4e9c79745db25befbd82fe/icons/turf/walls/shuttle_wall.dmi",
+      "consumers": [
+        "WallShuttleDiagonal"
+      ],
+      "baseMetaSha256": "4dd125b0afe7439d8048ec8a4679a0b4470bff0acf0fa31b5ee9e85943833174",
+      "expectedHeader": {
+        "version": 1,
+        "source": "https://github.com/rye-rice/Shiptest/blob/30760c66503e00e13c20c6cc714e9c7df1a52565/icons/turf/walls/shuttle_wall.dmi",
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "state0",
+          "baseSha256": "e444d6a8b4bf44baf4fc108a0693d74ef7a205c86c54e93a79ff21adc61c4004",
+          "baseState": {
+            "name": "state0",
+            "directions": 4
+          },
+          "state": {
+            "name": "state0"
+          },
+          "sha256": "4c4eae5436dc320b0d2159df4a1082faef8f9d622ece1cfdb9788c0b5765b182"
+        },
+        {
+          "name": "state1",
+          "baseSha256": "c06ce0fbb3384d8b2d05166fe68148cf03dac6fff0bb0b280c622919c5e582e6",
+          "baseState": {
+            "name": "state1",
+            "directions": 4
+          },
+          "state": {
+            "name": "state1"
+          },
+          "sha256": "13ae0e52537b60db626259a121045fedf3dff6ce776337ca6a59dd0dcb4521d9"
+        }
+      ]
+    },
+    {
+      "path": "Structures/Walls/plastitanium-diagonal.rsi",
+      "source": "SS14_CorvaxGoob@ac1a461b21d69e213a1fc11e7c89cef514677333:Resources/Textures/Structures/Walls/plastitanium_diagonal.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Made by KREKS",
+      "consumers": [
+        "WallPlastitaniumDiagonalIndestructible",
+        "WallPlastitaniumDiagonal"
+      ],
+      "baseMetaSha256": "b91f8407cb89bab5e80faad9cd0d1f39f128181e3aaa7ce5a71ed71ddf755165",
+      "expectedHeader": {
+        "version": 1,
+        "source": "https://github.com/rye-rice/Shiptest/blob/30760c66503e00e13c20c6cc714e9c7df1a52565/icons/turf/walls/plastitanium_wall.dmi",
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "state0",
+          "baseSha256": "f928da76db7c65d24c6cf309550f67181a60dd5e955294ca2d9a2e99a852dfd5",
+          "baseState": {
+            "name": "state0",
+            "directions": 4
+          },
+          "state": {
+            "name": "state0"
+          },
+          "sha256": "3795be29adccd1f2e26b780bbb3c0ea10ee07514ea87736a858a58f26bea2c18"
+        },
+        {
+          "name": "state1",
+          "baseSha256": "1ebaeb3ef395330bc01e69603c2688f0c40af5f9281c8e2ce484e60db06de4fb",
+          "baseState": {
+            "name": "state1",
+            "directions": 4
+          },
+          "state": {
+            "name": "state1"
+          },
+          "sha256": "1dda8e4035d2e7acad724cc147efcc3deef9f11ed7af5d011e2d7785fc76994f"
+        }
+      ]
+    },
+    {
+      "path": "Structures/Windows/window-base.rsi",
+      "source": "SS14_CorvaxGoob@ac1a461b21d69e213a1fc11e7c89cef514677333:Resources/Textures/Structures/Windows/window.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from skyrat-tg at commit https://github.com/Skyrat-SS13/Skyrat-tg/commit/f9e3b58ecd64fa061f83420689bd90bfa3a4c185 Reforge: window0..13 use window0,4,1,4,1,5,7,7,5,5,5,7,7,7 (full: full).",
+      "consumers": [
+        "BaseWindowStructure",
+        "Window"
+      ],
+      "baseMetaSha256": "39788311de06f987c8aa29064a14135d707f80b43ef5338128ebd4afb173403f",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "full",
+          "baseSha256": "05ead13f55c63298b64ee8d76735aff0f3f53c76d6f21a164ac0cbd0424d827c",
+          "baseState": {
+            "name": "full"
+          },
+          "sha256": "fc5ce9106df6afbb9f097a466399fd39a4e4bc17f012fc7b987653a9baeb4dd8"
+        },
+        {
+          "name": "window0",
+          "baseSha256": "49e6c37547fa43ec12ff0e9628efd7adcdab8fb248be2d3019308fb930732eed",
+          "baseState": {
+            "name": "window0",
+            "directions": 4
+          },
+          "sha256": "8f17b2260bfc65c32954c9fa59b32defd4c2a8db782a814b724f2bb3f4bfa707"
+        },
+        {
+          "name": "window1",
+          "baseSha256": "f6c058bbfcc0d5aff653fca375a5060e9aedb5849a5e224fbb6cd150320990a9",
+          "baseState": {
+            "name": "window1",
+            "directions": 4
+          },
+          "sha256": "6d734d900911a033a90e638ae42fce4c90fc0a04ebd2715736744fdc2db34bde"
+        },
+        {
+          "name": "window2",
+          "baseSha256": "eb453e0aad5341746ab973d2d0024ae5f7e73f522b8f5b3b667f06c5fa815c53",
+          "baseState": {
+            "name": "window2",
+            "directions": 4
+          },
+          "sha256": "de43e032a3a5ef5b9f6ea1d9546d9237625c7ec14abf7f592e2a34f87efe3ccf"
+        },
+        {
+          "name": "window3",
+          "baseSha256": "8017ea8968b64fb8b46bf8bd890d726273728cafa4271fbec1b4116609d157a6",
+          "baseState": {
+            "name": "window3",
+            "directions": 4
+          },
+          "sha256": "6d734d900911a033a90e638ae42fce4c90fc0a04ebd2715736744fdc2db34bde"
+        },
+        {
+          "name": "window4",
+          "baseSha256": "d8a7ed3227cda5700734f4f45c61cac357865958f536f05a46787a4ed0b2b8f6",
+          "baseState": {
+            "name": "window4",
+            "directions": 4
+          },
+          "sha256": "de43e032a3a5ef5b9f6ea1d9546d9237625c7ec14abf7f592e2a34f87efe3ccf"
+        },
+        {
+          "name": "window5",
+          "baseSha256": "568e109156fcab8d57542cb12de124da6401107da9409df6e84b5e7a26ad4ca5",
+          "baseState": {
+            "name": "window5",
+            "directions": 4
+          },
+          "sha256": "e7e16b32779cc9082d139aa1e5cd5ff643214f96fbff7e58f8b38e12870bece3"
+        },
+        {
+          "name": "window6",
+          "baseSha256": "5c49d00ee11dce273654ee9e2278951a668d39eaf641c01ed819f119e0b8eed9",
+          "baseState": {
+            "name": "window6",
+            "directions": 4
+          },
+          "sha256": "b0c3a5d99696b8019a1308283eec3ea7596443c27a4966247fb16d376fbaaada"
+        },
+        {
+          "name": "window7",
+          "baseSha256": "fae6b1b6a446922c52dfcfa58a0b5677e7560d33f20bbb93feb2d87e61553cd4",
+          "baseState": {
+            "name": "window7",
+            "directions": 4
+          },
+          "sha256": "b0c3a5d99696b8019a1308283eec3ea7596443c27a4966247fb16d376fbaaada"
+        },
+        {
+          "name": "window8",
+          "baseSha256": "92ae2bf2a322a624a5d5c0d36344e02079393202c67b0e43d53901e7c2d49e06",
+          "baseState": {
+            "name": "window8",
+            "directions": 4
+          },
+          "sha256": "e7e16b32779cc9082d139aa1e5cd5ff643214f96fbff7e58f8b38e12870bece3"
+        },
+        {
+          "name": "window9",
+          "baseSha256": "afd05614b8de8efab2bbc1f224f5026d32d5159ee3f29bef89e61574065c6417",
+          "baseState": {
+            "name": "window9",
+            "directions": 4
+          },
+          "sha256": "e7e16b32779cc9082d139aa1e5cd5ff643214f96fbff7e58f8b38e12870bece3"
+        },
+        {
+          "name": "window10",
+          "baseSha256": "bda383a63e4eaa07d82d5e179e2ce18b0703c909ec0e4e10c011fce15f88731c",
+          "baseState": {
+            "name": "window10",
+            "directions": 4
+          },
+          "sha256": "e7e16b32779cc9082d139aa1e5cd5ff643214f96fbff7e58f8b38e12870bece3"
+        },
+        {
+          "name": "window11",
+          "baseSha256": "493f2252620ee47e9ef8d95a10fcfa64d2260abe64a0d54469179f1223265ec3",
+          "baseState": {
+            "name": "window11",
+            "directions": 4
+          },
+          "sha256": "b0c3a5d99696b8019a1308283eec3ea7596443c27a4966247fb16d376fbaaada"
+        },
+        {
+          "name": "window12",
+          "baseSha256": "42b5970c498bb7a6727d64d0adbd60a5c9f9c85c50aac24a7990104496ad5547",
+          "baseState": {
+            "name": "window12",
+            "directions": 4
+          },
+          "sha256": "b0c3a5d99696b8019a1308283eec3ea7596443c27a4966247fb16d376fbaaada"
+        },
+        {
+          "name": "window13",
+          "baseSha256": "54c2da3819b0b623bdd16975aa7c0f5f39abe02950b82b14570ac94628f31b15",
+          "baseState": {
+            "name": "window13",
+            "directions": 4
+          },
+          "sha256": "b0c3a5d99696b8019a1308283eec3ea7596443c27a4966247fb16d376fbaaada"
+        }
+      ]
+    },
+    {
+      "path": "Structures/Windows/window-base-diagonal.rsi",
+      "source": "SS14_CorvaxGoob@ac1a461b21d69e213a1fc11e7c89cef514677333:Resources/Textures/Structures/Windows/window_diagonal.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Made by SonicHDC (github)",
+      "consumers": [
+        "WindowDiagonal"
+      ],
+      "baseMetaSha256": "a2491d8b209c08acc59ae84995ad87c8b7587ba5641f2730789783a36e43f196",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "state0",
+          "baseSha256": "591c1c79f550d331e0534a08e07da59b25b51df15f8f54479b09c9d877a2b0f3",
+          "baseState": {
+            "name": "state0",
+            "directions": 4
+          },
+          "state": {
+            "name": "state0"
+          },
+          "sha256": "2b9118f5df3cbb505bc8feae2fc80565b35125344ecb954745ada768a7a1db78"
+        },
+        {
+          "name": "state1",
+          "baseSha256": "69f6eca3bc5b233a8091bf55ba9fe9ff3bd84d2609f21bf1c6a46a7d46bfa1f6",
+          "baseState": {
+            "name": "state1",
+            "directions": 4
+          },
+          "state": {
+            "name": "state1"
+          },
+          "sha256": "fd9fc948ac5db2f9908741b8ab7fa9cb45b06114c19c4582c4f48823f0552ace"
+        }
+      ]
+    },
+    {
+      "path": "Structures/Windows/window-base-reinf.rsi",
+      "source": "SS14_CorvaxGoob@ac1a461b21d69e213a1fc11e7c89cef514677333:Resources/Textures/Structures/Windows/reinforced_window.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from skyrat-tg at commit https://github.com/Skyrat-SS13/Skyrat-tg/commit/f9e3b58ecd64fa061f83420689bd90bfa3a4c185 Reforge: window0..13 use rwindow0,4,1,4,1,5,7,7,5,5,5,7,7,7 (full: full).",
+      "consumers": [
+        "ReinforcedWindow"
+      ],
+      "baseMetaSha256": "39788311de06f987c8aa29064a14135d707f80b43ef5338128ebd4afb173403f",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "full",
+          "baseSha256": "857c0714cc705f2f140fa5bcdff39ce76e3608c097a559e53b775399263687f0",
+          "baseState": {
+            "name": "full"
+          },
+          "sha256": "fc1ce8a92a1438d253c6c4331cb575f5ed9f8dda52648627ef9d53e2bbdd1aad"
+        },
+        {
+          "name": "window0",
+          "baseSha256": "3fba108fa60af24e95404399c453713fea89c0e60395e43037e88a8dde2ea611",
+          "baseState": {
+            "name": "window0",
+            "directions": 4
+          },
+          "sha256": "b90bb802a1fd63306fb9e7305d40772035136c60cec092065fb9d783b7c49c29"
+        },
+        {
+          "name": "window1",
+          "baseSha256": "04d9987a02b717173b6645ca401fd82f88387da61daaef74d2b46e2379aaaa65",
+          "baseState": {
+            "name": "window1",
+            "directions": 4
+          },
+          "sha256": "ea89a44bd165a2c0fe92c123138723ef9489b45f049d53271f9d4e386f369a78"
+        },
+        {
+          "name": "window2",
+          "baseSha256": "f3d1fb88b31d402211ebc5e68a9bc49edd8e8ba75d7068614ca09b4d53b82376",
+          "baseState": {
+            "name": "window2",
+            "directions": 4
+          },
+          "sha256": "425b41ca0a0e34e8c7c1a8ed437acbe42065c99f80f340e1176efd147cb995f3"
+        },
+        {
+          "name": "window3",
+          "baseSha256": "3cce68c5c85e30e7661690903d0ed87216b54a9cddd537039506e64760dd732e",
+          "baseState": {
+            "name": "window3",
+            "directions": 4
+          },
+          "sha256": "ea89a44bd165a2c0fe92c123138723ef9489b45f049d53271f9d4e386f369a78"
+        },
+        {
+          "name": "window4",
+          "baseSha256": "8b0fe3d353b58a191f2d7875e97a17274ce39c160577e51238bfabf03348bf75",
+          "baseState": {
+            "name": "window4",
+            "directions": 4
+          },
+          "sha256": "425b41ca0a0e34e8c7c1a8ed437acbe42065c99f80f340e1176efd147cb995f3"
+        },
+        {
+          "name": "window5",
+          "baseSha256": "118dd8825c0cc13f63afe121ffee1d70000179a061a3d9ac2eda0f0ecedf5353",
+          "baseState": {
+            "name": "window5",
+            "directions": 4
+          },
+          "sha256": "cb073addae4cd893cea5964a7f6a2369c2ee5deda6c015f70d58efddce94d008"
+        },
+        {
+          "name": "window6",
+          "baseSha256": "5c49d00ee11dce273654ee9e2278951a668d39eaf641c01ed819f119e0b8eed9",
+          "baseState": {
+            "name": "window6",
+            "directions": 4
+          },
+          "sha256": "b0c3a5d99696b8019a1308283eec3ea7596443c27a4966247fb16d376fbaaada"
+        },
+        {
+          "name": "window7",
+          "baseSha256": "3c335c3500fc4dce0a3b7e6c5357545f97ac8eae441b90547a37e6c5731efaee",
+          "baseState": {
+            "name": "window7",
+            "directions": 4
+          },
+          "sha256": "b0c3a5d99696b8019a1308283eec3ea7596443c27a4966247fb16d376fbaaada"
+        },
+        {
+          "name": "window8",
+          "baseSha256": "0821e3d27082b4350d9f234eb531b0ef2c5e877b40535b1d70d696b288312caf",
+          "baseState": {
+            "name": "window8",
+            "directions": 4
+          },
+          "sha256": "cb073addae4cd893cea5964a7f6a2369c2ee5deda6c015f70d58efddce94d008"
+        },
+        {
+          "name": "window9",
+          "baseSha256": "54d645d8510b6bd0d98b817269cfd3c8f59cb43bb93fb4899450242465ab8d54",
+          "baseState": {
+            "name": "window9",
+            "directions": 4
+          },
+          "sha256": "cb073addae4cd893cea5964a7f6a2369c2ee5deda6c015f70d58efddce94d008"
+        },
+        {
+          "name": "window10",
+          "baseSha256": "5c82778461d071d17adfa78511bff6c76b500e3d8aefd59ce99d41beebcdb5b0",
+          "baseState": {
+            "name": "window10",
+            "directions": 4
+          },
+          "sha256": "cb073addae4cd893cea5964a7f6a2369c2ee5deda6c015f70d58efddce94d008"
+        },
+        {
+          "name": "window11",
+          "baseSha256": "2354d0e07a68e3160917c0587fdccd88b062836c2bc1d6a0de4c2fe94bf848bc",
+          "baseState": {
+            "name": "window11",
+            "directions": 4
+          },
+          "sha256": "b0c3a5d99696b8019a1308283eec3ea7596443c27a4966247fb16d376fbaaada"
+        },
+        {
+          "name": "window12",
+          "baseSha256": "a6d4249cc21293bcbf2a32793c9f1ae7b707c3608383f72e2ac62a924cc453ac",
+          "baseState": {
+            "name": "window12",
+            "directions": 4
+          },
+          "sha256": "b0c3a5d99696b8019a1308283eec3ea7596443c27a4966247fb16d376fbaaada"
+        },
+        {
+          "name": "window13",
+          "baseSha256": "c4bd0c08da7ec5a81c7227af3ee89e3bfee064cd6f5172480af883f8049c666d",
+          "baseState": {
+            "name": "window13",
+            "directions": 4
+          },
+          "sha256": "b0c3a5d99696b8019a1308283eec3ea7596443c27a4966247fb16d376fbaaada"
+        }
+      ]
+    },
+    {
+      "path": "Structures/Windows/window-base-diagonal-reinf.rsi",
+      "source": "SS14_CorvaxGoob@ac1a461b21d69e213a1fc11e7c89cef514677333:Resources/Textures/Structures/Windows/reinforced_window_diagonal.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Made by SonicHDC (github)",
+      "consumers": [
+        "ReinforcedWindowDiagonal"
+      ],
+      "baseMetaSha256": "a2491d8b209c08acc59ae84995ad87c8b7587ba5641f2730789783a36e43f196",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "state0",
+          "baseSha256": "ae4ffc75338a95e3f0bd8157b8f2cd61b606e00992d3b45d8dcca01468f99119",
+          "baseState": {
+            "name": "state0",
+            "directions": 4
+          },
+          "state": {
+            "name": "state0"
+          },
+          "sha256": "f9fbddefe80e7aa29af679583369c348d00e9d9786ad6f806503e16caea0fad9"
+        },
+        {
+          "name": "state1",
+          "baseSha256": "6d1c43d94f403e06036eae49683a3f91e9b5d84cc88c3b7a8d26f5de4bd502f0",
+          "baseState": {
+            "name": "state1",
+            "directions": 4
+          },
+          "state": {
+            "name": "state1"
+          },
+          "sha256": "a779f71d8cfb24fa531d5f6c60f994a24582854a73d74e4f95b0c96cfa72f20c"
+        }
+      ]
+    },
+    {
+      "path": "Structures/Windows/window-plasma.rsi",
+      "source": "SS14_CorvaxGoob@ac1a461b21d69e213a1fc11e7c89cef514677333:Resources/Textures/Structures/Windows/plasma_window.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from skyrat-tg at commit https://github.com/Skyrat-SS13/Skyrat-tg/commit/f9e3b58ecd64fa061f83420689bd90bfa3a4c185 Reforge: window0..13 use pwindow0,4,1,4,1,5,7,7,5,5,5,7,7,7 (full: full).",
+      "consumers": [
+        "PlasmaWindow"
+      ],
+      "baseMetaSha256": "39788311de06f987c8aa29064a14135d707f80b43ef5338128ebd4afb173403f",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "full",
+          "baseSha256": "fdaaeb4ec24dc9402b80fecc0decb4112062d3e9f627660f20a1a4bfce164b97",
+          "baseState": {
+            "name": "full"
+          },
+          "sha256": "c0aa12e9f56f9dddeae119c1a50bc6562564345d79eb6a1e9e6c3470d77670a8"
+        },
+        {
+          "name": "window0",
+          "baseSha256": "bd1bd4458cb845cb9815a87a0d68ca1823b2f901ef0a13aaaf593733b19ded20",
+          "baseState": {
+            "name": "window0",
+            "directions": 4
+          },
+          "sha256": "2e4eb51c20d68f82944468a21617ad3ad1aec69a846479c7ec640fa2c0f1534d"
+        },
+        {
+          "name": "window1",
+          "baseSha256": "694f36ac86a90323133f9ebd94a5063462887ea4c1dadd4b157e49b840aa4b6e",
+          "baseState": {
+            "name": "window1",
+            "directions": 4
+          },
+          "sha256": "6e22e9dc25753bf99fbd8469ff5099ec61154aad5af4d707c16f5c37be641324"
+        },
+        {
+          "name": "window2",
+          "baseSha256": "8341b7cf14f03590e13bf20a34521bea935d5629b9d9710d1ccb34a89baea533",
+          "baseState": {
+            "name": "window2",
+            "directions": 4
+          },
+          "sha256": "3df8e8d57c0d334a87a9d987eb82cbb9c93d6ffa2b92e77d81b1039488f7b86e"
+        },
+        {
+          "name": "window3",
+          "baseSha256": "24c4203380d18429e977fed5c095d4f22811389bbadb210ac093fc74b1e2fe6c",
+          "baseState": {
+            "name": "window3",
+            "directions": 4
+          },
+          "sha256": "6e22e9dc25753bf99fbd8469ff5099ec61154aad5af4d707c16f5c37be641324"
+        },
+        {
+          "name": "window4",
+          "baseSha256": "d35da319a96cdee4d3f7f9a6ce9e427c185eb15de5a1ef2be3908b2bb42c69c1",
+          "baseState": {
+            "name": "window4",
+            "directions": 4
+          },
+          "sha256": "3df8e8d57c0d334a87a9d987eb82cbb9c93d6ffa2b92e77d81b1039488f7b86e"
+        },
+        {
+          "name": "window5",
+          "baseSha256": "93ae6ab5c24bf39b5cfe68a9e640aaa25232f451fff9366a284cb4db83388160",
+          "baseState": {
+            "name": "window5",
+            "directions": 4
+          },
+          "sha256": "4ccca20b57632045dfb3ce91c973b1765df178cc3a7d109d13fd4f90dec74f4d"
+        },
+        {
+          "name": "window6",
+          "baseSha256": "13a848d696eb8bb351d5f5a9f5cefd097b393c3a57af70c0baf44f364a27a109",
+          "baseState": {
+            "name": "window6",
+            "directions": 4
+          },
+          "sha256": "7320a531a44e057b9e4b57710ffdcf0e2c6df5e7b31ba63ee5dce616d94d5d77"
+        },
+        {
+          "name": "window7",
+          "baseSha256": "ff3c77dcdc3ff93be597252e83cc1c28ac00e1bde7b8a8f246f101794e9a8b43",
+          "baseState": {
+            "name": "window7",
+            "directions": 4
+          },
+          "sha256": "7320a531a44e057b9e4b57710ffdcf0e2c6df5e7b31ba63ee5dce616d94d5d77"
+        },
+        {
+          "name": "window8",
+          "baseSha256": "64832b365011a32dfffabe4b1482b044bf2c897c90c9391937332cf29e3fba99",
+          "baseState": {
+            "name": "window8",
+            "directions": 4
+          },
+          "sha256": "4ccca20b57632045dfb3ce91c973b1765df178cc3a7d109d13fd4f90dec74f4d"
+        },
+        {
+          "name": "window9",
+          "baseSha256": "c806dc17a4cdf51e69530e4fad160c2bdb31ac2d6bcc12bb6869f8be3dcc2346",
+          "baseState": {
+            "name": "window9",
+            "directions": 4
+          },
+          "sha256": "4ccca20b57632045dfb3ce91c973b1765df178cc3a7d109d13fd4f90dec74f4d"
+        },
+        {
+          "name": "window10",
+          "baseSha256": "5428764badd6063d134e9c96b5efdbabfd86825834bf10307cc2d51ccf3e6ee0",
+          "baseState": {
+            "name": "window10",
+            "directions": 4
+          },
+          "sha256": "4ccca20b57632045dfb3ce91c973b1765df178cc3a7d109d13fd4f90dec74f4d"
+        },
+        {
+          "name": "window11",
+          "baseSha256": "ad29381e068f145d05d18d6bbf9a7539d3e0c2267915922b311e5ea4a8eff035",
+          "baseState": {
+            "name": "window11",
+            "directions": 4
+          },
+          "sha256": "7320a531a44e057b9e4b57710ffdcf0e2c6df5e7b31ba63ee5dce616d94d5d77"
+        },
+        {
+          "name": "window12",
+          "baseSha256": "a8beece9a1fdd2ef61ad041d2f5192973e23b2658430e8edb77e83d1653b4074",
+          "baseState": {
+            "name": "window12",
+            "directions": 4
+          },
+          "sha256": "7320a531a44e057b9e4b57710ffdcf0e2c6df5e7b31ba63ee5dce616d94d5d77"
+        },
+        {
+          "name": "window13",
+          "baseSha256": "5c58273188a1d1fa54363e68ef2d95fba2b86c5950b82d170a3ac636a544f53b",
+          "baseState": {
+            "name": "window13",
+            "directions": 4
+          },
+          "sha256": "7320a531a44e057b9e4b57710ffdcf0e2c6df5e7b31ba63ee5dce616d94d5d77"
+        }
+      ]
+    },
+    {
+      "path": "Structures/Windows/window-diagonal-plasma.rsi",
+      "source": "SS14_CorvaxGoob@ac1a461b21d69e213a1fc11e7c89cef514677333:Resources/Textures/Structures/Windows/plasma_diagonal.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Made by SonicHDC (github)",
+      "consumers": [
+        "PlasmaWindowDiagonal"
+      ],
+      "baseMetaSha256": "a2491d8b209c08acc59ae84995ad87c8b7587ba5641f2730789783a36e43f196",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "state0",
+          "baseSha256": "5d670b59f925e15f26bd8c00f0ac10d459a02c91a3972b6ef113cb613ee5db1b",
+          "baseState": {
+            "name": "state0",
+            "directions": 4
+          },
+          "state": {
+            "name": "state0"
+          },
+          "sha256": "bd4990d14dc76ab0faebebaf1af24a0c44b28f666890fb7f1a9f4734d154863e"
+        },
+        {
+          "name": "state1",
+          "baseSha256": "5fb444c86293c63f7131c6e470c123f489b9fc6f6c54972c097bb64ed1d815f0",
+          "baseState": {
+            "name": "state1",
+            "directions": 4
+          },
+          "state": {
+            "name": "state1"
+          },
+          "sha256": "58a1b78595320551ca7433a15d9309a6595062ea0b122ce7c4296920987f1251"
+        }
+      ]
+    },
+    {
+      "path": "Structures/Windows/window-plasma-reinf.rsi",
+      "source": "SS14_CorvaxGoob@ac1a461b21d69e213a1fc11e7c89cef514677333:Resources/Textures/Structures/Windows/reinforced_plasma_window.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from skyrat-tg at commit https://github.com/Skyrat-SS13/Skyrat-tg/commit/f9e3b58ecd64fa061f83420689bd90bfa3a4c185 Reforge: window0..13 use rpwindow0,4,1,4,1,5,7,7,5,5,5,7,7,7 (full: full).",
+      "consumers": [
+        "ReinforcedPlasmaWindow"
+      ],
+      "baseMetaSha256": "39788311de06f987c8aa29064a14135d707f80b43ef5338128ebd4afb173403f",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "full",
+          "baseSha256": "8de34173773acdb5f2d341d7fdd06cb8ec466660a23ffd38ae564e86143ff619",
+          "baseState": {
+            "name": "full"
+          },
+          "sha256": "f148f32d6c399673250729a4b30c98c33cb4d9829c07b640994af7067f4a0245"
+        },
+        {
+          "name": "window0",
+          "baseSha256": "e07df86c248b0d1bbeeb7ad4e7331696e530aeb0648fb55366ef6de2b03dbb27",
+          "baseState": {
+            "name": "window0",
+            "directions": 4
+          },
+          "sha256": "211ecd51a950ac33083f68789e1c76383363e8753b5c782f70ea521711c9240d"
+        },
+        {
+          "name": "window1",
+          "baseSha256": "6ebeadd40fc0773c7c70519b174d320c017bc595969152f117e949008c47945a",
+          "baseState": {
+            "name": "window1",
+            "directions": 4
+          },
+          "sha256": "211533313eee6679cc497cb208933be87d3908cb26500c3c87243308f135d75f"
+        },
+        {
+          "name": "window2",
+          "baseSha256": "93c3a7c78fd8bce27ba07e8363d0efe8a25b4148d285582bb2933c841f40a14f",
+          "baseState": {
+            "name": "window2",
+            "directions": 4
+          },
+          "sha256": "c2e65116e0e5fba28d1ed59cd932004522c7f5307f32669678ad3095e7933f10"
+        },
+        {
+          "name": "window3",
+          "baseSha256": "7821e480e5d418b2a01fdf5d7a4dedcc638b2800078de9f10187d2e7638e444c",
+          "baseState": {
+            "name": "window3",
+            "directions": 4
+          },
+          "sha256": "211533313eee6679cc497cb208933be87d3908cb26500c3c87243308f135d75f"
+        },
+        {
+          "name": "window4",
+          "baseSha256": "d769c013d4abaa9b685d525dd2f1723802f9391f688463a2b3b8acbd63598f57",
+          "baseState": {
+            "name": "window4",
+            "directions": 4
+          },
+          "sha256": "c2e65116e0e5fba28d1ed59cd932004522c7f5307f32669678ad3095e7933f10"
+        },
+        {
+          "name": "window5",
+          "baseSha256": "7fe33048b50b1c3bc4c5253ebb6e70ab2ed77cbd74003bfda5b9ee027909c0c0",
+          "baseState": {
+            "name": "window5",
+            "directions": 4
+          },
+          "sha256": "c800559b5e645b497540107eb548d18b649555450f6f64879cd0b79b6b85b91f"
+        },
+        {
+          "name": "window6",
+          "baseSha256": "28429df76b8aa7442517a37613cbc49b9834c84ba84b6d42c46b4302090bdc16",
+          "baseState": {
+            "name": "window6",
+            "directions": 4
+          },
+          "sha256": "7320a531a44e057b9e4b57710ffdcf0e2c6df5e7b31ba63ee5dce616d94d5d77"
+        },
+        {
+          "name": "window7",
+          "baseSha256": "fd4b2891114591f0972627ecc6c29016a008c85c23524c0f905b9ae0ccd0de13",
+          "baseState": {
+            "name": "window7",
+            "directions": 4
+          },
+          "sha256": "7320a531a44e057b9e4b57710ffdcf0e2c6df5e7b31ba63ee5dce616d94d5d77"
+        },
+        {
+          "name": "window8",
+          "baseSha256": "f9e1d0da89e2d1190db8c047130d3cde5eccddcc134396485102879eaf44dc65",
+          "baseState": {
+            "name": "window8",
+            "directions": 4
+          },
+          "sha256": "c800559b5e645b497540107eb548d18b649555450f6f64879cd0b79b6b85b91f"
+        },
+        {
+          "name": "window9",
+          "baseSha256": "6fad396614247e787fca9834a12b2d6422dca420433ade88d5b7864735061882",
+          "baseState": {
+            "name": "window9",
+            "directions": 4
+          },
+          "sha256": "c800559b5e645b497540107eb548d18b649555450f6f64879cd0b79b6b85b91f"
+        },
+        {
+          "name": "window10",
+          "baseSha256": "9de71037560d88bfeb9418ebe898a0e22184a1d45aaaa5a959d9e90ae762a2ee",
+          "baseState": {
+            "name": "window10",
+            "directions": 4
+          },
+          "sha256": "c800559b5e645b497540107eb548d18b649555450f6f64879cd0b79b6b85b91f"
+        },
+        {
+          "name": "window11",
+          "baseSha256": "2fc3d0fff56e9fdc414941423f457d8a48c26df6d808a1028bde4ea7e2ccc022",
+          "baseState": {
+            "name": "window11",
+            "directions": 4
+          },
+          "sha256": "7320a531a44e057b9e4b57710ffdcf0e2c6df5e7b31ba63ee5dce616d94d5d77"
+        },
+        {
+          "name": "window12",
+          "baseSha256": "05e8714582a4be51254fcc9dfe80a06f3d3284583d622189c533ed00162e32e0",
+          "baseState": {
+            "name": "window12",
+            "directions": 4
+          },
+          "sha256": "7320a531a44e057b9e4b57710ffdcf0e2c6df5e7b31ba63ee5dce616d94d5d77"
+        },
+        {
+          "name": "window13",
+          "baseSha256": "0fad9fb083ea60a12e41467992924e47084419a14c93bbec6fc9172f24a27cae",
+          "baseState": {
+            "name": "window13",
+            "directions": 4
+          },
+          "sha256": "7320a531a44e057b9e4b57710ffdcf0e2c6df5e7b31ba63ee5dce616d94d5d77"
+        }
+      ]
+    },
+    {
+      "path": "Structures/Windows/window-diagonal-plasma-reinf.rsi",
+      "source": "SS14_CorvaxGoob@ac1a461b21d69e213a1fc11e7c89cef514677333:Resources/Textures/Structures/Windows/reinforced_plasma_diagonal.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Made by SonicHDC (github)",
+      "consumers": [
+        "ReinforcedPlasmaWindowDiagonal"
+      ],
+      "baseMetaSha256": "a2491d8b209c08acc59ae84995ad87c8b7587ba5641f2730789783a36e43f196",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "state0",
+          "baseSha256": "2aadef7696a68cdd90ddf6c4b4328c08e416fb270ab490af200987712ee25f50",
+          "baseState": {
+            "name": "state0",
+            "directions": 4
+          },
+          "state": {
+            "name": "state0"
+          },
+          "sha256": "be908b6fe6d0c167fc7da9fe8e958896c32466d9ea121d610e89f9e38d175e84"
+        },
+        {
+          "name": "state1",
+          "baseSha256": "5c096b89d7af95ac99f8e1e08af496b9e51418285fb4c2f6ace55ac27526afb3",
+          "baseState": {
+            "name": "state1",
+            "directions": 4
+          },
+          "state": {
+            "name": "state1"
+          },
+          "sha256": "0334e05d5b622d803b84ec7079e36167fec5b823f7aace1d20debbd9c19eb1ae"
+        }
+      ]
+    },
+    {
+      "path": "Structures/Windows/window-uranium.rsi",
+      "source": "SS14_CorvaxGoob@ac1a461b21d69e213a1fc11e7c89cef514677333:Resources/Textures/Structures/Windows/uranium_window.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "resprited by AsikKEsel | Original source: from vgstation at commit https://github.com/vgstation-coders/vgstation13/raw/99cc2ab62d65a3a7b554dc7b21ff5f57c835f973/icons/turf/walls.dmi and modified by Swept, transparency tweaked by Ubaser. Reforge: window0..13 use uwindow0,4,1,4,1,5,7,7,5,5,5,7,7,7 (full: full).",
+      "consumers": [
+        "UraniumWindow"
+      ],
+      "baseMetaSha256": "39788311de06f987c8aa29064a14135d707f80b43ef5338128ebd4afb173403f",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "full",
+          "baseSha256": "f1e2a605231dcb1db9d61360490b60047e203dd59adae977aac2cf74e2875054",
+          "baseState": {
+            "name": "full"
+          },
+          "sha256": "3769c65eeb67ce2028c468145d08ddd70015c9dbbf65d1f4e6dd060f2a1b6d6e"
+        },
+        {
+          "name": "window0",
+          "baseSha256": "0c201ff88987095f789e9805d9e16c97dba34a861858d0b3b867d380dc0c1b3c",
+          "baseState": {
+            "name": "window0",
+            "directions": 4
+          },
+          "sha256": "16d0456ce327a8ec50a76060f2ccf67e42dff02d7c9da836ce3c33b4dd883f45"
+        },
+        {
+          "name": "window1",
+          "baseSha256": "eb9b0c71e521ea3721c963b4b410aa261fe9114b6133a0b7e530299075e1d9b6",
+          "baseState": {
+            "name": "window1",
+            "directions": 4
+          },
+          "sha256": "4c63691fa31012f8ab41a8673a61427e4a5134001fc0a90efa48a46c9f08b8c1"
+        },
+        {
+          "name": "window2",
+          "baseSha256": "1a0736d3ae48bd8daab1f792a875a977cf92ec75e612a1497199416946635f29",
+          "baseState": {
+            "name": "window2",
+            "directions": 4
+          },
+          "sha256": "da4f9b016f653b6cdbb52bed80ff387f11c6756c0a2cdc1cf95844436a1502b0"
+        },
+        {
+          "name": "window3",
+          "baseSha256": "16198f8c8efe90bea61c672545d34690ca8edc01d56a6537737fc59196e4eea9",
+          "baseState": {
+            "name": "window3",
+            "directions": 4
+          },
+          "sha256": "4c63691fa31012f8ab41a8673a61427e4a5134001fc0a90efa48a46c9f08b8c1"
+        },
+        {
+          "name": "window4",
+          "baseSha256": "2363387805e9869e224e94e62059037090428e657ac3923971b783d0746ca14b",
+          "baseState": {
+            "name": "window4",
+            "directions": 4
+          },
+          "sha256": "da4f9b016f653b6cdbb52bed80ff387f11c6756c0a2cdc1cf95844436a1502b0"
+        },
+        {
+          "name": "window5",
+          "baseSha256": "6c5491a013b5337edf5d5d9437d19a3704a3bb6ed9af666acaab967c75554dea",
+          "baseState": {
+            "name": "window5",
+            "directions": 4
+          },
+          "sha256": "1d91eedefe0b66decf2f60a1af40996896d944294b3dbc6d87dfc5217acdc2b6"
+        },
+        {
+          "name": "window6",
+          "baseSha256": "3973286be537a45fa744546d0cc6ce88354cae71101d1862d4f1b425235575a2",
+          "baseState": {
+            "name": "window6",
+            "directions": 4
+          },
+          "sha256": "5369a2ea236c4f8527d61517ad98b9b875569f7874b6745725c3c0987cf48f52"
+        },
+        {
+          "name": "window7",
+          "baseSha256": "6713397541d6089f29a1e1ad6f0788acc3437066c897caab5e4f276fd4aca4f1",
+          "baseState": {
+            "name": "window7",
+            "directions": 4
+          },
+          "sha256": "5369a2ea236c4f8527d61517ad98b9b875569f7874b6745725c3c0987cf48f52"
+        },
+        {
+          "name": "window8",
+          "baseSha256": "52fc776866a7a9d7298465b9c7b347c2a515911b635f295e5e5d0d19e150f2b2",
+          "baseState": {
+            "name": "window8",
+            "directions": 4
+          },
+          "sha256": "1d91eedefe0b66decf2f60a1af40996896d944294b3dbc6d87dfc5217acdc2b6"
+        },
+        {
+          "name": "window9",
+          "baseSha256": "1fbb8f07c3ef56c15efe9b0719670e4434c4455d8ac225f8ab65b6a7acd053ff",
+          "baseState": {
+            "name": "window9",
+            "directions": 4
+          },
+          "sha256": "1d91eedefe0b66decf2f60a1af40996896d944294b3dbc6d87dfc5217acdc2b6"
+        },
+        {
+          "name": "window10",
+          "baseSha256": "8aa360e59f2c4170016005506c184aac32dfde7146e43bc8454a1227d512aa1f",
+          "baseState": {
+            "name": "window10",
+            "directions": 4
+          },
+          "sha256": "1d91eedefe0b66decf2f60a1af40996896d944294b3dbc6d87dfc5217acdc2b6"
+        },
+        {
+          "name": "window11",
+          "baseSha256": "7655ed64f2a057a8475bdb39e4338f1b5d471b8a509b4472d527039506ad4a08",
+          "baseState": {
+            "name": "window11",
+            "directions": 4
+          },
+          "sha256": "5369a2ea236c4f8527d61517ad98b9b875569f7874b6745725c3c0987cf48f52"
+        },
+        {
+          "name": "window12",
+          "baseSha256": "80ca7bae7bfd75fdad5dedd9af7080a732f55227054375a63fd50e6047e36919",
+          "baseState": {
+            "name": "window12",
+            "directions": 4
+          },
+          "sha256": "5369a2ea236c4f8527d61517ad98b9b875569f7874b6745725c3c0987cf48f52"
+        },
+        {
+          "name": "window13",
+          "baseSha256": "43497584c5bf6bf92618396be297cdaf972b2aef14266e8b64d1f55a735b5db6",
+          "baseState": {
+            "name": "window13",
+            "directions": 4
+          },
+          "sha256": "5369a2ea236c4f8527d61517ad98b9b875569f7874b6745725c3c0987cf48f52"
+        }
+      ]
+    },
+    {
+      "path": "Structures/Windows/window-diagonal-uranium.rsi",
+      "source": "SS14_CorvaxGoob@ac1a461b21d69e213a1fc11e7c89cef514677333:Resources/Textures/Structures/Windows/uranium_window_diagonal.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Made by SonicHDC (github)",
+      "consumers": [
+        "UraniumWindowDiagonal"
+      ],
+      "baseMetaSha256": "a2491d8b209c08acc59ae84995ad87c8b7587ba5641f2730789783a36e43f196",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "state0",
+          "baseSha256": "e1b40496942f3bf55fdf00311115205c6b758e9fc0634e4f1025d5934ea8be79",
+          "baseState": {
+            "name": "state0",
+            "directions": 4
+          },
+          "state": {
+            "name": "state0"
+          },
+          "sha256": "0b6f417e4f14e86b266cd757c64a21f7c4b2949f8f0cb9a6c8aee3b276e08556"
+        },
+        {
+          "name": "state1",
+          "baseSha256": "fe136f302e18275c8729fa819536c851c2eff455a93d9764848aede017e288fd",
+          "baseState": {
+            "name": "state1",
+            "directions": 4
+          },
+          "state": {
+            "name": "state1"
+          },
+          "sha256": "2fedaf81fcf20bedbe1640c96ee3bb3d3c2feb83adafddfbbe86e1bdc43f7acf"
+        }
+      ]
+    },
+    {
+      "path": "Structures/Windows/window-uranium-reinf.rsi",
+      "source": "SS14_CorvaxGoob@ac1a461b21d69e213a1fc11e7c89cef514677333:Resources/Textures/Structures/Windows/reinforced_uranium_window.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "resprited by AsikKEsel | Original source: from vgstation at commit https://github.com/vgstation-coders/vgstation13/raw/99cc2ab62d65a3a7b554dc7b21ff5f57c835f973/icons/turf/walls.dmi and modified by Swept, transparency tweaked by Ubaser. Reforge: window0..13 use ruwindow0,4,1,4,1,5,7,7,5,5,5,7,7,7 (full: full).",
+      "consumers": [
+        "ReinforcedUraniumWindow"
+      ],
+      "baseMetaSha256": "39788311de06f987c8aa29064a14135d707f80b43ef5338128ebd4afb173403f",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "full",
+          "baseSha256": "b2f9cf9acb97d0cdd2d35ff4ba7204a584e839dd914d46b1f9a141323f5e2995",
+          "baseState": {
+            "name": "full"
+          },
+          "sha256": "33b6837b8283382e253bf2d0a53b5af8c220a8cbbf436eaf637d8a35e4003119"
+        },
+        {
+          "name": "window0",
+          "baseSha256": "cb7202a6074d96f42c59219640b33379483c3ebc2fdcd9920f62c0add158222e",
+          "baseState": {
+            "name": "window0",
+            "directions": 4
+          },
+          "sha256": "f652054d4094c81015ac8b5e19fdb6dd410b4530e78ac3054f7551eb9992167e"
+        },
+        {
+          "name": "window1",
+          "baseSha256": "a0cb714eab5960e30afe8db74c49240e27796844e31269f56e88fe0c3efcd594",
+          "baseState": {
+            "name": "window1",
+            "directions": 4
+          },
+          "sha256": "d8227374fea5a2d3b866d70162380664f68e05f340c0c22ad0ebdc2a4dd33572"
+        },
+        {
+          "name": "window2",
+          "baseSha256": "0747087d5f8a6589987363343538a2d274b6d4908fa6e55c6dc8b71fa43501ef",
+          "baseState": {
+            "name": "window2",
+            "directions": 4
+          },
+          "sha256": "4e4089d8580e8107d756c585fa40279a4043a96c054a2ba71ad122d9deb01883"
+        },
+        {
+          "name": "window3",
+          "baseSha256": "ddb4fd38184193b5a6c3b83f48af932d2038e4ac725dccaf438730bf18c8a82c",
+          "baseState": {
+            "name": "window3",
+            "directions": 4
+          },
+          "sha256": "d8227374fea5a2d3b866d70162380664f68e05f340c0c22ad0ebdc2a4dd33572"
+        },
+        {
+          "name": "window4",
+          "baseSha256": "366290a2a12a00c533bfb43962f4fac8848a1c565ebc63704014daa5bc403d71",
+          "baseState": {
+            "name": "window4",
+            "directions": 4
+          },
+          "sha256": "4e4089d8580e8107d756c585fa40279a4043a96c054a2ba71ad122d9deb01883"
+        },
+        {
+          "name": "window5",
+          "baseSha256": "dd371035f48fa53e5246436c89b7bce9d3b4de26840c75efecfe719e38576efc",
+          "baseState": {
+            "name": "window5",
+            "directions": 4
+          },
+          "sha256": "37956d0f7b049b4b43e3076df67827375ff1713f74fbb4bea6d9fa2303a86bc8"
+        },
+        {
+          "name": "window6",
+          "baseSha256": "ed8953fbe4dc6a3aaa5f04fe4d9d168ce1919142ace889ec89e89cf661a29530",
+          "baseState": {
+            "name": "window6",
+            "directions": 4
+          },
+          "sha256": "5369a2ea236c4f8527d61517ad98b9b875569f7874b6745725c3c0987cf48f52"
+        },
+        {
+          "name": "window7",
+          "baseSha256": "7f7180146530312bccc620ff8f95095c86934ef2fb68cc75c99aec88228e590b",
+          "baseState": {
+            "name": "window7",
+            "directions": 4
+          },
+          "sha256": "5369a2ea236c4f8527d61517ad98b9b875569f7874b6745725c3c0987cf48f52"
+        },
+        {
+          "name": "window8",
+          "baseSha256": "cde6d7fdf73c77f8b65b75ffbf4ff09424a875e1df8de29fe02f040ed856785f",
+          "baseState": {
+            "name": "window8",
+            "directions": 4
+          },
+          "sha256": "37956d0f7b049b4b43e3076df67827375ff1713f74fbb4bea6d9fa2303a86bc8"
+        },
+        {
+          "name": "window9",
+          "baseSha256": "01b58efff7dd187893a4ed4cbaca96d830ef4fbc17a62c72f227ccb64fef4504",
+          "baseState": {
+            "name": "window9",
+            "directions": 4
+          },
+          "sha256": "37956d0f7b049b4b43e3076df67827375ff1713f74fbb4bea6d9fa2303a86bc8"
+        },
+        {
+          "name": "window10",
+          "baseSha256": "c513afa0a5cc622e696806866646b6eae36846b3e18a27682b7eb91e310ae5ed",
+          "baseState": {
+            "name": "window10",
+            "directions": 4
+          },
+          "sha256": "37956d0f7b049b4b43e3076df67827375ff1713f74fbb4bea6d9fa2303a86bc8"
+        },
+        {
+          "name": "window11",
+          "baseSha256": "50d648e33c2b52311c1d0b774042956df04fe1f3977f98e00c4af54aae83a74c",
+          "baseState": {
+            "name": "window11",
+            "directions": 4
+          },
+          "sha256": "5369a2ea236c4f8527d61517ad98b9b875569f7874b6745725c3c0987cf48f52"
+        },
+        {
+          "name": "window12",
+          "baseSha256": "0a3e27aa5b72a3896878f92f487b78099a5a02f3be52f88ec7600602bf57fc35",
+          "baseState": {
+            "name": "window12",
+            "directions": 4
+          },
+          "sha256": "5369a2ea236c4f8527d61517ad98b9b875569f7874b6745725c3c0987cf48f52"
+        },
+        {
+          "name": "window13",
+          "baseSha256": "a191d72a4fd5fd59a950b4876b3579eb2507099910885bcf0d25dff24a9ec4dd",
+          "baseState": {
+            "name": "window13",
+            "directions": 4
+          },
+          "sha256": "5369a2ea236c4f8527d61517ad98b9b875569f7874b6745725c3c0987cf48f52"
+        }
+      ]
+    },
+    {
+      "path": "Structures/Windows/window-diagonal-uranium-reinf.rsi",
+      "source": "SS14_CorvaxGoob@ac1a461b21d69e213a1fc11e7c89cef514677333:Resources/Textures/Structures/Windows/reinforced_uranium_diagonal.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Made by SonicHDC (github)",
+      "consumers": [
+        "ReinforcedUraniumWindowDiagonal"
+      ],
+      "baseMetaSha256": "a2491d8b209c08acc59ae84995ad87c8b7587ba5641f2730789783a36e43f196",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "state0",
+          "baseSha256": "e1ee6d57c47e7f19ed71452246b35b131428d8eb9852133c1a2453ac83c0c761",
+          "baseState": {
+            "name": "state0",
+            "directions": 4
+          },
+          "state": {
+            "name": "state0"
+          },
+          "sha256": "edc7d5a553961e30d2f44d9f721b30d2c0e05c9ec66ac030f72b8532d7322a39"
+        },
+        {
+          "name": "state1",
+          "baseSha256": "3cd72a849119ce0c9f93b1c7e8ba88eb631103e11149d62ef83a043e02a197d7",
+          "baseState": {
+            "name": "state1",
+            "directions": 4
+          },
+          "state": {
+            "name": "state1"
+          },
+          "sha256": "ff8de56f59b67612d769ec9544febf1bb58ddfd61c39c073b888f7b913b3189d"
+        }
+      ]
+    },
+    {
+      "path": "Structures/Windows/window-shuttle.rsi",
+      "source": "SS14_CorvaxGoob@ac1a461b21d69e213a1fc11e7c89cef514677333:Resources/Textures/Structures/Windows/shuttle_window.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/0b906c6916ce3803473fa6caa65f5b8661118c46, transparency tweaked by Ubaser. Reforge: window0..13 use swindow0,4,1,4,1,5,7,7,5,5,5,7,7,7 (full: full).",
+      "consumers": [
+        "ShuttleWindow"
+      ],
+      "baseMetaSha256": "39788311de06f987c8aa29064a14135d707f80b43ef5338128ebd4afb173403f",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "full",
+          "baseSha256": "7b587c581dbb9fd9e5d4044598b285e47009061c4670049e24e5e8e9f623cf9f",
+          "baseState": {
+            "name": "full"
+          },
+          "sha256": "af17f44f4122c5bd8a8d7e5bb8a0cee09264de36f4cdeaaa36d9beea139b0c05"
+        },
+        {
+          "name": "window0",
+          "baseSha256": "8d3e0b8459002f1dbfe7c013b91f7062652860991a111dba3673ee29d3fa4f70",
+          "baseState": {
+            "name": "window0",
+            "directions": 4
+          },
+          "sha256": "0110b07912e56cf5eb76ad4343c87dfa29b470b7040b07de0888b6bcd9e1dddd"
+        },
+        {
+          "name": "window1",
+          "baseSha256": "e8b6165d5576d3b228af8284338a7e038974b1ee992a222bf16258807af2183a",
+          "baseState": {
+            "name": "window1",
+            "directions": 4
+          },
+          "sha256": "86658544ebbd0a55769d1557aedf878995d2a53b665d16068e3d9412c4ecf678"
+        },
+        {
+          "name": "window2",
+          "baseSha256": "73a1b9999e1a1623056b0a6652a7fb642c9085b2edd560b6d548a741ceecec9b",
+          "baseState": {
+            "name": "window2",
+            "directions": 4
+          },
+          "sha256": "d7f45f621c638b79bed35c23ff985e345619c7fccdb5756cf7c2ad14289e9dd5"
+        },
+        {
+          "name": "window3",
+          "baseSha256": "493a71fa9643c6dbfc4ce152363537339b17ddcf76dd87321008d0a47f782faa",
+          "baseState": {
+            "name": "window3",
+            "directions": 4
+          },
+          "sha256": "86658544ebbd0a55769d1557aedf878995d2a53b665d16068e3d9412c4ecf678"
+        },
+        {
+          "name": "window4",
+          "baseSha256": "441c076b78909972e953ce2197619b817185e8c89aa6481e32a1d77160e97a82",
+          "baseState": {
+            "name": "window4",
+            "directions": 4
+          },
+          "sha256": "d7f45f621c638b79bed35c23ff985e345619c7fccdb5756cf7c2ad14289e9dd5"
+        },
+        {
+          "name": "window5",
+          "baseSha256": "8d421946c7c60ae4d1f612c3184546b5b542ee3f4a273847f356071b6e0bc577",
+          "baseState": {
+            "name": "window5",
+            "directions": 4
+          },
+          "sha256": "904799b7f34109e2a769926e2e9ba93577d69754c87e4f70fd95d979b41b8999"
+        },
+        {
+          "name": "window6",
+          "baseSha256": "8630c10f8c2a16753ed28658207711307a948a28ade1c017e852bf4f547c5f85",
+          "baseState": {
+            "name": "window6",
+            "directions": 4
+          },
+          "sha256": "c90ac08ea8fe1e0eaa3aaff66d9d5983b74cd598ec6295f90623f43f607c79e5"
+        },
+        {
+          "name": "window7",
+          "baseSha256": "27df88595c58680d148d4cc212ea1b7b1a745ac0f595e7ad3d225caf02fc1203",
+          "baseState": {
+            "name": "window7",
+            "directions": 4
+          },
+          "sha256": "c90ac08ea8fe1e0eaa3aaff66d9d5983b74cd598ec6295f90623f43f607c79e5"
+        },
+        {
+          "name": "window8",
+          "baseSha256": "416bf44ea147866dd22663e799f31145ae37a690560939736a44806d08273b36",
+          "baseState": {
+            "name": "window8",
+            "directions": 4
+          },
+          "sha256": "904799b7f34109e2a769926e2e9ba93577d69754c87e4f70fd95d979b41b8999"
+        },
+        {
+          "name": "window9",
+          "baseSha256": "266a306d950114279ab54dbdd8116fbe251a8d8810225965594a473654915cf9",
+          "baseState": {
+            "name": "window9",
+            "directions": 4
+          },
+          "sha256": "904799b7f34109e2a769926e2e9ba93577d69754c87e4f70fd95d979b41b8999"
+        },
+        {
+          "name": "window10",
+          "baseSha256": "896314c109e58a308d074a99956c0ed7e2372e5f12aff2739ea8eaf8fb66c9f0",
+          "baseState": {
+            "name": "window10",
+            "directions": 4
+          },
+          "sha256": "904799b7f34109e2a769926e2e9ba93577d69754c87e4f70fd95d979b41b8999"
+        },
+        {
+          "name": "window11",
+          "baseSha256": "709b20cc97fea58c751e02db738fa0ed18332d044533c4524fbc2ac8c1c0fd8c",
+          "baseState": {
+            "name": "window11",
+            "directions": 4
+          },
+          "sha256": "c90ac08ea8fe1e0eaa3aaff66d9d5983b74cd598ec6295f90623f43f607c79e5"
+        },
+        {
+          "name": "window12",
+          "baseSha256": "d7b38baf6dec6fd9b514fabfec47e5e249626afd26c700f1a0183f594954f1eb",
+          "baseState": {
+            "name": "window12",
+            "directions": 4
+          },
+          "sha256": "c90ac08ea8fe1e0eaa3aaff66d9d5983b74cd598ec6295f90623f43f607c79e5"
+        },
+        {
+          "name": "window13",
+          "baseSha256": "2a69994ee352581fb86c3dfc83fffa024d953e604026d7550698c4fe2513b24a",
+          "baseState": {
+            "name": "window13",
+            "directions": 4
+          },
+          "sha256": "c90ac08ea8fe1e0eaa3aaff66d9d5983b74cd598ec6295f90623f43f607c79e5"
+        }
+      ]
+    },
+    {
+      "path": "Structures/Windows/window-diagonal-shuttle.rsi",
+      "source": "SS14_CorvaxGoob@ac1a461b21d69e213a1fc11e7c89cef514677333:Resources/Textures/Structures/Windows/shuttle_window_diagonal.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Made by brainfood1183 (github), transparency tweaked by Ubaser.",
+      "consumers": [
+        "ShuttleWindowDiagonal"
+      ],
+      "baseMetaSha256": "a2491d8b209c08acc59ae84995ad87c8b7587ba5641f2730789783a36e43f196",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "state0",
+          "baseSha256": "a7e07dcc7f94def15c62e30be98d5a49aa2d1ae26375bd961efc22fa00f4e1e7",
+          "baseState": {
+            "name": "state0",
+            "directions": 4
+          },
+          "state": {
+            "name": "state0"
+          },
+          "sha256": "c2dc4b0636d4b7c385d676fd97f06c294a92d3f605de9e307632d9f2a7fd23de"
+        },
+        {
+          "name": "state1",
+          "baseSha256": "602f9dfbe96651cf733f2fc01d9bf33ac4852f8fc56489a5de0db17050d91b14",
+          "baseState": {
+            "name": "state1",
+            "directions": 4
+          },
+          "state": {
+            "name": "state1"
+          },
+          "sha256": "cc3f45bbd1a909f51e2030c7cbec69341858d199cd9fc05f1d481ace435e6dac"
+        }
+      ]
+    },
+    {
+      "path": "Structures/Windows/window-plastitanium.rsi",
+      "source": "SS14_CorvaxGoob@ac1a461b21d69e213a1fc11e7c89cef514677333:Resources/Textures/Structures/Windows/plastitanium_window.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/0b906c6916ce3803473fa6caa65f5b8661118c46, transparency tweaked by Ubaser. Reforge: window0..13 use ptwindow0,4,1,4,1,5,7,7,5,5,5,7,7,7 (full: full).",
+      "consumers": [
+        "PlastitaniumWindowSquareBase"
+      ],
+      "baseMetaSha256": "39788311de06f987c8aa29064a14135d707f80b43ef5338128ebd4afb173403f",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "full",
+          "baseSha256": "521d7b782706b63e9e2726479c26a745001577cef80fdfdef5555a6fcca53e5b",
+          "baseState": {
+            "name": "full"
+          },
+          "sha256": "1d47d02b040de3c64405dd789e998f0dc3d2234ec1d103b9e1a721694ddafc15"
+        },
+        {
+          "name": "window0",
+          "baseSha256": "a47466a08de6a39950d786cdbf33f0153f4ef5a6fba7944b8ef944141e237915",
+          "baseState": {
+            "name": "window0",
+            "directions": 4
+          },
+          "sha256": "bf0dcbe5ba11f4d3d4f4bd849a394261df3ac43de40dd34fa050e37a7ede7079"
+        },
+        {
+          "name": "window1",
+          "baseSha256": "3b5a6e73e4dd673d7e6e4ab08f2d0f17ae3db880c83576daf223757317414bad",
+          "baseState": {
+            "name": "window1",
+            "directions": 4
+          },
+          "sha256": "45ddbeadfbe766f39964192cbd1691573eabb28554d17eec9d261d80d40cb119"
+        },
+        {
+          "name": "window2",
+          "baseSha256": "4ce7ef66418a47d6c7cdfda826e360ff33083cb743ff55b003d6f8b5c46abb2f",
+          "baseState": {
+            "name": "window2",
+            "directions": 4
+          },
+          "sha256": "6a3f2c44672ca997584b7e79dcb037389666aead9cb3cf464d96c4e957d72615"
+        },
+        {
+          "name": "window3",
+          "baseSha256": "460356adc4495c7d61cb59340d813aa165c81b2e62ff87b47772fb412328c8e8",
+          "baseState": {
+            "name": "window3",
+            "directions": 4
+          },
+          "sha256": "45ddbeadfbe766f39964192cbd1691573eabb28554d17eec9d261d80d40cb119"
+        },
+        {
+          "name": "window4",
+          "baseSha256": "5c94aef645d0b28dc2b60cbb73ff64b1d6866dfb04887d6b65ca278ec0285809",
+          "baseState": {
+            "name": "window4",
+            "directions": 4
+          },
+          "sha256": "6a3f2c44672ca997584b7e79dcb037389666aead9cb3cf464d96c4e957d72615"
+        },
+        {
+          "name": "window5",
+          "baseSha256": "aca59a04795d8f84ff4d6d507360cd15d693dae98edf299b1cb8583409af9c61",
+          "baseState": {
+            "name": "window5",
+            "directions": 4
+          },
+          "sha256": "9a5c9fc000dcd713cecc57c25e34c1bc32c85b82c9df070a63a75f69bbb1a59c"
+        },
+        {
+          "name": "window6",
+          "baseSha256": "5fb746d62fc6b958b86919ecf7d9be1431d7e7cf3e7033aba726716bc97d61db",
+          "baseState": {
+            "name": "window6",
+            "directions": 4
+          },
+          "sha256": "4a8beec7ed1a63139dd45b1bac7a99fd57aaefc86633beece5cd0759f41e62a0"
+        },
+        {
+          "name": "window7",
+          "baseSha256": "bee3e966ab73aeb754c25616bb2f6a39e21ffb57c9300c24dd4606c74f1eb771",
+          "baseState": {
+            "name": "window7",
+            "directions": 4
+          },
+          "sha256": "4a8beec7ed1a63139dd45b1bac7a99fd57aaefc86633beece5cd0759f41e62a0"
+        },
+        {
+          "name": "window8",
+          "baseSha256": "3f8c2a62249d9bc6290e973dd979287823d5a45ac236eef090aeaecc4f2b9608",
+          "baseState": {
+            "name": "window8",
+            "directions": 4
+          },
+          "sha256": "9a5c9fc000dcd713cecc57c25e34c1bc32c85b82c9df070a63a75f69bbb1a59c"
+        },
+        {
+          "name": "window9",
+          "baseSha256": "fdd085af6bb0c8d290acfffed4f64ff7968da2560f51ce7d16863c1a8fa3d1cd",
+          "baseState": {
+            "name": "window9",
+            "directions": 4
+          },
+          "sha256": "9a5c9fc000dcd713cecc57c25e34c1bc32c85b82c9df070a63a75f69bbb1a59c"
+        },
+        {
+          "name": "window10",
+          "baseSha256": "99a410640f05f607c0d6e5a2ec724b5d2c5b3e8d5e3cae7f75b2216744a35a35",
+          "baseState": {
+            "name": "window10",
+            "directions": 4
+          },
+          "sha256": "9a5c9fc000dcd713cecc57c25e34c1bc32c85b82c9df070a63a75f69bbb1a59c"
+        },
+        {
+          "name": "window11",
+          "baseSha256": "cf2e7c6e2ca48f06041125b05c035f6664e19b0a1f3b0bf18f380269fcf9a5b3",
+          "baseState": {
+            "name": "window11",
+            "directions": 4
+          },
+          "sha256": "4a8beec7ed1a63139dd45b1bac7a99fd57aaefc86633beece5cd0759f41e62a0"
+        },
+        {
+          "name": "window12",
+          "baseSha256": "20120129bac8696373972fda64627341ad92f27521ff247010d25d17cce16aca",
+          "baseState": {
+            "name": "window12",
+            "directions": 4
+          },
+          "sha256": "4a8beec7ed1a63139dd45b1bac7a99fd57aaefc86633beece5cd0759f41e62a0"
+        },
+        {
+          "name": "window13",
+          "baseSha256": "4a71c9820e61c904cefc6ed24c207033156063619596e614623d7ab2dc534dfb",
+          "baseState": {
+            "name": "window13",
+            "directions": 4
+          },
+          "sha256": "4a8beec7ed1a63139dd45b1bac7a99fd57aaefc86633beece5cd0759f41e62a0"
+        }
+      ]
+    },
+    {
+      "path": "Structures/Windows/window-diagonal-plastitanium.rsi",
+      "source": "SS14_CorvaxGoob@ac1a461b21d69e213a1fc11e7c89cef514677333:Resources/Textures/Structures/Windows/plastitanium_window_diagonal.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Modified from plastitanium_window.rsi by Flareguy for Space Station 14, transparency tweaked by Ubaser.",
+      "consumers": [
+        "PlastitaniumWindowDiagonalBase"
+      ],
+      "baseMetaSha256": "a2491d8b209c08acc59ae84995ad87c8b7587ba5641f2730789783a36e43f196",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "state0",
+          "baseSha256": "ee8c18d2e34cacb7a1a5de7900ff6b51b9b561d796ef6d814d32db9850deffb6",
+          "baseState": {
+            "name": "state0",
+            "directions": 4
+          },
+          "state": {
+            "name": "state0"
+          },
+          "sha256": "099055181152694b68b575f306094b86796f37bf22d28ac0493c4b38985adf21"
+        },
+        {
+          "name": "state1",
+          "baseSha256": "2f3ae3ae97236ce31bf649992d03b0b082a9c9630ed4b3ec2a789880ca944f46",
+          "baseState": {
+            "name": "state1",
+            "directions": 4
+          },
+          "state": {
+            "name": "state1"
+          },
+          "sha256": "830b76e63fad3aa687cebfcadd7edf7ed7e5848d40ab18d458069ac2243a784e"
+        }
+      ]
+    },
+    {
+      "path": "Structures/Windows/window-tinted.rsi",
+      "source": "SS14_CorvaxGoob@ac1a461b21d69e213a1fc11e7c89cef514677333:Resources/Textures/Structures/Windows/tinted_window.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from skyrat-tg at commit https://github.com/Skyrat-SS13/Skyrat-tg/commit/f9e3b58ecd64fa061f83420689bd90bfa3a4c185 Reforge: window0..13 use twindow0,4,1,4,1,5,7,7,5,5,5,7,7,7 (full: full).",
+      "consumers": [
+        "TintedWindow"
+      ],
+      "baseMetaSha256": "39788311de06f987c8aa29064a14135d707f80b43ef5338128ebd4afb173403f",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "full",
+          "baseSha256": "cae7664bdda7719e79058f25eb9ef5a1d76928ac356bb83b699fb260096a5ec0",
+          "baseState": {
+            "name": "full"
+          },
+          "sha256": "69b7cd1d314687af277ceadac87f537c3a1973fb6f3e6c6a1835e5f2b8edd32f"
+        },
+        {
+          "name": "window0",
+          "baseSha256": "b5c363e57aa419ccff6375f06c1514d4221162bd62f556913004986bb4871249",
+          "baseState": {
+            "name": "window0",
+            "directions": 4
+          },
+          "sha256": "6069cb7b08872293e80310b2fede36648d9f1aae26bb7c3cce3a6eba156ae803"
+        },
+        {
+          "name": "window1",
+          "baseSha256": "8f0680d97fa9846febd23fde8ec7a046b76b69d3180a4f94d6d1e139a0acb963",
+          "baseState": {
+            "name": "window1",
+            "directions": 4
+          },
+          "sha256": "8488fe8d467e5dde316d9ada882959612458d32c1b2c57ff2ce2030b4edaa9e6"
+        },
+        {
+          "name": "window2",
+          "baseSha256": "b7f973bfef50311806e79b9f28e6cdbfbfefe6b80260514a8148db2962567bcf",
+          "baseState": {
+            "name": "window2",
+            "directions": 4
+          },
+          "sha256": "19a107570daaea24e71248fc358df2ba219c009d6ca06fc54f57015741dd6aa5"
+        },
+        {
+          "name": "window3",
+          "baseSha256": "72aecea54442189d6940f50ae93a3fe29b87fabf6812098784f936e4312510eb",
+          "baseState": {
+            "name": "window3",
+            "directions": 4
+          },
+          "sha256": "8488fe8d467e5dde316d9ada882959612458d32c1b2c57ff2ce2030b4edaa9e6"
+        },
+        {
+          "name": "window4",
+          "baseSha256": "1711ec268bda3bb8ae3e1b2cf62f1e746096c709a31935f5ef923139d3b148be",
+          "baseState": {
+            "name": "window4",
+            "directions": 4
+          },
+          "sha256": "19a107570daaea24e71248fc358df2ba219c009d6ca06fc54f57015741dd6aa5"
+        },
+        {
+          "name": "window5",
+          "baseSha256": "e532ecc6d32e0452d10afcd2b6f25c6df7447bc2b0986c8d6ec435ed7f80fc8a",
+          "baseState": {
+            "name": "window5",
+            "directions": 4
+          },
+          "sha256": "2ba2e7b9730f1d29428aebef9f1b21686d63fbc51e41a1327e46ff5614e481c7"
+        },
+        {
+          "name": "window6",
+          "baseSha256": "7f82229ee081d1d4db8eafb1755f43f2dce76353d5296aee06cbceb328707eca",
+          "baseState": {
+            "name": "window6",
+            "directions": 4
+          },
+          "sha256": "9a5d9bb7e2c80944d0339f6933a2660ed3076307489d1bbf3bcac91ce91580d3"
+        },
+        {
+          "name": "window7",
+          "baseSha256": "882eb86d54ddda76cf63043ce9f5c22ece3265d86496c204ee95aa745dfc0dc9",
+          "baseState": {
+            "name": "window7",
+            "directions": 4
+          },
+          "sha256": "9a5d9bb7e2c80944d0339f6933a2660ed3076307489d1bbf3bcac91ce91580d3"
+        },
+        {
+          "name": "window8",
+          "baseSha256": "1e7008a01721e7535757a748b2919c30a86acb37fe2e3b1a937be2f3e85cf36c",
+          "baseState": {
+            "name": "window8",
+            "directions": 4
+          },
+          "sha256": "2ba2e7b9730f1d29428aebef9f1b21686d63fbc51e41a1327e46ff5614e481c7"
+        },
+        {
+          "name": "window9",
+          "baseSha256": "76e2392193f9be91cf5dc68b8335365134a2621de26214a984d1d5f3452422a4",
+          "baseState": {
+            "name": "window9",
+            "directions": 4
+          },
+          "sha256": "2ba2e7b9730f1d29428aebef9f1b21686d63fbc51e41a1327e46ff5614e481c7"
+        },
+        {
+          "name": "window10",
+          "baseSha256": "cceabf92a22c706a7e83cfb2b2253f61cfb1917f18590398863ba9eedf3d45d9",
+          "baseState": {
+            "name": "window10",
+            "directions": 4
+          },
+          "sha256": "2ba2e7b9730f1d29428aebef9f1b21686d63fbc51e41a1327e46ff5614e481c7"
+        },
+        {
+          "name": "window11",
+          "baseSha256": "a56558ef5cba1d0610324090e937b243a6cbffbb47a6cb26fd45bfaf6f0c1586",
+          "baseState": {
+            "name": "window11",
+            "directions": 4
+          },
+          "sha256": "9a5d9bb7e2c80944d0339f6933a2660ed3076307489d1bbf3bcac91ce91580d3"
+        },
+        {
+          "name": "window12",
+          "baseSha256": "947514e54e5c7fd59b66d3705c4c08bfd3348278adcd86e9eadd42b03df9682e",
+          "baseState": {
+            "name": "window12",
+            "directions": 4
+          },
+          "sha256": "9a5d9bb7e2c80944d0339f6933a2660ed3076307489d1bbf3bcac91ce91580d3"
+        },
+        {
+          "name": "window13",
+          "baseSha256": "b990de8ed3c571dcaee85b9837690c7c024954336a531441e41e4ad4a99e368f",
+          "baseState": {
+            "name": "window13",
+            "directions": 4
+          },
+          "sha256": "9a5d9bb7e2c80944d0339f6933a2660ed3076307489d1bbf3bcac91ce91580d3"
+        }
+      ]
+    },
+    {
+      "path": "Structures/Windows/cracks-diagonal.rsi",
+      "source": "SS14_CorvaxGoob@ac1a461b21d69e213a1fc11e7c89cef514677333:Resources/Textures/Structures/Windows/cracks_diagonal.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from https://github.com/tgstation/tgstation at commit e06b82a7f4b2b09216fb28fd384c95a2e1dc50e5",
+      "consumers": [
+        "PlasmaWindowDiagonal",
+        "PlastitaniumWindowDiagonal",
+        "ReinforcedWindowDiagonal",
+        "ReinforcedPlasmaWindowDiagonal",
+        "ReinforcedUraniumWindowDiagonal",
+        "ShuttleWindowDiagonal",
+        "UraniumWindowDiagonal",
+        "WindowDiagonal"
+      ],
+      "baseMetaSha256": "afd29ad0112f88dd0d5c3f9ce06816c16f3328c3f219f970eca4b0c500c52ac9",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "DamageOverlay_5",
+          "baseSha256": "ab538cda01ca1d09d2f9f3addf4b02abcdf11546147e59c58e4b587ee5c714ce",
+          "baseState": {
+            "name": "DamageOverlay_5",
+            "directions": 1
+          },
+          "sha256": "ab538cda01ca1d09d2f9f3addf4b02abcdf11546147e59c58e4b587ee5c714ce"
+        },
+        {
+          "name": "DamageOverlay_10",
+          "baseSha256": "696cc995fe1da7fd8fad83a5b9a9d4243501e9f26937f9d952b3cd1ac49148f6",
+          "baseState": {
+            "name": "DamageOverlay_10",
+            "directions": 1
+          },
+          "sha256": "696cc995fe1da7fd8fad83a5b9a9d4243501e9f26937f9d952b3cd1ac49148f6"
+        },
+        {
+          "name": "DamageOverlay_20",
+          "baseSha256": "bda3bfb48f32ab55aa59641fba38b0e9631fc100a88109a5b22376a9acd1d398",
+          "baseState": {
+            "name": "DamageOverlay_20",
+            "directions": 1
+          },
+          "sha256": "bda3bfb48f32ab55aa59641fba38b0e9631fc100a88109a5b22376a9acd1d398"
+        }
+      ]
+    },
+    {
+      "path": "Structures/Walls/wood.rsi",
+      "source": "SS14_CorvaxGoob@ac1a461b21d69e213a1fc11e7c89cef514677333:Resources/Textures/Structures/Walls/wood.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "https://github.com/vgstation-coders/vgstation13/raw/99cc2ab62d65a3a7b554dc7b21ff5f57c835f973/icons/turf/walls.dmi Reforge: corner indices adapted to south-first smoothing.",
+      "consumers": [
+        "WallWood"
+      ],
+      "baseMetaSha256": "ead896e58a04b8818f8394229ea926bc1f3ed90a914d6c73423c32522a47db30",
+      "expectedHeader": {
+        "version": 1,
+        "source": "https://github.com/rye-rice/Shiptest/blob/30760c66503e00e13c20c6cc714e9c7df1a52565/icons/turf/walls/wood_wall.dmi",
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "full",
+          "baseSha256": "020c928cd168f5ce0bf385b979b43f3b999c2a8e334bbaec8a55783defe12261",
+          "baseState": {
+            "name": "full"
+          },
+          "sha256": "a5b3c15241f66e8abc122ccdc85100b43c5c45de141933c0a115e4dfaf21e37b"
+        },
+        {
+          "name": "wood0",
+          "baseSha256": "6eb923186106aa39f73522c3c5d8ca9406a5015930a01c7b653a4dda77516538",
+          "baseState": {
+            "name": "wood0",
+            "directions": 4
+          },
+          "sha256": "662ef10c41a4f693444bdcf019ead6f9dec8e4f7a737966aeec6fb3dc1ca1b68"
+        },
+        {
+          "name": "wood1",
+          "baseSha256": "861c95f2bb0a46c941a1d44782f4493a7583ce34b09ae94075fe22e59c200a78",
+          "baseState": {
+            "name": "wood1",
+            "directions": 4
+          },
+          "sha256": "311773466c637674a99d215ff897280d2d92d1d281f5c9bf7af9595acf1490b3"
+        },
+        {
+          "name": "wood2",
+          "baseSha256": "6eb923186106aa39f73522c3c5d8ca9406a5015930a01c7b653a4dda77516538",
+          "baseState": {
+            "name": "wood2",
+            "directions": 4
+          },
+          "sha256": "662ef10c41a4f693444bdcf019ead6f9dec8e4f7a737966aeec6fb3dc1ca1b68"
+        },
+        {
+          "name": "wood3",
+          "baseSha256": "28cf40bf2c01debc81243f806d26b9ce9dc47c1955ceec14a440971c808e591c",
+          "baseState": {
+            "name": "wood3",
+            "directions": 4
+          },
+          "sha256": "311773466c637674a99d215ff897280d2d92d1d281f5c9bf7af9595acf1490b3"
+        },
+        {
+          "name": "wood4",
+          "baseSha256": "594aaa01e0adc29393e7a5337960e55259b0622b300ca42c84b27603649405bd",
+          "baseState": {
+            "name": "wood4",
+            "directions": 4
+          },
+          "sha256": "87cfaae61691aa0501442dd18d44fa5fb506ed85d38498a82cbfecb12da7f557"
+        },
+        {
+          "name": "wood5",
+          "baseSha256": "97dfad9ce101b0be1a9ac20efeed2e61384a922a8b2bcc095918fab0756fd6a8",
+          "baseState": {
+            "name": "wood5",
+            "directions": 4
+          },
+          "sha256": "d1f90a23f1f6613d5ad4076f2032a58f4b7239cd66e933704b3f508f20e34ab0"
+        },
+        {
+          "name": "wood6",
+          "baseSha256": "bf36138d115f85945ef73b072bacbcc1a3c321d230645e4cf49d0492fdeab982",
+          "baseState": {
+            "name": "wood6",
+            "directions": 4
+          },
+          "sha256": "87cfaae61691aa0501442dd18d44fa5fb506ed85d38498a82cbfecb12da7f557"
+        },
+        {
+          "name": "wood7",
+          "baseSha256": "0646048f68bfbdcaba193f47847c3688d0ef4188c1b41cc1b3c668fece2c5798",
+          "baseState": {
+            "name": "wood7",
+            "directions": 4
+          },
+          "sha256": "d1f90a23f1f6613d5ad4076f2032a58f4b7239cd66e933704b3f508f20e34ab0"
+        }
+      ]
+    },
+    {
+      "path": "Structures/Walls/brick.rsi",
+      "source": "SS14_CorvaxGoob@ac1a461b21d69e213a1fc11e7c89cef514677333:Resources/Textures/Structures/Walls/brick.rsi",
+      "license": "CC0-1.0",
+      "copyright": "By ko4erga (discord) Reforge: corner indices adapted to south-first smoothing.",
+      "consumers": [
+        "WallBrick"
+      ],
+      "baseMetaSha256": "b027d348236f3632808fbba26566782621a698c91d3a047ae62881d00399d157",
+      "expectedHeader": {
+        "version": 1,
+        "source": "https://github.com/rye-rice/Shiptest/blob/30760c66503e00e13c20c6cc714e9c7df1a52565/icons/turf/walls/uranium_wall.dmi",
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "full",
+          "baseSha256": "39d2432d1557ed506dfa69eba8086c7a6bbd47e4b3df0eb5ef82a928d55a0fd6",
+          "baseState": {
+            "name": "full"
+          },
+          "sha256": "b2dc3a0f7ed56037b0322c7a7037364b43cb7850859db646c4585e485aaae810"
+        },
+        {
+          "name": "brick0",
+          "baseSha256": "0e882ddc0852c617c192b1e3f716f293ed9f9a201029f0363217ea765336578c",
+          "baseState": {
+            "name": "brick0",
+            "directions": 4
+          },
+          "sha256": "ede60cdfe9a9c2f1fbf5c67e20be4e6209862b3c31a9adb53dad28b5da302631"
+        },
+        {
+          "name": "brick1",
+          "baseSha256": "069ade16dca0fe7ba4eb8741ef0752aebea18d4914f11e61c9a31c3f0412c69a",
+          "baseState": {
+            "name": "brick1",
+            "directions": 4
+          },
+          "sha256": "58a631bf4e71f78bac8de47747ba1c08193f5365250ce8a1145c009a16a4652d"
+        },
+        {
+          "name": "brick2",
+          "baseSha256": "0e882ddc0852c617c192b1e3f716f293ed9f9a201029f0363217ea765336578c",
+          "baseState": {
+            "name": "brick2",
+            "directions": 4
+          },
+          "sha256": "1f58d7381df683d197444e56dd72ff94a87e8f866f49887f157d91f3cbc76d6e"
+        },
+        {
+          "name": "brick3",
+          "baseSha256": "350901e2e0db6148f01d4f1d43a6f7b3d22808bab02ddae9df3ecd6a83b6adff",
+          "baseState": {
+            "name": "brick3",
+            "directions": 4
+          },
+          "sha256": "8891de8c3989956da518e96413efb44736bbf908547bccbc8ca73db460c92fca"
+        },
+        {
+          "name": "brick4",
+          "baseSha256": "bc14d50493e3b43773d1de3f0625d7dfe8c5d670d1e7684a761091f8686f4ac1",
+          "baseState": {
+            "name": "brick4",
+            "directions": 4
+          },
+          "sha256": "c7355635ce433d104397ae88f79de7f858387977a382bc72c1bfa0c33f000419"
+        },
+        {
+          "name": "brick5",
+          "baseSha256": "f1d8efaf7d5d99787915e53af41d07870711afab35737f17b913374ff9fac2ce",
+          "baseState": {
+            "name": "brick5",
+            "directions": 4
+          },
+          "sha256": "88ba87105106cf5b7504eaab788e351964826acc0444367aada66e2c1d5229d7"
+        },
+        {
+          "name": "brick6",
+          "baseSha256": "9ef7bbe1b85ed3a876cc9bc620e610810f3e97f8efcb181071d2b8c4586bcf47",
+          "baseState": {
+            "name": "brick6",
+            "directions": 4
+          },
+          "sha256": "f2978295babc81ac1a28ca3f654cf231aa9cd498a163ed423eff1af8de29c6ad"
+        },
+        {
+          "name": "brick7",
+          "baseSha256": "e7e10587fc5f0aa3c9bb64c8d32bf77d86ee4b13d9366dbe3324ffa8b43e0d63",
+          "baseState": {
+            "name": "brick7",
+            "directions": 4
+          },
+          "sha256": "d33d462d8af74a74e89b3283f954af3cc75c86e75024176b06ab9a7782f509d3"
+        }
+      ],
+      "baseLicense": "CC-BY-SA-3.0"
+    },
+    {
+      "path": "Structures/Walls/gold.rsi",
+      "source": "SS14_CorvaxGoob@ac1a461b21d69e213a1fc11e7c89cef514677333:Resources/Textures/Structures/Walls/gold.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "https://github.com/vgstation-coders/vgstation13/raw/99cc2ab62d65a3a7b554dc7b21ff5f57c835f973/icons/turf/walls.dmi Reforge: corner indices adapted to south-first smoothing.",
+      "consumers": [
+        "WallGold"
+      ],
+      "baseMetaSha256": "8a071fd78ac241ddbd0bcc77a45b51ac88edbc366232f577808f1cfb3b43ec7d",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "full",
+          "baseSha256": "567bad99afcf6f9feb627da89ef8bffc7bcef5ace0c1e0fd70bd1187032ad907",
+          "baseState": {
+            "name": "full"
+          },
+          "sha256": "18272614e3dc23559c2c1bbafd9608038801d52df4d4cec606cb551049ebf44e"
+        },
+        {
+          "name": "gold0",
+          "baseSha256": "4e00cd345742f05951fecabccdfe162376c236169fa8d1f58415789f2e155944",
+          "baseState": {
+            "name": "gold0",
+            "directions": 4
+          },
+          "sha256": "e716686e45253fd361fa4c5e3a6b79a16b2fa4fd944ddaed4c606e83632fd77a"
+        },
+        {
+          "name": "gold1",
+          "baseSha256": "55a435e56c00bafb47f4c11e10b18518ebac5f06bd1e32f962b071dd42d6638c",
+          "baseState": {
+            "name": "gold1",
+            "directions": 4
+          },
+          "sha256": "713c588f9b9ba61e56cfc4421f77c36c84455bedea887249c4d71c58f336741d"
+        },
+        {
+          "name": "gold2",
+          "baseSha256": "4e00cd345742f05951fecabccdfe162376c236169fa8d1f58415789f2e155944",
+          "baseState": {
+            "name": "gold2",
+            "directions": 4
+          },
+          "sha256": "e716686e45253fd361fa4c5e3a6b79a16b2fa4fd944ddaed4c606e83632fd77a"
+        },
+        {
+          "name": "gold3",
+          "baseSha256": "55a435e56c00bafb47f4c11e10b18518ebac5f06bd1e32f962b071dd42d6638c",
+          "baseState": {
+            "name": "gold3",
+            "directions": 4
+          },
+          "sha256": "713c588f9b9ba61e56cfc4421f77c36c84455bedea887249c4d71c58f336741d"
+        },
+        {
+          "name": "gold4",
+          "baseSha256": "c9521b056c9a4c43d84a75c679f7a1b0bea45b7b20d410527fc3086efe646558",
+          "baseState": {
+            "name": "gold4",
+            "directions": 4
+          },
+          "sha256": "16c87ec4bfed73cfdf1c7ca74a59b900b4e7538950fe3737f9660412c566ded4"
+        },
+        {
+          "name": "gold5",
+          "baseSha256": "6998e647c662e0e168907be0d690fcc9145c66e921dff257d7af939ffbb5b00d",
+          "baseState": {
+            "name": "gold5",
+            "directions": 4
+          },
+          "sha256": "b1982ae6379c397c79677cda3248700ff9609a3bdda1f6e5fc094b337422db4f"
+        },
+        {
+          "name": "gold6",
+          "baseSha256": "c9521b056c9a4c43d84a75c679f7a1b0bea45b7b20d410527fc3086efe646558",
+          "baseState": {
+            "name": "gold6",
+            "directions": 4
+          },
+          "sha256": "16c87ec4bfed73cfdf1c7ca74a59b900b4e7538950fe3737f9660412c566ded4"
+        },
+        {
+          "name": "gold7",
+          "baseSha256": "295365e8d5488a3a462c2a0228a33643492f7dee1cb7f3e5eb94913a777f9043",
+          "baseState": {
+            "name": "gold7",
+            "directions": 4
+          },
+          "sha256": "b1982ae6379c397c79677cda3248700ff9609a3bdda1f6e5fc094b337422db4f"
+        }
+      ]
+    },
+    {
+      "path": "Structures/Walls/plasma.rsi",
+      "source": "SS14_CorvaxGoob@ac1a461b21d69e213a1fc11e7c89cef514677333:Resources/Textures/Structures/Walls/plasma.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "https://github.com/vgstation-coders/vgstation13/raw/99cc2ab62d65a3a7b554dc7b21ff5f57c835f973/icons/turf/walls.dmi Reforge: corner indices adapted to south-first smoothing.",
+      "consumers": [
+        "WallPlasma"
+      ],
+      "baseMetaSha256": "44986f63d30478b1276ef0d9d15f6e5d9948c166f3f24535cf81395688a1ac70",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "full",
+          "baseSha256": "aeb7f5363eeac7fd0d1b36a63043dbe22c2dd81ede530157d40e1632ca255005",
+          "baseState": {
+            "name": "full"
+          },
+          "sha256": "e641f5628c43469d36fe772812156eb4a2de82e3bd99fcd2df104b4dbaeb9470"
+        },
+        {
+          "name": "plasma0",
+          "baseSha256": "19be79d058f49b66468a18679dc8e632b8845479ffc718462be36481c627d55d",
+          "baseState": {
+            "name": "plasma0",
+            "directions": 4
+          },
+          "sha256": "d130d914d59ba0714493693a6269713d5c315a3b694dea55a8bbe4641bdb4f08"
+        },
+        {
+          "name": "plasma1",
+          "baseSha256": "7404dcec1d2ab4340bf63e76890125e8dfea2cdce9fcc685509ee1c463c36f7a",
+          "baseState": {
+            "name": "plasma1",
+            "directions": 4
+          },
+          "sha256": "516eff1685747e099cb41a434c49ce33fb84856da15a17f42025b49f962aa745"
+        },
+        {
+          "name": "plasma2",
+          "baseSha256": "19be79d058f49b66468a18679dc8e632b8845479ffc718462be36481c627d55d",
+          "baseState": {
+            "name": "plasma2",
+            "directions": 4
+          },
+          "sha256": "d130d914d59ba0714493693a6269713d5c315a3b694dea55a8bbe4641bdb4f08"
+        },
+        {
+          "name": "plasma3",
+          "baseSha256": "7404dcec1d2ab4340bf63e76890125e8dfea2cdce9fcc685509ee1c463c36f7a",
+          "baseState": {
+            "name": "plasma3",
+            "directions": 4
+          },
+          "sha256": "516eff1685747e099cb41a434c49ce33fb84856da15a17f42025b49f962aa745"
+        },
+        {
+          "name": "plasma4",
+          "baseSha256": "4c9de5da65cf7637cba3616530079f5bf9d2635db0b88ac5f3b45a3f2cfd0f6d",
+          "baseState": {
+            "name": "plasma4",
+            "directions": 4
+          },
+          "sha256": "63daa53836949fb22149bd1a8c559067eb04f62b75b33836355e311ead04401d"
+        },
+        {
+          "name": "plasma5",
+          "baseSha256": "dd1d617a1a336737ceeb6144ea4b0fadb586bbf3b5b67efbf7b44ed27baf1c45",
+          "baseState": {
+            "name": "plasma5",
+            "directions": 4
+          },
+          "sha256": "7a1716e506bc8e6ef3bd1c3caa82b078b6bc34fddf5a6166da25cdae8c05ebe7"
+        },
+        {
+          "name": "plasma6",
+          "baseSha256": "4c9de5da65cf7637cba3616530079f5bf9d2635db0b88ac5f3b45a3f2cfd0f6d",
+          "baseState": {
+            "name": "plasma6",
+            "directions": 4
+          },
+          "sha256": "63daa53836949fb22149bd1a8c559067eb04f62b75b33836355e311ead04401d"
+        },
+        {
+          "name": "plasma7",
+          "baseSha256": "ffb8fb699b541ccbe6f54f5d7ee91f078552f7072cb94a4331be5853046f8c77",
+          "baseState": {
+            "name": "plasma7",
+            "directions": 4
+          },
+          "sha256": "7a1716e506bc8e6ef3bd1c3caa82b078b6bc34fddf5a6166da25cdae8c05ebe7"
+        }
+      ]
+    },
+    {
+      "path": "Structures/Walls/silver.rsi",
+      "source": "SS14_CorvaxGoob@ac1a461b21d69e213a1fc11e7c89cef514677333:Resources/Textures/Structures/Walls/silver.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "https://github.com/vgstation-coders/vgstation13/raw/99cc2ab62d65a3a7b554dc7b21ff5f57c835f973/icons/turf/walls.dmi Reforge: corner indices adapted to south-first smoothing.",
+      "consumers": [
+        "WallSilver"
+      ],
+      "baseMetaSha256": "0abbbbacfc986871ad8e69736e0f9a39b2b817c5143f6c4e16021585fdf0cc6c",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "full",
+          "baseSha256": "7583e0b1df2ea5fcd3c4887781fb9d0d236e743fe2547e01a65d62627ea700d3",
+          "baseState": {
+            "name": "full"
+          },
+          "sha256": "c440fd405cdbae8e1ea8c12c2ae1a79d66077c319fd7a129dba4bbb4e6737846"
+        },
+        {
+          "name": "silver0",
+          "baseSha256": "1d735455528aa079e006b979209e5d8130fd46590ab83592d27df24ae01eff75",
+          "baseState": {
+            "name": "silver0",
+            "directions": 4
+          },
+          "sha256": "f47109a4f9708fd132ca75d38b39899e57ce32be1702f22a1cff13580eadb8ce"
+        },
+        {
+          "name": "silver1",
+          "baseSha256": "6324f2e2f188bfb0d5adcc7a1af470691e2feb9a7b1c98d35f1f139718dd3c44",
+          "baseState": {
+            "name": "silver1",
+            "directions": 4
+          },
+          "sha256": "7f7acf4204a747ffc9e9522e342be112be2d137689b6dd1e5baaf574db92e2c3"
+        },
+        {
+          "name": "silver2",
+          "baseSha256": "1d735455528aa079e006b979209e5d8130fd46590ab83592d27df24ae01eff75",
+          "baseState": {
+            "name": "silver2",
+            "directions": 4
+          },
+          "sha256": "f47109a4f9708fd132ca75d38b39899e57ce32be1702f22a1cff13580eadb8ce"
+        },
+        {
+          "name": "silver3",
+          "baseSha256": "6324f2e2f188bfb0d5adcc7a1af470691e2feb9a7b1c98d35f1f139718dd3c44",
+          "baseState": {
+            "name": "silver3",
+            "directions": 4
+          },
+          "sha256": "7f7acf4204a747ffc9e9522e342be112be2d137689b6dd1e5baaf574db92e2c3"
+        },
+        {
+          "name": "silver4",
+          "baseSha256": "b6ebab0f8ce50e52be6d70ef19564ef59b9315fedafc54bbdf0acf71fc536e57",
+          "baseState": {
+            "name": "silver4",
+            "directions": 4
+          },
+          "sha256": "77d6af84833ba54c2a2683508d8af8bbc4e4f732f7a374db4127f88f548083fe"
+        },
+        {
+          "name": "silver5",
+          "baseSha256": "916de7ada5003d0b8ed59abaa36acb52cb97e4adca7133e6d19c057b32702800",
+          "baseState": {
+            "name": "silver5",
+            "directions": 4
+          },
+          "sha256": "eb7adbf0d89539e985b3c805bd11ec716a34651b9f0d011529bf07877fdee3a6"
+        },
+        {
+          "name": "silver6",
+          "baseSha256": "b6ebab0f8ce50e52be6d70ef19564ef59b9315fedafc54bbdf0acf71fc536e57",
+          "baseState": {
+            "name": "silver6",
+            "directions": 4
+          },
+          "sha256": "77d6af84833ba54c2a2683508d8af8bbc4e4f732f7a374db4127f88f548083fe"
+        },
+        {
+          "name": "silver7",
+          "baseSha256": "4b6385ae86cbec125bbccdadc11b792b34af36e2449e07a1c31eca22eb0eabea",
+          "baseState": {
+            "name": "silver7",
+            "directions": 4
+          },
+          "sha256": "eb7adbf0d89539e985b3c805bd11ec716a34651b9f0d011529bf07877fdee3a6"
+        }
+      ]
+    },
+    {
+      "path": "Structures/Walls/uranium.rsi",
+      "source": "SS14_CorvaxGoob@ac1a461b21d69e213a1fc11e7c89cef514677333:Resources/Textures/Structures/Walls/uranium.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "https://github.com/vgstation-coders/vgstation13/raw/99cc2ab62d65a3a7b554dc7b21ff5f57c835f973/icons/turf/walls.dmi Reforge: corner indices adapted to south-first smoothing.",
+      "consumers": [
+        "WallUranium"
+      ],
+      "baseMetaSha256": "57fbbb71fc8e0fce930cb35d3d739b0773b08aa18ad1f07a5a70439422c8609e",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "full",
+          "baseSha256": "5c0e839af1e7b6cee7b3f2b4dc6a140c7a187ea847d2c90bb4c3f5f25af188a6",
+          "baseState": {
+            "name": "full"
+          },
+          "sha256": "5d216225ccc51f8ff421a7d79065a57e9c15cc836fb64315fe67b10d37ec78aa"
+        },
+        {
+          "name": "uranium0",
+          "baseSha256": "82d963cc4aee4054895f4a89d29ef80af847371ada5eb9f4ccbe330d6036e56d",
+          "baseState": {
+            "name": "uranium0",
+            "directions": 4
+          },
+          "sha256": "9d53df6df0a4d6913635acb500ccfc5b7dd96e350e6439827b52d3ba1c6c5f5f"
+        },
+        {
+          "name": "uranium1",
+          "baseSha256": "33c2dfc213e999c194fb22d6c2f2b7edea8f5fe42dd90f94f7ada230fc649030",
+          "baseState": {
+            "name": "uranium1",
+            "directions": 4
+          },
+          "sha256": "3525fd6fc508b541af7b604074cde70ef844ce649e057d73442d0c3789702ea5"
+        },
+        {
+          "name": "uranium2",
+          "baseSha256": "82d963cc4aee4054895f4a89d29ef80af847371ada5eb9f4ccbe330d6036e56d",
+          "baseState": {
+            "name": "uranium2",
+            "directions": 4
+          },
+          "sha256": "9d53df6df0a4d6913635acb500ccfc5b7dd96e350e6439827b52d3ba1c6c5f5f"
+        },
+        {
+          "name": "uranium3",
+          "baseSha256": "33c2dfc213e999c194fb22d6c2f2b7edea8f5fe42dd90f94f7ada230fc649030",
+          "baseState": {
+            "name": "uranium3",
+            "directions": 4
+          },
+          "sha256": "3525fd6fc508b541af7b604074cde70ef844ce649e057d73442d0c3789702ea5"
+        },
+        {
+          "name": "uranium4",
+          "baseSha256": "088624107d3c273a1387fe5747cbf436e140e8042f9261dcc3c2dfd25373fa9c",
+          "baseState": {
+            "name": "uranium4",
+            "directions": 4
+          },
+          "sha256": "07eb1c1cbe259a99ac77fceb7e56aeb4c01c8bd5358cfef54048067aeb5e27e5"
+        },
+        {
+          "name": "uranium5",
+          "baseSha256": "b3f9c05b8987592da8fc64f1b23903d7eef094db97b461c20acde1cb55ea9b6c",
+          "baseState": {
+            "name": "uranium5",
+            "directions": 4
+          },
+          "sha256": "20dc3c8814bc275c268d7493b346901eaf59f0530e0dfa225fc6ab3321c0f881"
+        },
+        {
+          "name": "uranium6",
+          "baseSha256": "088624107d3c273a1387fe5747cbf436e140e8042f9261dcc3c2dfd25373fa9c",
+          "baseState": {
+            "name": "uranium6",
+            "directions": 4
+          },
+          "sha256": "07eb1c1cbe259a99ac77fceb7e56aeb4c01c8bd5358cfef54048067aeb5e27e5"
+        },
+        {
+          "name": "uranium7",
+          "baseSha256": "1cca47b42238b716244d21f2d8a043c9049bf9a171b18edbc58360c42f698d10",
+          "baseState": {
+            "name": "uranium7",
+            "directions": 4
+          },
+          "sha256": "20dc3c8814bc275c268d7493b346901eaf59f0530e0dfa225fc6ab3321c0f881"
+        }
+      ]
+    },
+    {
+      "path": "Structures/Walls/meat.rsi",
+      "source": "SS14_CorvaxGoob@ac1a461b21d69e213a1fc11e7c89cef514677333:Resources/Textures/Structures/Walls/meat.rsi",
+      "license": "CC0-1.0",
+      "copyright": "Created by EmoGarbage404 (github) for Space Station 14 Reforge: corner indices adapted to south-first smoothing.",
+      "consumers": [
+        "WallMeat"
+      ],
+      "baseMetaSha256": "99d07b647a172dea63b7794c7657af3df87554ec422227fc8efba74e61a73d8e",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "full",
+          "baseSha256": "4f3fc1c8b0fcdd1cd909a14c3a86a8afd9642c998b179d260c44bfc9b67af010",
+          "baseState": {
+            "name": "full"
+          },
+          "sha256": "53a285d9b22c3222c0ba205ed4059f734c10b1d17ecaa4bbe113e00de6fe3f1d"
+        },
+        {
+          "name": "meat0",
+          "baseSha256": "4d8f1f78079d8c4fe15c783b4de288e80c0ecf3449880efef7426d5c280dbd8a",
+          "baseState": {
+            "name": "meat0",
+            "directions": 4
+          },
+          "sha256": "242eee3a38a22287fcdb20aba0815eaee9be95ec3cd36bf43153125e86512e91"
+        },
+        {
+          "name": "meat1",
+          "baseSha256": "c8c3714e2ef43d31c1ca5860749aea2d7d5c487a491e89a395d76184031f0932",
+          "baseState": {
+            "name": "meat1",
+            "directions": 4
+          },
+          "sha256": "b203848ae7b63f4809363859d9631aabcd7c40aa689b98ec334d308249b63174"
+        },
+        {
+          "name": "meat2",
+          "baseSha256": "03bc2e2bf001a03c9893f59bf630abb02e3b0c8934394f8ba8e2550826b02036",
+          "baseState": {
+            "name": "meat2",
+            "directions": 4
+          },
+          "sha256": "242eee3a38a22287fcdb20aba0815eaee9be95ec3cd36bf43153125e86512e91"
+        },
+        {
+          "name": "meat3",
+          "baseSha256": "88e38bea707ebdc5005702730ac4a12eee3b27233965e2e9613bd13c27bbfbfa",
+          "baseState": {
+            "name": "meat3",
+            "directions": 4
+          },
+          "sha256": "b203848ae7b63f4809363859d9631aabcd7c40aa689b98ec334d308249b63174"
+        },
+        {
+          "name": "meat4",
+          "baseSha256": "080f0cdedf2da33a171d3b8738ec9778ff5d0c925b5b4836884f366731f3c584",
+          "baseState": {
+            "name": "meat4",
+            "directions": 4
+          },
+          "sha256": "e920bf611cabb57ae441f0854478a0760852f152fef0d20b7bc1468027cea775"
+        },
+        {
+          "name": "meat5",
+          "baseSha256": "d5150de3c48f049d0198899e0d0114a5d1249e919b7dbd19d2f39a3701850206",
+          "baseState": {
+            "name": "meat5",
+            "directions": 4
+          },
+          "sha256": "70690f61539193d7d30fc5d8c44a2abdffcb7087fdbcda191ad37018e65d1ede"
+        },
+        {
+          "name": "meat6",
+          "baseSha256": "15e13ac3b82cc267fe928223b20681e03d626d1b37b1153c3f1d24180b52a594",
+          "baseState": {
+            "name": "meat6",
+            "directions": 4
+          },
+          "sha256": "e920bf611cabb57ae441f0854478a0760852f152fef0d20b7bc1468027cea775"
+        },
+        {
+          "name": "meat7",
+          "baseSha256": "274070a6ae89bd3d0863d23e366d013b50b9e6cb0f89d9dde86d9ade1e0081f7",
+          "baseState": {
+            "name": "meat7",
+            "directions": 4
+          },
+          "sha256": "18babc6ea1c22dba3b2a952c032b55159cf90c1291ac2c37f55e03c93f87fb48"
+        }
+      ],
+      "baseLicense": "CC-BY-SA-3.0"
+    },
+    {
+      "path": "Structures/Walls/web.rsi",
+      "source": "SS14_CorvaxGoob@ac1a461b21d69e213a1fc11e7c89cef514677333:Resources/Textures/Structures/Walls/web.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": " Reforge: corner indices adapted to south-first smoothing.",
+      "consumers": [
+        "WallWeb"
+      ],
+      "baseMetaSha256": "95a8d50f3682bbf8eaaa82246aea7a20fb3e786dd97e0c84ffe260f1a01d40bb",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "full",
+          "baseSha256": "9bb8055e7f5cf33f8ab8d6be9d80d18694f6f8119e67bf192ebfaa3194f5138f",
+          "baseState": {
+            "name": "full"
+          },
+          "sha256": "2b36251be19d5007b8a2f06ef84fabb95c613906f46e3b6e43211fdeb090614f"
+        },
+        {
+          "name": "wall0",
+          "baseSha256": "90db41fe503ec9cf471228307b4e193324493dc9588843cc4eee3f27f213ccaa",
+          "baseState": {
+            "name": "wall0",
+            "directions": 4
+          },
+          "sha256": "fdb05270a236b69d148347e50d79332c4a0a3bace8f9bc0ad130b6463b54a9ab"
+        },
+        {
+          "name": "wall1",
+          "baseSha256": "867c9fb475e23c01311be72f5ff0719c94d3df31cf84f25b6877ac951e1ebab4",
+          "baseState": {
+            "name": "wall1",
+            "directions": 4
+          },
+          "sha256": "0ce9092e6a3e5797f6e58bcbc653ed51a4887e709df45d2cfa34a1fc0d81e793"
+        },
+        {
+          "name": "wall2",
+          "baseSha256": "90db41fe503ec9cf471228307b4e193324493dc9588843cc4eee3f27f213ccaa",
+          "baseState": {
+            "name": "wall2",
+            "directions": 4
+          },
+          "sha256": "fdb05270a236b69d148347e50d79332c4a0a3bace8f9bc0ad130b6463b54a9ab"
+        },
+        {
+          "name": "wall3",
+          "baseSha256": "de560457ee30c1b7e94812411241a7a3217c9c2debdd23f47ac9bc735d366c82",
+          "baseState": {
+            "name": "wall3",
+            "directions": 4
+          },
+          "sha256": "0ce9092e6a3e5797f6e58bcbc653ed51a4887e709df45d2cfa34a1fc0d81e793"
+        },
+        {
+          "name": "wall4",
+          "baseSha256": "82b634ac6a0f976ff12dd5d768db25e1c7a78a4a12423062c99d1cab8014cd5e",
+          "baseState": {
+            "name": "wall4",
+            "directions": 4
+          },
+          "sha256": "51aee88a79edf15ef9e86bf47ed888681871ab14a5ec1331eae1c593bc5b28f1"
+        },
+        {
+          "name": "wall5",
+          "baseSha256": "0fb60278382bd013b5d1d921eab40fdd050e675d6b65f296a06f4099520e1849",
+          "baseState": {
+            "name": "wall5",
+            "directions": 4
+          },
+          "sha256": "b5e00cfe85fb8462f6e2646a2e65dda25f12c9c29ed9021e16ccdb786b7ab942"
+        },
+        {
+          "name": "wall6",
+          "baseSha256": "366238bf2f58e0f3b119a298c871ddaa98215c529dd64dfccdf12d99a5bdb9dc",
+          "baseState": {
+            "name": "wall6",
+            "directions": 4
+          },
+          "sha256": "51aee88a79edf15ef9e86bf47ed888681871ab14a5ec1331eae1c593bc5b28f1"
+        },
+        {
+          "name": "wall7",
+          "baseSha256": "e7e10587fc5f0aa3c9bb64c8d32bf77d86ee4b13d9366dbe3324ffa8b43e0d63",
+          "baseState": {
+            "name": "wall7",
+            "directions": 4
+          },
+          "sha256": "fe68216d850bc81ad18edfc61a2a79cdd31c3df3661ba194afbf7d0abb2dfc8b"
+        }
+      ]
+    },
+    {
+      "path": "Structures/Walls/card.rsi",
+      "source": "SS14_CorvaxGoob@ac1a461b21d69e213a1fc11e7c89cef514677333:Resources/Textures/Structures/Walls/card.rsi",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Sprites by TaoNewt (github) Reforge: corner indices adapted to south-first smoothing.",
+      "consumers": [
+        "Cardwall"
+      ],
+      "baseMetaSha256": "3bd399b37ef165cea109c1bad40cb08e0d2218301786bdfafe21528d8e4a02a1",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "full",
+          "baseSha256": "45e65822df34fc87fa68abb8fe9ef4419df05e21c1c5d82f9158313cc1eae7f4",
+          "baseState": {
+            "name": "full"
+          },
+          "sha256": "96d65851361df4f3ffe1cb4520abde79042854b106f6be70ed5456bc528bc51e"
+        },
+        {
+          "name": "card0",
+          "baseSha256": "f4008ab83893fad9ee098d371d8744ac870b2672037bdeb62fc04d0e47503e2d",
+          "baseState": {
+            "name": "card0",
+            "directions": 4
+          },
+          "sha256": "496d56899124723f208395669cbcc7368a30c974cf7206f3590a28e048405721"
+        },
+        {
+          "name": "card1",
+          "baseSha256": "dd871f4a5144d17e03ec927da359ae1fa3a127618ecfcb451053aba84de2f77c",
+          "baseState": {
+            "name": "card1",
+            "directions": 4
+          },
+          "sha256": "c22e4cd88af896737b9469abdd3206853d7c3f8a41aea611b32810a78684bc97"
+        },
+        {
+          "name": "card2",
+          "baseSha256": "f4008ab83893fad9ee098d371d8744ac870b2672037bdeb62fc04d0e47503e2d",
+          "baseState": {
+            "name": "card2",
+            "directions": 4
+          },
+          "sha256": "496d56899124723f208395669cbcc7368a30c974cf7206f3590a28e048405721"
+        },
+        {
+          "name": "card3",
+          "baseSha256": "dd871f4a5144d17e03ec927da359ae1fa3a127618ecfcb451053aba84de2f77c",
+          "baseState": {
+            "name": "card3",
+            "directions": 4
+          },
+          "sha256": "4e0b37540be48d7d641d2d036a95fbc7f0a47ea811165f43d51f67dd3e9b5903"
+        },
+        {
+          "name": "card4",
+          "baseSha256": "adefb56020b5837ae1cf10622dee6f849bc2b2e20d434147a1127d04a4cf43b1",
+          "baseState": {
+            "name": "card4",
+            "directions": 4
+          },
+          "sha256": "2fe745904c1fdcadc7a626050dcb1e1866ad945f128ad99247c1a39ca50b7f28"
+        },
+        {
+          "name": "card5",
+          "baseSha256": "af677166da9a9646e7ed94deb7b725fbebcc80c5518f07a86881bb13db78afa7",
+          "baseState": {
+            "name": "card5",
+            "directions": 4
+          },
+          "sha256": "466c9e1bb933d0376a1464c285265d2923af56a0dbadeae90047604ff6b1e6ec"
+        },
+        {
+          "name": "card6",
+          "baseSha256": "7b4cbbb08db3debfb2ee067707cc61ab76eda0f332664b20fbd9fa9ce94a0455",
+          "baseState": {
+            "name": "card6",
+            "directions": 4
+          },
+          "sha256": "cfe177545e7ae16d9ecbda3d0ccbd01071836e8d45163cda2243d57f9574d511"
+        },
+        {
+          "name": "card7",
+          "baseSha256": "0ea8e8625b44e2dfb6ae7238bd954af12361874b28e536e1150fbb5ccfe3a2a9",
+          "baseState": {
+            "name": "card7",
+            "directions": 4
+          },
+          "sha256": "78d56679514215d88ea826cc88deb868db79a1fd21021126db02467956a16d3a"
+        }
+      ]
+    },
+    {
+      "path": "Tiles/debug-indestructible.png",
+      "source": "SS14_CorvaxGoob@ac1a461b21d69e213a1fc11e7c89cef514677333:Resources/Textures/Tiles/hull_reinforced.png",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from /tg/station at commit 6665eec76c98a4f3f89bebcd10b34b47dcc0b8ae https://github.com/tgstation/tgstation/",
+      "consumers": [
+        "FloorHullReinforced"
+      ],
+      "baseSha256": "bf1104a7187f7ce9817115f29137e4e9f8b1a5c17df7d0d940665766b678d3ed",
+      "sha256": "d7ebf8ba6e1c04ed07631bc33c1f62e81cea07f47f3675f4468ff535e1139a5d"
+    },
+    {
+      "path": "Tiles/hull.png",
+      "source": "SS14_CorvaxGoob@ac1a461b21d69e213a1fc11e7c89cef514677333:Resources/Textures/Tiles/hull.png",
+      "license": "CC-BY-SA-3.0",
+      "copyright": "Taken from /tg/station at commit 6665eec76c98a4f3f89bebcd10b34b47dcc0b8ae https://github.com/tgstation/tgstation/",
+      "consumers": [
+        "FloorHull"
+      ],
+      "baseSha256": "dd73229929b71579654486ed3709c73e555d2912d0aa739f4415efb5689689e6",
+      "sha256": "54c1b229dde7a20a0ded79091eb540f144965fec01946512f335df3d0b8a847b"
+    },
+    {
+      "path": "Tiles/carpetoffice.png",
+      "source": "SS14_CorvaxGoob@ac1a461b21d69e213a1fc11e7c89cef514677333:Resources/Textures/Tiles/carpetoffice.png",
+      "license": "CC-BY-NC-SA-3.0",
+      "copyright": "by WALPVRGIS for Goonstation, taken at commit 236551b95a5b24917c72f3069223026b2dc4e690 from floors.dmi https://github.com/goonstation/goonstation",
+      "consumers": [
+        "FloorCarpetOffice"
+      ],
+      "baseSha256": "6bfaedbd5135477539241a7b820558c0d45a53254b46e805c8aa21902e649de9",
+      "sha256": "1465833ae38b008d009bb7688fb8944830c1ab6ab7556fa1744b4bafe0492b2a"
+    }
+  ]
+}

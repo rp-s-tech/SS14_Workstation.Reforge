@@ -150,7 +150,7 @@ internal sealed class SpriteOverrides
             return;
         }
 
-        Fields(asset, path, "path", "source", "license", "copyright", "consumers", "baseMetaSha256", "expectedHeader", "states");
+        Fields(asset, path, "path", "source", "license", "baseLicense", "copyright", "consumers", "baseMetaSha256", "expectedHeader", "states");
         if (!path.EndsWith(".rsi", StringComparison.Ordinal) || asset["states"] is not JsonArray { Count: > 0 } patches)
             throw new InvalidDataException("Expected a non-empty RSI patch");
         var original = Resolve(_original, path);
@@ -161,8 +161,9 @@ internal sealed class SpriteOverrides
         header.Remove("states");
         header.Remove("copyright");
         header.Remove("license");
+        var baseLicense = asset.ContainsKey("baseLicense") ? Required(asset, "baseLicense") : license;
         if (!JsonNode.DeepEquals(header, asset["expectedHeader"])
-            || Required(upstream, "license") != license)
+            || Required(upstream, "license") != baseLicense)
             throw new InvalidDataException("Upstream header or license changed");
         var baseHash = Hash(Encoding.UTF8.GetBytes(Encoding.UTF8.GetString(raw).Replace("\r\n", "\n")));
         var expected = Required(asset, "baseMetaSha256");
@@ -171,6 +172,18 @@ internal sealed class SpriteOverrides
         // Drift in unrelated states is OK. Check every field we actually own below.
         var meta = _files.TryGetValue(key, out var merged) ? ReadJson(merged, key) : upstream;
         var states = meta["states"]!.AsArray();
+        // Only a complete replacement may carry a different license. Fail on
+        // upstream additions instead of silently relabeling inherited artwork.
+        if (baseLicense != license)
+        {
+            var replaced = patches.Where(p => p!["sha256"] != null)
+                .Select(p => Required(p!.AsObject(), "name")).ToHashSet(StringComparer.Ordinal);
+            if (merged != null || states.Any(s => !replaced.Contains(Required(s!.AsObject(), "name"))))
+                throw new InvalidDataException("A license change requires replacing the entire RSI");
+            meta["license"] = license;
+        }
+        else if (Required(meta, "license") != license)
+            throw new InvalidDataException("Conflicting licenses for the same RSI");
         var changed = new List<string>();
         foreach (var patchNode in patches)
         {

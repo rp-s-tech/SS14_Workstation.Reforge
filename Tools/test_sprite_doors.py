@@ -27,14 +27,18 @@ AIRLOCKS = {
 DIRECTIONS = ("south", "north", "east", "west")
 
 
-def frames(rsi, name):
+def frames(rsi, name, *, directions=None):
     """Return one timeline per RSI direction, with exact end times and visible pixels."""
     meta = json.loads((rsi / "meta.json").read_bytes(), parse_float=Decimal)
     state = next((s for s in meta["states"] if s["name"] == name), None)
-    if not state or state.get("directions", 1) != 4 or meta["size"] != {"x": 32, "y": 32}:
-        raise ValueError(f"{rsi}/{name}: expected four 32x32 directions")
-    timings = state.get("delays", [[1]] * 4)
-    if len(timings) != 4 or any(not row or min(row) <= 0 for row in timings):
+    # Classic doors use the same front view at every rotation. Docking,
+    # Exo and windoor tracks must still have distinct directional frames.
+    classic = "Airlocks" in rsi.parts and not any(k in rsi.stem for k in ("shuttle", "exo"))
+    count = directions or (1 if classic else 4)
+    if not state or state.get("directions", 1) != count or meta["size"] != {"x": 32, "y": 32}:
+        raise ValueError(f"{rsi}/{name}: expected {count} 32x32 directions")
+    timings = state.get("delays", [[1]] * count)
+    if len(timings) != count or any(not row or min(row) <= 0 for row in timings):
         raise ValueError(f"{rsi}/{name}: invalid delays")
 
     with Image.open(rsi / (name + ".png")) as image:
@@ -54,11 +58,45 @@ def frames(rsi, name):
             timeline.append((end, cell))
             index += 1
         result.append(timeline)
-    return result
+    return result * (4 // count)
 
 
 def mask(cell):
     return {i for i, alpha in enumerate(cell.getchannel("A").tobytes()) if alpha}
+
+
+def check_power(body, lights, firelock):
+    """The powered open state must illuminate both jambs, never the gap."""
+    for position in ("open", "closed"):
+        leaves = frames(body, position)
+        lamps = frames(lights, position + "_unlit")
+        for direction, leaf, lamp in zip(DIRECTIONS, leaves, lamps):
+            label = f"{body}/{position}_unlit {direction}"
+            if len(leaf) != 1 or len(lamp) != 1:
+                raise ValueError(f"{label}: expected a single idle frame")
+            cell = lamp[0][1]
+            pixels = mask(cell)
+            if firelock:
+                # Firelocks have independent pressure and temperature warnings.
+                if pixels:
+                    raise ValueError(f"{label}: unexpected idle light on a firelock")
+                continue
+            if not pixels or not pixels <= mask(leaf[0][1]):
+                raise ValueError(f"{label}: missing power indicator or pixels outside the door")
+            if position == "closed":
+                continue
+
+            # A faint halo alone does not count as a functioning indicator.
+            lit = [0, 0]
+            for pixel in pixels:
+                x, y = pixel % 32, pixel // 32
+                colour = cell.getpixel((x, y))
+                if colour[3] >= 128 and max(colour[:3]) >= 128:
+                    fixed = not any(k in body.stem for k in ("shuttle", "exo"))
+                    across = x if fixed or direction in ("south", "north") else y
+                    lit[across // 16] += 1
+            if min(lit) < 2:
+                raise ValueError(f"{label}: missing bright lamp on one or both jambs ({lit})")
 
 
 def check_motion(body, lights, action):
@@ -82,6 +120,31 @@ def check_motion(body, lights, action):
             i += leaf[i][0] == stop
             j += lamp[j][0] == stop
             start = stop
+
+
+def check_panel(body, lights):
+    directional = body.stem.startswith(("exo", "shuttle"))
+    panel = lights
+    if not (panel / "panel_open.png").exists():
+        # Shuttle Xenoborg uses shuttle panels. Exo shares the directional base sheet.
+        panel = lights.parent / ("airlock-effects-shuttle.rsi" if body.stem.startswith("shuttle")
+                                 else "airlock-effects.rsi")
+    for action, track in (("closed", "panel_open"), ("opening", "panel_opening"), ("closing", "panel_closing")):
+        panels = frames(panel, track, directions=4 if directional else 1)
+        for direction, leaf, cover in zip(DIRECTIONS, frames(body, action), panels):
+            label = f"{body}/{track} {direction}"
+            if body.stem == "firelock-base" and action != "closed":
+                # The vertical firelock splits across the panel. It retracts before the leaves move.
+                if any(mask(c) for _, c in cover):
+                    raise ValueError(f"{label}: panel remains in the passage")
+                continue
+            if not any(mask(c) for _, c in cover) or leaf[-1][0] != cover[-1][0]:
+                raise ValueError(f"{label}: empty or mistimed panel")
+            for time in sorted({end for end, _ in leaf + cover}):
+                front = next(c for end, c in cover if end >= time)
+                back = next(c for end, c in leaf if end >= time)
+                if mask(front) - mask(back):
+                    raise ValueError(f"{label}: panel outside the leaf at {time} s")
 
 
 def check_windoor(rsi):
@@ -137,23 +200,77 @@ def check_windoor(rsi):
                     raise ValueError(f"{label} frame {index}: wrong lamp colour or position {actual}")
 
 
+def check_corners(structures):
+    # CardinalCornerSpriteSmoothing uses separate indices for an adjacent
+    # material (e.g. a window touching a door). Classic corners join either.
+    count = 0
+    for folder, prefix, models in (
+        ("Walls", "wall", ("solid", "solid-rust", "solid-reinforced", "solid-reinforced-rust",
+                           "shuttle", "plastitanium")),
+        ("Windows", "window", ("window-base", "window-base-reinf", "window-tinted", "window-plasma",
+                              "window-plasma-reinf", "window-uranium", "window-uranium-reinf",
+                              "window-shuttle", "window-plastitanium")),
+    ):
+        for model in models:
+            path = structures / folder / (model + ".rsi")
+            states = [frames(path, prefix + str(i)) for i in range(14)]
+            for i, equivalent in ((3, 1), (4, 2), (7, 6), (8, 5), (9, 5), (10, 5), (11, 6), (12, 6), (13, 6)):
+                for a, b in zip(states[i], states[equivalent]):
+                    if a[0][1].tobytes() != b[0][1].tobytes():
+                        raise ValueError(f"{path}: broken material join {i}/{equivalent}")
+            if model in ("solid", "window-base"):
+                # First direction is the SE quarter. State 1 joins south, 2 east.
+                for i, south, east in ((0, False, False), (1, True, False), (2, False, True), (5, True, True)):
+                    pixel = states[i][0][0][1].getpixel
+                    fill = pixel((16, 16))
+                    if (pixel((16, 31)) == fill, pixel((31, 16)) == fill) != (south, east):
+                        raise ValueError(f"{path}: wrong corner orientation {i}")
+            count += 1
+    # CornerSpriteSmoothing uses a different, three-bit mask. A diagonal
+    # on its own must not connect the two cardinal edges.
+    for material in ("wood", "brick", "gold", "plasma", "silver", "uranium", "meat", "web", "card"):
+        path = structures / "Walls" / (material + ".rsi")
+        prefix = "wall" if material == "web" else material
+        states = [frames(path, prefix + str(i)) for i in range(8)]
+        for direction, a, b in zip(DIRECTIONS, states[0], states[2]):
+            if a[0][1].tobytes() != b[0][1].tobytes():
+                raise ValueError(f"{path}: diagonal alone changes {direction} edge")
+        if material == "wood":
+            for i, south, east in ((1, True, False), (4, False, True)):
+                pixel = states[i][0][0][1].getpixel
+                fill = pixel((16, 16))
+                if (pixel((16, 31)) == fill, pixel((31, 16)) == fill) != (south, east):
+                    raise ValueError(f"{path}: wrong material corner orientation {i}")
+        count += 1
+    return count
+
+
 def verify(resources):
     doors = resources / "Textures/Structures/Doors"
     airlocks = doors / "Airlocks"
     count = 0
-    for model, suffix in AIRLOCKS.items():
-        lights = airlocks / "Effects" / f"airlock-effects{suffix}.rsi"
-        variants = ("Standard", "Glass") if model in {
-            "airlock-base", "airlock-external", "exo-base", "firelock-base", "shuttle-base"
-        } else ("Standard",)
-        for variant in variants:
-            body = airlocks / variant / (model + ".rsi")
+    for variant in ("Standard", "Glass"):
+        for body in sorted((airlocks / variant).glob("*.rsi")):
+            model = body.stem
+            if model.endswith("blastdoor"):
+                continue
+            suffix = AIRLOCKS.get(model, "-shuttle" if model == "shuttle-syndicate" else "")
+            lights = airlocks / "Effects" / f"airlock-effects{suffix}.rsi"
+            if not suffix:
+                lights = airlocks / "Standard/airlock-base.rsi"
+            if model in {"cargo-mining", "centcomm-base", "syndicate-base"} or model.startswith("airlock-hatch"):
+                lights = body
+            check_power(body, lights, model == "firelock-base")
+            check_panel(body, lights)
             for action in ("opening", "closing"):
                 check_motion(body, lights, action)
             count += 1
     for material in ("windoor", "plasma", "uranium"):
         check_windoor(doors / "Windoors" / (material + ".rsi"))
-    print(f"Door masks OK: {count} airlocks, 3 windoors, 4 directions")
+    if count < 50:
+        raise ValueError(f"Missing door variants: only {count} airlocks")
+    corners = check_corners(doors.parent)
+    print(f"Door masks OK: {count} airlocks, 3 windoors, {corners} wall/window corner sets")
 
 
 if __name__ == "__main__":

@@ -1,8 +1,12 @@
 using Content.Shared.Doors.Components;
 using Content.Shared.Doors.Systems;
 using Content.Shared.SprayPainter.Prototypes;
+using Content.Client.Wires.Visualizers;
+using Content.Shared.Tools.Components;
 using Robust.Client.Animations;
 using Robust.Client.GameObjects;
+using Robust.Client.Graphics;
+using Robust.Client.ResourceManagement;
 
 namespace Content.Client.Doors;
 
@@ -11,6 +15,53 @@ public sealed partial class DoorSystem : SharedDoorSystem
 {
     [Dependency] private AnimationPlayerSystem _animationSystem = default!;
     [Dependency] private SpriteSystem _sprite = default!;
+    [Dependency] private IResourceCache _cache = default!;
+
+    private const string AirlockRoot = "/Textures/Structures/Doors/Airlocks/";
+
+    [SubscribeLocalEvent]
+    private void OnAirlockSpriteStartup(Entity<DoorComponent> ent, ref ComponentStartup args)
+    {
+        if (TryComp<SpriteComponent>(ent, out var sprite))
+            BindAirlockLayers((ent.Owner, sprite));
+    }
+
+    private void BindAirlockLayers(Entity<SpriteComponent> sprite)
+    {
+        // Exo and docking doors still need the original four-direction panels and sparks.
+        if (sprite.Comp.BaseRSI is not { } body ||
+            !body.Path.CanonPath.StartsWith(AirlockRoot, StringComparison.Ordinal) ||
+            !body.TryGetState("closed", out var state) || state.Icons.Length != 1)
+            return;
+
+        _sprite.SetSnapCardinals(sprite.AsNullable(), true);
+        var suffix = body.Path.Filename switch
+        {
+            "airlock-vault.rsi" => "-vault",
+            "airlock-external.rsi" => "-external",
+            "firelock-base.rsi" => "-firelock",
+            "service-freezer.rsi" => "-freezer",
+            _ => "",
+        };
+
+        // Resolve again after repainting. Some finishes carry their own effects.
+        var standard = _cache.GetResource<RSIResource>(AirlockRoot + "Standard/airlock-base.rsi").RSI;
+        var effects = body.TryGetState("opening_unlit", out _) ? body : suffix == "" ? standard
+            : _cache.GetResource<RSIResource>($"{AirlockRoot}Effects/airlock-effects{suffix}.rsi").RSI;
+        Bind(DoorVisualLayers.BaseUnlit, effects);
+        Bind(DoorVisualLayers.BaseBolted, effects);
+        Bind(DoorVisualLayers.BaseEmergencyAccess, effects);
+        Bind(WeldableLayers.BaseWelded, effects);
+        Bind(WiresVisualLayers.MaintenancePanel, effects.TryGetState("panel_open", out _) ? effects : standard);
+        Bind(DoorVisualLayers.BaseEmagging, effects.TryGetState("sparks", out _) ? effects : standard);
+
+        void Bind(Enum key, RSI sheet)
+        {
+            if (_sprite.TryGetLayer(sprite.AsNullable(), key, out var layer, false) &&
+                layer.ActualRsi != sheet && sheet.TryGetState(layer.State, out _))
+                _sprite.LayerSetRsi(layer, sheet);
+        }
+    }
 
     /// <inheritdoc/>
     protected override void OnComponentInit(Entity<DoorComponent> ent, ref ComponentInit args)
@@ -211,6 +262,11 @@ public sealed partial class DoorSystem : SharedDoorSystem
         if (!target.TryComp(out SpriteComponent? targetSprite, Factory))
             return;
 
+        var old = sprite.Comp.BaseRSI;
+        if (old == targetSprite.BaseRSI)
+            return;
+
         _sprite.SetBaseRsi(sprite.AsNullable(), targetSprite.BaseRSI);
+        BindAirlockLayers(sprite);
     }
 }

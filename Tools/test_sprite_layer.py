@@ -38,6 +38,7 @@ def audit(root, stage):
 
     edits = {}
     credits = {}
+    licenses = {}
     pngs = {}
     for manifest in sorted((root / "SpriteOverrides/groups").glob("*.json")):
         for sprite in read(manifest)["sprites"]:
@@ -51,6 +52,8 @@ def audit(root, stage):
                           f"Changed fallback artwork: {source}")
                 continue
             credits.setdefault(path, []).extend([sprite["source"], sprite["copyright"]])
+            if "baseLicense" in sprite:
+                licenses[path] = sprite["baseLicense"], sprite["license"]
             states = edits.setdefault(path, {})
             for patch in sprite["states"]:
                 name = patch["name"]
@@ -76,6 +79,11 @@ def audit(root, stage):
         attribution = merged.pop("copyright")
         for text in [original.pop("copyright"), *credits[path]]:
             check(text in attribution, f"Missing credit in {path}")
+        if path in licenses:
+            before, after = licenses[path]
+            check(original["license"] == before and merged["license"] == after, f"Wrong license: {path}")
+            check(all("sha256" in changes.get(s["name"], {}) for s in old_states), f"Inherited art: {path}")
+            original["license"] = after
         check(original == merged, f"Base header changed: {path}")
         check(len(new_states) >= len(old_states), f"Lost states: {path}")
         for old, new in zip(old_states, new_states):

@@ -4,7 +4,6 @@ using Content.Shared.Doors.Systems;
 using Content.Shared.Power;
 using Robust.Client.Animations;
 using Robust.Client.GameObjects;
-using Robust.Client.ResourceManagement;
 
 namespace Content.Client.Doors;
 
@@ -12,7 +11,6 @@ namespace Content.Client.Doors;
 public sealed partial class AirlockSystem : SharedAirlockSystem
 {
     [Dependency] private SpriteSystem _sprite = default!;
-    [Dependency] private IResourceCache _cache = default!;
 
     [Dependency] private EntityQuery<DoorComponent> _doorQuery;
 
@@ -22,21 +20,6 @@ public sealed partial class AirlockSystem : SharedAirlockSystem
         // Has to be on component startup because we don't know what order components initialize in and running this before DoorComponent inits _will_ crash.
         if (!_doorQuery.TryComp(ent, out var door))
             return;
-
-        // The vault panel and sparks use the standard sheet. Only the lights
-        // follow its narrower, vertically moving door leaf.
-        if (TryComp<SpriteComponent>(ent, out var sprite)
-            && sprite.BaseRSI?.Path.ToString() == "/Textures/Structures/Doors/Airlocks/Standard/airlock-vault.rsi"
-            && _cache.TryGetResource<RSIResource>("/Textures/Structures/Doors/Airlocks/Effects/airlock-effects-vault.rsi", out var vault))
-        {
-            foreach (var key in new[] { DoorVisualLayers.BaseUnlit, DoorVisualLayers.BaseBolted, DoorVisualLayers.BaseEmergencyAccess })
-            {
-                if (_sprite.TryGetLayer((ent.Owner, sprite), key, out var layer, false)
-                    && layer.ActualRsi?.Path.CanonPath == "/Textures/Structures/Doors/Airlocks/Effects/airlock-effects.rsi"
-                    && vault.RSI.TryGetState(layer.State, out _))
-                    _sprite.LayerSetRsi(layer, vault.RSI);
-            }
-        }
 
         if (ent.Comp.OpenUnlitVisible) // Otherwise there are flashes of the fallback sprite between clicking on the door and the door closing animation starting.
         {

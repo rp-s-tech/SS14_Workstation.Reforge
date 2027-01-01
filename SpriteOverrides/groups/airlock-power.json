@@ -1,0 +1,123 @@
+{
+  "version": 1,
+  "id": "airlock-power",
+  "dependsOn": [],
+  "sprites": [
+    {
+      "path": "Structures/Doors/Airlocks/Effects/airlock-effects-shuttle.rsi",
+      "source": "SS14_Workstation.Reforge@d566c263570ce9d1b6114a5bee5cd2a6b8e60bf4:Resources/Textures/Structures/Doors/Airlocks/Effects/airlock-effects-shuttle.rsi",
+      "license": "CC-BY-SA-4.0",
+      "copyright": "Workstation Reforge. Original power lamps drawn for the open jambs of AftrLite's airlocks.",
+      "consumers": [
+        "AirlockShuttle",
+        "AirlockGlassShuttle",
+        "AirlockShuttleSyndicate",
+        "AirlockGlassShuttleSyndicate"
+      ],
+      "baseMetaSha256": "0ce18ebf60ea413abd4c10c23a41e841a4bf9407096c2c47a616f987c46154ce",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "open_unlit",
+          "baseSha256": "1c044d225b66329ec488ed710d4d11ab3b6a8f9d311fe7b1ad4ba42022e16bf8",
+          "sha256": "98bd1bead2b274afe7e2c9b16947c436e550b9f89ba0fc6c5184092b7b1e57a1",
+          "baseState": {
+            "name": "open_unlit",
+            "directions": 4
+          }
+        }
+      ]
+    },
+    {
+      "path": "Structures/Doors/Airlocks/Effects/airlock-effects-exo.rsi",
+      "source": "SS14_Workstation.Reforge@d566c263570ce9d1b6114a5bee5cd2a6b8e60bf4:Resources/Textures/Structures/Doors/Airlocks/Effects/airlock-effects-exo.rsi",
+      "license": "CC-BY-SA-4.0",
+      "copyright": "Workstation Reforge. Original power lamps drawn for the open jambs of AftrLite's airlocks.",
+      "consumers": [
+        "AirlockXeno",
+        "AirlockGlassXeno"
+      ],
+      "baseMetaSha256": "e0d7ea61fc80cf1a7d195b24f4cd1f0c12fe4141b57520343ff6604340c421ed",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "open_unlit",
+          "baseSha256": "1c044d225b66329ec488ed710d4d11ab3b6a8f9d311fe7b1ad4ba42022e16bf8",
+          "sha256": "446247acdcaadb49e6694e0ce3c8ed64b790f6e2519be35d4c7ae5137d39de32",
+          "baseState": {
+            "name": "open_unlit",
+            "directions": 4
+          }
+        }
+      ]
+    },
+    {
+      "path": "Structures/Doors/Airlocks/Effects/airlock-effects-exo-xenoborg.rsi",
+      "source": "SS14_Workstation.Reforge@d566c263570ce9d1b6114a5bee5cd2a6b8e60bf4:Resources/Textures/Structures/Doors/Airlocks/Effects/airlock-effects-exo-xenoborg.rsi",
+      "license": "CC-BY-SA-4.0",
+      "copyright": "Workstation Reforge. Original power lamps drawn for the open jambs of AftrLite's airlocks.",
+      "consumers": [
+        "AirlockXenoborg"
+      ],
+      "baseMetaSha256": "91c2846c201e9b40b07d622733b1cb03f77a1c833501adf2c27f24c20e2db8a2",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "open_unlit",
+          "baseSha256": "1c044d225b66329ec488ed710d4d11ab3b6a8f9d311fe7b1ad4ba42022e16bf8",
+          "sha256": "ae1542a6013c22f05c27b6f8aa39949b8829657b2a45110f7591568bbbd685e1",
+          "baseState": {
+            "name": "open_unlit",
+            "directions": 4
+          }
+        }
+      ]
+    },
+    {
+      "path": "Structures/Doors/Airlocks/Effects/airlock-effects-shuttle-xenoborg.rsi",
+      "source": "SS14_Workstation.Reforge@d566c263570ce9d1b6114a5bee5cd2a6b8e60bf4:Resources/Textures/Structures/Doors/Airlocks/Effects/airlock-effects-shuttle-xenoborg.rsi",
+      "license": "CC-BY-SA-4.0",
+      "copyright": "Workstation Reforge. Original power lamps drawn for the open jambs of AftrLite's airlocks.",
+      "consumers": [
+        "AirlockShuttleXenoborg"
+      ],
+      "baseMetaSha256": "91c2846c201e9b40b07d622733b1cb03f77a1c833501adf2c27f24c20e2db8a2",
+      "expectedHeader": {
+        "version": 1,
+        "size": {
+          "x": 32,
+          "y": 32
+        }
+      },
+      "states": [
+        {
+          "name": "open_unlit",
+          "baseSha256": "1c044d225b66329ec488ed710d4d11ab3b6a8f9d311fe7b1ad4ba42022e16bf8",
+          "sha256": "a6d57c5f9d8d7e072603b652b6c849d5c45e31d1b26ee57ce99aac95ba3f6922",
+          "baseState": {
+            "name": "open_unlit",
+            "directions": 4
+          }
+        }
+      ]
+    }
+  ]
+}

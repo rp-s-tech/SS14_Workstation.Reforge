@@ -1,6 +1,7 @@
 #nullable enable
 using System.Globalization;
 using Content.Client.Localizations;
+using Content.Client.Wires.Visualizers;
 using Content.Shared.Clothing;
 using Content.Client.Computer.Visualizers;
 using Content.Shared.Doors.Components;
@@ -21,6 +22,13 @@ public sealed partial class SpriteOverrideEquipmentTest
         foreach (var prototype in new[] { "Firelock", "FirelockGlass", "FirelockEdge" })
         {
             var uid = CSpawn(prototype);
+            if (prototype != "FirelockEdge")
+            {
+                var panel = sprites.LayerMapGet(uid, WiresVisualLayers.MaintenancePanel);
+                Assert.That(sprites.LayerGetEffectiveRsi(uid, panel)?.Path.CanonPath,
+                    Does.EndWith("/airlock-effects-firelock.rsi"), prototype);
+            }
+
             var pressure = sprites.LayerMapGet(uid, FirelockVisualLayersPressure.Base);
             var temperature = sprites.LayerMapGet(uid, FirelockVisualLayersTemperature.Base);
             appearance.SetData(uid, FirelockVisuals.PressureWarning, true);
@@ -48,53 +56,94 @@ public sealed partial class SpriteOverrideEquipmentTest
             }
         }
 
-        foreach (var prototype in new[] { "Windoor", "WindoorPlasma", "WindoorUranium", "Airlock", "HighSecDoor" })
+        foreach (var (prototype, sheet) in new[]
+        {
+            ("Windoor", "windoor"),
+            ("WindoorPlasma", "plasma"),
+            ("WindoorUranium", "uranium"),
+            ("Airlock", "airlock-base"),
+            ("AirlockGlass", "airlock-base"),
+            ("AirlockCaptainGlassLocked", "airlock-base"),
+            ("AirlockCaptainLocked", "airlock-base"),
+            ("AirlockHatch", "airlock-hatch"),
+            ("AirlockHatchMaintenance", "airlock-hatch-maints"),
+            ("AirlockHatchSyndicate", "airlock-hatch-syndicate"),
+            ("AirlockSyndicateGlass", "syndicate-base"),
+            ("AirlockCentralCommand", "centcomm-base"),
+            ("AirlockMining", "cargo-mining"),
+            ("AirlockMiningGlass", "cargo-mining"),
+            ("HighSecDoor", "airlock-effects-vault"),
+            ("AirlockExternal", "airlock-effects-external"),
+            ("AirlockExternalGlass", "airlock-effects-external"),
+            ("AirlockFreezer", "airlock-effects-freezer"),
+            ("AirlockXeno", "airlock-effects-exo"),
+            ("AirlockGlassXeno", "airlock-effects-exo"),
+            ("AirlockXenoborg", "airlock-effects-exo-xenoborg"),
+            ("AirlockShuttle", "airlock-effects-shuttle"),
+            ("AirlockGlassShuttle", "airlock-effects-shuttle"),
+            ("AirlockShuttleXenoborg", "airlock-effects-shuttle-xenoborg"),
+        })
         {
             var uid = CSpawn(prototype);
             var sprite = CComp<SpriteComponent>(uid);
             var windoor = prototype.StartsWith("Windoor", StringComparison.Ordinal);
+            if (!windoor)
+            {
+                var fixedView = !sheet.Contains("exo") && !sheet.Contains("shuttle");
+                Assert.That(sprite.BaseRSI!["closed"].Icons.Length, Is.EqualTo(fixedView ? 1 : 4), prototype);
+                Assert.That(sprite.SnapCardinals, Is.EqualTo(fixedView), prototype);
+                foreach (var (layer, track) in new (Enum, string)[]
+                {
+                    (WiresVisualLayers.MaintenancePanel, "panel_open"),
+                    (WiresVisualLayers.MaintenancePanel, "panel_opening"),
+                    (WiresVisualLayers.MaintenancePanel, "panel_closing"),
+                    (DoorVisualLayers.BaseEmagging, "sparks"),
+                })
+                {
+                    var rsi = sprites.LayerGetEffectiveRsi(uid, sprites.LayerMapGet(uid, layer));
+                    Assert.That(rsi![track].Icons.Length, Is.EqualTo(fixedView ? 1 : 4), $"{prototype}/{track}");
+                }
+            }
             var bolt = sprites.LayerMapGet(uid, DoorVisualLayers.BaseBolted);
             var emergency = sprites.LayerMapGet(uid, DoorVisualLayers.BaseEmergencyAccess);
-            void Show(DoorState state, bool powered, bool locked)
+            void Show(DoorState state, bool powered, bool locked, bool emergencyAccess)
             {
                 appearance.SetData(uid, DoorVisuals.State, state);
                 appearance.SetData(uid, PowerDeviceVisuals.Powered, powered);
                 appearance.SetData(uid, DoorVisuals.BoltLights, locked);
-                appearance.SetData(uid, DoorVisuals.EmergencyLights, true);
+                appearance.SetData(uid, DoorVisuals.EmergencyLights, emergencyAccess);
                 appearance.OnChangeData(uid, sprite);
             }
 
             var access = sprites.LayerMapGet(uid, DoorVisualLayers.BaseUnlit);
-            foreach (var state in new[] { DoorState.Opening, DoorState.Closing })
+            foreach (var index in new[] { bolt, emergency, access })
+                Assert.That(sprites.LayerGetEffectiveRsi(uid, index)?.Path.CanonPath, Does.EndWith($"/{sheet}.rsi"), prototype);
+
+            // Only windoors move the bolt and emergency lamps onto the opposite
+            // jamb. Other airlocks retain the normal open power indicator.
+            foreach (var state in new[] { DoorState.Closed, DoorState.Open, DoorState.Closed })
+            foreach (var locked in new[] { false, true })
+            foreach (var emergencyAccess in new[] { false, true })
+            foreach (var powered in new[] { true, false, true })
             {
-                foreach (var powered in new[] { true, false })
-                {
-                    Show(state, powered, false);
-                    Assert.That(sprites.TryGetLayer(uid, access, out var layer, false), Is.True);
-                    Assert.That(layer!.Visible, Is.EqualTo(powered), $"{prototype} {state} powered={powered}");
-                    CheckLayer(uid, bolt, "bolted_unlit", false);
-                    CheckLayer(uid, emergency, "emergency_unlit", false);
-                }
+                Show(state, powered, locked, emergencyAccess);
+                var open = state == DoorState.Open;
+                var special = powered && (!open || windoor);
+                var suffix = open && windoor ? "_open_unlit" : "_unlit";
+                CheckLayer(uid, bolt, "bolted" + suffix, special && locked);
+                CheckLayer(uid, emergency, "emergency" + suffix, special && !locked && emergencyAccess);
+                CheckLayer(uid, access, open ? "open_unlit" : "closed_unlit",
+                    powered && !(special && (locked || emergencyAccess)));
             }
 
-            Show(DoorState.Open, true, true);
-            CheckLayer(uid, bolt, windoor ? "bolted_open_unlit" : "bolted_unlit", windoor);
-            CheckLayer(uid, emergency, windoor ? "emergency_open_unlit" : "emergency_unlit", false);
-            Show(DoorState.Open, true, false);
-            CheckLayer(uid, emergency, windoor ? "emergency_open_unlit" : "emergency_unlit", windoor);
-            Show(DoorState.Open, false, false);
-            CheckLayer(uid, emergency, windoor ? "emergency_open_unlit" : "emergency_unlit", false);
-            Show(DoorState.Closed, true, true);
-            CheckLayer(uid, bolt, "bolted_unlit", true);
-            CheckLayer(uid, emergency, "emergency_unlit", false);
-            Show(DoorState.Closed, true, false);
-            CheckLayer(uid, bolt, "bolted_unlit", false);
-            CheckLayer(uid, emergency, "emergency_unlit", true);
-            if (!windoor)
+            foreach (var state in new[] { DoorState.Denying, DoorState.Opening, DoorState.Closing })
+            foreach (var powered in new[] { true, false, true })
             {
-                var sheet = prototype == "HighSecDoor" ? "airlock-effects-vault.rsi" : "airlock-effects.rsi";
-                foreach (var index in new[] { bolt, emergency, sprites.LayerMapGet(uid, DoorVisualLayers.BaseUnlit) })
-                    Assert.That(sprites.LayerGetEffectiveRsi(uid, index)?.Path.CanonPath, Does.EndWith("/" + sheet), prototype);
+                Show(state, powered, false, state != DoorState.Denying);
+                Assert.That(sprites.TryGetLayer(uid, access, out var layer, false), Is.True);
+                Assert.That(layer!.Visible, Is.EqualTo(powered), $"{prototype} {state} powered={powered}");
+                CheckLayer(uid, bolt, "bolted_unlit", false);
+                CheckLayer(uid, emergency, "emergency_unlit", false);
             }
         }
     }

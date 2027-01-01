@@ -61,6 +61,8 @@ def main(packager):
         run("case", lambda a: a.update(path=path.lower()), "incorrectly cased")
         run("traversal", lambda a: a.update(path="../" + path), "Invalid path")
         run("license", lambda a: a.update(license="other"), "license changed")
+        run("partial-license", lambda a: a.update(baseLicense=a["license"], license="other"),
+            "requires replacing the entire RSI")
         run("unknown", lambda a: a.update(statez=[]), "unknown field")
         run("duplicate-json", expected="Json", duplicate=True)
         run("geometry", lambda a: a["states"][0].update(state={"name": "icon", "directions": 8}),
