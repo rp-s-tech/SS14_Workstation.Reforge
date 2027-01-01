@@ -5,6 +5,7 @@ using Robust.Server;
 using Robust.Server.Player;
 using Robust.Server.ServerStatus;
 using Robust.Shared.Configuration;
+using Robust.Shared.Console;
 using Robust.Shared.Enums;
 using Robust.Shared.Player;
 using Robust.Shared.Timing;
@@ -25,6 +26,7 @@ public sealed partial class ServerUpdateManager : IPostInjectInit
     [Dependency] private IPlayerManager _playerManager = default!;
     [Dependency] private IChatManager _chatManager = default!;
     [Dependency] private IBaseServer _server = default!;
+    [Dependency] private IConsoleHost _console = default!;
     [Dependency] private IConfigurationManager _cfg = default!;
     [Dependency] private ILogManager _logManager = default!;
 
@@ -37,8 +39,12 @@ public sealed partial class ServerUpdateManager : IPostInjectInit
 
     private TimeSpan _uptimeRestart;
 
+    // IBaseServer does not expose the reason to the content shutdown hook.
+    internal string? ShutdownReason { get; private set; }
+
     public void Initialize()
     {
+        _console.AnyCommandExecuted += OnCommand;
         _watchdog.UpdateReceived += WatchdogOnUpdateReceived;
         _playerManager.PlayerStatusChanged += PlayerManagerOnPlayerStatusChanged;
 
@@ -132,11 +138,24 @@ public sealed partial class ServerUpdateManager : IPostInjectInit
         _sawmill.Debug("Started server-empty restart timer due to {Reason}", reason);
     }
 
+    private void OnCommand(IConsoleShell shell, string commandName, string argStr, string[] args)
+    {
+        // The console raises this after checking permissions, before execution.
+        if (commandName == "shutdown" && args.Length <= 1)
+            ShutdownReason = args.FirstOrDefault();
+    }
+
+    internal void RequestShutdown(string reason)
+    {
+        ShutdownReason = reason;
+        _server.Shutdown(reason);
+    }
+
     private void DoShutdown()
     {
         _sawmill.Debug($"Shutting down via {nameof(ServerUpdateManager)}!");
         var reason = _updateOnRoundEnd ? "server-updates-shutdown" : "server-updates-shutdown-uptime";
-        _server.Shutdown(Loc.GetString(reason));
+        RequestShutdown(Loc.GetString(reason));
     }
 
     private bool ShouldShutdownDueToUptime()

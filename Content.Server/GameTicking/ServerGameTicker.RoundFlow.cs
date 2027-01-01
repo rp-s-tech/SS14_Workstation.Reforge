@@ -419,7 +419,7 @@ public sealed partial class ServerGameTicker
                 {
                     Log.Fatal($"Failed to start a round {_roundStartFailCount} time(s) in a row... Shutting down!");
                     _runtimeLog.LogException(e, nameof(GameTicker));
-                    _baseServer.Shutdown(Loc.GetString("ws-game-ticking-server-restarting"));
+                    _serverUpdates.RequestShutdown(Loc.GetString("ws-game-ticking-server-restarting"));
                     return;
                 }
 
