@@ -1,4 +1,5 @@
 using System.Collections.Generic;
+using System.Linq;
 using System.Threading;
 using Content.IntegrationTests.Fixtures;
 using Content.Server.Database;
@@ -8,6 +9,7 @@ using Content.Shared.Humanoid;
 using Content.Shared.Humanoid.Markings;
 using Content.Shared.Humanoid.Prototypes;
 using Content.Shared.Preferences;
+using Content.Shared.Workstation.Tts;
 using Microsoft.Data.Sqlite;
 using Microsoft.EntityFrameworkCore;
 using Robust.Shared.Configuration;
@@ -122,6 +124,38 @@ namespace Content.IntegrationTests.Tests.Preferences
             var prefs = await db.GetPlayerPreferencesAsync(username);
             var profile = preferences.ConvertProfiles(prefs!.Profiles.Find(p => p.Slot == slot));
             Assert.That(profile.MemberwiseEquals(originalProfile));
+        }
+
+        [Test]
+        public async Task TtsVoiceIsStoredPerCharacterAndCanBeCleared()
+        {
+            var db = GetDb(Server);
+            var preferences = (ServerPreferencesManager)Server.ResolveDependency<IServerPreferencesManager>();
+            var user = NewUserId();
+            var voices = SProtoMan.EnumeratePrototypes<TtsVoicePrototype>().Take(2).Select(v => v.ID).ToArray();
+            Assert.That(voices, Has.Length.EqualTo(2));
+
+            var original = CharlieCharlieson();
+            await db.InitPrefsAsync(user, original.WithTtsVoiceId(voices[0]));
+            await db.SaveCharacterSlotAsync(user, original.WithTtsVoiceId(voices[1]), 1);
+            var saved = await db.GetPlayerPreferencesAsync(user);
+            var first = preferences.ConvertProfiles(saved.Profiles.Find(p => p.Slot == 0));
+            var second = preferences.ConvertProfiles(saved.Profiles.Find(p => p.Slot == 1));
+            Assert.That(first.TtsVoiceId, Is.EqualTo(voices[0]));
+            Assert.That(second.TtsVoiceId, Is.EqualTo(voices[1]));
+            Assert.That(first.Voice, Is.EqualTo(original.Voice));
+
+            await db.SaveCharacterSlotAsync(user, first.WithTtsVoiceId(null), 0);
+            saved = await db.GetPlayerPreferencesAsync(user);
+            var cleared = saved.Profiles.Find(p => p.Slot == 0);
+            Assert.That(preferences.ConvertProfiles(cleared).TtsVoiceId, Is.Null);
+            Assert.That(saved.Profiles.Find(p => p.Slot == 1).TtsVoiceId, Is.EqualTo(voices[1]));
+
+            // Legacy Workstation rows used the same field for speech that upstream uses for emotes.
+            cleared.Voice = voices[0];
+            var legacy = preferences.ConvertProfiles(cleared);
+            Assert.That(legacy.TtsVoiceId, Is.EqualTo(voices[0]));
+            Assert.That(legacy.Voice, Is.EqualTo(original.Voice));
         }
 
         [Test]

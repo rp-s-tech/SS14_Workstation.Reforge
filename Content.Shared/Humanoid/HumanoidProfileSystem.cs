@@ -2,7 +2,9 @@ using Content.Shared.Examine;
 using Content.Shared.Humanoid.Prototypes;
 using Content.Shared.IdentityManagement;
 using Content.Shared.Preferences;
+using Content.Shared.Workstation.Tts;
 using Robust.Shared.GameObjects.Components.Localization;
+using Robust.Shared.Network;
 using Robust.Shared.Prototypes;
 
 namespace Content.Shared.Humanoid;
@@ -10,6 +12,7 @@ namespace Content.Shared.Humanoid;
 public sealed partial class HumanoidProfileSystem : EntitySystem
 {
     [Dependency] private GrammarSystem _grammar = default!;
+    [Dependency] private INetManager _net = default!;
 
     public override void Initialize()
     {
@@ -29,6 +32,9 @@ public sealed partial class HumanoidProfileSystem : EntitySystem
         ent.Comp.Voice = profile.Voice;
         ent.Comp.Sex = profile.Sex;
         Dirty(ent);
+
+        if (_net.IsServer)
+            EnsureComp<TtsVoiceComponent>(ent).VoiceId = profile.TtsVoiceId;
 
         var voiceChanged = new VoiceChangedEvent(ent.Comp.Voice, profile.Voice);
         RaiseLocalEvent(ent, ref voiceChanged);

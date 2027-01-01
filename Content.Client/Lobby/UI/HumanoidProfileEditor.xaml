@@ -92,7 +92,13 @@
                                 <BoxContainer HorizontalExpand="True">
                                     <Label Text="{Loc 'humanoid-profile-editor-voice-label'}" />
                                     <Control HorizontalExpand="True" />
-                                    <OptionButton Name="VoiceButton" HorizontalAlignment="Right" />
+                                    <OptionButton Name="VoiceButton" HorizontalAlignment="Right"
+                                                  ToolTip="{Loc 'ws-tts-editor-emotes-hint'}" />
+                                </BoxContainer>
+                                <BoxContainer HorizontalExpand="True">
+                                    <Label Text="{Loc 'ws-tts-editor-label'}" />
+                                    <Control HorizontalExpand="True" />
+                                    <Button Name="TtsVoiceButton" HorizontalAlignment="Right" MaxWidth="300" />
                                 </BoxContainer>
                                 <!-- Pronouns -->
                                 <BoxContainer HorizontalExpand="True">

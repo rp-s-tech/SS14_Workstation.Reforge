@@ -1,0 +1,19 @@
+cmd-stationgoal-desc = Shows the current goal and print status of one station or all stations.
+cmd-stationgoal-help = { $command } [station ID]
+cmd-sendstationgoal-desc = Assigns a goal and sends the order to the captain's fax machines on the selected station.
+cmd-sendstationgoal-help = { $command } <goal ID> [station ID]
+cmd-disablestationgoal-desc = Cancels the current station goal and removes pending pages of its order from the print queue.
+cmd-disablestationgoal-help = { $command } [station ID]
+cmd-reprintstationgoal-desc = Reprints the order without changing the current station goal.
+cmd-reprintstationgoal-help = { $command } [station ID]
+
+ws-station-goal-command-station = Station network ID listed by stationgoal
+ws-station-goal-command-goal = Station goal prototype ID
+ws-station-goal-command-invalid-station = Station not found or ineligible for Central Command orders.
+ws-station-goal-command-no-stations = No stations can receive Central Command orders.
+ws-station-goal-command-ambiguous = Specify a station ID. Run stationgoal to list stations.
+ws-station-goal-command-invalid-goal = Could not assign "{ $goal }". Check the goal ID.
+ws-station-goal-command-cannot-reprint = There is no dispatched order to reprint.
+ws-station-goal-command-inactive = { $station } — no active station goal.
+ws-station-goal-command-pending = { $station } — { $goal }. The order is awaiting dispatch.
+ws-station-goal-command-status = { $station } — { $goal }. Receiving fax machines — { $recipients }. Pages queued — { $queued }, printed — { $printed }, undelivered — { $missing }.

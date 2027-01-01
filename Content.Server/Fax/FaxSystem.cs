@@ -581,6 +581,10 @@ public sealed partial class FaxSystem : EntitySystem
             return;
 
         var printout = component.PrintingQueue.Dequeue();
+        var attempt = new FaxPrintAttemptEvent(printout);
+        RaiseLocalEvent(uid, ref attempt);
+        if (attempt.Cancelled)
+            return;
 
         var entityToSpawn = ProtoMan.HasIndex(printout.PrototypeId) ? printout.PrototypeId : component.PrintPaperId;
         var printed = Spawn(entityToSpawn, Transform(uid).Coordinates);
@@ -609,6 +613,8 @@ public sealed partial class FaxSystem : EntitySystem
         }
 
         _adminLogger.Add(LogType.Action, LogImpact.Low, $"\"{GetFaxName(component)}\" {ToPrettyString(uid):tool} printed {ToPrettyString(printed):subject}: {printout.Content}");
+        var completed = new FaxPrintedEvent(printout, printed);
+        RaiseLocalEvent(uid, ref completed);
     }
 
     private void NotifyAdmins(string faxName)

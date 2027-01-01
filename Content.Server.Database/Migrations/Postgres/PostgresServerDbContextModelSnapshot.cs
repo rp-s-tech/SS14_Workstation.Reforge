@@ -1191,6 +1191,10 @@ namespace Content.Server.Database.Migrations.Postgres
                         .HasColumnType("text")
                         .HasColumnName("species");
 
+                    b.Property<string>("TtsVoiceId")
+                        .HasColumnType("text")
+                        .HasColumnName("tts_voice_id");
+
                     b.Property<string>("Voice")
                         .HasColumnType("text")
                         .HasColumnName("voice");

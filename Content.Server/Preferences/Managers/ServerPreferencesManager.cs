@@ -16,6 +16,7 @@ using Content.Shared.Preferences;
 using Content.Shared.Preferences.Loadouts;
 using Content.Shared.Roles;
 using Content.Shared.Traits;
+using Content.Shared.Workstation.Tts;
 using Robust.Server.Player;
 using Robust.Shared.Configuration;
 using Robust.Shared.Enums;
@@ -120,8 +121,15 @@ namespace Content.Server.Preferences.Managers
             }
 
             var voice = profile.Voice ?? speciesPrototype.DefaultSoundsBySex[(int)sex];
+            var ttsVoiceId = profile.TtsVoiceId;
             if (!_prototypeManager.HasIndex<EmoteSoundsPrototype>(voice))
+            {
+                // Older profiles stored the synthesis voice in the emote sound column.
+                if (ttsVoiceId == null && _prototypeManager.HasIndex<TtsVoicePrototype>(voice))
+                    ttsVoiceId = voice;
+
                 voice = speciesPrototype.DefaultSoundsBySex[(int)sex];
+            }
 
             if (profile.OrganMarkings?.RootElement is { } element)
             {
@@ -144,7 +152,7 @@ namespace Content.Server.Preferences.Managers
                     markingsList.Add(parsed.Value);
                 }
 
-                if (Marking.ParseFromDbString($"{profile.HairName}@{profile.HairColor}") is { } facialMarking)
+                if (Marking.ParseFromDbString($"{profile.FacialHairName}@{profile.FacialHairColor}") is { } facialMarking)
                     markingsList.Add(facialMarking);
 
                 if (Marking.ParseFromDbString($"{profile.HairName}@{profile.HairColor}") is { } hairMarking)
@@ -196,8 +204,10 @@ namespace Content.Server.Preferences.Managers
                 (PreferenceUnavailableMode) profile.PreferenceUnavailable,
                 antags.ToHashSet(),
                 traits.ToHashSet(),
-                loadouts
-            );
+                loadouts)
+            {
+                TtsVoiceId = ttsVoiceId,
+            };
         }
 
         private async void HandleSelectCharacterMessage(MsgSelectCharacter message)

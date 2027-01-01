@@ -11,6 +11,7 @@ using Content.Shared.Preferences.Loadouts;
 using Content.Shared.Roles;
 using Content.Shared.Speech.Components;
 using Content.Shared.Traits;
+using Content.Shared.Workstation.Tts;
 using Robust.Shared.Collections;
 using Robust.Shared.Configuration;
 using Robust.Shared.Enums;
@@ -92,6 +93,12 @@ namespace Content.Shared.Preferences
 
         [DataField]
         public ProtoId<EmoteSoundsPrototype> Voice { get; set; } = DefaultVoice;
+
+        /// <summary>
+        /// Optional speech synthesis voice. Null selects the server default.
+        /// </summary>
+        [DataField]
+        public string? TtsVoiceId { get; set; }
 
         [DataField]
         public Gender Gender { get; private set; } = Gender.Male;
@@ -193,6 +200,7 @@ namespace Content.Shared.Preferences
                 new HashSet<ProtoId<TraitPrototype>>(other.TraitPreferences),
                 new Dictionary<string, RoleLoadout>(other.Loadouts))
         {
+            TtsVoiceId = other.TtsVoiceId;
         }
 
         /// <summary>
@@ -414,6 +422,11 @@ namespace Content.Shared.Preferences
             return new(this) { Voice = voice };
         }
 
+        public HumanoidCharacterProfile WithTtsVoiceId(string? voiceId)
+        {
+            return new(this) { TtsVoiceId = voiceId };
+        }
+
         public HumanoidCharacterProfile WithGender(Gender gender)
         {
             return new(this) { Gender = gender };
@@ -617,6 +630,7 @@ namespace Content.Shared.Preferences
             if (Age != other.Age) return false;
             if (Sex != other.Sex) return false;
             if (Voice != other.Voice) return false;
+            if (TtsVoiceId != other.TtsVoiceId) return false;
             if (Gender != other.Gender) return false;
             if (Species != other.Species) return false;
             if (PreferenceUnavailable != other.PreferenceUnavailable) return false;
@@ -649,6 +663,14 @@ namespace Content.Shared.Preferences
             };
 
             var voice = Voice;
+            // Legacy Workstation exports used Voice for synthesis instead of emote sounds.
+            if (TtsVoiceId == null && !string.IsNullOrEmpty(voice.Id) && !prototypeManager.HasIndex(voice) &&
+                prototypeManager.HasIndex<TtsVoicePrototype>(voice.Id))
+                TtsVoiceId = voice.Id;
+
+            if (TtsVoiceId != null && !prototypeManager.HasIndex<TtsVoicePrototype>(TtsVoiceId))
+                TtsVoiceId = null;
+
             if (!speciesPrototype.Voices.Contains(voice))
                 voice = speciesPrototype.DefaultSoundsBySex[(int)sex];
 
@@ -873,18 +895,21 @@ namespace Content.Shared.Preferences
         public override int GetHashCode()
         {
             var hashCode = new HashCode();
-            hashCode.Add(_jobPriorities);
-            hashCode.Add(_antagPreferences);
-            hashCode.Add(_traitPreferences);
-            hashCode.Add(_loadouts);
+            // Profile copies contain new collection instances even when their contents match.
+            hashCode.Add(_jobPriorities.Count);
+            hashCode.Add(_antagPreferences.Count);
+            hashCode.Add(_traitPreferences.Count);
+            hashCode.Add(_loadouts.Count);
             hashCode.Add(Name);
             hashCode.Add(FlavorText);
             hashCode.Add(Species);
             hashCode.Add(Age);
             hashCode.Add((int)Sex);
             hashCode.Add(Voice);
+            hashCode.Add(TtsVoiceId);
             hashCode.Add((int)Gender);
-            hashCode.Add(Appearance);
+            hashCode.Add(Appearance.EyeColor);
+            hashCode.Add(Appearance.SkinColor);
             hashCode.Add((int)SpawnPriority);
             hashCode.Add((int)PreferenceUnavailable);
             return hashCode.ToHashCode();

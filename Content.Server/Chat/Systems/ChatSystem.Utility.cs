@@ -4,6 +4,7 @@ using Content.Shared.Chat;
 using Content.Shared.Ghost.Components;
 using Content.Shared.Players;
 using Content.Shared.Speech.Prototypes;
+using Content.Shared.Workstation.Tts;
 using Robust.Shared.Console;
 using Robust.Shared.Network;
 using Robust.Shared.Player;
@@ -66,6 +67,9 @@ public sealed partial class ChatSystem
     /// </summary>
     private void SendInVoiceRange(ChatChannel channel, string message, string wrappedMessage, EntityUid source, ChatTransmitRange range, NetUserId? author = null)
     {
+        List<ICommonSession>? listeners = channel == ChatChannel.Local && _configurationManager.GetCVar(TtsCVars.Enabled)
+            ? new()
+            : null;
         foreach (var (session, data) in GetRecipients(source, VoiceRange))
         {
             var entRange = MessageRangeCheck(session, data, range);
@@ -73,7 +77,13 @@ public sealed partial class ChatSystem
                 continue;
             var entHideChat = entRange == MessageRangeCheckResult.HideChat;
             _chatManager.ChatMessageToOne(channel, message, wrappedMessage, source, entHideChat, session.Channel, author: author);
+            // Camera-only popups and distant observers are not local audio listeners.
+            if (!entHideChat && data.Range >= 0)
+                listeners?.Add(session);
         }
+
+        if (listeners is { Count: > 0 })
+            _tts.Speak(source, message, TtsChannel.Local, listeners);
 
         _replay.RecordServerMessage(new ChatMessage(channel, message, wrappedMessage, GetNetEntity(source), null, MessageRangeHideChatForReplay(range)));
     }

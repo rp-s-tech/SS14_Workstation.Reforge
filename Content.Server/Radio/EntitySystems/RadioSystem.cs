@@ -1,12 +1,15 @@
 using Content.Server.Administration.Logs;
 using Content.Server.Chat.Systems;
 using Content.Server.Power.Components;
+using Content.Server.Workstation.Tts;
 using Content.Shared.Chat;
 using Content.Shared.Database;
 using Content.Shared.Radio;
 using Content.Shared.Radio.Components;
 using Content.Shared.Radio.EntitySystems;
 using Content.Shared.Speech;
+using Content.Shared.Workstation.Tts;
+using Robust.Shared.Configuration;
 using Robust.Shared.Map;
 using Robust.Shared.Network;
 using Robust.Shared.Player;
@@ -24,10 +27,16 @@ public sealed partial class RadioSystem : SharedRadioSystem
     [Dependency] private IAdminLogManager _adminLogger = default!;
     [Dependency] private IRobustRandom _random = default!;
     [Dependency] private ChatSystem _chat = default!;
+    [Dependency] private IConfigurationManager _configuration = default!;
+    [Dependency] private TtsSystem _tts = default!;
     [Dependency] private EntityQuery<TelecomExemptComponent> _exemptQuery = default!;
 
     // set used to prevent radio feedback loops.
     private readonly HashSet<string> _messages = new();
+
+    // Radio speakers synchronously relay to whisper chat. Collect only actual recipients
+    // of the clear message, including headsets and intrinsic radios, for a single TTS request.
+    private (EntityUid Receiver, string Message, HashSet<ICommonSession> Listeners)? _reception;
 
     public override void Initialize()
     {
@@ -48,7 +57,24 @@ public sealed partial class RadioSystem : SharedRadioSystem
     private void OnIntrinsicReceive(EntityUid uid, IntrinsicRadioReceiverComponent component, ref RadioReceiveEvent args)
     {
         if (TryComp(uid, out ActorComponent? actor))
-            _netMan.ServerSendMessage(args.ChatMsg, actor.PlayerSession.Channel);
+            DeliverRadioMessage(args.ChatMsg, actor.PlayerSession);
+    }
+
+    internal void DeliverRadioMessage(MsgChatMessage message, ICommonSession listener)
+    {
+        _netMan.ServerSendMessage(message, listener.Channel);
+        _reception?.Listeners.Add(listener);
+    }
+
+    internal bool TryCollectRelayListeners(EntityUid source, string message, IEnumerable<ICommonSession> listeners)
+    {
+        if (_reception is not { } current || current.Receiver != source || !HasComp<RadioSpeakerComponent>(source))
+            return false;
+
+        // A transformed whisper must never authorize playback of the original transmission.
+        if (current.Message == message)
+            current.Listeners.UnionWith(listeners);
+        return true;
     }
 
     /// <inheritdoc/>
@@ -102,6 +128,8 @@ public sealed partial class RadioSystem : SharedRadioSystem
         var hasActiveServer = HasActiveServer(sourceMapId, channel.ID);
         var sourceServerExempt = _exemptQuery.HasComp(radioSource);
 
+        HashSet<ICommonSession>? listeners = canSend && _configuration.GetCVar(TtsCVars.Enabled) ? new() : null;
+        var spoken = listeners == null || escapeMarkup ? message : FormattedMessage.RemoveMarkupPermissive(message);
         var radioQuery = EntityQueryEnumerator<ActiveRadioComponent, TransformComponent>();
         while (canSend && radioQuery.MoveNext(out var receiver, out var radio, out var transform))
         {
@@ -127,8 +155,17 @@ public sealed partial class RadioSystem : SharedRadioSystem
             if (attemptEv.Cancelled)
                 continue;
 
-            // send the message
-            RaiseLocalEvent(receiver, ref ev);
+            // A receive handler can synchronously initiate another transmission.
+            var previous = _reception;
+            _reception = listeners == null ? null : (receiver, spoken, listeners);
+            try
+            {
+                RaiseLocalEvent(receiver, ref ev);
+            }
+            finally
+            {
+                _reception = previous;
+            }
         }
 
         if (name != Name(messageSource))
@@ -138,6 +175,9 @@ public sealed partial class RadioSystem : SharedRadioSystem
 
         _replay.RecordServerMessage(chat);
         _messages.Remove(message);
+
+        if (listeners is { Count: > 0 })
+            _tts.Speak(messageSource, spoken, TtsChannel.Radio, listeners);
     }
 
     /// <inheritdoc cref="TelecomServerComponent"/>

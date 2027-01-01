@@ -2,10 +2,9 @@
          xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
          xmlns:ui="clr-namespace:Content.Client.Options.UI">
     <BoxContainer Orientation="Vertical">
-        <BoxContainer Orientation="Vertical" Margin="8 8 8 8" VerticalExpand="True">
-            <Label Text="{Loc 'ui-options-volume-label'}"
-                   StyleClasses="LabelKeyText"/>
-            <BoxContainer Orientation="Vertical" Margin="0 3 0 0">
+        <ScrollContainer VerticalExpand="True">
+            <BoxContainer Orientation="Vertical" Margin="8 8 8 8">
+                <Label Text="{Loc 'ui-options-volume-label'}" StyleClasses="LabelKeyText" Margin="0 0 0 3" />
                 <ui:OptionDropDown Name="DropDownAudioDevice" Title="{Loc 'ui-options-audio-device'}"
                                    Margin="0 0 0 8" />
                 <ui:OptionSlider Name="SliderVolumeMaster" Title="{Loc 'ui-options-master-volume'}"
@@ -24,8 +23,15 @@
                 <CheckBox Name="BwoinkSoundCheckBox" Text="{Loc 'ui-options-bwoink-sound'}" />
                 <CheckBox Name="AudioHrtfCheckBox" Text="{Loc 'ui-options-audio-hrtf'}" />
                 <CheckBox Name="MuteUnfocusedCheckBox" Text="{Loc 'ui-options-mute-unfocused'}" />
+
+                <Label Text="{Loc 'ui-options-tts-label'}" StyleClasses="LabelKeyText" Margin="0 8 0 3" />
+                <Label Name="TtsUnavailable" Text="{Loc 'ui-options-tts-unavailable'}" />
+                <CheckBox Name="TtsEnabledCheckBox" Text="{Loc 'ui-options-tts-enabled'}" />
+                <ui:OptionSlider Name="SliderVolumeTts" Title="{Loc 'ui-options-tts-volume'}" />
+                <ui:OptionSlider Name="SliderVolumeTtsRadio" Title="{Loc 'ui-options-tts-radio-volume'}" />
+                <ui:OptionSlider Name="SliderVolumeTtsAnnouncements" Title="{Loc 'ui-options-tts-announcements-volume'}" />
             </BoxContainer>
-        </BoxContainer>
+        </ScrollContainer>
         <ui:OptionsTabControlRow Name="Control" Access="Public" />
     </BoxContainer>
 </Control>

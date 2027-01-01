@@ -13,10 +13,29 @@ public abstract partial class SharedChatSystem
     private void CacheEmotes()
     {
         var dict = new Dictionary<string, EmotePrototype>();
-        var emotes = ProtoMan.EnumeratePrototypes<EmotePrototype>();
-        foreach (var emote in emotes)
+        foreach (var emote in ProtoMan.EnumeratePrototypes<EmotePrototype>())
+            AddTriggers(emote, emote.ChatTriggers);
+
+        foreach (var aliases in ProtoMan.EnumeratePrototypes<EmoteAliasesPrototype>())
         {
-            foreach (var word in emote.ChatTriggers)
+            foreach (var (id, words) in aliases.Triggers)
+            {
+                // Emotes without manual triggers are reserved for game systems.
+                if (!ProtoMan.Resolve(id, out var emote) || emote.ChatTriggers.Count == 0)
+                {
+                    Log.Error($"Invalid player emote {id} in {aliases.ID}");
+                    continue;
+                }
+
+                AddTriggers(emote, words);
+            }
+        }
+
+        _wordEmoteDict = dict.ToFrozenDictionary();
+
+        void AddTriggers(EmotePrototype emote, IEnumerable<string> triggers)
+        {
+            foreach (var word in triggers)
             {
                 var lowerWord = word.ToLower();
                 if (dict.TryGetValue(lowerWord, out var value))
@@ -29,8 +48,6 @@ public abstract partial class SharedChatSystem
                 dict.Add(lowerWord, emote);
             }
         }
-
-        _wordEmoteDict = dict.ToFrozenDictionary();
     }
 
     /// <summary>

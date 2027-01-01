@@ -21,7 +21,7 @@ namespace Content.Client.Crayon.UI
         private readonly SpriteSystem _spriteSystem = default!;
 
         private Dictionary<string, List<(string Name, Texture Texture)>>? _decals;
-        private List<string>? _allDecals;
+        private readonly Dictionary<string, string> _searchIds = new(StringComparer.OrdinalIgnoreCase);
         private string? _autoSelected;
         private string? _selected;
         private Color _color;
@@ -52,7 +52,7 @@ namespace Content.Client.Crayon.UI
             // Clear
             Grids.RemoveAllChildren();
 
-            if (_decals == null || _allDecals == null)
+            if (_decals == null)
                 return;
 
             var filter = Search.Text;
@@ -62,9 +62,9 @@ namespace Content.Client.Crayon.UI
             var names = _decals.Keys.ToList();
             names.Sort((a, b) => a == "random" ? 1 : b == "random" ? -1 : a.CompareTo(b));
 
-            if (_autoSelected != null && first != _autoSelected && _allDecals.Contains(first))
+            if (_autoSelected != null && _searchIds.TryGetValue(first, out var id) && id != _autoSelected)
             {
-                _selected = first;
+                _selected = id;
                 _autoSelected = _selected;
                 OnSelected?.Invoke(_selected);
             }
@@ -72,7 +72,10 @@ namespace Content.Client.Crayon.UI
             foreach (var categoryName in names)
             {
                 var locName = Loc.GetString("crayon-category-" + categoryName);
-                var category = _decals[categoryName].Where(d => locName.Contains(first) || d.Name.Contains(first)).ToList();
+                var category = _decals[categoryName].Where(d =>
+                    locName.Contains(first, StringComparison.CurrentCultureIgnoreCase) ||
+                    d.Name.Contains(first, StringComparison.OrdinalIgnoreCase) ||
+                    CrayonSystem.DrawingName(d.Name).Contains(first, StringComparison.CurrentCultureIgnoreCase)).ToList();
 
                 if (category.Count == 0)
                     continue;
@@ -97,7 +100,7 @@ namespace Content.Client.Crayon.UI
                     {
                         TextureNormal = texture,
                         Name = name,
-                        ToolTip = name,
+                        ToolTip = CrayonSystem.DrawingName(name),
                         Modulate = _color,
                         Scale = new System.Numerics.Vector2(2, 2)
                     };
@@ -157,15 +160,15 @@ namespace Content.Client.Crayon.UI
         public void AdvanceState(string drawnDecal)
         {
             var filter = Search.Text;
-            if (!filter.Contains(',') || !filter.Contains(drawnDecal))
+            if (!filter.Contains(','))
                 return;
 
             var first = filter[..filter.IndexOf(',')].Trim();
 
-            if (first.Equals(drawnDecal, StringComparison.InvariantCultureIgnoreCase))
+            if (_searchIds.TryGetValue(first, out var id) && id == drawnDecal)
             {
+                _autoSelected = "";
                 Search.Text = filter[(filter.IndexOf(',') + 1)..].Trim();
-                _autoSelected = first;
             }
 
             RefreshList();
@@ -174,7 +177,7 @@ namespace Content.Client.Crayon.UI
         public void Populate(List<DecalPrototype> prototypes)
         {
             _decals = [];
-            _allDecals = [];
+            _searchIds.Clear();
 
             prototypes.Sort((a, b) => a.ID.CompareTo(b.ID));
 
@@ -185,7 +188,8 @@ namespace Content.Client.Crayon.UI
                     category = decalPrototype.Tags[1].Replace("crayon-", "");
                 var list = _decals.GetOrNew(category);
                 list.Add((decalPrototype.ID, _spriteSystem.Frame0(_spriteSystem.Localize(decalPrototype.Sprite))));
-                _allDecals.Add(decalPrototype.ID);
+                _searchIds[decalPrototype.ID] = decalPrototype.ID;
+                _searchIds.TryAdd(CrayonSystem.DrawingName(decalPrototype.ID), decalPrototype.ID);
             }
 
             RefreshList();

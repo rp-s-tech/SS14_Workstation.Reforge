@@ -1126,6 +1126,10 @@ namespace Content.Server.Database.Migrations.Sqlite
                         .HasColumnType("TEXT")
                         .HasColumnName("species");
 
+                    b.Property<string>("TtsVoiceId")
+                        .HasColumnType("TEXT")
+                        .HasColumnName("tts_voice_id");
+
                     b.Property<string>("Voice")
                         .HasColumnType("TEXT")
                         .HasColumnName("voice");

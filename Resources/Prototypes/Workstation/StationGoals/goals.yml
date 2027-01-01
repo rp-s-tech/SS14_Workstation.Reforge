@@ -1,0 +1,175 @@
+# Legacy identifiers are preserved for administrative tools. Population limits apply to automatic selection.
+# Relic lacks supply, hydroponics and catering jobs. Hike lacks dedicated chemistry and atmospherics jobs.
+- type: stationGoal
+  id: StationGoalZoo
+  announcement: ws-station-goal-zoo-announcement
+  pages:
+  - ws-station-goal-zoo
+  minPlayers: 1
+  excludedMaps: [Relic]
+
+- type: stationGoal
+  id: StationGoalRepairDoc
+  announcement: ws-station-goal-repair-dock-announcement
+  pages:
+  - ws-station-goal-repair-dock
+  minPlayers: 15
+  excludedMaps: [Relic]
+
+- type: stationGoal
+  id: StationGoalBank
+  announcement: ws-station-goal-bank-announcement
+  pages:
+  - ws-station-goal-bank
+  minPlayers: 15
+  excludedMaps: [Relic]
+
+- type: stationGoal
+  id: StationGoalFruits
+  announcement: ws-station-goal-fruits-announcement
+  pages:
+  - ws-station-goal-fruits
+  minPlayers: 5
+  excludedMaps: [Hike]
+
+- type: stationGoal
+  id: StationGoalFrezon
+  announcement: ws-station-goal-frezon-announcement
+  pages:
+  - ws-station-goal-frezon
+  minPlayers: 15
+  excludedMaps: [Hike]
+
+- type: stationGoal
+  id: StationGoalEnergy
+  announcement: ws-station-goal-solar-announcement
+  pages:
+  - ws-station-goal-solar
+  minPlayers: 12
+  excludedMaps: [Relic]
+
+- type: stationGoal
+  id: StationGoalEnergyAutonomousOne
+  announcement: ws-station-goal-backup-announcement
+  pages:
+  - ws-station-goal-backup
+  - ws-station-goal-backup-one-2
+  minPlayers: 20
+  excludedMaps: [Relic]
+
+- type: stationGoal
+  id: StationGoalEnergyAutonomousTwo
+  announcement: ws-station-goal-backup-announcement
+  pages:
+  - ws-station-goal-backup
+  - ws-station-goal-backup-two-2
+  minPlayers: 20
+  excludedMaps: [Relic]
+
+- type: stationGoal
+  id: StationGoalEnergyAutonomousThree
+  announcement: ws-station-goal-backup-announcement
+  pages:
+  - ws-station-goal-backup
+  - ws-station-goal-backup-three-2
+  minPlayers: 20
+  excludedMaps: [Relic]
+
+- type: stationGoal
+  id: StationGoalEnergyAutonomousFour
+  announcement: ws-station-goal-backup-announcement
+  pages:
+  - ws-station-goal-backup
+  - ws-station-goal-backup-four-2
+  minPlayers: 20
+  excludedMaps: [Relic]
+
+- type: stationGoal
+  id: StationGoalRipple
+  announcement: ws-station-goal-ripley-announcement
+  pages:
+  - ws-station-goal-ripley
+  minPlayers: 35
+  excludedMaps: [Relic]
+
+- type: stationGoal
+  id: StationGoalShuttle
+  announcement: ws-station-goal-shuttle-announcement
+  pages:
+  - ws-station-goal-shuttle-1
+  - ws-station-goal-shuttle-2
+  minPlayers: 20
+  excludedMaps: [Relic]
+
+- type: stationGoal
+  id: StationGoalShuttleSecurity
+  announcement: ws-station-goal-prison-shuttle-announcement
+  pages:
+  - ws-station-goal-prison-shuttle-1
+  - ws-station-goal-prison-shuttle-2
+  minPlayers: 30
+  excludedMaps: [Relic]
+
+- type: stationGoal
+  id: StationGoalSpChemistryOne
+  announcement: ws-station-goal-pills-announcement
+  pages:
+  - ws-station-goal-pills-apple
+  minPlayers: 25
+  excludedMaps: [Relic, Hike]
+
+- type: stationGoal
+  id: StationGoalSpChemistryTwo
+  announcement: ws-station-goal-pills-announcement
+  pages:
+  - ws-station-goal-pills-lemon
+  minPlayers: 25
+  excludedMaps: [Relic, Hike]
+
+- type: stationGoal
+  id: StationGoalSpChemistryThree
+  announcement: ws-station-goal-pills-announcement
+  pages:
+  - ws-station-goal-pills-watermelon
+  minPlayers: 25
+  excludedMaps: [Relic, Hike]
+
+- type: stationGoal
+  id: StationGoalSpChemistryFour
+  announcement: ws-station-goal-pills-announcement
+  pages:
+  - ws-station-goal-pills-pineapple
+  minPlayers: 25
+  excludedMaps: [Relic, Hike]
+
+- type: stationGoal
+  id: StationGoalSpServicesCookingOne
+  announcement: ws-station-goal-rations-announcement
+  pages:
+  - ws-station-goal-rations
+  minPlayers: 30
+  excludedMaps: [Relic]
+
+- type: stationGoal
+  id: StationGoalSpServicesCookingTwo
+  announcement: ws-station-goal-meals-announcement
+  pages:
+  - ws-station-goal-meals
+  minPlayers: 30
+  excludedMaps: [Relic]
+
+- type: stationGoal
+  id: StationGoalSpUpdateStationsMedical
+  announcement: ws-station-goal-expand-medical-announcement
+  pages:
+  - ws-station-goal-expand-medical
+  minPlayers: 25
+  excludedMaps: [Relic, Hike]
+
+- type: stationGoal
+  id: StationGoalSpUpdateStationsScience
+  announcement: ws-station-goal-expand-science-announcement
+  pages:
+  - ws-station-goal-expand-science
+  minPlayers: 25
+  excludedMaps: [Relic]

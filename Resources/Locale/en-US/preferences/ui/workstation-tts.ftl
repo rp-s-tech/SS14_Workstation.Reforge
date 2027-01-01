@@ -1,0 +1,11 @@
+ws-tts-editor-label = Text-to-speech
+ws-tts-editor-emotes-hint = Character emote sounds. Choose a separate voice for text-to-speech.
+ws-tts-editor-title = Text-to-speech voice
+ws-tts-editor-default = Default
+ws-tts-editor-unknown = Unavailable ({ $id })
+ws-tts-editor-search = Search by name or voice ID
+ws-tts-editor-empty = No matching voices
+ws-tts-editor-preview = Listen
+ws-tts-editor-choose = Select
+ws-tts-editor-server-disabled = Text-to-speech is disabled on this server
+ws-tts-editor-client-disabled = Enable text-to-speech in audio settings

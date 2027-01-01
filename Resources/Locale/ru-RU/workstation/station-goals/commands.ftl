@@ -1,0 +1,19 @@
+cmd-stationgoal-desc = Показывает цели смены и состояние печати приказов на выбранной станции или на всех станциях.
+cmd-stationgoal-help = { $command } [ID станции]
+cmd-sendstationgoal-desc = Назначает цель смены и отправляет приказ на капитанские факсы выбранной станции.
+cmd-sendstationgoal-help = { $command } <ID цели> [ID станции]
+cmd-disablestationgoal-desc = Отменяет текущую цель смены и снимает с печати оставшиеся страницы приказа.
+cmd-disablestationgoal-help = { $command } [ID станции]
+cmd-reprintstationgoal-desc = Повторно отправляет приказ на печать, сохраняя текущую цель смены.
+cmd-reprintstationgoal-help = { $command } [ID станции]
+
+ws-station-goal-command-station = Сетевой ID станции из списка stationgoal
+ws-station-goal-command-goal = ID прототипа цели смены
+ws-station-goal-command-invalid-station = Станция не найдена или не принимает приказы ЦК.
+ws-station-goal-command-no-stations = Нет станций, принимающих приказы ЦК.
+ws-station-goal-command-ambiguous = Укажите ID станции. Список доступен по команде stationgoal.
+ws-station-goal-command-invalid-goal = Не удалось назначить цель «{ $goal }». Проверьте ID цели.
+ws-station-goal-command-cannot-reprint = Нет отправленного приказа для повторной печати.
+ws-station-goal-command-inactive = { $station } — нет активной цели смены.
+ws-station-goal-command-pending = { $station } — { $goal }. Приказ ожидает отправки.
+ws-station-goal-command-status = { $station } — { $goal }. Факсов-получателей — { $recipients }. Страниц в очереди — { $queued }, напечатано — { $printed }, не доставлено — { $missing }.

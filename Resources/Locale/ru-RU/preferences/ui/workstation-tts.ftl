@@ -1,0 +1,11 @@
+ws-tts-editor-label = Озвучка речи
+ws-tts-editor-emotes-hint = Звуки эмоций персонажа. Голос для озвучки чата выбирается отдельно.
+ws-tts-editor-title = Голос для озвучки речи
+ws-tts-editor-default = По умолчанию
+ws-tts-editor-unknown = Недоступен ({ $id })
+ws-tts-editor-search = Поиск по имени или коду голоса
+ws-tts-editor-empty = Голоса не найдены
+ws-tts-editor-preview = Послушать
+ws-tts-editor-choose = Выбрать
+ws-tts-editor-server-disabled = На сервере отключена озвучка речи
+ws-tts-editor-client-disabled = Включите озвучку в настройках звука

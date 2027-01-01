@@ -1,0 +1,1185 @@
+# Voice IDs are stored in character profiles. Keep them stable when remapping provider speakers.
+- type: ttsVoice
+  id: papich
+  speaker: papich
+  name: ws-tts-voice-papich
+
+- type: ttsVoice
+  id: bebey
+  speaker: bebey
+  name: ws-tts-voice-bebey
+
+- type: ttsVoice
+  id: puchkow
+  speaker: puchkow
+  name: ws-tts-voice-puchkow
+
+- type: ttsVoice
+  id: moriarti
+  speaker: moriarti
+  name: ws-tts-voice-moriarti
+
+- type: ttsVoice
+  id: charlotte
+  speaker: charlotte
+  name: ws-tts-voice-charlotte
+
+- type: ttsVoice
+  id: planya
+  speaker: planya
+  name: ws-tts-voice-planya
+
+- type: ttsVoice
+  id: mana
+  speaker: mana
+  name: ws-tts-voice-mana
+
+- type: ttsVoice
+  id: amina
+  speaker: amina
+  name: ws-tts-voice-amina
+
+- type: ttsVoice
+  id: biden
+  speaker: biden
+  name: ws-tts-voice-biden
+
+- type: ttsVoice
+  id: obama
+  speaker: obama
+  name: ws-tts-voice-obama
+
+- type: ttsVoice
+  id: trump
+  speaker: trump
+  name: ws-tts-voice-trump
+
+- type: ttsVoice
+  id: dbkn2
+  speaker: dbkn2
+  name: ws-tts-voice-dbkn2
+
+- type: ttsVoice
+  id: xrenoid
+  speaker: xrenoid
+  name: ws-tts-voice-xrenoid
+
+- type: ttsVoice
+  id: playboyztv
+  speaker: playboyztv
+  name: ws-tts-voice-playboyztv
+
+- type: ttsVoice
+  id: briman
+  speaker: briman
+  name: ws-tts-voice-briman
+
+- type: ttsVoice
+  id: father_grigori
+  speaker: father_grigori
+  name: ws-tts-voice-father-grigori
+
+- type: ttsVoice
+  id: kleiner
+  speaker: kleiner
+  name: ws-tts-voice-kleiner
+
+- type: ttsVoice
+  id: mossman
+  speaker: mossman
+  name: ws-tts-voice-mossman
+
+- type: ttsVoice
+  id: vance
+  speaker: vance
+  name: ws-tts-voice-vance
+
+- type: ttsVoice
+  id: alyx
+  speaker: alyx
+  name: ws-tts-voice-alyx
+
+- type: ttsVoice
+  id: gman
+  speaker: gman
+  name: ws-tts-voice-gman
+
+- type: ttsVoice
+  id: barni
+  speaker: barni
+  name: ws-tts-voice-barni
+
+- type: ttsVoice
+  id: neco
+  speaker: neco
+  name: ws-tts-voice-neco
+
+- type: ttsVoice
+  id: neco_arc_2
+  speaker: neco_arc_2
+  name: ws-tts-voice-neco-arc-2
+
+- type: ttsVoice
+  id: angry_neco_arc
+  speaker: angry_neco_arc
+  name: ws-tts-voice-angry-neco-arc
+
+- type: ttsVoice
+  id: villager
+  speaker: villager
+  name: ws-tts-voice-villager
+
+- type: ttsVoice
+  id: squidward
+  speaker: squidward
+  name: ws-tts-voice-squidward
+
+- type: ttsVoice
+  id: sentrybot
+  speaker: sentrybot
+  name: ws-tts-voice-sentrybot
+
+- type: ttsVoice
+  id: moira_brown
+  speaker: moira_brown
+  name: ws-tts-voice-moira-brown
+
+- type: ttsVoice
+  id: robert_maccready
+  speaker: robert_maccready
+  name: ws-tts-voice-robert-maccready
+
+- type: ttsVoice
+  id: threedog
+  speaker: threedog
+  name: ws-tts-voice-threedog
+
+- type: ttsVoice
+  id: threedog_radio
+  speaker: threedog_radio
+  name: ws-tts-voice-threedog-radio
+
+- type: ttsVoice
+  id: mister_handy_fl3
+  speaker: mister_handy_fl3
+  name: ws-tts-voice-mister-handy-fl3
+
+- type: ttsVoice
+  id: mister_gutsy_fl3
+  speaker: mister_gutsy_fl3
+  name: ws-tts-voice-mister-gutsy-fl3
+
+- type: ttsVoice
+  id: jericho_fl3
+  speaker: jericho_fl3
+  name: ws-tts-voice-jericho-fl3
+
+- type: ttsVoice
+  id: elder_lyons_fl3
+  speaker: elder_lyons_fl3
+  name: ws-tts-voice-elder-lyons-fl3
+
+- type: ttsVoice
+  id: sarah_lyons_fl3
+  speaker: sarah_lyons_fl3
+  name: ws-tts-voice-sarah-lyons-fl3
+
+- type: ttsVoice
+  id: colin_moriarty_fl3
+  speaker: colin_moriarty_fl3
+  name: ws-tts-voice-colin-moriarty-fl3
+
+- type: ttsVoice
+  id: john_henry_eden_fl3
+  speaker: john_henry_eden_fl3
+  name: ws-tts-voice-john-henry-eden-fl3
+
+- type: ttsVoice
+  id: super_mutant_fl3
+  speaker: super_mutant_fl3
+  name: ws-tts-voice-super-mutant-fl3
+
+- type: ttsVoice
+  id: polina
+  speaker: polina
+  name: ws-tts-voice-polina
+
+- type: ttsVoice
+  id: romka
+  speaker: romka
+  name: ws-tts-voice-romka
+
+- type: ttsVoice
+  id: boris_petrov_father_tb
+  speaker: boris_petrov_father_tb
+  name: ws-tts-voice-boris-petrov-father-tb
+
+- type: ttsVoice
+  id: karina_petrova_tb
+  speaker: karina_petrova_tb
+  name: ws-tts-voice-karina-petrova-tb
+
+- type: ttsVoice
+  id: kate_smirnova_tb
+  speaker: kate_smirnova_tb
+  name: ws-tts-voice-kate-smirnova-tb
+
+- type: ttsVoice
+  id: semen_baburin_tb
+  speaker: semen_baburin_tb
+  name: ws-tts-voice-semen-baburin-tb
+
+- type: ttsVoice
+  id: tihonov_tb
+  speaker: tihonov_tb
+  name: ws-tts-voice-tihonov-tb
+
+- type: ttsVoice
+  id: cicero
+  speaker: cicero
+  name: ws-tts-voice-cicero
+
+- type: ttsVoice
+  id: sheogorath
+  speaker: sheogorath
+  name: ws-tts-voice-sheogorath
+
+- type: ttsVoice
+  id: kodlakwhitemane
+  speaker: kodlakwhitemane
+  name: ws-tts-voice-kodlakwhitemane
+
+- type: ttsVoice
+  id: khajiit
+  speaker: khajiit
+  name: ws-tts-voice-khajiit
+
+- type: ttsVoice
+  id: elenwen
+  speaker: elenwen
+  name: ws-tts-voice-elenwen
+
+- type: ttsVoice
+  id: emperor
+  speaker: emperor
+  name: ws-tts-voice-emperor
+
+- type: ttsVoice
+  id: guard
+  speaker: guard
+  name: ws-tts-voice-guard
+
+- type: ttsVoice
+  id: hagraven
+  speaker: hagraven
+  name: ws-tts-voice-hagraven
+
+- type: ttsVoice
+  id: hermaeus_mora
+  speaker: hermaeus_mora
+  name: ws-tts-voice-hermaeus-mora
+
+- type: ttsVoice
+  id: nord
+  speaker: nord
+  name: ws-tts-voice-nord
+
+- type: ttsVoice
+  id: ulfric
+  speaker: ulfric
+  name: ws-tts-voice-ulfric
+
+- type: ttsVoice
+  id: astrid
+  speaker: astrid
+  name: ws-tts-voice-astrid
+
+- type: ttsVoice
+  id: maven
+  speaker: maven
+  name: ws-tts-voice-maven
+
+- type: ttsVoice
+  id: nazir
+  speaker: nazir
+  name: ws-tts-voice-nazir
+
+- type: ttsVoice
+  id: female_commander
+  speaker: female_commander
+  name: ws-tts-voice-female-commander
+
+- type: ttsVoice
+  id: lord_harkon
+  speaker: lord_harkon
+  name: ws-tts-voice-lord-harkon
+
+- type: ttsVoice
+  id: serana
+  speaker: serana
+  name: ws-tts-voice-serana
+
+- type: ttsVoice
+  id: glados
+  speaker: glados
+  name: ws-tts-voice-glados
+
+- type: ttsVoice
+  id: adventure_core
+  speaker: adventure_core
+  name: ws-tts-voice-adventure-core
+
+- type: ttsVoice
+  id: fact_core
+  speaker: fact_core
+  name: ws-tts-voice-fact-core
+
+- type: ttsVoice
+  id: space_core
+  speaker: space_core
+  name: ws-tts-voice-space-core
+
+- type: ttsVoice
+  id: turret_floor
+  speaker: turret_floor
+  name: ws-tts-voice-turret-floor
+
+- type: ttsVoice
+  id: geralt
+  speaker: geralt
+  name: ws-tts-voice-geralt
+
+- type: ttsVoice
+  id: cirilla
+  speaker: cirilla
+  name: ws-tts-voice-cirilla
+
+- type: ttsVoice
+  id: cerys
+  speaker: cerys
+  name: ws-tts-voice-cerys
+
+- type: ttsVoice
+  id: lambert
+  speaker: lambert
+  name: ws-tts-voice-lambert
+
+- type: ttsVoice
+  id: triss
+  speaker: triss
+  name: ws-tts-voice-triss
+
+- type: ttsVoice
+  id: kovir_nobleman
+  speaker: kovir_nobleman
+  name: ws-tts-voice-kovir-nobleman
+
+- type: ttsVoice
+  id: zoltan_chivay
+  speaker: zoltan_chivay
+  name: ws-tts-voice-zoltan-chivay
+
+- type: ttsVoice
+  id: vesemir
+  speaker: vesemir
+  name: ws-tts-voice-vesemir
+
+- type: ttsVoice
+  id: guillaume_de_launfal
+  speaker: guillaume_de_launfal
+  name: ws-tts-voice-guillaume-de-launfal
+
+- type: ttsVoice
+  id: philippa_eilhart
+  speaker: philippa_eilhart
+  name: ws-tts-voice-philippa-eilhart
+
+- type: ttsVoice
+  id: ewald_borsodi
+  speaker: ewald_borsodi
+  name: ws-tts-voice-ewald-borsodi
+
+- type: ttsVoice
+  id: dandelion
+  speaker: dandelion
+  name: ws-tts-voice-dandelion
+
+- type: ttsVoice
+  id: shani
+  speaker: shani
+  name: ws-tts-voice-shani
+
+- type: ttsVoice
+  id: azir
+  speaker: azir
+  name: ws-tts-voice-azir
+
+- type: ttsVoice
+  id: ekko
+  speaker: ekko
+  name: ws-tts-voice-ekko
+
+- type: ttsVoice
+  id: twitch
+  speaker: twitch
+  name: ws-tts-voice-twitch
+
+- type: ttsVoice
+  id: ziggs
+  speaker: ziggs
+  name: ws-tts-voice-ziggs
+
+- type: ttsVoice
+  id: caitlyn
+  speaker: caitlyn
+  name: ws-tts-voice-caitlyn
+
+- type: ttsVoice
+  id: arthas
+  speaker: arthas
+  name: ws-tts-voice-arthas
+
+- type: ttsVoice
+  id: illidan
+  speaker: illidan
+  name: ws-tts-voice-illidan
+
+- type: ttsVoice
+  id: rexxar
+  speaker: rexxar
+  name: ws-tts-voice-rexxar
+
+- type: ttsVoice
+  id: voljin
+  speaker: voljin
+  name: ws-tts-voice-voljin
+
+- type: ttsVoice
+  id: bandit
+  speaker: bandit
+  name: ws-tts-voice-bandit
+
+- type: ttsVoice
+  id: forester
+  speaker: forester
+  name: ws-tts-voice-forester
+
+- type: ttsVoice
+  id: sidorovich
+  speaker: sidorovich
+  name: ws-tts-voice-sidorovich
+
+- type: ttsVoice
+  id: strelok
+  speaker: strelok
+  name: ws-tts-voice-strelok
+
+- type: ttsVoice
+  id: tracer
+  speaker: tracer
+  name: ws-tts-voice-tracer
+
+- type: ttsVoice
+  id: soldier
+  speaker: soldier
+  name: ws-tts-voice-soldier
+
+- type: ttsVoice
+  id: engineer
+  speaker: engineer
+  name: ws-tts-voice-engineer
+
+- type: ttsVoice
+  id: heavy
+  speaker: heavy
+  name: ws-tts-voice-heavy
+
+- type: ttsVoice
+  id: medic
+  speaker: medic
+  name: ws-tts-voice-medic
+
+- type: ttsVoice
+  id: demoman
+  speaker: demoman
+  name: ws-tts-voice-demoman
+
+- type: ttsVoice
+  id: sniper
+  speaker: sniper
+  name: ws-tts-voice-sniper
+
+- type: ttsVoice
+  id: spy
+  speaker: spy
+  name: ws-tts-voice-spy
+
+- type: ttsVoice
+  id: punisher
+  speaker: punisher
+  name: ws-tts-voice-punisher
+
+- type: ttsVoice
+  id: johnny
+  speaker: johnny
+  name: ws-tts-voice-johnny
+
+- type: ttsVoice
+  id: panam
+  speaker: panam
+  name: ws-tts-voice-panam
+
+- type: ttsVoice
+  id: v_female
+  speaker: v_female
+  name: ws-tts-voice-v-female
+
+- type: ttsVoice
+  id: judy
+  speaker: judy
+  name: ws-tts-voice-judy
+
+- type: ttsVoice
+  id: mitch
+  speaker: mitch
+  name: ws-tts-voice-mitch
+
+- type: ttsVoice
+  id: skippy
+  speaker: skippy
+  name: ws-tts-voice-skippy
+
+- type: ttsVoice
+  id: jackie
+  speaker: jackie
+  name: ws-tts-voice-jackie
+
+- type: ttsVoice
+  id: maiko
+  speaker: maiko
+  name: ws-tts-voice-maiko
+
+- type: ttsVoice
+  id: brendan
+  speaker: brendan
+  name: ws-tts-voice-brendan
+
+- type: ttsVoice
+  id: nancy_hartley
+  speaker: nancy_hartley
+  name: ws-tts-voice-nancy-hartley
+
+- type: ttsVoice
+  id: oswald_forrest
+  speaker: oswald_forrest
+  name: ws-tts-voice-oswald-forrest
+
+- type: ttsVoice
+  id: steve
+  speaker: steve
+  name: ws-tts-voice-steve
+
+- type: ttsVoice
+  id: dornan
+  speaker: dornan
+  name: ws-tts-voice-dornan
+
+- type: ttsVoice
+  id: officer_enclave
+  speaker: officer_enclave
+  name: ws-tts-voice-officer-enclave
+
+- type: ttsVoice
+  id: richardson
+  speaker: richardson
+  name: ws-tts-voice-richardson
+
+- type: ttsVoice
+  id: butch
+  speaker: butch
+  name: ws-tts-voice-butch
+
+- type: ttsVoice
+  id: marcus
+  speaker: marcus
+  name: ws-tts-voice-marcus
+
+- type: ttsVoice
+  id: sulik
+  speaker: sulik
+  name: ws-tts-voice-sulik
+
+- type: ttsVoice
+  id: myron
+  speaker: myron
+  name: ws-tts-voice-myron
+
+- type: ttsVoice
+  id: good_thalya
+  speaker: good_thalya
+  name: ws-tts-voice-good-thalya
+
+- type: ttsVoice
+  id: evil_thalya
+  speaker: evil_thalya
+  name: ws-tts-voice-evil-thalya
+
+- type: ttsVoice
+  id: narrator_d3
+  speaker: narrator_d3
+  name: ws-tts-voice-narrator-d3
+
+- type: ttsVoice
+  id: dude
+  speaker: dude
+  name: ws-tts-voice-dude
+
+- type: ttsVoice
+  id: anduin
+  speaker: anduin
+  name: ws-tts-voice-anduin
+
+- type: ttsVoice
+  id: brukan
+  speaker: brukan
+  name: ws-tts-voice-brukan
+
+- type: ttsVoice
+  id: garrosh
+  speaker: garrosh
+  name: ws-tts-voice-garrosh
+
+- type: ttsVoice
+  id: jaina
+  speaker: jaina
+  name: ws-tts-voice-jaina
+
+- type: ttsVoice
+  id: uther_hs
+  speaker: uther_hs
+  name: ws-tts-voice-uther-hs
+
+- type: ttsVoice
+  id: adjutant
+  speaker: adjutant
+  name: ws-tts-voice-adjutant
+
+- type: ttsVoice
+  id: hanson
+  speaker: hanson
+  name: ws-tts-voice-hanson
+
+- type: ttsVoice
+  id: bralik
+  speaker: bralik
+  name: ws-tts-voice-bralik
+
+- type: ttsVoice
+  id: horner
+  speaker: horner
+  name: ws-tts-voice-horner
+
+- type: ttsVoice
+  id: tosh
+  speaker: tosh
+  name: ws-tts-voice-tosh
+
+- type: ttsVoice
+  id: tychus
+  speaker: tychus
+  name: ws-tts-voice-tychus
+
+- type: ttsVoice
+  id: amitkakkar
+  speaker: amitkakkar
+  name: ws-tts-voice-amitkakkar
+
+- type: ttsVoice
+  id: eleazarfig
+  speaker: eleazarfig
+  name: ws-tts-voice-eleazarfig
+
+- type: ttsVoice
+  id: ernielark
+  speaker: ernielark
+  name: ws-tts-voice-ernielark
+
+- type: ttsVoice
+  id: ignatiaflootravel
+  speaker: ignatiaflootravel
+  name: ws-tts-voice-ignatiaflootravel
+
+- type: ttsVoice
+  id: lodgok
+  speaker: lodgok
+  name: ws-tts-voice-lodgok
+
+- type: ttsVoice
+  id: phineasblack
+  speaker: phineasblack
+  name: ws-tts-voice-phineasblack
+
+- type: ttsVoice
+  id: ranrak
+  speaker: ranrak
+  name: ws-tts-voice-ranrak
+
+- type: ttsVoice
+  id: victorrookwood
+  speaker: victorrookwood
+  name: ws-tts-voice-victorrookwood
+
+- type: ttsVoice
+  id: zenobianoke
+  speaker: zenobianoke
+  name: ws-tts-voice-zenobianoke
+
+- type: ttsVoice
+  id: gladwinmoon
+  speaker: gladwinmoon
+  name: ws-tts-voice-gladwinmoon
+
+- type: ttsVoice
+  id: matildaweasley
+  speaker: matildaweasley
+  name: ws-tts-voice-matildaweasley
+
+- type: ttsVoice
+  id: natsaionai
+  speaker: natsaionai
+  name: ws-tts-voice-natsaionai
+
+- type: ttsVoice
+  id: ominisgaunt
+  speaker: ominisgaunt
+  name: ws-tts-voice-ominisgaunt
+
+- type: ttsVoice
+  id: poppysweeting
+  speaker: poppysweeting
+  name: ws-tts-voice-poppysweeting
+
+- type: ttsVoice
+  id: generic_goblin_c
+  speaker: generic_goblin_c
+  name: ws-tts-voice-generic-goblin-c
+
+- type: ttsVoice
+  id: dinah_hecat
+  speaker: dinah_hecat
+  name: ws-tts-voice-dinah-hecat
+
+- type: ttsVoice
+  id: aesop_sharp
+  speaker: aesop_sharp
+  name: ws-tts-voice-aesop-sharp
+
+- type: ttsVoice
+  id: abraham_ronen
+  speaker: abraham_ronen
+  name: ws-tts-voice-abraham-ronen
+
+- type: ttsVoice
+  id: samantha_dale
+  speaker: samantha_dale
+  name: ws-tts-voice-samantha-dale
+
+- type: ttsVoice
+  id: sirona_ryan
+  speaker: sirona_ryan
+  name: ws-tts-voice-sirona-ryan
+
+- type: ttsVoice
+  id: sophronia_franklin
+  speaker: sophronia_franklin
+  name: ws-tts-voice-sophronia-franklin
+
+- type: ttsVoice
+  id: everett_clopton
+  speaker: everett_clopton
+  name: ws-tts-voice-everett-clopton
+
+- type: ttsVoice
+  id: generic_goblin_b
+  speaker: generic_goblin_b
+  name: ws-tts-voice-generic-goblin-b
+
+- type: ttsVoice
+  id: sanctuary_house_elf
+  speaker: sanctuary_house_elf
+  name: ws-tts-voice-sanctuary-house-elf
+
+- type: ttsVoice
+  id: abaddon_dota_2
+  speaker: abaddon_dota_2
+  name: ws-tts-voice-abaddon-dota-2
+
+- type: ttsVoice
+  id: alchemist_dota_2
+  speaker: alchemist_dota_2
+  name: ws-tts-voice-alchemist-dota-2
+
+- type: ttsVoice
+  id: anti-mage_dota_2
+  speaker: anti-mage_dota_2
+  name: ws-tts-voice-anti-mage-dota-2
+
+- type: ttsVoice
+  id: arc_warden_dota_2
+  speaker: arc_warden_dota_2
+  name: ws-tts-voice-arc-warden-dota-2
+
+- type: ttsVoice
+  id: batrider_dota_2
+  speaker: batrider_dota_2
+  name: ws-tts-voice-batrider-dota-2
+
+- type: ttsVoice
+  id: bloodseeker_dota_2
+  speaker: bloodseeker_dota_2
+  name: ws-tts-voice-bloodseeker-dota-2
+
+- type: ttsVoice
+  id: bounty_hunter_dota_2
+  speaker: bounty_hunter_dota_2
+  name: ws-tts-voice-bounty-hunter-dota-2
+
+- type: ttsVoice
+  id: bristleback_dota_2
+  speaker: bristleback_dota_2
+  name: ws-tts-voice-bristleback-dota-2
+
+- type: ttsVoice
+  id: broodmother_dota_2
+  speaker: broodmother_dota_2
+  name: ws-tts-voice-broodmother-dota-2
+
+- type: ttsVoice
+  id: centaur_warrunner_dota_2
+  speaker: centaur_warrunner_dota_2
+  name: ws-tts-voice-centaur-warrunner-dota-2
+
+- type: ttsVoice
+  id: clinkz_dota_2
+  speaker: clinkz_dota_2
+  name: ws-tts-voice-clinkz-dota-2
+
+- type: ttsVoice
+  id: clockwerk_dota_2
+  speaker: clockwerk_dota_2
+  name: ws-tts-voice-clockwerk-dota-2
+
+- type: ttsVoice
+  id: crystal_maiden_dota_2
+  speaker: crystal_maiden_dota_2
+  name: ws-tts-voice-crystal-maiden-dota-2
+
+- type: ttsVoice
+  id: dazzle_dota_2
+  speaker: dazzle_dota_2
+  name: ws-tts-voice-dazzle-dota-2
+
+- type: ttsVoice
+  id: disruptor_dota_2
+  speaker: disruptor_dota_2
+  name: ws-tts-voice-disruptor-dota-2
+
+- type: ttsVoice
+  id: doom_dota_2
+  speaker: doom_dota_2
+  name: ws-tts-voice-doom-dota-2
+
+- type: ttsVoice
+  id: dragon_knight_dota_2
+  speaker: dragon_knight_dota_2
+  name: ws-tts-voice-dragon-knight-dota-2
+
+- type: ttsVoice
+  id: dragon_knight_dragon_dota_2
+  speaker: dragon_knight_dragon_dota_2
+  name: ws-tts-voice-dragon-knight-dragon-dota-2
+
+- type: ttsVoice
+  id: drow_ranger_dota_2
+  speaker: drow_ranger_dota_2
+  name: ws-tts-voice-drow-ranger-dota-2
+
+- type: ttsVoice
+  id: earthshaker_dota_2
+  speaker: earthshaker_dota_2
+  name: ws-tts-voice-earthshaker-dota-2
+
+- type: ttsVoice
+  id: ember_spirit_dota_2
+  speaker: ember_spirit_dota_2
+  name: ws-tts-voice-ember-spirit-dota-2
+
+- type: ttsVoice
+  id: enigma_dota_2
+  speaker: enigma_dota_2
+  name: ws-tts-voice-enigma-dota-2
+
+- type: ttsVoice
+  id: gyrocopter_dota_2
+  speaker: gyrocopter_dota_2
+  name: ws-tts-voice-gyrocopter-dota-2
+
+- type: ttsVoice
+  id: huskar_dota_2
+  speaker: huskar_dota_2
+  name: ws-tts-voice-huskar-dota-2
+
+- type: ttsVoice
+  id: invoker_dota_2
+  speaker: invoker_dota_2
+  name: ws-tts-voice-invoker-dota-2
+
+- type: ttsVoice
+  id: juggernaut_dota_2
+  speaker: juggernaut_dota_2
+  name: ws-tts-voice-juggernaut-dota-2
+
+- type: ttsVoice
+  id: keeper_of_the_light_dota_2
+  speaker: keeper_of_the_light_dota_2
+  name: ws-tts-voice-keeper-of-the-light-dota-2
+
+- type: ttsVoice
+  id: kunkka_dota_2
+  speaker: kunkka_dota_2
+  name: ws-tts-voice-kunkka-dota-2
+
+- type: ttsVoice
+  id: legion_commander_demon_dota_2
+  speaker: legion_commander_demon_dota_2
+  name: ws-tts-voice-legion-commander-demon-dota-2
+
+- type: ttsVoice
+  id: legion_commander_dota_2
+  speaker: legion_commander_dota_2
+  name: ws-tts-voice-legion-commander-dota-2
+
+- type: ttsVoice
+  id: lich_dota_2
+  speaker: lich_dota_2
+  name: ws-tts-voice-lich-dota-2
+
+- type: ttsVoice
+  id: lina_dota_2
+  speaker: lina_dota_2
+  name: ws-tts-voice-lina-dota-2
+
+- type: ttsVoice
+  id: luna_dota_2
+  speaker: luna_dota_2
+  name: ws-tts-voice-luna-dota-2
+
+- type: ttsVoice
+  id: lycan_dota_2
+  speaker: lycan_dota_2
+  name: ws-tts-voice-lycan-dota-2
+
+- type: ttsVoice
+  id: lycan_wolf_dota_2
+  speaker: lycan_wolf_dota_2
+  name: ws-tts-voice-lycan-wolf-dota-2
+
+- type: ttsVoice
+  id: meepo_dota_2
+  speaker: meepo_dota_2
+  name: ws-tts-voice-meepo-dota-2
+
+- type: ttsVoice
+  id: mirana_dota_2
+  speaker: mirana_dota_2
+  name: ws-tts-voice-mirana-dota-2
+
+- type: ttsVoice
+  id: monkey_king_crown_dota_2
+  speaker: monkey_king_crown_dota_2
+  name: ws-tts-voice-monkey-king-crown-dota-2
+
+- type: ttsVoice
+  id: monkey_king_dota_2
+  speaker: monkey_king_dota_2
+  name: ws-tts-voice-monkey-king-dota-2
+
+- type: ttsVoice
+  id: necrophos_dota_2
+  speaker: necrophos_dota_2
+  name: ws-tts-voice-necrophos-dota-2
+
+- type: ttsVoice
+  id: nyx_assassin_dota_2
+  speaker: nyx_assassin_dota_2
+  name: ws-tts-voice-nyx-assassin-dota-2
+
+- type: ttsVoice
+  id: omniknight_dota_2
+  speaker: omniknight_dota_2
+  name: ws-tts-voice-omniknight-dota-2
+
+- type: ttsVoice
+  id: outworld_destroyer_dota_2
+  speaker: outworld_destroyer_dota_2
+  name: ws-tts-voice-outworld-destroyer-dota-2
+
+- type: ttsVoice
+  id: phantom_assassin_arcana_dota_2
+  speaker: phantom_assassin_arcana_dota_2
+  name: ws-tts-voice-phantom-assassin-arcana-dota-2
+
+- type: ttsVoice
+  id: phantom_assassin_dota_2
+  speaker: phantom_assassin_dota_2
+  name: ws-tts-voice-phantom-assassin-dota-2
+
+- type: ttsVoice
+  id: phantom_lancer_dota_2
+  speaker: phantom_lancer_dota_2
+  name: ws-tts-voice-phantom-lancer-dota-2
+
+- type: ttsVoice
+  id: pudge_dota_2
+  speaker: pudge_dota_2
+  name: ws-tts-voice-pudge-dota-2
+
+- type: ttsVoice
+  id: queen_of_pain_dota_2
+  speaker: queen_of_pain_dota_2
+  name: ws-tts-voice-queen-of-pain-dota-2
+
+- type: ttsVoice
+  id: razor_dota_2
+  speaker: razor_dota_2
+  name: ws-tts-voice-razor-dota-2
+
+- type: ttsVoice
+  id: riki_dota_2
+  speaker: riki_dota_2
+  name: ws-tts-voice-riki-dota-2
+
+- type: ttsVoice
+  id: rubick_dota_2
+  speaker: rubick_dota_2
+  name: ws-tts-voice-rubick-dota-2
+
+- type: ttsVoice
+  id: sand_king_dota_2
+  speaker: sand_king_dota_2
+  name: ws-tts-voice-sand-king-dota-2
+
+- type: ttsVoice
+  id: shadow_fiend_dota_2
+  speaker: shadow_fiend_dota_2
+  name: ws-tts-voice-shadow-fiend-dota-2
+
+- type: ttsVoice
+  id: shadow_shaman_dota_2
+  speaker: shadow_shaman_dota_2
+  name: ws-tts-voice-shadow-shaman-dota-2
+
+- type: ttsVoice
+  id: skywrath_mage_dota_2
+  speaker: skywrath_mage_dota_2
+  name: ws-tts-voice-skywrath-mage-dota-2
+
+- type: ttsVoice
+  id: slardar_dota_2
+  speaker: slardar_dota_2
+  name: ws-tts-voice-slardar-dota-2
+
+- type: ttsVoice
+  id: slark_dota_2
+  speaker: slark_dota_2
+  name: ws-tts-voice-slark-dota-2
+
+- type: ttsVoice
+  id: spirit_breaker_dota_2
+  speaker: spirit_breaker_dota_2
+  name: ws-tts-voice-spirit-breaker-dota-2
+
+- type: ttsVoice
+  id: storm_spirit_dota_2
+  speaker: storm_spirit_dota_2
+  name: ws-tts-voice-storm-spirit-dota-2
+
+- type: ttsVoice
+  id: sven_dota_2
+  speaker: sven_dota_2
+  name: ws-tts-voice-sven-dota-2
+
+- type: ttsVoice
+  id: templar_assassin_dota_2
+  speaker: templar_assassin_dota_2
+  name: ws-tts-voice-templar-assassin-dota-2
+
+- type: ttsVoice
+  id: tidehunter_dota_2
+  speaker: tidehunter_dota_2
+  name: ws-tts-voice-tidehunter-dota-2
+
+- type: ttsVoice
+  id: treant_protector_dota_2
+  speaker: treant_protector_dota_2
+  name: ws-tts-voice-treant-protector-dota-2
+
+- type: ttsVoice
+  id: underlord_dota_2
+  speaker: underlord_dota_2
+  name: ws-tts-voice-underlord-dota-2
+
+- type: ttsVoice
+  id: ursa_dota_2
+  speaker: ursa_dota_2
+  name: ws-tts-voice-ursa-dota-2
+
+- type: ttsVoice
+  id: windranger_dota_2
+  speaker: windranger_dota_2
+  name: ws-tts-voice-windranger-dota-2
+
+- type: ttsVoice
+  id: winter_wyvern_dota_2
+  speaker: winter_wyvern_dota_2
+  name: ws-tts-voice-winter-wyvern-dota-2
+
+- type: ttsVoice
+  id: witch_doctor_dota_2
+  speaker: witch_doctor_dota_2
+  name: ws-tts-voice-witch-doctor-dota-2
+
+- type: ttsVoice
+  id: wraith_king_dota_2
+  speaker: wraith_king_dota_2
+  name: ws-tts-voice-wraith-king-dota-2
+
+- type: ttsVoice
+  id: zeus_dota_2
+  speaker: zeus_dota_2
+  name: ws-tts-voice-zeus-dota-2
+
+- type: ttsVoice
+  id: mita
+  speaker: mita
+  name: ws-tts-voice-mita
+
+- type: ttsVoice
+  id: mitadream
+  speaker: mitadream
+  name: ws-tts-voice-mitadream
+
+- type: ttsVoice
+  id: mitaghost
+  speaker: mitaghost
+  name: ws-tts-voice-mitaghost
+
+- type: ttsVoice
+  id: mitakind
+  speaker: mitakind
+  name: ws-tts-voice-mitakind
+
+- type: ttsVoice
+  id: mitashorthairs
+  speaker: mitashorthairs
+  name: ws-tts-voice-mitashorthairs

@@ -81,7 +81,7 @@ public abstract partial class SharedChatSystem : EntitySystem
         if (obj.WasModified<RadioChannelPrototype>())
             CacheRadios();
 
-        if (obj.WasModified<EmotePrototype>())
+        if (obj.WasModified<EmotePrototype>() || obj.WasModified<EmoteAliasesPrototype>())
             CacheEmotes();
     }
 

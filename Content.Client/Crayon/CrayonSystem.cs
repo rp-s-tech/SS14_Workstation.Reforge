@@ -1,8 +1,5 @@
 using Content.Client.Items;
-using Content.Client.Message;
 using Content.Client.Stylesheets;
-using Content.Shared.Charges.Components;
-using Content.Shared.Charges.Systems;
 using Content.Shared.Crayon;
 using Robust.Client.UserInterface;
 using Robust.Client.UserInterface.Controls;
@@ -12,28 +9,30 @@ namespace Content.Client.Crayon;
 
 public sealed partial class CrayonSystem : SharedCrayonSystem
 {
-    [Dependency] private SharedChargesSystem _charges = default!;
+    // Keep prototype IDs on the wire and in drawing queues. Single letters are actual glyphs.
+    internal static string DrawingName(string state) =>
+        state.Length > 1 && Robust.Shared.Localization.Loc.TryGetString("ws-crayon-shape-" + state, out var name)
+            ? name
+            : state;
 
     public override void Initialize()
     {
         base.Initialize();
 
-        Subs.ItemStatus<CrayonComponent>(ent => new StatusControl(ent, _charges, EntityManager));
+        Subs.ItemStatus<CrayonComponent>(ent => new StatusControl(ent));
     }
 
     private sealed class StatusControl : Control
     {
         private readonly Entity<CrayonComponent> _crayon;
-        private readonly SharedChargesSystem _charges;
-        private readonly RichTextLabel _label;
-        private readonly int _capacity;
+        private readonly Label _label;
+        private string? _lastState;
 
-        public StatusControl(Entity<CrayonComponent> crayon, SharedChargesSystem charges, EntityManager entityManage)
+        public StatusControl(Entity<CrayonComponent> crayon)
         {
             _crayon = crayon;
-            _charges = charges;
-            _capacity = entityManage.GetComponent<LimitedChargesComponent>(_crayon.Owner).MaxCharges;
-            _label = new RichTextLabel { StyleClasses = { StyleClass.ItemStatus } };
+            // LimitedCharges already supplies the count above this line.
+            _label = new Label { ClipText = true, StyleClasses = { StyleClass.ItemStatus } };
             AddChild(_label);
         }
 
@@ -41,11 +40,12 @@ public sealed partial class CrayonSystem : SharedCrayonSystem
         {
             base.FrameUpdate(args);
 
-            _label.SetMarkup(Robust.Shared.Localization.Loc.GetString("crayon-drawing-label",
-                ("color", _crayon.Comp.Color),
-                ("state", _crayon.Comp.SelectedState),
-                ("charges", _charges.GetCurrentCharges(_crayon.Owner)),
-                ("capacity", _capacity)));
+            _label.FontColorOverride = _crayon.Comp.Color;
+            if (_lastState != _crayon.Comp.SelectedState)
+            {
+                _lastState = _crayon.Comp.SelectedState;
+                _label.Text = DrawingName(_lastState);
+            }
         }
     }
 }

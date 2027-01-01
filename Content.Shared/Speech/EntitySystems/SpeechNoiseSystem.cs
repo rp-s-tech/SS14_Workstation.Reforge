@@ -3,6 +3,7 @@ using Content.Shared.Random.Helpers;
 using Robust.Shared.Audio;
 using Robust.Shared.Audio.Systems;
 using Robust.Shared.Network;
+using Robust.Shared.Player;
 using Robust.Shared.Random;
 using Robust.Shared.Timing;
 
@@ -29,8 +30,15 @@ public sealed partial class SpeechSoundSystem : EntitySystem
 
         var sound = GetSpeechSound(ent, args.Message);
         ent.Comp.LastTimeSoundPlayed = currentTime;
-        if (_net.IsServer) // TODO: replace this call with PlayPredicted when chat is predicted.
+        if (!_net.IsServer)
+            return;
+
+        var recipients = new SpeechSoundRecipientsEvent(ent.Owner, args.Message);
+        RaiseLocalEvent(ref recipients);
+        if (recipients.Listeners == null)
             _audio.PlayPvs(sound, ent);
+        else if (recipients.Listeners.Count > 0)
+            _audio.PlayEntity(sound, recipients.Listeners, ent.Owner, true);
     }
 
     /// <summary>
@@ -70,4 +78,14 @@ public sealed partial class SpeechSoundSystem : EntitySystem
         contextSound.Params = ent.Comp.AudioParams.WithPitchScale(scale);
         return contextSound;
     }
+}
+
+/// <summary>
+/// Allows speech systems to omit the default sound for listeners who receive custom audio.
+/// A null filter keeps the original PVS playback.
+/// </summary>
+[ByRefEvent]
+public record struct SpeechSoundRecipientsEvent(EntityUid Source, string Message)
+{
+    public Filter? Listeners;
 }
