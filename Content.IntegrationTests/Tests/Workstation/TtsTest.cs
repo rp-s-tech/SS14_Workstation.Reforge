@@ -11,6 +11,7 @@ using Content.IntegrationTests.Fixtures;
 using Content.IntegrationTests.Fixtures.Attributes;
 using Content.IntegrationTests.Tests.Interaction;
 using Content.Server.Radio.EntitySystems;
+using Content.Server.Workstation.Languages;
 using Content.Server.Workstation.Tts;
 using Content.Shared.Chat;
 using Content.Shared.Radio;
@@ -163,6 +164,82 @@ public sealed class TtsTest : GameTest
 public sealed class TtsDeliveryTest : InteractionTest
 {
     protected override string PlayerPrototype => "MobHuman";
+
+    [TestCase(TtsChannel.Local)]
+    [TestCase(TtsChannel.Whisper)]
+    [TestCase(TtsChannel.Radio)]
+    public async Task UnknownLanguageDoesNotReuseClearAudio(TtsChannel channel)
+    {
+        const string text = "Код двери.";
+        const string language = "Reptilian";
+        var session = ServerSession!;
+        var provider = new Provider(ReadAudio(Server.ResolveDependency<IResourceManager>()));
+        var synthesis = Server.System<TtsSynthesisSystem>();
+        var hub = Server.System<TtsSystem>();
+        var languages = Server.System<WorkstationLanguageSystem>();
+        var chat = Server.System<SharedChatSystem>();
+        var radio = Server.System<RadioSystem>();
+        ProtoId<RadioChannelPrototype> channelId = "CentCom";
+        EntityUid speaker = default;
+
+        void Send()
+        {
+            if (channel == TtsChannel.Radio)
+            {
+                radio.SendRadioMessage(speaker, text, SProtoMan.Index(channelId), speaker);
+                return;
+            }
+
+            var type = channel == TtsChannel.Local ? InGameICChatType.Speak : InGameICChatType.Whisper;
+            chat.TrySendInGameICMessage(speaker, text, type, ChatTransmitRange.Normal, hideLog: true);
+        }
+
+        await OverrideCVar(Side.Server, WorkstationLanguageCVars.Enabled, true);
+        await OverrideCVar(Side.Server, TtsCVars.Endpoint, Endpoint.AbsoluteUri);
+        await OverrideCVar(Side.Server, TtsCVars.Enabled, true);
+        await Server.WaitPost(() => synthesis.SetClient(CreateClient(provider)));
+        try
+        {
+            await Client.WaitPost(() => CEntMan.EntityNetManager.SendSystemNetworkMessage(new TtsEnabledEvent(true)));
+            await RunTicksSync(5);
+            await Server.WaitAssertion(() =>
+            {
+                speaker = SEntMan.SpawnAtPosition("MobReptilian", SEntMan.GetCoordinates(TargetCoords));
+                SEntMan.EnsureComponent<TtsVoiceComponent>(speaker).VoiceId = "villager";
+                if (channel == TtsChannel.Radio)
+                {
+                    SEntMan.EnsureComponent<ActiveRadioComponent>(SPlayer).Channels.Add(channelId);
+                    SEntMan.EnsureComponent<IntrinsicRadioReceiverComponent>(SPlayer);
+                }
+
+                // Prime the cache with the exact same speaker and phrase in Common.
+                languages.TrySetLanguage(speaker, null);
+                Assert.That(languages.GetLanguage(speaker), Is.Null);
+                Send();
+                Assert.That(hub.QueuedThisTick(speaker, text, session), Is.True);
+            });
+            await RunTicksSync(5);
+            Assert.That(provider.Requests, Is.EqualTo(1));
+            Assert.That(provider.Body.GetProperty("text").GetString(), Is.EqualTo($"<speak>{text}</speak>"));
+
+            await Server.WaitAssertion(() =>
+            {
+                Assert.That(languages.TrySetLanguage(speaker, language), Is.True);
+                Assert.That(languages.Understands(SPlayer, language), Is.False);
+                var rendered = languages.Render(text, language);
+                Assert.That(rendered, Is.Not.EqualTo(text));
+                Send();
+                Assert.That(hub.QueuedThisTick(speaker, text, session), Is.False);
+                Assert.That(hub.QueuedThisTick(speaker, rendered, session), Is.True);
+                Assert.That(provider.Requests, Is.EqualTo(2));
+                Assert.That(provider.Body.GetProperty("text").GetString(), Is.EqualTo($"<speak>{rendered}</speak>"));
+            });
+        }
+        finally
+        {
+            await Server.WaitPost(() => synthesis.SetClient(null));
+        }
+    }
 
     [Test]
     public async Task PreviewAndRecipientDelivery()

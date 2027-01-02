@@ -5,6 +5,8 @@ public sealed class ListenEvent : EntityEventArgs
     public readonly string Message;
     public readonly EntityUid Source;
 
+    public string? Language { get; init; }
+
     public ListenEvent(string message, EntityUid source)
     {
         Message = message;

@@ -60,6 +60,7 @@ public sealed class EntitySpokeEvent : EntityEventArgs
 {
     public readonly EntityUid Source;
     public readonly string Message;
+    public string? Language { get; init; }
     public readonly string? ObfuscatedMessage; // not null if this was a whisper
 
     /// <summary>

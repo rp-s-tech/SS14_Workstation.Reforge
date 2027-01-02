@@ -37,7 +37,7 @@ public sealed partial class SurveillanceCameraMicrophoneSystem : EntitySystem
                 ? -1
                 : (sourcePos - _xforms.GetWorldPosition(xform)).Length();
 
-            if (range < 0 || range > ev.VoiceRange)
+            if (range < 0 || range >= ev.VoiceRange)
                 continue;
 
             foreach (var viewer in camera.ActivePvsViewers)
@@ -70,7 +70,7 @@ public sealed partial class SurveillanceCameraMicrophoneSystem : EntitySystem
         if (!TryComp(uid, out SurveillanceCameraComponent? camera))
             return;
 
-        var ev = new SurveillanceCameraSpeechSendEvent(args.Source, args.Message);
+        var ev = new SurveillanceCameraSpeechSendEvent(args.Source, args.Message) { Language = args.Language };
 
         foreach (var monitor in camera.ActiveMonitors)
         {
@@ -99,6 +99,7 @@ public sealed class SurveillanceCameraSpeechSendEvent : EntityEventArgs
 {
     public EntityUid Speaker { get; }
     public string Message { get; }
+    public string? Language { get; init; }
 
     public SurveillanceCameraSpeechSendEvent(EntityUid speaker, string message)
     {

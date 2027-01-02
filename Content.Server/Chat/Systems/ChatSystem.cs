@@ -4,6 +4,7 @@ using Content.Server.Administration.Managers;
 using Content.Server.Chat.Managers;
 using Content.Server.Radio.EntitySystems;
 using Content.Server.Station.Systems;
+using Content.Server.Workstation.Languages;
 using Content.Server.Workstation.Tts;
 using Content.Shared.ActionBlocker;
 using Content.Shared.Administration;
@@ -44,6 +45,7 @@ public sealed partial class ChatSystem : SharedChatSystem
     [Dependency] private ActionBlockerSystem _actionBlocker = default!;
     [Dependency] private ServerStationSystem _stationSystem = default!;
     [Dependency] private TtsSystem _tts = default!;
+    [Dependency] private WorkstationLanguageSystem _languages = default!;
     [Dependency] private RadioSystem _radio = default!;
     [Dependency] private MobStateSystem _mobStateSystem = default!;
     [Dependency] private SharedAudioSystem _audio = default!;
@@ -80,7 +82,15 @@ public sealed partial class ChatSystem : SharedChatSystem
         var message = ev.Message;
         var listeners = ev.Listeners ?? Filter.Pvs(source, entityManager: EntityManager);
         var before = listeners.Count;
-        listeners.RemoveWhere(session => _tts.QueuedThisTick(source, message, session));
+        var language = ev.Language;
+        string? rendered = null;
+        listeners.RemoveWhere(session =>
+        {
+            var heard = language != null && !Understands(session, language)
+                ? (rendered ??= _languages.Render(message, language))
+                : message;
+            return _tts.QueuedThisTick(source, heard, session);
+        });
         if (listeners.Count != before)
             ev.Listeners = listeners;
     }
@@ -169,6 +179,27 @@ public sealed partial class ChatSystem : SharedChatSystem
         bool ignoreActionBlocker = false
         )
     {
+        var language = _radio.GetRelayLanguage(source) ?? _languages.GetLanguage(source);
+        TryRelayInGameICMessage(source, message, desiredType, range, language, hideLog, shell, player,
+            nameOverride, checkRadioPrefix, ignoreActionBlocker);
+    }
+
+    /// <summary>
+    /// Relays retain the language of the original speaker, including common (null).
+    /// </summary>
+    public void TryRelayInGameICMessage(
+        EntityUid source,
+        string message,
+        InGameICChatType desiredType,
+        ChatTransmitRange range,
+        string? language,
+        bool hideLog = false,
+        IConsoleShell? shell = null,
+        ICommonSession? player = null,
+        string? nameOverride = null,
+        bool checkRadioPrefix = true,
+        bool ignoreActionBlocker = false)
+    {
         if (HasComp<GhostComponent>(source))
         {
             // Ghosts can only send dead chat messages, so we'll forward it to InGame OOC.
@@ -233,7 +264,7 @@ public sealed partial class ChatSystem : SharedChatSystem
         {
             if (TryProcessRadioMessage(source, message, out var modMessage, out var channel))
             {
-                SendEntityWhisper(source, modMessage, range, channel, nameOverride, hideLog, ignoreActionBlocker);
+                SendEntityWhisper(source, modMessage, range, channel, nameOverride, language, hideLog, ignoreActionBlocker);
                 return;
             }
         }
@@ -242,10 +273,10 @@ public sealed partial class ChatSystem : SharedChatSystem
         switch (desiredType)
         {
             case InGameICChatType.Speak:
-                SendEntitySpeak(source, message, range, nameOverride, hideLog, ignoreActionBlocker);
+                SendEntitySpeak(source, message, range, nameOverride, language, hideLog, ignoreActionBlocker);
                 break;
             case InGameICChatType.Whisper:
-                SendEntityWhisper(source, message, range, null, nameOverride, hideLog, ignoreActionBlocker);
+                SendEntityWhisper(source, message, range, null, nameOverride, language, hideLog, ignoreActionBlocker);
                 break;
             case InGameICChatType.Emote:
                 SendEntityEmote(source, message, range, nameOverride, hideLog: hideLog, ignoreActionBlocker: ignoreActionBlocker);

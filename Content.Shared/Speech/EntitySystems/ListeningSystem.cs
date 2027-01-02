@@ -13,23 +13,24 @@ public sealed partial class ListeningSystem : EntitySystem
     [SubscribeLocalEvent]
     private void OnSpeak(EntitySpokeEvent ev)
     {
-        PingListeners(ev.Source, ev.Message, ev.ObfuscatedMessage);
+        PingListeners(ev.Source, ev.Message, ev.ObfuscatedMessage, ev.Language);
     }
 
     /// <summary>
     /// Sends a speech message to entities listening within range.
     /// </summary>
-    public void PingListeners(EntityUid source, string message, string? obfuscatedMessage)
+    public void PingListeners(EntityUid source, string message, string? obfuscatedMessage, string? language = null)
     {
-        // TODO whispering / audio volume? Microphone sensitivity?
-        // for now, whispering just arbitrarily reduces the listener's max range.
+        // Match chat's clear (inclusive) and muffled (exclusive) whisper radii.
+        const float clearSquared = SharedChatSystem.WhisperClearRange * SharedChatSystem.WhisperClearRange;
+        const float muffledSquared = SharedChatSystem.WhisperMuffledRange * SharedChatSystem.WhisperMuffledRange;
 
         var sourceXform = Transform(source);
         var sourcePos = _xforms.GetWorldPosition(sourceXform);
 
         var attemptEv = new ListenAttemptEvent(source);
-        var ev = new ListenEvent(message, source);
-        var obfuscatedEv = obfuscatedMessage == null ? null : new ListenEvent(obfuscatedMessage, source);
+        var ev = new ListenEvent(message, source) { Language = language };
+        var obfuscatedEv = obfuscatedMessage == null ? null : new ListenEvent(obfuscatedMessage, source) { Language = language };
         var query = EntityQueryEnumerator<ActiveListenerComponent, TransformComponent>();
 
         while(query.MoveNext(out var listenerUid, out var listener, out var xform))
@@ -39,8 +40,9 @@ public sealed partial class ListeningSystem : EntitySystem
 
             // range checks
             // TODO proper speech occlusion
-            var distance = (sourcePos - _xforms.GetWorldPosition(xform)).LengthSquared();
-            if (distance > listener.Range * listener.Range)
+            var distanceSquared = (sourcePos - _xforms.GetWorldPosition(xform)).LengthSquared();
+            if (distanceSquared > listener.Range * listener.Range ||
+                obfuscatedEv != null && distanceSquared >= muffledSquared)
                 continue;
 
             RaiseLocalEvent(listenerUid, attemptEv);
@@ -50,7 +52,7 @@ public sealed partial class ListeningSystem : EntitySystem
                 continue;
             }
 
-            if (obfuscatedEv != null && distance > SharedChatSystem.WhisperClearRange)
+            if (obfuscatedEv != null && distanceSquared > clearSquared)
                 RaiseLocalEvent(listenerUid, obfuscatedEv);
             else
                 RaiseLocalEvent(listenerUid, ev);

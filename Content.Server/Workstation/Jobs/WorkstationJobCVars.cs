@@ -11,4 +11,8 @@ public static class WorkstationJobCVars
     /// </summary>
     public static readonly CVarDef<bool> Enabled =
         CVarDef.Create("workstation.jobs_enabled", true, CVar.SERVERONLY);
+
+    /// <summary>Specialist slots are set at station setup. Procedure permissions are checked live.</summary>
+    public static readonly CVarDef<bool> MedicalSpecialistsEnabled =
+        CVarDef.Create("workstation.medical_specialists_enabled", false, CVar.SERVERONLY);
 }

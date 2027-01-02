@@ -118,7 +118,9 @@ public sealed partial class TtsSystem : EntitySystem
 
     /// <summary>
     /// Each recipient may hear the same utterance via a local whisper, a headset and an
-    /// intrinsic receiver. Keep the first route and share the synthesis across listeners.
+    /// intrinsic receiver. Keep the first route and share synthesis only within a group
+    /// hearing the same final text. Chat and radio must group by language comprehension
+    /// before calling this method, including when a radio relays another entity's voice.
     /// </summary>
     public void Speak(EntityUid? source, string text, TtsChannel channel, IEnumerable<ICommonSession> recipients)
     {

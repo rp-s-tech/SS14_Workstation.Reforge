@@ -18,6 +18,7 @@ public sealed partial class ChatSystem
         string originalMessage,
         ChatTransmitRange range,
         string? nameOverride,
+        string? language,
         bool hideLog = false,
         bool ignoreActionBlocker = false
         )
@@ -50,16 +51,23 @@ public sealed partial class ChatSystem
 
         var messageName = ChatNameLinks ? $"[textlink=\"{FormattedMessage.EscapeStringParameter(name)}\" entity=\"{GetNetEntity(source)}\" entitynamecolor=\"true\"]" : FormattedMessage.EscapeText(name);
 
-        var wrappedMessage = Loc.GetString(speech.Bold ? "chat-manager-entity-say-bold-wrap-message" : "chat-manager-entity-say-wrap-message",
-            ("entityName", messageName),
-            ("verb", Loc.GetString(_random.Pick(speech.SpeechVerbStrings))),
-            ("fontType", speech.FontId),
-            ("fontSize", speech.FontSize),
-            ("message", FormattedMessage.EscapeText(message)));
+        var verb = Loc.GetString(_random.Pick(speech.SpeechVerbStrings));
+        var tts = _configurationManager.GetCVar(TtsCVars.Enabled);
+        VoiceMessage Wrap(string text)
+        {
+            var wrapped = Loc.GetString(speech.Bold ? "chat-manager-entity-say-bold-wrap-message" : "chat-manager-entity-say-wrap-message",
+                ("entityName", messageName),
+                ("verb", verb),
+                ("fontType", speech.FontId),
+                ("fontSize", speech.FontSize),
+                ("message", FormattedMessage.EscapeText(text)));
+            return new VoiceMessage(text, wrapped, tts ? new() : null);
+        }
 
-        SendInVoiceRange(ChatChannel.Local, message, wrappedMessage, source, range);
+        SendInVoiceRange(ChatChannel.Local, Wrap(message), source, range, language: language,
+            rendered: language == null ? null : Wrap(_languages.Render(message, language)));
 
-        var ev = new EntitySpokeEvent(source, message, null, null);
+        var ev = new EntitySpokeEvent(source, message, null, null) { Language = language };
         RaiseLocalEvent(source, ev, true);
 
         // To avoid logging any messages sent by entities that are not players, like vendors, cloning, etc.
@@ -85,12 +93,15 @@ public sealed partial class ChatSystem
         }
     }
 
+    private readonly record struct WhisperMessage(VoiceMessage Clear, string Fragments, string Identified, string Unknown);
+
     private void SendEntityWhisper(
         EntityUid source,
         string originalMessage,
         ChatTransmitRange range,
         RadioChannelPrototype? channel,
         string? nameOverride,
+        string? language,
         bool hideLog = false,
         bool ignoreActionBlocker = false
         )
@@ -120,48 +131,62 @@ public sealed partial class ChatSystem
         }
         name = FormattedMessage.EscapeText(name);
 
-        var wrappedMessage = Loc.GetString("chat-manager-entity-whisper-wrap-message",
-            ("entityName", name), ("message", FormattedMessage.EscapeText(message)));
+        var tts = _configurationManager.GetCVar(TtsCVars.Enabled);
+        WhisperMessage Wrap(string text, string fragments)
+        {
+            var wrapped = Loc.GetString("chat-manager-entity-whisper-wrap-message",
+                ("entityName", name), ("message", FormattedMessage.EscapeText(text)));
+            var escaped = FormattedMessage.EscapeText(fragments);
+            var identified = Loc.GetString("chat-manager-entity-whisper-wrap-message",
+                ("entityName", nameIdentity), ("message", escaped));
+            var unknown = Loc.GetString("chat-manager-entity-whisper-unknown-wrap-message", ("message", escaped));
+            return new WhisperMessage(new VoiceMessage(text, wrapped, tts ? new() : null), fragments, identified, unknown);
+        }
 
-        var wrappedobfuscatedMessage = Loc.GetString("chat-manager-entity-whisper-wrap-message",
-            ("entityName", nameIdentity), ("message", FormattedMessage.EscapeText(obfuscatedMessage)));
-
-        var wrappedUnknownMessage = Loc.GetString("chat-manager-entity-whisper-unknown-wrap-message",
-            ("message", FormattedMessage.EscapeText(obfuscatedMessage)));
-
-        List<ICommonSession>? listeners = _configurationManager.GetCVar(TtsCVars.Enabled) ? new() : null;
+        var original = Wrap(message, obfuscatedMessage);
+        WhisperMessage? rendered = null;
         foreach (var (session, data) in GetRecipients(source, WhisperMuffledRange))
         {
-            EntityUid listener;
-
-            if (session.AttachedEntity is not { Valid: true } playerEntity)
+            if (session.AttachedEntity is not { Valid: true } listener)
                 continue;
-            listener = session.AttachedEntity.Value;
 
             if (MessageRangeCheck(session, data, range) != MessageRangeCheckResult.Full)
                 continue; // Won't get logged to chat, and ghosts are too far away to see the pop-up, so we just won't send it to them.
 
+            var heard = original;
+            if (language != null && !_languages.Understands(listener, language))
+            {
+                if (rendered == null)
+                {
+                    var text = _languages.Render(message, language);
+                    rendered = Wrap(text, ObfuscateMessageReadability(text, 0.2f));
+                }
+                heard = rendered.Value;
+            }
+
             if (data.Range <= WhisperClearRange || data.Observer)
             {
-                _chatManager.ChatMessageToOne(ChatChannel.Whisper, message, wrappedMessage, source, false, session.Channel);
+                _chatManager.ChatMessageToOne(ChatChannel.Whisper, heard.Clear.Text, heard.Clear.Wrapped, source, false, session.Channel);
                 // Never send clear audio to recipients of fragments or off-screen observers.
                 if (data.Range is >= 0 and <= WhisperClearRange)
-                    listeners?.Add(session);
+                    heard.Clear.Listeners?.Add(session);
             }
-            //If listener is too far, they only hear fragments of the message
-            else if (_examineSystem.InRangeUnOccluded(source, listener, WhisperMuffledRange))
-                _chatManager.ChatMessageToOne(ChatChannel.Whisper, obfuscatedMessage, wrappedobfuscatedMessage, source, false, session.Channel);
-            //If listener is too far and has no line of sight, they can't identify the whisperer's identity
             else
-                _chatManager.ChatMessageToOne(ChatChannel.Whisper, obfuscatedMessage, wrappedUnknownMessage, source, false, session.Channel);
+            {
+                var wrapped = _examineSystem.InRangeUnOccluded(source, listener, WhisperMuffledRange)
+                    ? heard.Identified
+                    : heard.Unknown;
+                _chatManager.ChatMessageToOne(ChatChannel.Whisper, heard.Fragments, wrapped, source, false, session.Channel);
+            }
         }
 
-        if (listeners is { Count: > 0 } && !_radio.TryCollectRelayListeners(source, message, listeners))
-            _tts.Speak(source, message, TtsChannel.Whisper, listeners);
+        SpeakToListeners(source, original.Clear, TtsChannel.Whisper);
+        if (rendered is { } other)
+            SpeakToListeners(source, other.Clear, TtsChannel.Whisper);
 
-        _replay.RecordServerMessage(new ChatMessage(ChatChannel.Whisper, message, wrappedMessage, GetNetEntity(source), null, MessageRangeHideChatForReplay(range)));
+        _replay.RecordServerMessage(new ChatMessage(ChatChannel.Whisper, message, original.Clear.Wrapped, GetNetEntity(source), null, MessageRangeHideChatForReplay(range)));
 
-        var ev = new EntitySpokeEvent(source, message, channel, obfuscatedMessage);
+        var ev = new EntitySpokeEvent(source, message, channel, obfuscatedMessage) { Language = language };
         RaiseLocalEvent(source, ev, true);
         if (!hideLog)
             if (originalMessage == message)
@@ -210,7 +235,7 @@ public sealed partial class ChatSystem
             !TryEmoteChatInput(source, action))
             return;
 
-        SendInVoiceRange(ChatChannel.Emotes, action, wrappedMessage, source, range, author);
+        SendInVoiceRange(ChatChannel.Emotes, new VoiceMessage(action, wrappedMessage), source, range, author);
         if (!hideLog)
             if (name != Name(source))
                 _adminLogger.Add(LogType.Chat, LogImpact.Low, $"Emote from {source} as {name}: {action}");
@@ -237,7 +262,7 @@ public sealed partial class ChatSystem
             ("entityName", name),
             ("message", FormattedMessage.EscapeText(message)));
 
-        SendInVoiceRange(ChatChannel.LOOC, message, wrappedMessage, source, hideChat ? ChatTransmitRange.HideChat : ChatTransmitRange.Normal, player.UserId);
+        SendInVoiceRange(ChatChannel.LOOC, new VoiceMessage(message, wrappedMessage), source, hideChat ? ChatTransmitRange.HideChat : ChatTransmitRange.Normal, player.UserId);
         _adminLogger.Add(LogType.Chat, LogImpact.Low, $"LOOC from {source}: {message}");
     }
 

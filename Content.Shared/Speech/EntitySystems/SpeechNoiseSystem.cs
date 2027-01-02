@@ -33,7 +33,7 @@ public sealed partial class SpeechSoundSystem : EntitySystem
         if (!_net.IsServer)
             return;
 
-        var recipients = new SpeechSoundRecipientsEvent(ent.Owner, args.Message);
+        var recipients = new SpeechSoundRecipientsEvent(ent.Owner, args.Message) { Language = args.Language };
         RaiseLocalEvent(ref recipients);
         if (recipients.Listeners == null)
             _audio.PlayPvs(sound, ent);
@@ -87,5 +87,6 @@ public sealed partial class SpeechSoundSystem : EntitySystem
 [ByRefEvent]
 public record struct SpeechSoundRecipientsEvent(EntityUid Source, string Message)
 {
+    public string? Language { get; init; }
     public Filter? Listeners;
 }

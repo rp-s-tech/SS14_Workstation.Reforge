@@ -60,8 +60,7 @@ public sealed partial class ParrotMemorySystem : SharedParrotMemorySystem
 
     private void OnListen(Entity<ParrotListenerComponent> entity, ref ListenEvent args)
     {
-
-        TryLearn(entity.Owner, args.Message, args.Source);
+        TryLearn(entity.Owner, args.Message, args.Source, args.Language);
     }
 
     private void OnHeadsetReceive(Entity<ParrotListenerComponent> entity, ref HeadsetRadioReceiveRelayEvent args)
@@ -69,7 +68,7 @@ public sealed partial class ParrotMemorySystem : SharedParrotMemorySystem
         var message = args.RelayedEvent.Message;
         var source = args.RelayedEvent.MessageSource;
 
-        TryLearn(entity.Owner, message, source);
+        TryLearn(entity.Owner, message, source, args.RelayedEvent.Language);
     }
 
     /// <summary>
@@ -90,6 +89,7 @@ public sealed partial class ParrotMemorySystem : SharedParrotMemorySystem
         var memory = _random.Pick(entity.Comp.SpeechMemories);
 
         args.Message = memory.Message;
+        args.Language = memory.Language;
         args.Handled = true;
     }
 
@@ -100,7 +100,8 @@ public sealed partial class ParrotMemorySystem : SharedParrotMemorySystem
     /// <param name="entity">Entity learning a new word</param>
     /// <param name="incomingMessage">Message to learn</param>
     /// <param name="source">Source EntityUid of the message</param>
-    public void TryLearn(Entity<ParrotMemoryComponent?, ParrotListenerComponent?> entity, string incomingMessage, EntityUid source)
+    /// <param name="language">Language of the original utterance.</param>
+    public void TryLearn(Entity<ParrotMemoryComponent?, ParrotListenerComponent?> entity, string incomingMessage, EntityUid source, string? language = null)
     {
         if (!Resolve(entity, ref entity.Comp1, ref entity.Comp2))
             return;
@@ -140,7 +141,7 @@ public sealed partial class ParrotMemorySystem : SharedParrotMemorySystem
             return;
 
         // actually commit this message to memory
-        Learn((entity, entity.Comp1), message, source);
+        Learn((entity, entity.Comp1), message, source, language);
     }
 
     /// <summary>
@@ -149,7 +150,8 @@ public sealed partial class ParrotMemorySystem : SharedParrotMemorySystem
     /// <param name="entity">Entity learning a new word</param>
     /// <param name="message">Message to learn</param>
     /// <param name="source">Source EntityUid of the message</param>
-    private void Learn(Entity<ParrotMemoryComponent> entity, string message, EntityUid source)
+    /// <param name="language">Language to preserve when repeating the message.</param>
+    private void Learn(Entity<ParrotMemoryComponent> entity, string message, EntityUid source, string? language)
     {
         // log a low-priority chat type log to the admin logger
         // specifies what message was learnt by what entity, and who taught the message to that entity
@@ -161,7 +163,7 @@ public sealed partial class ParrotMemorySystem : SharedParrotMemorySystem
             sourceNetUserId = mind.UserId;
         }
 
-        var newMemory = new SpeechMemory(sourceNetUserId, message);
+        var newMemory = new SpeechMemory(sourceNetUserId, message, language);
 
         // add a new message if there is space in the memory
         if (entity.Comp.SpeechMemories.Count < entity.Comp.MaxSpeechMemory)

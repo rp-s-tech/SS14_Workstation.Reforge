@@ -64,17 +64,17 @@ public sealed partial class VocalizationSystem : EntitySystem
         if (tryVocalizeEvent.Message is not { } message)
             return;
 
-        Speak(entity, message);
+        Speak(entity, message, tryVocalizeEvent.Language);
     }
 
     /// <summary>
     /// Actually say something.
     /// </summary>
-    private void Speak(Entity<VocalizerComponent> entity, string message)
+    private void Speak(Entity<VocalizerComponent> entity, string message, string? language)
     {
         // raise a VocalizeEvent
         // this can be handled by other systems to speak using a method other than local chat
-        var vocalizeEvent = new VocalizeEvent(message);
+        var vocalizeEvent = new VocalizeEvent(message) { Language = language };
         RaiseLocalEvent(entity.Owner, ref vocalizeEvent);
 
         // if the event is handled, don't try speaking
@@ -87,7 +87,11 @@ public sealed partial class VocalizationSystem : EntitySystem
             return;
 
         // send the message
-        _chat.TrySendInGameICMessage(entity, message, InGameICChatType.Speak, entity.Comp.HideChat ? ChatTransmitRange.HideChat : ChatTransmitRange.Normal);
+        var range = entity.Comp.HideChat ? ChatTransmitRange.HideChat : ChatTransmitRange.Normal;
+        if (language == null)
+            _chat.TrySendInGameICMessage(entity, message, InGameICChatType.Speak, range);
+        else
+            _chat.TryRelayInGameICMessage(entity, message, InGameICChatType.Speak, range, language);
     }
 
     public override void Update(float frameTime)
@@ -126,7 +130,10 @@ public sealed partial class VocalizationSystem : EntitySystem
 /// <param name="Message">Message to send, this is null when the event is just fired and should be set by a system</param>
 /// <param name="Handled">Whether the message was handled by a system</param>
 [ByRefEvent]
-public record struct TryVocalizeEvent(string? Message = null, bool Handled = false, bool Cancelled = false);
+public record struct TryVocalizeEvent(string? Message = null, bool Handled = false, bool Cancelled = false)
+{
+    public string? Language { get; set; }
+}
 
 /// <summary>
 /// Fired when the entity wants to vocalize and has a message. Allows for interception by other systems if the
@@ -135,4 +142,7 @@ public record struct TryVocalizeEvent(string? Message = null, bool Handled = fal
 /// <param name="Message">Message to send</param>
 /// <param name="Handled">Whether the message was handled by a system</param>
 [ByRefEvent]
-public record struct VocalizeEvent(string Message, bool Handled = false);
+public record struct VocalizeEvent(string Message, bool Handled = false)
+{
+    public string? Language { get; init; }
+}

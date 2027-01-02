@@ -43,6 +43,8 @@
     Psychologist: 750
     Chemist: 1100
     SeniorPhysician: 1500
+    WorkstationSurgeon: 1500
+    WorkstationPathologist: 1000
     ChiefMedicalOfficer: 2000
 
     # Science

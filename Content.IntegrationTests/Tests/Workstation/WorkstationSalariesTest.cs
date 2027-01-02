@@ -28,6 +28,8 @@ public sealed class WorkstationSalariesTest : GameTest
 
         Assert.That(salaries.Rates.Values, Is.All.GreaterThanOrEqualTo(0));
         Assert.That(salaries.GetRate("Captain"), Is.EqualTo(3000));
+        Assert.That(salaries.GetRate("WorkstationSurgeon"), Is.EqualTo(1500));
+        Assert.That(salaries.GetRate("WorkstationPathologist"), Is.EqualTo(1000));
         Assert.That(salaries.GetRate("Passenger"), Is.Zero);
         Assert.That(salaries.GetRate("ERTLeader"), Is.Zero);
         Assert.That(salaries.GetRate("job-name-captain"), Is.Zero);

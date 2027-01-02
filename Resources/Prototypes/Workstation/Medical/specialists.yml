@@ -1,0 +1,150 @@
+- type: accessLevel
+  id: WorkstationSurgery
+  name: id-card-access-level-workstation-surgery
+
+- type: accessLevel
+  id: WorkstationAutopsy
+  name: id-card-access-level-workstation-autopsy
+
+- type: playTimeTracker
+  id: JobWorkstationPathologist
+
+- type: playTimeTracker
+  id: JobWorkstationSurgeon
+
+- type: job
+  id: WorkstationPathologist
+  name: job-name-workstation-pathologist
+  description: job-description-workstation-pathologist
+  playTimeTracker: JobWorkstationPathologist
+  requirements:
+  - !type:RoleTimeRequirement
+    role: JobMedicalDoctor
+    time: 4h
+  startingGear: WorkstationPathologistGear
+  icon: JobIconMedicalDoctor
+  supervisors: job-supervisors-cmo
+  guides: [ Medical ]
+  access:
+  - Medical
+  - WorkstationAutopsy
+
+- type: job
+  id: WorkstationSurgeon
+  name: job-name-workstation-surgeon
+  description: job-description-workstation-surgeon
+  playTimeTracker: JobWorkstationSurgeon
+  requirements:
+  - !type:RoleTimeRequirement
+    role: JobWorkstationPathologist
+    time: 4h
+  startingGear: WorkstationSurgeonGear
+  icon: JobIconMedicalDoctor
+  supervisors: job-supervisors-cmo
+  guides: [ Medical ]
+  access:
+  - Medical
+  - WorkstationSurgery
+
+- type: startingGear
+  id: WorkstationPathologistGear
+  equipment:
+    id: WorkstationPathologistPDA
+    ears: ClothingHeadsetMedical
+    jumpsuit: UniformScrubsColorPurple
+    outerClothing: ClothingOuterCoatLab
+    gloves: ClothingHandsGlovesNitrile
+    belt: ClothingBeltMedicalFilled
+    pocket1: HandheldHealthAnalyzer
+  storage:
+    back:
+    - BoxFolderClipboardThreePapers
+    - BodyBagFolded
+    - Scalpel
+
+- type: startingGear
+  id: WorkstationSurgeonGear
+  equipment:
+    id: WorkstationSurgeonPDA
+    ears: ClothingHeadsetMedical
+    jumpsuit: UniformScrubsColorGreen
+    head: ClothingHeadHatSurgcapGreen
+    gloves: ClothingHandsGlovesNitrile
+    belt: ClothingBeltMedicalFilled
+    pocket1: HandheldHealthAnalyzer
+  storage:
+    back:
+    - Scalpel
+    - Retractor
+    - Hemostat
+    - Cautery
+
+- type: roleLoadout
+  id: JobWorkstationPathologist
+  groups:
+  - GroupTankHarness
+  - MedicalMask
+  - MedicalBackpack
+  - MedicalShoes
+  - Glasses
+  - AssistiveItems
+  - SurvivalMedical
+  - Trinkets
+  - GroupSpeciesBreathToolMedical
+
+- type: roleLoadout
+  id: JobWorkstationSurgeon
+  groups:
+  - GroupTankHarness
+  - MedicalMask
+  - MedicalBackpack
+  - MedicalShoes
+  - Glasses
+  - AssistiveItems
+  - SurvivalMedical
+  - Trinkets
+  - GroupSpeciesBreathToolMedical
+
+- type: chameleonOutfit
+  id: WorkstationPathologistChameleonOutfit
+  job: WorkstationPathologist
+  equipment:
+    mask: ClothingMaskSterile
+
+- type: chameleonOutfit
+  id: WorkstationSurgeonChameleonOutfit
+  job: WorkstationSurgeon
+  equipment:
+    mask: ClothingMaskSterile
+
+- type: entity
+  parent: MedicalIDCard
+  id: WorkstationPathologistIDCard
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: PresetIdCard
+    job: WorkstationPathologist
+
+- type: entity
+  parent: MedicalPDA
+  id: WorkstationPathologistPDA
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Pda
+    id: WorkstationPathologistIDCard
+
+- type: entity
+  parent: MedicalIDCard
+  id: WorkstationSurgeonIDCard
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: PresetIdCard
+    job: WorkstationSurgeon
+
+- type: entity
+  parent: MedicalPDA
+  id: WorkstationSurgeonPDA
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Pda
+    id: WorkstationSurgeonIDCard

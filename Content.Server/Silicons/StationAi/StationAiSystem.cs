@@ -384,7 +384,7 @@ public sealed partial class StationAiSystem : SharedStationAiSystem
                 ? -1
                 : (sourcePos - _xforms.GetWorldPosition(xform)).Length();
 
-            if (range < 0 || range > ev.VoiceRange)
+            if (range < 0 || range >= ev.VoiceRange)
                 continue;
 
             ev.Recipients.TryAdd(actor.PlayerSession, new ICChatRecipientData(range, false));

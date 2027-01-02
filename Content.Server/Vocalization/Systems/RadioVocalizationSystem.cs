@@ -34,7 +34,7 @@ public sealed partial class RadioVocalizationSystem : EntitySystem
             return;
 
         // set to handled if we succeed in speaking on the radio
-        args.Handled = TrySpeakRadio(entity.Owner, args.Message);
+        args.Handled = TrySpeakRadio(entity.Owner, args.Message, args.Language);
     }
 
     /// <summary>
@@ -71,7 +71,8 @@ public sealed partial class RadioVocalizationSystem : EntitySystem
     /// </summary>
     /// <param name="entity">Entity to try and make speak on the radio</param>
     /// <param name="message">Message to speak</param>
-    private bool TrySpeakRadio(Entity<RadioVocalizerComponent?> entity, string message)
+    /// <param name="language">Original language of a memorized phrase.</param>
+    private bool TrySpeakRadio(Entity<RadioVocalizerComponent?> entity, string message, string? language)
     {
         if (!Resolve(entity, ref entity.Comp))
             return false;
@@ -86,11 +87,11 @@ public sealed partial class RadioVocalizationSystem : EntitySystem
 
         // send a whisper using the radio channel prefix and whatever relevant radio channel character
         // along with the message. This is analogous to how radio messages are sent by players
-        _chat.TrySendInGameICMessage(
-            entity,
-            $"{SharedChatSystem.RadioChannelPrefix}{channelPrefix} {message}",
-            InGameICChatType.Whisper,
-            ChatTransmitRange.Normal);
+        var text = $"{SharedChatSystem.RadioChannelPrefix}{channelPrefix} {message}";
+        if (language == null)
+            _chat.TrySendInGameICMessage(entity, text, InGameICChatType.Whisper, ChatTransmitRange.Normal);
+        else
+            _chat.TryRelayInGameICMessage(entity, text, InGameICChatType.Whisper, ChatTransmitRange.Normal, language);
 
         return true;
     }

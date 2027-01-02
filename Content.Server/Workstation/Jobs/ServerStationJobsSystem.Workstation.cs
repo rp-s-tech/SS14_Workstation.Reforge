@@ -1,4 +1,6 @@
+using System.Linq;
 using Content.Server.Workstation.Jobs;
+using Content.Shared.Buckle.Components;
 using Content.Shared.Roles;
 using Content.Shared.Spawners.Components;
 using Content.Shared.Station.Components;
@@ -15,7 +17,9 @@ public sealed partial class ServerStationJobsSystem
 
     private void AddWorkstationJobs(EntityUid station)
     {
-        if (!_configurationManager.GetCVar(WorkstationJobCVars.Enabled)
+        var standard = _configurationManager.GetCVar(WorkstationJobCVars.Enabled);
+        var medical = _configurationManager.GetCVar(WorkstationJobCVars.MedicalSpecialistsEnabled);
+        if ((!standard && !medical)
             || MetaData(station).EntityPrototype?.ID != "StandardNanotrasenStation"
             || !TryComp<StationJobsComponent>(station, out var jobs))
             return;
@@ -37,7 +41,11 @@ public sealed partial class ServerStationJobsSystem
             && slots[1] != 0
             && workplaces.ContainsKey(job);
 
-        foreach (var role in WorkstationJobs.Roles)
+        IEnumerable<WorkstationJob> roles = standard ? WorkstationJobs.Roles : [];
+        if (medical && HasWorkplace("MedicalDoctor") && HasOperatingTable(station))
+            roles = roles.Concat(WorkstationJobs.MedicalSpecialists);
+
+        foreach (var role in roles)
         {
             // Explicit map settings (including zero slots) always take priority.
             if (jobs.SetupAvailableJobs.ContainsKey(role.Job)
@@ -61,5 +69,18 @@ public sealed partial class ServerStationJobsSystem
             jobs.MidRoundTotalJobs++;
             TryAdjustJobSlot(station, role.Job.Id, 1, createSlot: true, stationJobs: jobs);
         }
+    }
+
+    private bool HasOperatingTable(EntityUid station)
+    {
+        var tables = AllEntityQuery<StrapComponent, TransformComponent>();
+        while (tables.MoveNext(out var uid, out _, out var transform))
+        {
+            if (transform.Anchored && MetaData(uid).EntityPrototype?.ID == "OperatingTable"
+                && _workstationStations.GetOwningStation(uid, transform) == station)
+                return true;
+        }
+
+        return false;
     }
 }

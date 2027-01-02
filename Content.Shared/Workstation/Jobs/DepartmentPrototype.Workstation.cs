@@ -1,3 +1,4 @@
+using System.Linq;
 using Content.Shared.Workstation.Jobs;
 using Robust.Shared.Serialization;
 
@@ -9,7 +10,7 @@ public sealed partial class DepartmentPrototype : ISerializationHooks
     // records on both sides, even when automatic station slots are disabled.
     void ISerializationHooks.AfterDeserialization()
     {
-        foreach (var role in WorkstationJobs.Roles)
+        foreach (var role in WorkstationJobs.Roles.Concat(WorkstationJobs.MedicalSpecialists))
         {
             if (role.Department.Id == ID && !Roles.Contains(role.Job))
                 Roles.Add(role.Job);

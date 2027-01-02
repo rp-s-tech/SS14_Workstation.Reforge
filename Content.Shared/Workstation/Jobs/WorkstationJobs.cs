@@ -24,4 +24,10 @@ public static class WorkstationJobs
         new("Brigmedic", "Security", "SecurityOfficer", "MedicalDoctor"),
         new("IAA", "Service", "Lawyer"),
     ];
+
+    public static readonly IReadOnlyList<WorkstationJob> MedicalSpecialists =
+    [
+        new("WorkstationSurgeon", "Medical", "MedicalDoctor"),
+        new("WorkstationPathologist", "Medical", "MedicalDoctor"),
+    ];
 }

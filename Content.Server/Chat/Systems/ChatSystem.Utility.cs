@@ -62,30 +62,47 @@ public sealed partial class ChatSystem
         return initialResult;
     }
 
-    /// <summary>
-    ///     Sends a chat message to the given players in range of the source entity.
-    /// </summary>
-    private void SendInVoiceRange(ChatChannel channel, string message, string wrappedMessage, EntityUid source, ChatTransmitRange range, NetUserId? author = null)
+    private readonly record struct VoiceMessage(string Text, string Wrapped, List<ICommonSession>? Listeners = null);
+
+    private bool Understands(ICommonSession session, string language)
     {
-        List<ICommonSession>? listeners = channel == ChatChannel.Local && _configurationManager.GetCVar(TtsCVars.Enabled)
-            ? new()
-            : null;
+        return session.AttachedEntity is { Valid: true } listener && _languages.Understands(listener, language);
+    }
+
+    private void SpeakToListeners(EntityUid source, VoiceMessage message, TtsChannel channel)
+    {
+        if (message.Listeners is not { Count: > 0 } listeners)
+            return;
+
+        if (channel == TtsChannel.Whisper && _radio.TryCollectRelayListeners(source, message.Text, listeners))
+            return;
+
+        _tts.Speak(source, message.Text, channel, listeners);
+    }
+
+    private void SendInVoiceRange(ChatChannel channel, VoiceMessage message, EntityUid source,
+        ChatTransmitRange range, NetUserId? author = null, string? language = null, VoiceMessage? rendered = null)
+    {
         foreach (var (session, data) in GetRecipients(source, VoiceRange))
         {
             var entRange = MessageRangeCheck(session, data, range);
             if (entRange == MessageRangeCheckResult.Disallowed)
                 continue;
             var entHideChat = entRange == MessageRangeCheckResult.HideChat;
-            _chatManager.ChatMessageToOne(channel, message, wrappedMessage, source, entHideChat, session.Channel, author: author);
+            var heard = language != null && rendered is { } alternate && !Understands(session, language)
+                ? alternate
+                : message;
+            _chatManager.ChatMessageToOne(channel, heard.Text, heard.Wrapped, source, entHideChat, session.Channel, author: author);
             // Camera-only popups and distant observers are not local audio listeners.
             if (!entHideChat && data.Range >= 0)
-                listeners?.Add(session);
+                heard.Listeners?.Add(session);
         }
 
-        if (listeners is { Count: > 0 })
-            _tts.Speak(source, message, TtsChannel.Local, listeners);
+        SpeakToListeners(source, message, TtsChannel.Local);
+        if (rendered is { } other)
+            SpeakToListeners(source, other, TtsChannel.Local);
 
-        _replay.RecordServerMessage(new ChatMessage(channel, message, wrappedMessage, GetNetEntity(source), null, MessageRangeHideChatForReplay(range)));
+        _replay.RecordServerMessage(new ChatMessage(channel, message.Text, message.Wrapped, GetNetEntity(source), null, MessageRangeHideChatForReplay(range)));
     }
 
     /// <summary>

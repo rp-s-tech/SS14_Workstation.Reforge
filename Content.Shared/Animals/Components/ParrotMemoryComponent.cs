@@ -58,4 +58,4 @@ public sealed partial class ParrotMemoryComponent : Component
 }
 
 [Serializable, NetSerializable]
-public record struct SpeechMemory(NetUserId? NetUserId, string Message);
+public record struct SpeechMemory(NetUserId? NetUserId, string Message, string? Language = null);
