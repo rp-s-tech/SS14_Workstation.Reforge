@@ -6,6 +6,9 @@ namespace Content.Shared.Atmos.Consoles;
 
 public abstract class SharedAtmosMonitoringConsoleSystem : EntitySystem
 {
+    public static bool TryGetDevice(AtmosMonitoringConsoleComponent console, NetEntity id, out AtmosDeviceNavMapData device) =>
+        console.AtmosDevices.TryGetValue(id, out device);
+
     public override void Initialize()
     {
         base.Initialize();
@@ -15,37 +18,22 @@ public abstract class SharedAtmosMonitoringConsoleSystem : EntitySystem
 
     private void OnGetState(EntityUid uid, AtmosMonitoringConsoleComponent component, ref ComponentGetState args)
     {
-        Dictionary<Vector2i, Dictionary<AtmosMonitoringConsoleSubnet, ulong>> chunks;
-
-        // Should this be a full component state or a delta-state?
-        if (args.FromTick <= component.CreationTick || component.ForceFullUpdate)
-        {
-            component.ForceFullUpdate = false;
-
-            // Full state
-            chunks = new(component.AtmosPipeChunks.Count);
-
-            foreach (var (origin, chunk) in component.AtmosPipeChunks)
-            {
-                chunks.Add(origin, chunk.AtmosPipeData);
-            }
-
-            args.State = new AtmosMonitoringConsoleState(chunks, component.AtmosDevices);
-
-            return;
-        }
-
-        chunks = new();
+        var full = args.FromTick <= component.CreationTick || args.FromTick <= component.ForceFullUpdateTick;
+        var chunks = new Dictionary<Vector2i, Dictionary<AtmosMonitoringConsoleSubnet, ulong>>(
+            full ? component.AtmosPipeChunks.Count : 0);
 
         foreach (var (origin, chunk) in component.AtmosPipeChunks)
         {
-            if (chunk.LastUpdate < args.FromTick)
+            if (!full && chunk.LastUpdate < args.FromTick)
                 continue;
 
-            chunks.Add(origin, chunk.AtmosPipeData);
+            // Pipe and device dictionaries are mutated in place after this snapshot.
+            chunks.Add(origin, new(chunk.AtmosPipeData));
         }
 
-        args.State = new AtmosMonitoringConsoleDeltaState(chunks, component.AtmosDevices, new(component.AtmosPipeChunks.Keys));
+        args.State = full
+            ? new AtmosMonitoringConsoleState(chunks, new(component.AtmosDevices))
+            : new AtmosMonitoringConsoleDeltaState(chunks, new(component.AtmosDevices), new(component.AtmosPipeChunks.Keys));
     }
 
     #region: System messages
@@ -75,7 +63,7 @@ public abstract class SharedAtmosMonitoringConsoleSystem : EntitySystem
         {
             foreach (var key in state.Chunks.Keys)
             {
-                if (!AllChunks!.Contains(key))
+                if (!AllChunks.Contains(key))
                     state.Chunks.Remove(key);
             }
 
@@ -93,18 +81,13 @@ public abstract class SharedAtmosMonitoringConsoleSystem : EntitySystem
 
         public AtmosMonitoringConsoleState CreateNewFullState(AtmosMonitoringConsoleState state)
         {
-            var chunks = new Dictionary<Vector2i, Dictionary<AtmosMonitoringConsoleSubnet, ulong>>(state.Chunks.Count);
+            var chunks = new Dictionary<Vector2i, Dictionary<AtmosMonitoringConsoleSubnet, ulong>>(AllChunks.Count);
 
-            foreach (var (index, data) in state.Chunks)
+            // The new network may extend beyond every chunk in the previous snapshot.
+            foreach (var index in AllChunks)
             {
-                if (!AllChunks!.Contains(index))
-                    continue;
-
-                if (ModifiedChunks.ContainsKey(index))
-                    chunks[index] = new Dictionary<AtmosMonitoringConsoleSubnet, ulong>(ModifiedChunks[index]);
-
-                else
-                    chunks[index] = new Dictionary<AtmosMonitoringConsoleSubnet, ulong>(state.Chunks[index]);
+                if (ModifiedChunks.TryGetValue(index, out var data) || state.Chunks.TryGetValue(index, out data))
+                    chunks.Add(index, new(data));
             }
 
             return new AtmosMonitoringConsoleState(chunks, new(AtmosDevices));

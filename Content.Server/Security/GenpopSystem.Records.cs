@@ -7,13 +7,11 @@ using Content.Server.Station.Systems;
 using Content.Shared.CriminalRecords;
 using Content.Shared.GameTicking;
 using Content.Shared.Inventory;
-using Content.Shared.Paper;
 using Content.Shared.Security;
 using Content.Shared.Security.Components;
 using Content.Shared.StationRecords;
 using Content.Shared.StationRecords.Components;
 using Content.Shared.StationRecords.Systems;
-using Robust.Shared.Utility;
 
 namespace Content.Server.Security;
 
@@ -24,7 +22,6 @@ public sealed partial class GenpopSystem
     [Dependency] private ServerStationSystem _stations = default!;
     [Dependency] private StationRecordsSystem _records = default!;
     [Dependency] private CriminalRecordsSystem _criminal = default!;
-    [Dependency] private PaperSystem _paper = default!;
     [Dependency] private PowerReceiverSystem _power = default!;
 
     // Keyed by the newly issued prisoner ID, never by its bearer or the name on the original ID.
@@ -32,6 +29,10 @@ public sealed partial class GenpopSystem
 
     private sealed record Sentence(StationRecordKey Key, CriminalRecord File)
     {
+        public required EntityUid Locker;
+        public required string Issuer;
+        public required string Prisoner;
+        public TimeSpan NextReprint;
         public bool OwnsDetention;
         public string Completion = "ws-genpop-served";
         public string? Officer;
@@ -40,6 +41,8 @@ public sealed partial class GenpopSystem
     public override void Initialize()
     {
         base.Initialize();
+        SubscribeLocalEvent<GenpopLockerComponent, GenpopManageMessage>(OnManage);
+        SubscribeLocalEvent<GenpopLockerComponent, BoundUserInterfaceCheckRangeEvent>(OnManageRange);
         SubscribeLocalEvent<GenpopIdCardComponent, IdCardExpiredEvent>(OnExpired);
         SubscribeLocalEvent<GenpopIdCardComponent, ComponentRemove>(OnCardRemoved);
         SubscribeLocalEvent<CriminalStatusChangedEvent>(OnStatusChanged);
@@ -51,9 +54,6 @@ public sealed partial class GenpopSystem
         _inventory.TryGetSlotEntity(officer, "id", out var item) &&
         IdCard.TryGetIdCard(item.Value, out var badge) &&
         AccessReader.FindAccessTags(officer, [badge.Owner]).Contains("Security");
-
-    protected override bool CanManageSentence(EntityUid card, EntityUid actor) =>
-        !_sentences.ContainsKey(card) || HasSecurityBadge(actor);
 
     protected override bool ValidateRecord(Entity<GenpopLockerComponent> ent, EntityUid actor,
         GenpopLockerIdConfiguredMessage args)
@@ -72,7 +72,7 @@ public sealed partial class GenpopSystem
         return !_sentences.Values.Any(sentence => sentence.Key.Equals(key));
     }
 
-    private void RegisterSentence(EntityUid card, EntityUid actor, GenpopLockerIdConfiguredMessage args,
+    private void RegisterSentence(EntityUid locker, EntityUid card, EntityUid actor, GenpopLockerIdConfiguredMessage args,
         StationRecordKey key)
     {
         if (!_records.TryGetRecord<CriminalRecord>(key, out var file))
@@ -85,27 +85,19 @@ public sealed partial class GenpopSystem
         _criminal.TryAddHistory(key, entry, officer);
         // A sentence is not permission to clear a warrant or to take ownership of an
         // unrelated detention. Only mark an otherwise free person as detained.
-        var sentence = new Sentence(key, file);
+        var sentence = new Sentence(key, file)
+        {
+            Locker = locker,
+            Issuer = officer,
+            Prisoner = args.Name,
+        };
         if (file.Status is SecurityStatus.None or SecurityStatus.Discharged)
             sentence.OwnsDetention = _criminal.TryChangeStatus(key, SecurityStatus.Detained, null, officer);
         else
             _records.Synchronize(key);
 
         _sentences.Add(card, sentence);
-        var paper = SpawnAttachedTo("Paper", Transform(card).Coordinates);
-        var document = Comp<PaperComponent>(paper);
-        MetaDataSystem.SetEntityName(paper, Loc.GetString("ws-genpop-title", ("id", key.Id)));
-        document.EditingDisabled = true;
-        _paper.SetContent((paper, document), Loc.GetString("ws-genpop-document",
-            ("station", FormattedMessage.EscapeText(Name(key.OriginStation))),
-            ("id", key.Id), ("name", FormattedMessage.EscapeText(args.Name)),
-            ("officer", FormattedMessage.EscapeText(officer)), ("duration", duration),
-            ("crime", FormattedMessage.EscapeText(args.Crime))));
-        _paper.TryStamp((paper, document), new StampDisplayInfo
-        {
-            StampedName = "ws-genpop-stamp",
-            StampedColor = Color.FromHex("#bb3232"),
-        }, "paper_stamp-warden");
+        PrintSentence(Transform(card).Coordinates, sentence, duration, args.Crime, null);
     }
 
     private void OnStatusChanged(CriminalStatusChangedEvent args)
@@ -131,6 +123,7 @@ public sealed partial class GenpopSystem
         {
             _criminal.TryAddHistory(sentence.Key, Loc.GetString(action), Name(actor));
             _records.Synchronize(sentence.Key);
+            _ui.CloseUi(sentence.Locker, GenpopLockerUiKey.Key);
             return;
         }
 
@@ -140,7 +133,13 @@ public sealed partial class GenpopSystem
 
     private void OnExpired(EntityUid uid, GenpopIdCardComponent component, IdCardExpiredEvent args)
     {
-        if (!_sentences.Remove(uid, out var sentence) || !IsOriginalFile(sentence))
+        if (!_sentences.Remove(uid, out var sentence))
+            return;
+
+        if (TryComp<GenpopLockerComponent>(sentence.Locker, out var locker) && locker.LinkedId == uid)
+            _ui.CloseUi(sentence.Locker, GenpopLockerUiKey.Key);
+
+        if (!IsOriginalFile(sentence))
             return;
 
         _criminal.TryAddHistory(sentence.Key, Loc.GetString(sentence.Completion), sentence.Officer);

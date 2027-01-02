@@ -18,6 +18,13 @@ public sealed partial class CrayonSystem
             args.PushMarkup(Loc.GetString("ws-crayon-toy-sword-hint"));
     }
 
+    [SubscribeLocalEvent]
+    private void OnExamineToy(Entity<EnergySwordComponent> ent, ref ExaminedEvent args)
+    {
+        if (args.IsInDetailsRange && _swords.CanPaintToy(ent.Owner))
+            args.PushMarkup(Loc.GetString("ws-toy-sword-paint-instructions"));
+    }
+
     // Claim a reachable toy before the fallback crayon interaction draws on the floor.
     [SubscribeLocalEvent]
     private void OnStartPainting(Entity<CrayonComponent> ent, ref BeforeRangedInteractEvent args)
@@ -33,7 +40,7 @@ public sealed partial class CrayonSystem
         }
 
         _doAfter.TryStartDoAfter(new DoAfterArgs(EntityManager, args.User, 3f,
-            new PaintToySwordDoAfterEvent(), ent.Owner, target, ent.Owner)
+            new PaintToySwordDoAfterEvent(ent.Comp.Color), ent.Owner, target, ent.Owner)
         {
             NeedHand = true,
             BreakOnMove = true,
@@ -49,7 +56,7 @@ public sealed partial class CrayonSystem
             return;
 
         args.Handled = true;
-        _swords.PaintToy(target, ent.Comp.Color);
+        _swords.PaintToy(target, args.Pigment);
         _popup.PopupEntity(Loc.GetString("ws-crayon-toy-sword-painted"), target, args.User);
         if (ent.Comp.DeleteEmpty && _charges.IsEmpty(ent.Owner))
             UseUpCrayon(ent.Owner, args.User);

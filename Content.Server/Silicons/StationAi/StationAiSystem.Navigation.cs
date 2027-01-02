@@ -26,7 +26,7 @@ public sealed partial class StationAiSystem
 
         core.Comp.NextNavigationRequest = _timing.CurTime + TimeSpan.FromMilliseconds(350);
         if (!TryGetEntity(msg.Grid, out var grid) || !TryNavigate(actor, grid.Value, msg.Position))
-            _popups.PopupCursor(Loc.GetString("ws-station-ai-navigation-unavailable"), actor);
+            RaiseNetworkEvent(new StationAiNavigationDeniedEvent(), args.SenderSession);
     }
 
     internal bool TryNavigate(EntityUid actor, EntityUid grid, Vector2 position)
@@ -38,7 +38,8 @@ public sealed partial class StationAiSystem
             Transform(core).GridUid != grid || Transform(eye).MapID != Transform(core).MapID ||
             !TryComp<MapGridComponent>(grid, out var mapGrid) || !mapGrid.LocalAABB.Contains(position) ||
             !TryComp<BroadphaseComponent>(grid, out var broadphase) ||
-            _station.GetOwningStation(grid) is not { } station || _station.GetOwningStation(core) != station)
+            _station.GetOwningStation(grid) is not { } station ||
+            _station.GetOwningStation(core) != station || _station.GetOwningStation(actor) != station)
             return false;
 
         var target = new EntityCoordinates(grid, position);
@@ -55,7 +56,7 @@ public sealed partial class StationAiSystem
             TryComp<ApcPowerReceiverComponent>(source, out var power) && power.Powered &&
             HasComp<WiredNetworkComponent>(source) &&
             TryComp<DeviceNetworkComponent>(source, out var device) && device.NetIdEnum == DeviceNetIdDefaults.Wired &&
-            device.ReceiveFrequency != null && device.TransmitFrequency != null &&
+            HasCameraChannel(camera, device) &&
             _navigationNetwork.IsDeviceConnected((source, device));
 
         lock (_vision)
@@ -66,5 +67,27 @@ public sealed partial class StationAiSystem
 
         _xforms.SetCoordinates(eye, target);
         return true;
+    }
+
+    // A disconnected or retuned camera can still be an AI vision source. Navigation needs
+    // its actual surveillance channels, including the network selected on a constructed camera.
+    private bool HasCameraChannel(SurveillanceCameraComponent camera, DeviceNetworkComponent device)
+    {
+        if (device.TransmitFrequency is not { } output ||
+            device.ReceiveFrequency is not { } input ||
+            !ProtoMan.TryIndex(device.TransmitFrequencyId, out var tx) ||
+            tx.Frequency != output.FrequencyId)
+            return false;
+
+        if (ProtoMan.TryIndex(device.ReceiveFrequencyId, out var rx) && rx.Frequency == input.FrequencyId)
+            return true;
+
+        foreach (var channel in camera.AvailableNetworks)
+        {
+            if (ProtoMan.TryIndex(channel, out var configured) && configured.Frequency == input.FrequencyId)
+                return true;
+        }
+
+        return false;
     }
 }

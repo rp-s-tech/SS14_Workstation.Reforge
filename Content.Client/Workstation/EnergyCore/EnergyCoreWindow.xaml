@@ -1,0 +1,27 @@
+<controls:FancyWindow xmlns="https://spacestation14.io"
+                      xmlns:controls="clr-namespace:Content.Client.UserInterface.Controls"
+                      Title="{Loc 'ws-energy-core-ui-title'}" SetSize="438 316" MinSize="398 304">
+    <BoxContainer Orientation="Vertical" Margin="10" SeparationOverride="8">
+        <Label Name="TargetLabel" Text="{Loc 'ws-energy-core-ui-pending'}" StyleClasses="LabelBig" />
+        <PanelContainer StyleClasses="BackgroundDark" VerticalExpand="True">
+            <RichTextLabel Name="StatusLabel" Margin="8" VerticalAlignment="Center" />
+        </PanelContainer>
+        <BoxContainer>
+            <Label Text="{Loc 'ws-energy-core-ui-fuel'}" HorizontalExpand="True" />
+            <Label Name="FuelValue" />
+        </BoxContainer>
+        <BoxContainer>
+            <Label Text="{Loc 'ws-energy-core-ui-rate'}" HorizontalExpand="True" />
+            <Label Name="RateValue" />
+        </BoxContainer>
+        <BoxContainer>
+            <Label Text="{Loc 'ws-energy-core-ui-power'}" HorizontalExpand="True" />
+            <Label Name="PowerValue" />
+        </BoxContainer>
+        <controls:Separator StyleClasses="LowDivider" />
+        <BoxContainer SeparationOverride="8">
+            <Button Name="StartButton" Text="{Loc 'ws-energy-core-ui-start'}" HorizontalExpand="True" Disabled="True" />
+            <Button Name="StopButton" Text="{Loc 'ws-energy-core-ui-stop'}" HorizontalExpand="True" Disabled="True" />
+        </BoxContainer>
+    </BoxContainer>
+</controls:FancyWindow>

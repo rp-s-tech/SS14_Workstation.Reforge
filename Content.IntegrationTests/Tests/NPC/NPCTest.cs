@@ -1,7 +1,10 @@
 using System.Collections.Generic;
 using Content.IntegrationTests.Fixtures;
+using Content.Server.NPC;
 using Content.Server.NPC.HTN;
+using Content.Server.NPC.HTN.PrimitiveTasks.Operators;
 using Robust.Shared.GameObjects;
+using Robust.Shared.Map;
 using Robust.Shared.Prototypes;
 using Robust.Shared.Utility;
 
@@ -10,6 +13,33 @@ namespace Content.IntegrationTests.Tests.NPC;
 [TestFixture]
 public sealed class NPCTest : GameTest
 {
+    [Test]
+    public async Task DeletedMovementTargetRequiresReplanning()
+    {
+        await Pair.Server.WaitAssertion(() =>
+        {
+            var entities = Pair.Server.ResolveDependency<IEntityManager>();
+            var owner = entities.SpawnEntity(null, MapCoordinates.Nullspace);
+            try
+            {
+                var target = entities.SpawnEntity(null, MapCoordinates.Nullspace);
+                var move = new MoveToOperator();
+                move.Initialize(Pair.Server.ResolveDependency<IEntitySystemManager>().DependencyCollection);
+                var board = new NPCBlackboard();
+                board.SetValue(NPCBlackboard.Owner, owner);
+                board.SetValue(move.TargetKey, new EntityCoordinates(target, 0, 0));
+                entities.DeleteEntity(target);
+
+                move.Startup(board);
+                Assert.That(move.Update(board, 0f), Is.EqualTo(HTNOperatorStatus.Failed));
+            }
+            finally
+            {
+                entities.DeleteEntity(owner);
+            }
+        });
+    }
+
     [Test]
     public async Task CompoundRecursion()
     {

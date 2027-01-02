@@ -15,13 +15,22 @@ public sealed partial class StationAiSystem : SharedStationAiSystem
     [Dependency] private SpriteSystem _sprite = default!;
 
     private StationAiOverlay? _overlay;
+    private TimeSpan _deniedUntil;
 
-    public bool CanNavigate => _player.LocalEntity is { } actor && TryGetNavigationEye(actor, out _, out _);
+    public bool NavigationDenied => _timing.RealTime < _deniedUntil;
+
+    public bool CanNavigateTo(EntityUid grid) =>
+        _player.LocalEntity is { } actor &&
+        TryGetNavigationEye(actor, out _, out var core) &&
+        Transform(core).GridUid == grid;
 
     public void RequestNavigation(EntityUid grid, Vector2 position)
     {
-        if (CanNavigate)
+        if (CanNavigateTo(grid))
+        {
+            _deniedUntil = TimeSpan.Zero;
             RaiseNetworkEvent(new StationAiNavigationEvent(GetNetEntity(grid), position));
+        }
     }
 
     public override void Initialize()
@@ -29,6 +38,8 @@ public sealed partial class StationAiSystem : SharedStationAiSystem
         base.Initialize();
         InitializeAirlock();
         InitializePowerToggle();
+        SubscribeNetworkEvent<StationAiNavigationDeniedEvent>(_ =>
+            _deniedUntil = _timing.RealTime + TimeSpan.FromSeconds(3));
     }
 
     [SubscribeLocalEvent]

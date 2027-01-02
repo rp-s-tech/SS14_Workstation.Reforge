@@ -68,7 +68,7 @@ public sealed partial class ActivatableUISystem : EntitySystem
         if (ent.Comp.AdminOnly && !_admin.IsAdmin(user))
             return false;
 
-        if (ent.Comp.SingleUser && ent.Comp.CurrentSingleUser != null && user != ent.Comp.CurrentSingleUser)
+        if (RequiresExclusiveUser(ent) && ent.Comp.CurrentSingleUser != null && user != ent.Comp.CurrentSingleUser)
         {
             var message = Loc.GetString("machine-already-in-use", ("machine", ent));
             _popup.PopupEntity(message, ent, user);
@@ -104,7 +104,7 @@ public sealed partial class ActivatableUISystem : EntitySystem
         if (!Resolve(uiEnt, ref uiEnt.Comp))
             return;
 
-        if (!uiEnt.Comp.SingleUser)
+        if (!RequiresExclusiveUser((uiEnt.Owner, uiEnt.Comp)))
             return;
 
         uiEnt.Comp.CurrentSingleUser = user;

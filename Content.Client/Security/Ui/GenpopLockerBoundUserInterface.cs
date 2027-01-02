@@ -1,5 +1,6 @@
 using Content.Shared.Security.Components;
 using JetBrains.Annotations;
+using Robust.Client.UserInterface;
 
 namespace Content.Client.Security.Ui;
 
@@ -7,10 +8,20 @@ namespace Content.Client.Security.Ui;
 public sealed class GenpopLockerBoundUserInterface(EntityUid owner, Enum uiKey) : BoundUserInterface(owner, uiKey)
 {
     private GenpopLockerMenu? _menu;
+    private GenpopManagementWindow? _management;
 
     protected override void Open()
     {
         base.Open();
+
+        if (EntMan.TryGetComponent<GenpopLockerComponent>(Owner, out var locker) &&
+            locker.LinkedId is { } linked)
+        {
+            _management = this.CreateWindow<GenpopManagementWindow>();
+            _management.OnRequest += SendMessage;
+            _management.Load(EntMan.GetNetEntity(linked));
+            return;
+        }
 
         _menu = new(Owner, EntMan);
 
@@ -27,6 +38,12 @@ public sealed class GenpopLockerBoundUserInterface(EntityUid owner, Enum uiKey) 
         _menu.OpenCentered();
     }
 
+    protected override void ReceiveMessage(BoundUserInterfaceMessage message)
+    {
+        if (message is GenpopManageState state)
+            _management?.Display(state);
+    }
+
     protected override void Dispose(bool disposing)
     {
         base.Dispose(disposing);
@@ -34,6 +51,7 @@ public sealed class GenpopLockerBoundUserInterface(EntityUid owner, Enum uiKey) 
             return;
         _menu?.Orphan();
         _menu = null;
+        _management = null;
     }
 }
 

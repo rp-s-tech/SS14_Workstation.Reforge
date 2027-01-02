@@ -150,14 +150,22 @@ public abstract partial class SharedGenpopSystem : EntitySystem
 
         var user = args.User;
         var card = ent.Comp.LinkedId.Value;
-        bool CanManage() => ent.Comp.LinkedId == card && AccessReader.IsAllowed(user, ent)
-            && CanManageSentence(card, user);
+        bool CanManage() => ent.Comp.LinkedId == card &&
+            !EntityManager.IsQueuedForDeletion(card) &&
+            TryComp<ExpireIdCardComponent>(card, out var current) && current == expire &&
+            TryComp<GenpopIdCardComponent>(card, out var sentence) && sentence == genpopId &&
+            AccessReader.IsAllowed(user, ent) && CanManageSentence(ent.Owner, card, user);
+        bool IsActive() => !expire.Expired && (expire.ExpireTime is not { } end ||
+            GetRemainingSentenceTime((card, expire), end) > TimeSpan.Zero);
         var hasAccess = CanManage();
+        if (hasAccess && IsActive())
+            AddSentenceManagement(ent, user, card, args.Verbs);
+
         args.Verbs.Add(new Verb // End sentence early.
         {
             Act = () =>
             {
-                if (!CanManage() || expire.Expired)
+                if (!CanManage() || !IsActive())
                     return;
                 OnSentenceAction(card, user, "ws-genpop-early");
                 IdCard.ExpireId((card, expire));
@@ -166,7 +174,7 @@ public abstract partial class SharedGenpopSystem : EntitySystem
             Text = Loc.GetString("genpop-locker-action-end-early"),
             Impact = LogImpact.Medium,
             DoContactInteraction = true,
-            Disabled = !hasAccess,
+            Disabled = !hasAccess || !IsActive(),
         });
 
         args.Verbs.Add(new Verb // Cancel Sentence.
@@ -185,21 +193,17 @@ public abstract partial class SharedGenpopSystem : EntitySystem
             Disabled = !hasAccess,
         });
 
-        if (expire.ExpireTime is not { } expireTime)
+        if (expire.ExpireTime is not { } expireTime || !IsActive() || genpopId.SentenceDuration <= TimeSpan.Zero)
             return;
 
         var remaining = GetRemainingSentenceTime((ent.Comp.LinkedId.Value, expire), expireTime);
         var servedTime = 1 - remaining.TotalSeconds / genpopId.SentenceDuration.TotalSeconds;
 
-        // Can't reset it after its expired.
-        if (expire.Expired)
-            return;
-
         args.Verbs.Add(new Verb // Reset Sentence.
         {
             Act = () =>
             {
-                if (!CanManage() || expire.Expired)
+                if (!CanManage() || !IsActive())
                     return;
                 var pauseTime = MetaDataSystem.GetPauseTime(card);
                 IdCard.SetExpireTime((card, expire), Timing.CurTime - pauseTime + genpopId.SentenceDuration);
@@ -261,7 +265,7 @@ public abstract partial class SharedGenpopSystem : EntitySystem
                 var served = ent.Comp.SentenceDuration - GetRemainingSentenceTime((ent.Owner, expireIdCard), expireTime);
 
                 args.PushText(Loc.GetString("genpop-prisoner-id-examine-wait",
-                    ("minutes", served.Minutes),
+                    ("minutes", (long) served.TotalMinutes),
                     ("seconds", served.Seconds),
                     ("sentence", sentence.TotalMinutes),
                     ("crime", ent.Comp.Crime)));
@@ -277,7 +281,10 @@ public abstract partial class SharedGenpopSystem : EntitySystem
     protected virtual bool ValidateRecord(Entity<GenpopLockerComponent> ent, EntityUid actor,
         GenpopLockerIdConfiguredMessage args) => true;
 
-    protected virtual bool CanManageSentence(EntityUid card, EntityUid actor) => true;
+    protected virtual bool CanManageSentence(EntityUid locker, EntityUid card, EntityUid actor) => true;
+
+    protected virtual void AddSentenceManagement(Entity<GenpopLockerComponent> ent, EntityUid actor,
+        EntityUid card, SortedSet<Verb> verbs) { }
 
     protected virtual void OnSentenceAction(EntityUid card, EntityUid actor, string action) { }
 

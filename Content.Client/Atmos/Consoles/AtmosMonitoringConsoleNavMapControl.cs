@@ -43,6 +43,7 @@ public sealed partial class AtmosMonitoringConsoleNavMapControl : NavMapControl
     {
         base.UpdateNavMap();
 
+        _atmosPipeNetwork.Clear();
         if (!_entManager.TryGetComponent<AtmosMonitoringConsoleComponent>(Owner, out var console))
             return;
 

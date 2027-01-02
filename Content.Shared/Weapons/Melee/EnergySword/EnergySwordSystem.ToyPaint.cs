@@ -25,4 +25,15 @@ public sealed partial class EnergySwordSystem
 }
 
 [Serializable, NetSerializable]
-public sealed partial class PaintToySwordDoAfterEvent : SimpleDoAfterEvent;
+public sealed partial class PaintToySwordDoAfterEvent : DoAfterEvent
+{
+    // The rainbow crayon's palette can stay open while the player paints.
+    public readonly Color Pigment;
+
+    public PaintToySwordDoAfterEvent(Color pigment)
+    {
+        Pigment = pigment;
+    }
+
+    public override DoAfterEvent Clone() => new PaintToySwordDoAfterEvent(Pigment);
+}

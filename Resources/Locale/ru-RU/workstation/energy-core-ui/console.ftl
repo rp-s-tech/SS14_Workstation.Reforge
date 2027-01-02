@@ -1,0 +1,23 @@
+ws-energy-core-ui-title = Управление энергоядром
+ws-energy-core-ui-pending = Ожидание показаний…
+ws-energy-core-ui-target = Энергоядро № { $id }
+ws-energy-core-ui-disconnected = Нет связи с ядром
+ws-energy-core-ui-unknown = —
+ws-energy-core-ui-fuel = Фрезон на входе
+ws-energy-core-ui-rate = Расход при работе
+ws-energy-core-ui-power = Доступная мощность
+ws-energy-core-ui-moles = { $value } { units-mole }
+ws-energy-core-ui-flow = { $value } { units-mole }/с
+ws-energy-core-ui-watts = { POWERWATTS($value) }
+ws-energy-core-ui-start = Запустить
+ws-energy-core-ui-stop = Остановить
+
+ws-energy-core-ui-ready = Ядро готово к запуску.
+ws-energy-core-ui-running = Ядро работает и питает сеть.
+ws-energy-core-ui-no-link = Свяжите консоль с ядром на той же сетке с помощью мультитула.
+ws-energy-core-ui-ambiguous = Лишние подключения. Оставьте одну связь между консолью и ядром.
+ws-energy-core-ui-no-pipe = Подведите трубу с фрезоном к ядру с южной стороны.
+ws-energy-core-ui-no-fuel = Для работы недостаточно фрезона. Проверьте подачу газа.
+ws-energy-core-ui-unanchored = Закрепите ядро и консоль на полу.
+ws-energy-core-ui-no-power = Восстановите питание консоли.
+ws-energy-core-ui-no-cable = Проложите высоковольтный кабель под ядром.

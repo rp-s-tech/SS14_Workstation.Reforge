@@ -1,0 +1,23 @@
+ws-energy-core-ui-title = Energy core control
+ws-energy-core-ui-pending = Waiting for readings…
+ws-energy-core-ui-target = Energy core #{ $id }
+ws-energy-core-ui-disconnected = No core connected
+ws-energy-core-ui-unknown = —
+ws-energy-core-ui-fuel = Frezon at inlet
+ws-energy-core-ui-rate = Consumption while running
+ws-energy-core-ui-power = Available power
+ws-energy-core-ui-moles = { $value } { units-mole }
+ws-energy-core-ui-flow = { $value } { units-mole }/s
+ws-energy-core-ui-watts = { POWERWATTS($value) }
+ws-energy-core-ui-start = Start
+ws-energy-core-ui-stop = Stop
+
+ws-energy-core-ui-ready = The core is ready to start.
+ws-energy-core-ui-running = The core is running and supplying power to the grid.
+ws-energy-core-ui-no-link = Use a multitool to link this console to a core on the same grid.
+ws-energy-core-ui-ambiguous = Too many connections. Keep a single link between the console and the core.
+ws-energy-core-ui-no-pipe = Connect a frezon pipe to the south side of the core.
+ws-energy-core-ui-no-fuel = Not enough frezon to run the core. Check the gas supply.
+ws-energy-core-ui-unanchored = Anchor the core and the console to the floor.
+ws-energy-core-ui-no-power = Restore power to the console.
+ws-energy-core-ui-no-cable = Run a high-voltage cable under the core.

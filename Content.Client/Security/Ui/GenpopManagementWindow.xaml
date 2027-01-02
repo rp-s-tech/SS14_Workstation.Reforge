@@ -1,0 +1,34 @@
+<controls:FancyWindow xmlns="https://spacestation14.io"
+                      xmlns:controls="clr-namespace:Content.Client.UserInterface.Controls"
+                      Title="{Loc 'ws-genpop-manage'}" SetSize="510 320" MinSize="480 300">
+    <BoxContainer Orientation="Vertical" Margin="12" SeparationOverride="8">
+        <ScrollContainer VerticalExpand="True" HScrollEnabled="False">
+            <BoxContainer Orientation="Vertical" SeparationOverride="6">
+                <RichTextLabel Name="Prisoner" StyleClasses="LabelBig" />
+                <RichTextLabel Name="Charge" />
+                <Label Name="Duration" />
+            </BoxContainer>
+        </ScrollContainer>
+        <BoxContainer SeparationOverride="8">
+            <Label Name="Remaining" HorizontalExpand="True" VerticalAlignment="Center"
+                   Text="{Loc 'ws-genpop-waiting'}" />
+            <Button Name="Refresh" Text="{Loc 'ws-genpop-refresh'}" Disabled="True" />
+        </BoxContainer>
+        <controls:Separator StyleClasses="LowDivider" />
+        <BoxContainer Name="Extension" SeparationOverride="8" Visible="False">
+            <Label Name="ExtensionLabel" VerticalAlignment="Center" />
+            <LineEdit Name="Minutes" HorizontalExpand="True" />
+            <Button Name="Extend" Text="{Loc 'ws-genpop-extend'}" Disabled="True" />
+        </BoxContainer>
+        <BoxContainer Name="Actions" SeparationOverride="8">
+            <Button Name="PrintCopy" Text="{Loc 'ws-genpop-print-copy'}" Disabled="True" />
+            <Control HorizontalExpand="True" />
+            <Button Name="Release" Text="{Loc 'ws-genpop-release'}" Disabled="True" />
+        </BoxContainer>
+        <BoxContainer Name="Confirmation" SeparationOverride="8" Visible="False">
+            <Label Text="{Loc 'ws-genpop-release-question'}" HorizontalExpand="True" VerticalAlignment="Center" />
+            <Button Name="Back" Text="{Loc 'ws-genpop-back'}" />
+            <Button Name="Confirm" Text="{Loc 'ws-genpop-confirm'}" />
+        </BoxContainer>
+    </BoxContainer>
+</controls:FancyWindow>

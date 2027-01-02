@@ -46,11 +46,11 @@ public sealed partial class AtmosMonitoringConsoleComponent : Component
     public Color NavMapWallColor;
 
     /// <summary>
-    /// The next time this component is dirtied, it will force the full state
-    /// to be sent to the client, instead of just the delta state
+    /// A client whose baseline predates the last grid change cannot use a pipe delta.
+    /// This tick applies independently to each recipient, including retransmissions.
     /// </summary>
     [ViewVariables]
-    public bool ForceFullUpdate = false;
+    public GameTick ForceFullUpdateTick;
 }
 
 [Serializable, NetSerializable]

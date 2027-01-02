@@ -1,0 +1,17 @@
+- type: entity
+  parent: PaperOffice
+  id: WorkstationLegalSentenceReview
+  name: sentence review request
+  description: An internal affairs form for requesting a review of a sentence by the head of security.
+  components:
+  - type: Paper
+    content: ws-legal-sentence-review
+
+- type: entity
+  parent: PaperOffice
+  id: WorkstationLegalCentComRequest
+  name: internal affairs request to Central Command
+  description: Fill in the request, sign it and send it by fax to Central Command.
+  components:
+  - type: Paper
+    content: ws-legal-centcom-request

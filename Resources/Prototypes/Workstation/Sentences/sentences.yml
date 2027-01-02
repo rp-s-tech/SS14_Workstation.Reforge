@@ -1,0 +1,8 @@
+- type: entity
+  parent: PaperOffice
+  id: WorkstationSentencePaper
+  name: brig sentence
+  description: A signed sentencing document issued by the station's security department.
+  components:
+  - type: Paper
+    editingDisabled: true

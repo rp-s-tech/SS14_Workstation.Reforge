@@ -134,6 +134,13 @@ public sealed partial class MoveToOperator : HTNOperator, IHtnConditionalShutdow
         var targetCoordinates = blackboard.GetValue<EntityCoordinates>(TargetKey);
         var uid = blackboard.GetValue<EntityUid>(NPCBlackboard.Owner);
 
+        // The target may have disappeared since planning. Let Update fail and replan.
+        if (!targetCoordinates.IsValid(_entManager))
+        {
+            _steering.Unregister(uid);
+            return;
+        }
+
         // Re-use the path we may have if applicable.
         var comp = _steering.Register(uid, targetCoordinates);
         comp.ArriveOnLineOfSight = StopOnLineOfSight;

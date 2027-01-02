@@ -97,6 +97,7 @@ public partial class NavMapControl : MapGridControl
     };
 
     private readonly PanelContainer _topPanel;
+    private bool _showingDenial;
 
     private readonly Label _navigationHint = new()
     {
@@ -150,12 +151,15 @@ public partial class NavMapControl : MapGridControl
             {
                 new BoxContainer()
                 {
-                    Orientation = BoxContainer.LayoutOrientation.Horizontal,
+                    Orientation = BoxContainer.LayoutOrientation.Vertical,
                     Children =
                     {
-                        _zoom,
-                        _beacons,
-                        _recenter
+                        new BoxContainer
+                        {
+                            Orientation = BoxContainer.LayoutOrientation.Horizontal,
+                            Children = { _zoom, _beacons, _recenter },
+                        },
+                        _navigationHint,
                     }
                 }
             }
@@ -168,7 +172,6 @@ public partial class NavMapControl : MapGridControl
             Children =
             {
                 _topPanel,
-                _navigationHint,
                 new Control()
                 {
                     Name = "DrawingControl",
@@ -214,18 +217,24 @@ public partial class NavMapControl : MapGridControl
         TrackedEntities.Clear();
     }
 
-    protected override void KeyBindUp(GUIBoundKeyEventArgs args)
+    protected override void KeyBindDown(GUIBoundKeyEventArgs args)
     {
-        base.KeyBindUp(args);
-
+        // Consume alt-use before it can also activate a world object beneath the map.
         if (args.Function == ContentKeyFunctions.AltActivateItemInWorld &&
-            MapUid is { } grid && _physics != null && MinimapScale > 0 && _stationAi.CanNavigate)
+            MapUid is { } grid && _physics != null && MinimapScale > 0 && _stationAi.CanNavigateTo(grid))
         {
             var position = InverseMapPosition(args.PointerLocation.Position - GlobalPixelPosition);
             _stationAi.RequestNavigation(grid, position + _physics.LocalCenter);
             args.Handle();
             return;
         }
+
+        base.KeyBindDown(args);
+    }
+
+    protected override void KeyBindUp(GUIBoundKeyEventArgs args)
+    {
+        base.KeyBindUp(args);
 
         if (args.Function == EngineKeyFunctions.UIClick)
         {
@@ -497,11 +506,15 @@ public partial class NavMapControl : MapGridControl
         {
             _updateTimer -= UpdateTime;
 
-            var canNavigate = MapUid != null && _stationAi.CanNavigate;
-            if (canNavigate && !_navigationHint.Visible)
+            var canNavigate = MapUid is { } grid && _stationAi.CanNavigateTo(grid);
+            if (canNavigate && (!_navigationHint.Visible || _showingDenial != _stationAi.NavigationDenied))
             {
+                _showingDenial = _stationAi.NavigationDenied;
                 var key = IoCManager.Resolve<IInputManager>().GetKeyFunctionButtonString(ContentKeyFunctions.AltActivateItemInWorld);
-                _navigationHint.Text = Loc.GetString("ws-station-ai-navigation-hint", ("key", key));
+                _navigationHint.Modulate = _showingDenial ? Color.Orange : Color.White;
+                _navigationHint.Text = _showingDenial
+                    ? Loc.GetString("ws-station-ai-navigation-unavailable")
+                    : Loc.GetString("ws-station-ai-navigation-hint", ("key", key));
             }
             _navigationHint.Visible = canNavigate;
 

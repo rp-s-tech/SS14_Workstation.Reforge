@@ -1,4 +1,5 @@
 #nullable enable
+using System.Linq;
 using Content.IntegrationTests.Fixtures.Attributes;
 using Content.IntegrationTests.Tests.Interaction;
 using Content.Shared.Charges.Systems;
@@ -66,6 +67,68 @@ public sealed class ToySwordPaletteTest : InteractionTest
         await RunTicks(5);
         Assert.That(SEntMan.Deleted(crayon), Is.True);
         Assert.That(SComp<EnergySwordComponent>(sword).ActivatedColor, Is.EqualTo(Color.White));
+    }
+
+    [Test]
+    public async Task ReplacingCrayonCancelsWithoutChargingEitherItem()
+    {
+        var sword = ToServer(await SpawnTarget("ToySword"));
+        var original = SComp<EnergySwordComponent>(sword).ActivatedColor;
+        var first = ToServer(await PlaceInHands("CrayonBlack"));
+        var before = _charges.GetCurrentCharges(first);
+        await Interact(awaitDoAfters: false);
+        var action = ActiveDoAfters.Single();
+
+        await Drop();
+        var second = ToServer(await PlaceInHands("CrayonWhite"));
+        var secondBefore = _charges.GetCurrentCharges(second);
+        await RunTicks(5);
+
+        Assert.That(action.Cancelled);
+        Assert.That(_charges.GetCurrentCharges(first), Is.EqualTo(before));
+        Assert.That(_charges.GetCurrentCharges(second), Is.EqualTo(secondBefore));
+        Assert.That(SComp<EnergySwordComponent>(sword).ActivatedColor, Is.EqualTo(original));
+    }
+
+    [Test]
+    public async Task ReplacingTargetAtSamePositionCancelsPainting()
+    {
+        var original = ToServer(await SpawnTarget("ToySword"));
+        var crayon = ToServer(await PlaceInHands("CrayonBlack"));
+        var before = _charges.GetCurrentCharges(crayon);
+        await Interact(awaitDoAfters: false);
+        var action = ActiveDoAfters.Single();
+
+        await Server.WaitPost(() => SEntMan.DeleteEntity(original));
+        var replacement = ToServer(await SpawnTarget("ToySword"));
+        Assert.That(action.Cancelled);
+        Assert.That(_charges.GetCurrentCharges(crayon), Is.EqualTo(before));
+        Assert.That(SComp<EnergySwordComponent>(replacement).ActivatedColor, Is.Not.EqualTo(Color.Black));
+    }
+
+    [Test]
+    public async Task RainbowSelectionDuringPaintingAppliesToNextCoat()
+    {
+        var sword = ToServer(await SpawnTarget("ToySword"));
+        var crayon = await PlaceInHands("CrayonRainbow");
+        var serverCrayon = ToServer(crayon);
+        var before = _charges.GetCurrentCharges(serverCrayon);
+        await UseInHand();
+        await RunTicks(5);
+        await SendBui(CrayonUiKey.Key, new CrayonColorMessage(Color.Black), crayon);
+        Assert.That(SComp<CrayonComponent>(serverCrayon).Color, Is.EqualTo(Color.Black));
+
+        await Interact(awaitDoAfters: false);
+        Assert.That(ActiveDoAfters.Count(), Is.EqualTo(1));
+        await SendBui(CrayonUiKey.Key, new CrayonColorMessage(Color.White), crayon);
+        Assert.That(SComp<CrayonComponent>(serverCrayon).Color, Is.EqualTo(Color.White));
+        await AwaitDoAfters();
+        Assert.That(SComp<EnergySwordComponent>(sword).ActivatedColor, Is.EqualTo(Color.Black));
+        Assert.That(_charges.GetCurrentCharges(serverCrayon), Is.EqualTo(before - 1));
+
+        await Interact();
+        Assert.That(SComp<EnergySwordComponent>(sword).ActivatedColor, Is.EqualTo(Color.White));
+        Assert.That(_charges.GetCurrentCharges(serverCrayon), Is.EqualTo(before - 2));
     }
 
     [Test]

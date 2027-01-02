@@ -12,3 +12,8 @@ public sealed class StationAiNavigationEvent(NetEntity grid, Vector2 position) :
     public readonly NetEntity Grid = grid;
     public readonly Vector2 Position = position;
 }
+
+[Serializable, NetSerializable]
+public sealed class StationAiNavigationDeniedEvent : EntityEventArgs
+{
+}

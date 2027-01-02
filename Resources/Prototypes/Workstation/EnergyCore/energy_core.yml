@@ -1,0 +1,104 @@
+# Experimental equipment. No round-start placement, production recipe or cargo order.
+- type: sourcePort
+  id: WorkstationEnergyCoreOutput
+  name: ws-energy-core-port-output
+  description: ws-energy-core-port-output-desc
+  defaultLinks: [ WorkstationEnergyCoreInput ]
+
+- type: sinkPort
+  id: WorkstationEnergyCoreInput
+  name: ws-energy-core-port-input
+  description: ws-energy-core-port-input-desc
+
+- type: entity
+  parent: [ BaseMachine, BaseMachineDestructible ]
+  id: WorkstationEnergyCore
+  name: experimental energy core
+  description: Generates electricity from frezon. Connect the gas pipe on the south side and run a high-voltage cable underneath.
+  components:
+  - type: WorkstationEnergyCore
+  - type: DeviceLinkSink
+    ports:
+    - WorkstationEnergyCoreInput
+  - type: NodeContainer
+    examinable: true
+    nodes:
+      pipe:
+        !type:PipeNode
+        nodeGroupID: Pipe
+        pipeDirection: South
+      output:
+        !type:CableDeviceNode
+        nodeGroupID: HVPower
+  - type: PowerSupplier
+    node: output
+    enabled: false
+    supplyRate: 0
+  - type: PowerMonitoringDevice
+    group: Generator
+    loadNode: output
+    sprite: Structures/Power/Generation/teg.rsi
+    state: static
+  - type: Sprite
+    sprite: Structures/Power/Generation/teg.rsi
+    layers:
+    - state: teg
+      color: "#a6deff"
+    - state: teg_mid
+      visible: false
+      shader: unshaded
+      map: [ "enum.PowerDeviceVisualLayers.Powered" ]
+    - state: teg-op11
+      visible: false
+      shader: unshaded
+      map: [ "enum.TegVisualLayers.PowerOutput" ]
+  - type: Appearance
+  - type: GenericVisualizer
+    visuals:
+      enum.PowerDeviceVisuals.Powered:
+        enum.PowerDeviceVisualLayers.Powered:
+          True: { visible: true }
+          False: { visible: false }
+        enum.TegVisualLayers.PowerOutput:
+          True: { visible: true }
+          False: { visible: false }
+
+- type: entity
+  parent: BaseComputer
+  id: WorkstationEnergyCoreConsole
+  name: energy core control console
+  description: Controls a single experimental energy core. Link the console to the core with a multitool.
+  components:
+  - type: WorkstationEnergyConsole
+  - type: Computer
+    board: WorkstationEnergyCoreConsoleCircuitboard
+  - type: ComputerVisuals
+    stateScreen: power_monitor
+    stateKeys: power_key
+  - type: PointLight
+    color: "#78d8ff"
+  - type: DeviceLinkSource
+    ports:
+    - WorkstationEnergyCoreOutput
+  - type: AccessReader
+    access: [[ "Engineering" ]]
+  - type: ActivatableUI
+    key: enum.WorkstationEnergyConsoleUiKey.Key
+    blockSpectators: true
+  - type: UserInterface
+    interfaces:
+      enum.WorkstationEnergyConsoleUiKey.Key:
+        type: WorkstationEnergyConsoleBoundUserInterface
+      enum.WiresUiKey.Key:
+        type: WiresBoundUserInterface
+
+- type: entity
+  parent: BaseComputerCircuitboard
+  id: WorkstationEnergyCoreConsoleCircuitboard
+  name: energy core control console board
+  description: A printed circuit board for an energy core control console.
+  components:
+  - type: Sprite
+    state: cpu_engineering
+  - type: ComputerBoard
+    prototype: WorkstationEnergyCoreConsole
