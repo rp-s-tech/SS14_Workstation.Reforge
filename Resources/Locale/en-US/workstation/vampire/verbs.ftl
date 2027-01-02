@@ -1,0 +1,12 @@
+ws-vampire-verb-status = Check status
+ws-vampire-hint-status = Check your role and current objective.
+ws-vampire-verb-feed = Drink blood
+ws-vampire-hint-feed = Drink 20 units of blood over 5 seconds. The target can be bitten again after a minute.
+ws-vampire-verb-bind = Enthrall
+ws-vampire-hint-bind = Turn a victim you have bitten into a thrall over 8 seconds. Costs 40 units of blood.
+ws-vampire-verb-hypnotize = Hypnotize
+ws-vampire-hint-hypnotize = Spend 2 seconds putting the target into a 4-second trance. Costs 20 units of blood.
+ws-vampire-verb-rejuvenate = Rejuvenate
+ws-vampire-hint-rejuvenate = Heal up to 20 damage over 3 seconds. Costs 20 units of blood.
+ws-vampire-verb-cleanse = Cleanse vampiric influence
+ws-vampire-hint-cleanse = Free a thrall from the vampire's control over 6 seconds.

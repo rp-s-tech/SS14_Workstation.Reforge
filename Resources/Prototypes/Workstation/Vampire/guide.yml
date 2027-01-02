@@ -1,0 +1,4 @@
+- type: guideEntry
+  id: WorkstationVampire
+  name: ws-vampire-name
+  text: "/ServerInfo/Guidebook/Workstation/Vampire.xml"

@@ -1,0 +1,97 @@
+- type: gamePreset
+  id: WorkstationVampire
+  name: ws-vampire-name
+  description: ws-vampire-description
+  showInVote: false
+  minPlayers: 5
+  rules:
+  - WorkstationVampireRule
+  - BasicStationEventScheduler
+
+- type: entity
+  parent: BaseGameRule
+  id: WorkstationVampireRule
+  components:
+  - type: GameRule
+    minPlayers: 5
+  - type: VampireRule
+  - type: AntagSelection
+    selectionTime: RuleStarted
+    agentName: ws-vampire-agent-name
+    antags:
+    - !type:FixedAntagCount
+      proto: WorkstationVampire
+      count: 1
+
+- type: antag
+  id: WorkstationVampire
+  name: ws-vampire-role
+  objective: ws-vampire-objective
+  guides: [ WorkstationVampire ]
+  antagonist: true
+  setPreference: true
+  tags: [ OnStation, Roundstart ]
+  requirements:
+  - !type:OverallPlaytimeRequirement
+    time: 20h
+
+- type: antagSpecifier
+  id: WorkstationVampire
+  parent: RestrictedAntag
+  prefRoles: [ WorkstationVampire ]
+  mindRoles: [ MindRoleWorkstationVampire ]
+  jobBlacklist:
+  - Chaplain
+  - IAA
+  - Brigmedic
+  - SeniorOfficer
+  - WorkstationCentComOperator
+  whitelist:
+    requireAll: true
+    components:
+    - Hands
+    - MobState
+    - HumanoidProfile
+    - Bloodstream
+  blacklist:
+    components:
+    - AntagImmune
+    - MindShield
+  briefing:
+    text: ws-vampire-greeting
+    color: Plum
+
+- type: entity
+  parent: BaseMindRoleAntag
+  id: MindRoleWorkstationVampire
+  components:
+  - type: MindRole
+    antagPrototype: WorkstationVampire
+    exclusiveAntag: true
+    roleType: SoloAntagonist
+    subtype: ws-vampire-role
+  - type: RoleBriefing
+    briefing: ws-vampire-objective
+  - type: VampireBriefing
+
+- type: antag
+  id: WorkstationThrall
+  name: ws-thrall-role
+  objective: ws-thrall-objective
+  guides: [ WorkstationVampire ]
+  antagonist: true
+  setPreference: false
+  tags: [ OnStation, Converted ]
+
+- type: entity
+  parent: BaseMindRoleAntag
+  id: MindRoleWorkstationThrall
+  components:
+  - type: MindRole
+    antagPrototype: WorkstationThrall
+    exclusiveAntag: true
+    roleType: TeamAntagonist
+    subtype: ws-thrall-role
+  - type: RoleBriefing
+    briefing: ws-thrall-objective
+  - type: VampireBriefing

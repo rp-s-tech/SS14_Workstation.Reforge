@@ -1,0 +1,12 @@
+ws-vampire-verb-status = Проверить состояние
+ws-vampire-hint-status = Узнать свою роль и текущую цель.
+ws-vampire-verb-feed = Пить кровь
+ws-vampire-hint-feed = Выпить 20 единиц крови за 5 секунд. Повторный укус возможен через минуту.
+ws-vampire-verb-bind = Поработить
+ws-vampire-hint-bind = Обратить укушенную жертву в слугу за 8 секунд. Требуется 40 единиц крови.
+ws-vampire-verb-hypnotize = Загипнотизировать
+ws-vampire-hint-hypnotize = За 2 секунды погрузить жертву в транс на 4 секунды. Требуется 20 единиц крови.
+ws-vampire-verb-rejuvenate = Омолодиться
+ws-vampire-hint-rejuvenate = Исцелить до 20 единиц урона за 3 секунды. Требуется 20 единиц крови.
+ws-vampire-verb-cleanse = Очистить от влияния вампира
+ws-vampire-hint-cleanse = Освободить слугу от власти вампира за 6 секунд.

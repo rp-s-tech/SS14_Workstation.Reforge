@@ -1,0 +1,9 @@
+ws-vampire-no-candidate = No eligible volunteers for the vampire role.
+ws-vampire-cleansed = You freed the thrall.
+ws-thrall-status = Your master is { $master }.
+ws-vampire-status = Blood reserve — { $blood }. Drained — { $total }/100. Victims — { $victims }/3. Thrall — { $thrall }.
+ws-thrall-present = present
+ws-thrall-absent = absent
+ws-vampire-won = Vampire victory! Blood drained — { $total }. Victims — { $victims }.
+ws-vampire-lost = Vampire defeat. Blood drained — { $total }. Victims — { $victims }.
+ws-vampire-servant = Vampire thrall — { $servant }.

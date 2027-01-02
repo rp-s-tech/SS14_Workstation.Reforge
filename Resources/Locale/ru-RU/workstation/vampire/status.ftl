@@ -1,0 +1,9 @@
+ws-vampire-no-candidate = Нет подходящих добровольцев на роль вампира.
+ws-vampire-cleansed = Вы освободили слугу.
+ws-thrall-status = Ваш хозяин — { $master }.
+ws-vampire-status = Запас крови — { $blood }. Выпито — { $total }/100. Жертвы — { $victims }/3. Слуга — { $thrall }.
+ws-thrall-present = есть
+ws-thrall-absent = нет
+ws-vampire-won = Вампир победил! Выпито крови — { $total }. Жертв — { $victims }.
+ws-vampire-lost = Вампир проиграл. Выпито крови — { $total }. Жертв — { $victims }.
+ws-vampire-servant = Слуга вампира — { $servant }.
