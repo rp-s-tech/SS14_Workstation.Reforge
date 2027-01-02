@@ -300,43 +300,55 @@ def main():
     args = parser.parse_args()
     head, baseline = originals()
     paths = {p.relative_to(ROOT).as_posix(): p for p in INFO.rglob('*.xml')}
-    errors = [f'missing from disk or HEAD: {p}' for p in sorted(paths.keys() ^ baseline.keys())]
+    # Original translations must match HEAD. New Workstation pages have no
+    # upstream counterpart, but must be registered and pass the same parser.
+    additions = {p for p in paths.keys() - baseline.keys()
+                 if p.startswith('Resources/ServerInfo/Guidebook/Workstation/')}
+    errors = [f'missing from disk or HEAD: {p}' for p in sorted((paths.keys() ^ baseline.keys()) - additions)]
     guides = defaultdict(set)
     ids = prototypes(paths, errors, guides)
     local_pages = {}
     inherited, review, formatting = [], [], []
     counts = Counter()
     pending = set()
-    for key in sorted(paths.keys() & baseline.keys()):
+    for key in sorted((paths.keys() & baseline.keys()) | additions):
         raw = paths[key].read_bytes()
         page = raw.decode('utf-8-sig').replace('\r\n', '\n')
         if args.compare is not None:
             local_pages[key] = hashlib.sha256(raw).hexdigest(), visible_words(page)
         short = key.removeprefix('Resources/ServerInfo/')
-        counts['changed'] += page != baseline[key]
-        old, before, previous, _, original = parse(baseline[key])
+        counts['changed'] += page != baseline.get(key)
+        old, before, previous, _, original = parse(baseline.get(key, ''))
         controls, after, refs, issues, phrases = parse(page)
+        if key in additions:
+            if not guides.get(key):
+                errors.append(f'{short} missing guide entry')
+            if not any(kind == 'body' and re.search(r'[А-Яа-яЁё]', s) for _, kind, s in phrases):
+                errors.append(f'{short} missing Russian body text')
         if re.search(r'[\0\ufffd]|^(?:<<<<<<< |=======\s*$|>>>>>>> )', page, re.M):
             errors.append(f'{short} damaged text or conflict marker')
         if any(kind == 'body' and english(s) for _, kind, s in original):
             if not any(kind == 'body' and re.search(r'[a-zA-ZА-Яа-яЁё]', s) for _, kind, s in phrases):
                 errors.append(f'{short} missing all body text')
         errors.extend(f'{short}:{line} {message}' for line, message in issues)
-        if [v for _, v in old] != [v for _, v in controls]:
+        if key not in additions and [v for _, v in old] != [v for _, v in controls]:
             for i, (n, actual) in enumerate(controls + [(1, None)]):
                 expected = old[i][1] if i < len(old) else None
                 if actual != expected:
                     errors.append(f'{short}:{n} controls: {expected} → {actual}')
                     break
-        if before != after:
+        if key not in additions and before != after:
             bucket = errors if describe_markup(before, after) == 'errors' else formatting
             bucket.append(f'{short} rich text or headings: lost {dict(before-after)}, added {dict(after-before)}')
-        if len(previous) != len(refs):
+        if key not in additions and len(previous) != len(refs):
             errors.append(f'{short} references: {len(previous)} → {len(refs)}')
         for i, (line, kind, target) in enumerate(refs):
             counts['links' if kind == 'guideEntry' else 'prototype references'] += 1
             prev = previous[i][1:] if i < len(previous) else None
-            if prev != (kind, target):
+            if key in additions:
+                if target not in ids[kind]:
+                    errors.append(f'{short}:{line} unknown {kind} {target!r}')
+            elif prev != (kind, target):
                 if prev and prev[0] == kind and prev[1] not in ids[kind] and target in ids[kind]:
                     counts['repaired IDs'] += 1
                 else:

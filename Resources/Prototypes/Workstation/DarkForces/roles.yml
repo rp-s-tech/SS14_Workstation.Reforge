@@ -1,0 +1,108 @@
+- type: antagSpecifier
+  id: WorkstationDarkForcesBase
+  parent: RestrictedAntag
+  abstract: true
+  whitelist:
+    requireAll: true
+    components:
+    - Hands
+    - MobState
+
+- type: antag
+  id: WorkstationPontific
+  name: ws-dark-pontific-role
+  objective: ws-dark-pontific-objective
+  guides: [ WorkstationPontific ]
+  antagonist: true
+  setPreference: true
+  tags: [ OnStation, Roundstart ]
+  requirements:
+  - !type:OverallPlaytimeRequirement
+    time: 20h
+
+- type: antagSpecifier
+  id: WorkstationPontific
+  parent: WorkstationDarkForcesBase
+  prefRoles: [ WorkstationPontific ]
+  mindRoles: [ MindRoleWorkstationPontific ]
+  briefing:
+    text: ws-dark-pontific-greeting
+    color: Plum
+
+- type: entity
+  parent: BaseMindRoleAntag
+  id: MindRoleWorkstationPontific
+  components:
+  - type: MindRole
+    antagPrototype: WorkstationPontific
+    exclusiveAntag: true
+    roleType: SoloAntagonist
+    subtype: ws-dark-pontific-role
+  - type: RoleBriefing
+    briefing: ws-dark-pontific-objective
+
+- type: antag
+  id: WorkstationNarsi
+  name: ws-dark-narsi-role
+  objective: ws-dark-narsi-objective
+  guides: [ WorkstationNarsi ]
+  antagonist: true
+  setPreference: true
+  tags: [ OnStation, Roundstart ]
+  requirements:
+  - !type:OverallPlaytimeRequirement
+    time: 20h
+
+- type: antagSpecifier
+  id: WorkstationNarsi
+  parent: WorkstationDarkForcesBase
+  prefRoles: [ WorkstationNarsi ]
+  mindRoles: [ MindRoleWorkstationNarsi ]
+  briefing:
+    text: ws-dark-narsi-greeting
+    color: LightCoral
+
+- type: entity
+  parent: BaseMindRoleAntag
+  id: MindRoleWorkstationNarsi
+  components:
+  - type: MindRole
+    antagPrototype: WorkstationNarsi
+    exclusiveAntag: true
+    roleType: TeamAntagonist
+    subtype: ws-dark-narsi-role
+  - type: RoleBriefing
+    briefing: ws-dark-narsi-objective
+
+- type: antag
+  id: WorkstationRatvar
+  name: ws-dark-ratvar-role
+  objective: ws-dark-ratvar-objective
+  guides: [ WorkstationRatvar ]
+  antagonist: true
+  setPreference: true
+  tags: [ OnStation, Roundstart ]
+  requirements:
+  - !type:OverallPlaytimeRequirement
+    time: 20h
+
+- type: antagSpecifier
+  id: WorkstationRatvar
+  parent: WorkstationDarkForcesBase
+  prefRoles: [ WorkstationRatvar ]
+  mindRoles: [ MindRoleWorkstationRatvar ]
+  briefing:
+    text: ws-dark-ratvar-greeting
+    color: Gold
+
+- type: entity
+  parent: BaseMindRoleAntag
+  id: MindRoleWorkstationRatvar
+  components:
+  - type: MindRole
+    antagPrototype: WorkstationRatvar
+    exclusiveAntag: true
+    roleType: TeamAntagonist
+    subtype: ws-dark-ratvar-role
+  - type: RoleBriefing
+    briefing: ws-dark-ratvar-objective

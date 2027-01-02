@@ -1,0 +1,12 @@
+ws-dark-verb-status = Ritual progress
+ws-dark-hint-status = Check what remains to be done before the final ritual.
+ws-dark-verb-deploy = Build altar
+ws-dark-hint-deploy = Raise a shared altar at your location.
+ws-dark-verb-pontific = Brand target
+ws-dark-hint-pontific = Brand a living humanoid. Only the first brand on each person counts.
+ws-dark-verb-narsi = Make an offering
+ws-dark-hint-narsi = Offer the deceased to Nar'Sie at the altar. The body will remain in place.
+ws-dark-verb-ratvar = Siphon power
+ws-dark-hint-ratvar = Draw 500 J from the APC battery. Each APC can only be used once.
+ws-dark-verb-finish = Complete ritual
+ws-dark-hint-finish = Perform the final ritual. Stay by the altar until it is complete.

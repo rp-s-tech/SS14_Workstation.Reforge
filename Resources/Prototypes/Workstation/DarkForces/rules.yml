@@ -1,0 +1,78 @@
+# Explicit presets only. Keep these out of Secret weights and Dynamic pools.
+- type: gamePreset
+  id: WorkstationPontific
+  name: ws-dark-pontific-name
+  description: ws-dark-pontific-description
+  showInVote: false
+  minPlayers: 3
+  rules:
+  - WorkstationPontificRule
+  - BasicStationEventScheduler
+
+- type: gamePreset
+  id: WorkstationNarsi
+  name: ws-dark-narsi-name
+  description: ws-dark-narsi-description
+  showInVote: false
+  minPlayers: 5
+  rules:
+  - WorkstationNarsiRule
+  - BasicStationEventScheduler
+
+- type: gamePreset
+  id: WorkstationRatvar
+  name: ws-dark-ratvar-name
+  description: ws-dark-ratvar-description
+  showInVote: false
+  minPlayers: 5
+  rules:
+  - WorkstationRatvarRule
+  - BasicStationEventScheduler
+
+- type: entity
+  parent: BaseGameRule
+  id: WorkstationPontificRule
+  components:
+  - type: GameRule
+    minPlayers: 3
+  - type: DarkForcesRule
+    mode: Pontific
+  - type: AntagSelection
+    selectionTime: RuleStarted
+    agentName: ws-dark-pontific-agent-name
+    antags:
+    - !type:FixedAntagCount
+      proto: WorkstationPontific
+      count: 1
+
+- type: entity
+  parent: BaseGameRule
+  id: WorkstationNarsiRule
+  components:
+  - type: GameRule
+    minPlayers: 5
+  - type: DarkForcesRule
+    mode: Narsi
+  - type: AntagSelection
+    selectionTime: RuleStarted
+    agentName: ws-dark-narsi-agent-name
+    antags:
+    - !type:FixedAntagCount
+      proto: WorkstationNarsi
+      count: 2
+
+- type: entity
+  parent: BaseGameRule
+  id: WorkstationRatvarRule
+  components:
+  - type: GameRule
+    minPlayers: 5
+  - type: DarkForcesRule
+    mode: Ratvar
+  - type: AntagSelection
+    selectionTime: RuleStarted
+    agentName: ws-dark-ratvar-agent-name
+    antags:
+    - !type:FixedAntagCount
+      proto: WorkstationRatvar
+      count: 2

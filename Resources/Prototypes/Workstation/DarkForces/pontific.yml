@@ -1,0 +1,5 @@
+- type: entity
+  parent: StatusEffectSlowdown
+  id: WorkstationPontificMark
+  name: Pontiff's brand
+  description: A dark brand briefly slows your movements.

@@ -1,0 +1,82 @@
+# Ritual sites must not inherit the pull, unanchor or climbing verbs of furniture.
+- type: entity
+  abstract: true
+  parent: StructureHealthFurnitureStrong
+  id: WorkstationDarkForcesAltarBase
+  placement:
+    mode: SnapgridCenter
+  components:
+  - type: DarkForcesAltar
+  - type: Clickable
+  - type: Transform
+    anchored: true
+  - type: Physics
+    bodyType: Static
+  - type: Fixtures
+    fixtures:
+      fix1:
+        shape: !type:PhysShapeAabb
+          bounds: "-0.42,-0.42,0.42,0.42"
+        density: 55
+        # Weapons can hit the altar, but a ritual cannot seal a corridor.
+        layer:
+        - TabletopMachineLayer
+  - type: Sprite
+    snapCardinals: true
+  - type: PointLight
+    radius: 1.8
+    energy: 1
+
+- type: entity
+  parent: WorkstationDarkForcesAltarBase
+  id: WorkstationPontificAltar
+  name: Pontiff's altar
+  description: Violet light spills over the altar. Destroy it to interrupt the Pontiff's ritual.
+  components:
+  - type: Sprite
+    sprite: Structures/Furniture/Altars/Cults/heaven.rsi
+    layers:
+    - state: full
+    - state: blood
+      shader: unshaded
+  - type: Icon
+    sprite: Structures/Furniture/Altars/Cults/heaven.rsi
+    state: full
+  - type: PointLight
+    color: "#bc76ed"
+
+- type: entity
+  parent: WorkstationDarkForcesAltarBase
+  id: WorkstationNarsiAltar
+  name: Nar'Sie's altar
+  description: A bloodstained altar lined with fangs. Destroy it to interrupt the cult's ritual.
+  components:
+  - type: Sprite
+    sprite: Structures/Furniture/Altars/Cults/fangs.rsi
+    layers:
+    - state: full
+    - state: blood
+      shader: unshaded
+  - type: Icon
+    sprite: Structures/Furniture/Altars/Cults/fangs.rsi
+    state: full
+  - type: PointLight
+    color: "#e53535"
+
+- type: entity
+  parent: WorkstationDarkForcesAltarBase
+  id: WorkstationRatvarAltar
+  name: Ratvar's altar
+  description: The gears inside this altar tick in unison. Destroy it to interrupt the summoning of Ratvar.
+  components:
+  - type: Sprite
+    sprite: Structures/Furniture/Altars/Gods/nanotrasen.rsi
+    layers:
+    - state: technology
+    - state: technology_lightning
+      shader: unshaded
+  - type: Icon
+    sprite: Structures/Furniture/Altars/Gods/nanotrasen.rsi
+    state: technology
+  - type: PointLight
+    color: "#ffc641"

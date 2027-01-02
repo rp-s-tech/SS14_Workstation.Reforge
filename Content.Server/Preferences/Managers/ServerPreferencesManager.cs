@@ -239,7 +239,7 @@ namespace Content.Server.Preferences.Managers
 
             if (ShouldStorePrefs(message.MsgChannel.AuthType))
             {
-                await _db.SaveSelectedCharacterIndexAsync(message.MsgChannel.UserId, message.SelectedCharacterIndex);
+                await prefsData.WriteCharacterAsync(() => _db.SaveSelectedCharacterIndexAsync(userId, index));
             }
         }
 
@@ -281,7 +281,7 @@ namespace Content.Server.Preferences.Managers
             prefsData.Prefs = new PlayerPreferences(profiles, slot, curPrefs.AdminOOCColor, curPrefs.ConstructionFavorites);
 
             if (ShouldStorePrefs(session.Channel.AuthType))
-                await _db.SaveCharacterSlotAsync(userId, profile, slot);
+                await prefsData.WriteCharacterAsync(() => _db.SaveCharacterSlotAsync(userId, profile, slot));
         }
 
         public async Task SetConstructionFavorites(NetUserId userId, List<ProtoId<ConstructionPrototype>> favorites)
@@ -348,14 +348,9 @@ namespace Content.Server.Preferences.Managers
 
             if (ShouldStorePrefs(message.MsgChannel.AuthType))
             {
-                if (nextSlot != null)
-                {
-                    await _db.DeleteSlotAndSetSelectedIndex(userId, slot, nextSlot.Value);
-                }
-                else
-                {
-                    await _db.SaveCharacterSlotAsync(userId, null, slot);
-                }
+                await prefsData.WriteCharacterAsync(() => nextSlot is { } next
+                    ? _db.DeleteSlotAndSetSelectedIndex(userId, slot, next)
+                    : _db.SaveCharacterSlotAsync(userId, null, slot));
             }
         }
 
@@ -552,6 +547,23 @@ namespace Content.Server.Preferences.Managers
         {
             public bool PrefsLoaded;
             public PlayerPreferences? Prefs;
+
+            // Keep cache updates synchronous, but never let two saves replace
+            // the same character's dependent rows in concurrent DB contexts.
+            private readonly SemaphoreSlim _characterWrites = new(1, 1);
+
+            public async Task WriteCharacterAsync(Func<Task> write)
+            {
+                await _characterWrites.WaitAsync();
+                try
+                {
+                    await write();
+                }
+                finally
+                {
+                    _characterWrites.Release();
+                }
+            }
         }
 
         void IPostInjectInit.PostInject()

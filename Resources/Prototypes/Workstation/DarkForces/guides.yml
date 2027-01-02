@@ -1,0 +1,14 @@
+- type: guideEntry
+  id: WorkstationPontific
+  name: ws-dark-pontific-name
+  text: "/ServerInfo/Guidebook/Workstation/Pontific.xml"
+
+- type: guideEntry
+  id: WorkstationNarsi
+  name: ws-dark-narsi-name
+  text: "/ServerInfo/Guidebook/Workstation/Narsi.xml"
+
+- type: guideEntry
+  id: WorkstationRatvar
+  name: ws-dark-ratvar-name
+  text: "/ServerInfo/Guidebook/Workstation/Ratvar.xml"

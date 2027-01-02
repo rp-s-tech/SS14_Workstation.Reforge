@@ -39,7 +39,8 @@ public sealed partial class RoundEndSummaryWindow : DefaultWindow
         IoCManager.InjectDependencies(this);
         _playersInfo = info;
 
-        MinSize = SetSize = new Vector2(720, 580);
+        MinSize = new Vector2(720, 580);
+        SetSize = new Vector2(Math.Clamp(UserInterfaceManager.WindowRoot.Size.X, 720f, 1040f), 580);
 
         Title = Loc.GetString("round-end-summary-window-title");
 
@@ -196,7 +197,7 @@ public sealed partial class RoundEndSummaryWindow : DefaultWindow
 
         _playerGrid = new GridContainer
         {
-            Columns = 6, // Player Sprite,IC Name,Role,Player Type,OOC Name
+            Columns = 5, // Sprite, IC name, role, player type, OOC name
             HorizontalExpand = true,
         };
 
@@ -277,13 +278,7 @@ public sealed partial class RoundEndSummaryWindow : DefaultWindow
         }
 
         // IC Name column
-        var icNameLabel = new Label
-        {
-            Text = playerInfo.PlayerICName ?? playerInfo.PlayerOOCName,
-            VerticalAlignment = VAlignment.Center,
-            HorizontalExpand = true,
-            ClipText = true
-        };
+        var icNameLabel = ManifestLabel(playerInfo.PlayerICName ?? playerInfo.PlayerOOCName);
 
         // Apply color coding for antagonists
         if (playerInfo.Antag)
@@ -293,29 +288,11 @@ public sealed partial class RoundEndSummaryWindow : DefaultWindow
 
         _playerGrid.AddChild(icNameLabel);
 
-        _playerGrid.AddChild(new Control
-        {
-            SetSize = new Vector2(32, 32),
-        });
-
         // Role column
-        var roleLabel = new Label
-        {
-            Text = playerInfo.Observer ? "-" : Loc.GetString(playerInfo.Role),
-            VerticalAlignment = VAlignment.Center,
-            HorizontalExpand = true,
-            ClipText = true
-        };
-        _playerGrid.AddChild(roleLabel);
+        _playerGrid.AddChild(ManifestLabel(playerInfo.Observer ? "-" : Loc.GetString(playerInfo.Role)));
 
         // Player Type column
-        var playerTypeLabel = new Label
-        {
-            Text = GetPlayerTypeText(playerInfo),
-            VerticalAlignment = VAlignment.Center,
-            HorizontalExpand = true,
-            ClipText = true
-        };
+        var playerTypeLabel = ManifestLabel(GetPlayerTypeText(playerInfo));
 
         // Apply color coding based on player type
         if (playerInfo.Antag)
@@ -330,16 +307,18 @@ public sealed partial class RoundEndSummaryWindow : DefaultWindow
         _playerGrid.AddChild(playerTypeLabel);
 
         // OOC Name column
-        var oocNameLabel = new Label
-        {
-            Text = playerInfo.PlayerOOCName,
-            VerticalAlignment = VAlignment.Center,
-            HorizontalExpand = true,
-            ClipText = true
-        };
-
-        _playerGrid.AddChild(oocNameLabel);
+        _playerGrid.AddChild(ManifestLabel(playerInfo.PlayerOOCName));
     }
+
+    private static Label ManifestLabel(string text) => new()
+    {
+        Text = text,
+        ToolTip = text,
+        MouseFilter = MouseFilterMode.Pass,
+        VerticalAlignment = VAlignment.Center,
+        HorizontalExpand = true,
+        ClipText = true,
+    };
 
     /// <summary>
     /// Gets the player type text for a player based on their observer and antagonist flags
